@@ -162,3 +162,25 @@ iframe.quiz { width: 100%; height: 80vh; border: 1px solid var(--rule); }
 .snips a:hover { text-decoration: underline; }
 mark { background: rgba(176, 138, 62, .32); color: inherit; padding: 0 1px; }
 .text p.found { outline: 2px solid var(--gold); outline-offset: 6px; }
+
+/* Source explorer */
+.source-invite {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;background:var(--surface);border-left:4px solid var(--gold);padding:var(--space-5);margin-top:var(--space-5)}
+.source-invite h2 {font:var(--step-2) var(--display);margin:0}
+.source-invite p {margin:0}
+.source-invite a {display:block;padding:.35rem 0}
+.source-tabs,.source-form,.source-examples,.source-record .acts {display:flex;flex-flow:row wrap;gap:var(--space-2);align-items:center}
+.source-tabs {margin:1.5rem 0 1rem;border-bottom:1px solid var(--rule)}
+.source-tabs a {font:500 .92rem var(--sans);padding:.65rem .8rem;text-decoration:none}
+.source-tabs [aria-current],.source-tabs a:hover {background:var(--midnight);color:var(--ivory);box-shadow:inset 0 -3px var(--gold)}
+.source-form input,.source-form select,#source-text select {font:1rem var(--sans);padding:.8rem;background:var(--surface);color:var(--text);border:1px solid var(--rule);min-width:0;max-width:100%}
+.source-form input {flex:1 1 22rem}
+.source-examples {margin-top:1rem;gap:.9rem;font:.9rem var(--sans)}
+.source-list {list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1rem}
+.source-list a {display:block;height:100%;padding:1rem;text-decoration:none;border:1px solid var(--rule);border-top:2px solid var(--gold);overflow-wrap:anywhere}
+.source-list a:hover {background:var(--surface)}
+.source-list span,.source-list small {font:.84rem/1.5 var(--sans);color:var(--muted)}
+.source-list b {font:var(--step-1)/1.2 var(--display);display:block;margin:.6rem 0}
+.source-record {max-width:var(--measure);margin:auto;overflow-wrap:anywhere}
+.source-record .btn {line-height:1.4}
+.source-body {white-space:pre-line;line-height:1.7}
+#more-sources[hidden] {display:none}
