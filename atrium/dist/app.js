@@ -462,7 +462,7 @@ async function route() {
     loungeControls(fromLounge);
     if(tv){navOn('lounge');lounge(page);return;}
     if (!kind||kind==='discover') viewHome();
-    else if (kind === 'apps') { navOn('apps'); library(a,page); }
+    else if (kind === 'apps') { navOn('apps'); await library(a,page); }
     else if (kind === 'collections') viewCollections();
     else if (kind === 'collection') viewCollection(a);
     else if (kind === 'people') viewAuthors();

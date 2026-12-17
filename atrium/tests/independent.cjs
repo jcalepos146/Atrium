@@ -21,9 +21,11 @@ const base=process.env.ATRIUM_URL||'http://127.0.0.1:8766/index.html';
     const report=await p.evaluate(async()=>{
       const {D,archived,here}=await import('./app/data.js');
       const {textUrl}=await import('./app/reader.js');
+      const indexMeta=await (await fetch(here('data/search/meta.json'))).json();
       let texts=0;
       for(const work of D.cat.works)for(const ed of work.editions){
         if(ed.rights.hosting!=='hosted')continue;
+        if(indexMeta.sha256[indexMeta.editions.indexOf(ed.id)]!==ed.text.sha256)throw Error('Missing index '+ed.id);
         const res=await fetch(textUrl(ed));
         if(!res.ok)throw Error(ed.id);
         const hash=await crypto.subtle.digest('SHA-256',await res.arrayBuffer());
@@ -54,6 +56,8 @@ const base=process.env.ATRIUM_URL||'http://127.0.0.1:8766/index.html';
     for(const id of ['denz','lect','fig','bossuet','prdl','bc','quiz','vault']){
       await p.goto(base+'#/apps/'+id);
       await p.waitForSelector('[data-app="'+id+'"] .rec a');
+      if(id==='lect')await p.waitForSelector('.app-room a[href*="lect%3Aday"]');
+      if(id==='quiz')await p.waitForSelector('.app-room a[href*="quiz%3Aprompt"]');
       if(id==='denz'){
         await p.fill('.app-room input','D 1');
         await p.waitForSelector('.app-room a[href*="entry%2F1"]');

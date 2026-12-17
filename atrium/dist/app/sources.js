@@ -180,6 +180,11 @@ async function privateReader(container, files) {
   } catch { container.textContent='The private source file could not be opened.'; }
 }
 
+export async function sourceRows() {
+  try { return (await (cache ||= index())).rows; }
+  catch (err) { cache=null; throw err; }
+}
+
 export async function sources(group, value, record, page, mark) {
   const hash=location.hash;
   let db;

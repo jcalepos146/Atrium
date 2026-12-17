@@ -2,7 +2,7 @@
 
 **A research library of Christian theology.** Search across books, councils, biblical commentary, and liturgical texts. Follow a passage back to its edition, compare it with another source, and keep your notes alongside the text.
 
-[Open Atrium](https://jcalepos146.github.io/Atrium/) · [Run locally](#run-atrium) · [Project guide](atrium/README.md) · [Catalog inventory](atrium/docs/INVENTORY.md) · [Reading Hall](atrium/docs/HALL.md) · [Pull requests](https://github.com/jcalepos146/Atrium/pulls)
+[Open Atrium](https://jcalepos146.github.io/Atrium/) · [App library](https://jcalepos146.github.io/Atrium/#/apps) · [Lounge](https://jcalepos146.github.io/Atrium/#/lounge) · [Run locally](#run-atrium) · [Project guide](atrium/README.md) · [Catalog inventory](atrium/docs/INVENTORY.md) · [Reading Hall](atrium/docs/HALL.md) · [Pull requests](https://github.com/jcalepos146/Atrium/pulls)
 
 ![Atrium's Grand Reading Hall, with shelves for the collections along a vaulted central aisle](atrium/dist/hall/qa/medium.jpg)
 
@@ -13,7 +13,7 @@
 3. Open the **Research Desk** to compare two texts side by side. Keep passages in **My Library** and export notes to Word.
 4. For a different way to browse, enter the optional **Grand Reading Hall**. Gilt marks identify books with a readable edition. The ordinary catalog also includes works without a shelf assignment.
 
-The [December 17, 2026 catalog snapshot](atrium/dist/data/status.json) records **544 works**, **612 editions**, **167 hosted editions**, and **3,871 passages**. A work can have multiple editions. Some records link to an external source.
+The [December 17, 2026 catalog snapshot](atrium/dist/data/status.json) records **544 works**, **612 editions**, **167 hosted editions**, and **3,871 passages**. The standalone release applies [445 accession decisions](atrium/dist/data/accessions.json) to this baseline. It serves **288 hosted editions** from 270 distinct files. The other 324 records remain linked or have provenance only.
 
 ## What the library brings together
 
@@ -48,7 +48,7 @@ See the [Atrium development guide](atrium/README.md) for catalog rebuilds and te
 
 ## Sources and rights
 
-Atrium preserves each source project's notices and edition decisions. The Bibliotheca Catholica collection contributes 221 individual work records, including 166 hosted reading editions. The 166 hosted text editions in that collection are delivered locally with the original notices. Bossuet's translation has its own permission record. The reader checks downloaded text against the edition's SHA-256 digest.
+Atrium preserves each source project's notices and edition decisions. The Bibliotheca Catholica collection contributes 221 individual work records, including 168 locally readable editions in the standalone build. Bossuet's translation has its own permission record. The reader checks downloaded text against the edition's SHA-256 digest.
 
 ## License
 

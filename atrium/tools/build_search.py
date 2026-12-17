@@ -70,13 +70,18 @@ def main():
     a = argparse.ArgumentParser()
     a.add_argument('--bc', required=True)
     args = a.parse_args()
-    cat = json.load(open(os.path.join(ATRIUM, 'dist', 'data', 'catalog.json'), encoding='utf-8'))
+    build(os.path.join(ATRIUM,'dist'), args.bc)
+
+
+def build(dist, bc):
+    OUT = os.path.join(dist, 'data', 'search')
+    cat = json.load(open(os.path.join(dist, 'data', 'catalog.json'), encoding='utf-8'))
     hosted = [e for w in cat['works'] for e in w['editions'] if e['rights']['hosting'] == 'hosted' and e.get('text')]
     post = collections.defaultdict(list)
     editions, shas, blocks = [], [], []
     for e in sorted(hosted, key=lambda e: e['id']):
         # texts kept with Atrium itself (texts/...) sit in dist/; the others are read from the Bibliotheca Catholica checkout
-        path = os.path.join(ATRIUM, 'dist', e['text']['local']) if e['text'].get('local') else os.path.join(args.bc, e['text']['path'])
+        path = os.path.join(dist, e['text']['local']) if e['text'].get('local') else os.path.join(bc, e['text']['path'])
         raw = open(path, 'rb').read()
         digest = hashlib.sha256(raw).hexdigest()
         if digest != e['text']['sha256']:

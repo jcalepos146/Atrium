@@ -47,6 +47,11 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-17, Codex | Apps and public accessions
+
+- Standalone packaging applies the 445 decisions in atrium/dist/data/accessions.json and builds search from local files. Keep the baseline and accession decisions paired.
+- The blocked-origin test read 288 editions and checked 4,589 routes. App launchers live at #/apps. Private commentary and site-specific permissions remain outside the release.
+
 ### 2026-12-17, Codex | Standalone Atrium delivery
 
 - Standalone Pages packages all 167 hosted editions from this checkout and verifies hashes. Source addresses remain provenance. See atrium/docs/SOURCES.md.
@@ -56,11 +61,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 - Open #/lounge for the controller launcher or #/hall/ultra for the smallest rendering budget. See atrium/docs/HALL.md.
 - Local smoke passed for five profiles and simulated controller input. Real GPU and controller checks remain open.
-
-### 2026-12-17, Codex | Historical scan pilot and hall
-
-- Two reviewed Google Books links on PRDL records, opt-in preview checks, painted panels, and shelf guidance. See atrium/docs/SOURCES.md and HALL.md.
-- Hall, sources, scan, and import tests passed locally. Provider quota blocked live API verification. Test hardware performance and real preview rendering next.
 
 ## Open items
 

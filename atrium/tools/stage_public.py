@@ -64,6 +64,8 @@ def stage(root, out):
     page = (page[:start] + page[end:]).replace('href="/bibliotheca/"','href="#/sources/bc"')
     for name in ("index.html","atrium.html"):
         (out/name).write_text(page)
+    from build_search import build
+    build(out, out)
     for alias,app in {"denzinger":"denz","LECTIONARIUM":"lect","lectionarium":"lect",
                       "Bossuet-Rule-of-Faith-and-Grace":"bossuet","Definitive-Catholic-Theology-Quiz":"quiz",
                       "figueiredo":"fig","bibliotheca":"bc","prdl":"prdl","apps":""}.items():

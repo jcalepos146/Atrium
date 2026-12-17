@@ -10,7 +10,9 @@ const apps = {
   quiz:['Theology Quiz','Start an assessment or explore the question bank'],
   vault:['Local editions','Read across projects and inspect the rights for each text']
 };
-export function library(id,page){
+import {sourceRows} from './sources.js';
+
+export async function library(id,page){
   if(!Object.hasOwn(apps,id)){
     const cards=Object.entries(apps).map(([key,[name,hint]],i)=>
       `<a href="#/apps/${key}"><small>ATRIUM / 0${i+1}</small><strong>${name}</strong><span>${hint}</span></a>`);
@@ -22,14 +24,21 @@ export function library(id,page){
   function add(group,title,path,sub='',alias=''){
     rows.push({group,title,path,sub,index:fold([title,sub,alias].join(' '))});
   }
+  const route=location.hash;
+  const records=await sourceRows();
+  if(location.hash!==route)return;
   if(id==='quiz')add('Assessment','Start the theology quiz','assessment');
   if(id==='denz')for(const c of D.cat.cases)add('Cases',c.title,'case/'+enc(c.id),c.id);
-  if(id==='lect')for(const t of D.cat.traditions)add('Traditions',t.name,'tradition/'+enc(t.id),t.family);
+  for(const r of records.values()){
+    if(r.source===id&&['Question','Lectionary day'].includes(r.kind))
+      add(r.kind,r.title,'reference/'+enc(r.id),r.extra,r.search);
+  }
+  if(id==='lect')for(const t of D.cat.traditions)add('Traditions',t.name,'tradition/'+enc(t.id),records.get(t.id)?.extra||t.family);
   for(const [key,title,source,label] of D.passages){
     if(source!==id)continue;
     const num=key.split('/').pop();
     add({denz:'Entries',fig:'Bible books',bossuet:'Sections'}[id]||'Passages',
-      id==='denz'?num+' · '+title:title,'passage/'+enc(key),label,id==='denz'?'D '+num:'');
+      id==='denz'?num+' · '+title:title,(id==='bossuet'?'passage/':'reference/')+enc(key),records.get(key)?.extra||label,records.get(key)?.search||'');
   }
   for(const w of D.cat.works){
     if(id==='vault'){
