@@ -27,6 +27,8 @@ code { font: 0.82em/1.4 ui-monospace, "SFMono-Regular", Menlo, monospace; color:
 .nav a { padding: 8px 0 7px; border-bottom: 2px solid transparent; color: rgba(251, 248, 241, .82); }
 .nav a[aria-current] { color: var(--ivory); border-bottom-color: var(--gold); }
 .nav a:hover { color: var(--ivory); }
+.bar .out { font: 600 var(--step--1)/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--gold); text-decoration: none; white-space: nowrap; }
+.bar .out:hover { color: var(--ivory); }
 
 main { padding-top: var(--space-6); padding-bottom: var(--space-8); min-height: 60vh; }
 main:focus { outline: none; }
@@ -148,3 +150,15 @@ iframe.quiz { width: 100%; height: 80vh; border: 1px solid var(--rule); }
 .foot { border-top: 1px solid var(--rule); padding: var(--space-5) var(--space-5) var(--space-7); }
 .foot p { font: 400 var(--step--1)/1.5 var(--sans); color: var(--muted); max-width: 70ch; }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
+
+/* full-text search results */
+.hits { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--rule); }
+.hit { padding: var(--space-4) 0; border-bottom: 1px solid var(--rule); }
+.hit h3 { margin: 0; }
+.hit .m { font: 400 var(--step--1)/1.4 var(--sans); color: var(--muted); margin: 2px 0 var(--space-2); }
+.snips { list-style: none; padding: 0; margin: 0; }
+.snips li { margin: 0 0 var(--space-3); padding-left: var(--space-4); border-left: 2px solid var(--rule); max-width: var(--measure); }
+.snips a { color: var(--text); text-decoration: none; }
+.snips a:hover { text-decoration: underline; }
+mark { background: rgba(176, 138, 62, .32); color: inherit; padding: 0 1px; }
+.text p.found { outline: 2px solid var(--gold); outline-offset: 6px; }

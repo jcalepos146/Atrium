@@ -4,6 +4,7 @@ Run from atrium/: python3 -m unittest discover -s tests
 These read dist/data/*.json as committed, so they also guard against a bad rebuild.
 """
 import json
+import hashlib
 import os
 import re
 import sqlite3
@@ -53,8 +54,35 @@ class Catalog(unittest.TestCase):
                 self.assertTrue(r['decidedBy'])
                 if r['hosting'] == 'hosted':
                     self.assertRegex(e['text']['sha256'], r'^[0-9a-f]{64}$')
-                    self.assertTrue(e['text']['url'].startswith('https://'))
+                    if e['text'].get('local'):
+                        # a text kept with Atrium itself: the file is here and matches its checksum
+                        raw = open(os.path.join(DATA, '..', e['text']['local']), 'rb').read()
+                        self.assertEqual(hashlib.sha256(raw).hexdigest(), e['text']['sha256'], e['id'])
+                    else:
+                        self.assertTrue(e['text']['url'].startswith('https://'))
                     self.assertIn(r['basis'], ('pd-date', 'pd-nonrenewal', 'open-licence', 'permission'))
+
+    def test_rule_of_faith_and_grace_is_in_the_library(self):
+        w = next(w for w in self.cat['works'] if w['id'] == 'bossuet:work/rule-of-faith-and-grace')
+        self.assertEqual(len(w['editions']), 1)
+        e = w['editions'][0]
+        self.assertEqual((e['rights']['basis'], e['rights']['hosting']), ('permission', 'hosted'))
+        self.assertNotIn('app:bossuet', [a['id'] for a in self.cat['apps']])
+        text = open(os.path.join(DATA, '..', e['text']['local']), encoding='utf-8').read()
+        paras = [p for p in (re.sub(r'\s*\n\s*', ' ', x).strip() for x in re.split(r'\n\s*\n', text)) if p]
+        heads = e['text']['heads']
+        self.assertEqual([h[0] for h in heads], sorted({h[0] for h in heads}), 'sections in order, one per paragraph')
+        self.assertTrue(all(0 <= h[0] < len(paras) and h[1] for h in heads))
+        self.assertEqual(sum(1 for h in heads if h[1].startswith('Part ')), 8)
+        passages = json.load(open(os.path.join(DATA, 'passages.json'), encoding='utf-8'))
+        ours = [p for p in passages if p[2] == 'bossuet']
+        self.assertTrue(ours and all(len(p) == 5 for p in ours), 'every Bossuet section opens in the reader')
+        for p in ours:
+            g = int(p[4].rsplit('/g', 1)[1])
+            self.assertIn(p[3].split(' ')[-1], paras[g], p[0])
+        legacy = json.load(open(os.path.join(DATA, 'legacy.json'), encoding='utf-8'))
+        self.assertEqual(legacy['app2'], w['id'])
+        self.assertTrue(legacy['chunk-viii'].startswith('read/' + e['id'] + '/g'))
 
     def test_sources_are_https(self):
         for w in self.cat['works']:
@@ -82,6 +110,28 @@ class Catalog(unittest.TestCase):
     def test_prototype_hashes_are_covered(self):
         for old in ('w-confessions', 'a-thomas-aquinas', 'd-1839', 'app0', 'app3', 'book0'):
             self.assertIn(old, self.legacy)
+
+    def test_liturgical_texts_from_lectionarium(self):
+        books = [w for w in self.cat['works'] if w['source'] == 'lect']
+        self.assertGreaterEqual(len(books), 20)
+        for w in books:
+            self.assertEqual(w['kind'], 'liturgy')
+            self.assertIn('Y', w['collections'])
+            self.assertFalse(w['title'].startswith('http'), w['id'])
+            e = w['editions'][0]
+            self.assertTrue(e['source'].startswith('https://') and e['rights']['statement'])
+
+    def test_search_index_matches_the_catalog(self):
+        meta_path = os.path.join(DATA, 'search', 'meta.json')
+        if not os.path.exists(meta_path):
+            self.skipTest('the search index is built by tools/build_search.py')
+        meta = load('search/meta.json')
+        hosted = {e['id']: e['text']['sha256'] for w in self.cat['works'] for e in w['editions'] if e['rights']['hosting'] == 'hosted'}
+        self.assertEqual(dict(zip(meta['editions'], meta['sha256'])), hosted, 'rebuild the search index after the hosted texts change')
+        for word in ('grace', 'church', 'faith', 'sin'):
+            self.assertNotIn(word, meta['stop'])
+            shard = load(f'search/{word[:2]}.json')
+            self.assertIn(word, shard, f'{word} must be searchable')
 
     def test_database_builds(self):
         db_path = os.path.join(ATRIUM, 'build', 'atrium.db')

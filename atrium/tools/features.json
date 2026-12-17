@@ -43,25 +43,25 @@
    "name": "Reader on hosted texts with checksum verification",
    "status": "tested",
    "owner": "claude",
-   "acceptance": "opens a hosted edition from the text archive, shows whether its SHA-256 matches the catalog, keeps reading position",
+   "acceptance": "opens a hosted edition from the text archive, shows whether its SHA-256 matches the catalog, keeps reading position; an altered copy shows a checksum mismatch; a linked edition is refused",
    "test": "tests/smoke.cjs"
   },
   {
    "id": "annotations",
    "phase": "III",
    "name": "Highlights, notes and citation export",
-   "status": "implemented",
+   "status": "tested",
    "owner": "claude",
-   "acceptance": "notes persist on the device, export as Markdown; citations export as Chicago, BibTeX and RIS with edition and locator (citation export is in the smoke test; notes are not yet)",
+   "acceptance": "notes persist on the device and export as Markdown and Word (.docx); citations export as Chicago, BibTeX and RIS with edition and locator",
    "test": "tests/smoke.cjs"
   },
   {
    "id": "desk",
    "phase": "III",
    "name": "Research Desk with two texts side by side",
-   "status": "implemented",
+   "status": "tested",
    "owner": "claude",
-   "acceptance": "two editions open at once, each with its own position",
+   "acceptance": "two editions open at once, each with its own position; linked mode moves the second to the matching section",
    "test": "tests/smoke.cjs"
   },
   {
@@ -81,6 +81,24 @@
    "owner": "shared",
    "acceptance": "each document exists, cites the measured inventory, and separates planned from implemented",
    "test": null
+  },
+  {
+   "id": "fulltext",
+   "phase": "III",
+   "name": "Search inside the hosted texts",
+   "status": "tested",
+   "owner": "claude",
+   "acceptance": "a static index (tools/build_search.py) finds every hosted text holding all query words, phrases and prefixes; passages are read from the checked texts; a result opens the reader at its paragraph; common content words such as grace and church stay searchable",
+   "test": "tests/smoke.cjs"
+  },
+  {
+   "id": "lect-books",
+   "phase": "I",
+   "name": "Lectionarium liturgical texts in the catalog",
+   "status": "tested",
+   "owner": "claude",
+   "acceptance": "every Lectionarium data file with a source record becomes a liturgical work with its source and rights statement",
+   "test": "tests/test_catalog.py"
   }
  ]
 }

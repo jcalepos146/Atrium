@@ -1,6 +1,6 @@
 // The reader: a hosted edition, loaded from the project that hosts it, checked against the catalog's SHA-256,
 // shown with its notices, divided into sections, with highlights, notes and citations kept on this device.
-import { D, esc, enc, mine } from './data.js';
+import { D, esc, enc, mine, here } from './data.js';
 
 const cache = new Map();
 
@@ -18,8 +18,9 @@ async function sha256(buf) {
 export async function loadText(edition) {
   if (cache.has(edition.id)) return cache.get(edition.id);
   const tries = [[edition.text.url, 'text archive']];
-  const local = edition.text.path ? edition.text.path.split('/').pop() : null;
-  if (local) tries.push([local, 'copy kept with Atrium']);
+  // a text kept with Atrium itself names its own path (texts/...); copies of other projects' texts sit beside index.html
+  const local = edition.text.local || (edition.text.path ? edition.text.path.split('/').pop() : null);
+  if (local) tries.push([here(local), 'copy kept with Atrium']);
   let last;
   for (const [url, from] of tries) {
     if (!url) continue;
@@ -29,7 +30,8 @@ export async function loadText(edition) {
       const buf = await r.arrayBuffer();
       const digest = crypto.subtle ? await sha256(buf) : null;
       const text = new TextDecoder('utf-8').decode(buf);
-      const out = { text, from, url, digest, verified: digest === edition.text.sha256, sections: split(text) };
+      const paras = paragraphs(text);
+      const out = { text, from, url, digest, verified: digest === edition.text.sha256, paras, sections: split(paras, edition.text.heads) };
       cache.set(edition.id, out);
       return out;
     } catch (e) { last = e; }
@@ -40,24 +42,49 @@ export async function loadText(edition) {
 // Sections: headings the text itself sets on lines of their own (BOOK, CHAPTER, PART, LETTER, SERMON, roman numerals),
 // otherwise blocks of about 40 paragraphs. Paragraphs are runs of lines separated by a blank line.
 const HEAD = /^(?:(?:BOOK|PART|CHAPTER|CHAP\.|LETTER|SERMON|LECTURE|SECTION|ARTICLE|QUESTION|PREFACE|INTRODUCTION|APPENDIX)\b.{0,70}|[IVXLC]{1,7}\.?)$/;
-function split(text) {
-  const paras = text.replace(/\r\n?/g, '\n').split(/\n\s*\n/).map(p => p.replace(/\s*\n\s*/g, ' ').trim()).filter(Boolean);
+// The paragraph split must stay identical to tools/build_search.py, which numbers paragraphs the same way.
+export function paragraphs(text) {
+  return text.replace(/\r\n?/g, '\n').split(/\n\s*\n/).map(p => p.replace(/\s*\n\s*/g, ' ').trim()).filter(Boolean);
+}
+function split(paras, heads) {
   const sections = [];
-  let cur = { title: 'Opening and notices', paras: [] };
-  for (const p of paras) {
+  // An edition may name its own sections, as the project that made it divides the work: [paragraph, title, own],
+  // where own marks a paragraph that is itself the heading (shown as the title, as the headings found below are).
+  if (heads && heads.length) {
+    const at = new Map(heads.map(h => [h[0], h]));
+    let cur = { title: 'Opening and notices', paras: [], gs: [] };
+    paras.forEach((p, g) => {
+      const h = at.get(g);
+      if (h) { if (cur.paras.length) sections.push(cur); cur = { title: h[1], paras: [], gs: [], head: g }; if (h[2]) return; }
+      cur.paras.push(p); cur.gs.push(g);
+    });
+    sections.push(cur);
+    return sections.filter(s => s.paras.length);
+  }
+  let cur = { title: 'Opening and notices', paras: [], gs: [] };
+  paras.forEach((p, g) => {
     if (p.length < 80 && HEAD.test(p) && cur.paras.length) {
       sections.push(cur);
-      cur = { title: p, paras: [] };
-    } else cur.paras.push(p);
-  }
+      cur = { title: p, paras: [], gs: [], head: g };
+    } else { cur.paras.push(p); cur.gs.push(g); }
+  });
   sections.push(cur);
   // keep sections a readable length
   const out = [];
   for (const s of sections) {
     if (s.paras.length <= 60) { out.push(s); continue; }
-    for (let k = 0; k < s.paras.length; k += 40) out.push({ title: `${s.title} (${Math.floor(k / 40) + 1})`, paras: s.paras.slice(k, k + 40) });
+    for (let k = 0; k < s.paras.length; k += 40) out.push({ title: `${s.title} (${Math.floor(k / 40) + 1})`, paras: s.paras.slice(k, k + 40), gs: s.gs.slice(k, k + 40), head: k ? undefined : s.head });
   }
   return out.filter(s => s.paras.length);
+}
+// the section that holds paragraph g (a heading belongs to the section it opens)
+export function sectionOf(t, g) {
+  for (let i = 0; i < t.sections.length; i++) {
+    const s = t.sections[i];
+    if (s.head === g || s.gs.includes(g)) return i;
+    if (s.gs[0] > g) return Math.max(0, i - 1);
+  }
+  return t.sections.length - 1;
 }
 
 // ---------------------------------------------------------------- citations
@@ -85,7 +112,7 @@ export function citation(work, edition, section, style) {
 }
 
 // ---------------------------------------------------------------- the reader view
-export async function renderReader(el, editionId, sectionRaw, opts = {}) {
+export async function renderReader(el, editionId, sectionRaw, opts = {}, focus) {
   const found = findEdition(editionId);
   if (!found || !found.edition.text) {
     el.innerHTML = `<p class="empty">This edition is not hosted, so it cannot be read here. Its record lists where it can be read.</p>`;
@@ -100,7 +127,8 @@ export async function renderReader(el, editionId, sectionRaw, opts = {}) {
     return;
   }
   const saved = mine.progress()[editionId];
-  let k = sectionRaw !== undefined && sectionRaw !== '' ? Number(sectionRaw) : (saved ? saved.section : 0);
+  const g = focus && /^g\d+$/.test(focus) ? Number(focus.slice(1)) : null;
+  let k = g !== null ? sectionOf(t, g) : sectionRaw !== undefined && sectionRaw !== '' ? Number(sectionRaw) : (saved ? saved.section : 0);
   k = Math.max(0, Math.min(t.sections.length - 1, k || 0));
   const s = t.sections[k];
   mine.setProgress(editionId, k, t.sections.length);
@@ -120,7 +148,7 @@ export async function renderReader(el, editionId, sectionRaw, opts = {}) {
     </div>
     <article class="text" data-ed="${esc(editionId)}" data-sec="${k}">
       <h2>${esc(s.title)}</h2>
-      ${s.paras.map((p, i) => `<p data-i="${i}" class="${noted.has(i) ? 'noted' : ''}">${esc(p)}</p>`).join('')}
+      ${s.paras.map((p, i) => `<p data-i="${i}" id="g${s.gs[i]}" class="${noted.has(i) ? 'noted' : ''}${s.gs[i] === g ? ' found' : ''}">${esc(p)}</p>`).join('')}
     </article>
     <nav class="pager">${k > 0 ? `<a class="btn" href="${base}${k - 1}">Previous</a>` : '<span></span>'}<span class="small">Section ${k + 1} of ${t.sections.length}</span>${k < t.sections.length - 1 ? `<a class="btn" href="${base}${k + 1}">Next</a>` : '<span></span>'}</nav>
     ${opts.compact ? '' : `<section class="aside">
@@ -133,6 +161,7 @@ export async function renderReader(el, editionId, sectionRaw, opts = {}) {
       <h3>Rights and source</h3><p class="small">${esc(edition.rights.statement)} ${edition.credit ? esc(edition.credit) + '.' : ''} Source notices are kept in the text itself (see the opening section).</p>
     </section>`}`;
   el.querySelector('.sec').addEventListener('change', ev => { location.hash = base + ev.target.value; });
+  if (g !== null) { const f = el.querySelector('#g' + g); if (f) f.scrollIntoView({ block: 'center' }); }
   el.querySelectorAll('[data-cite]').forEach(b => b.addEventListener('click', () => {
     el.querySelector('#cite').textContent = citation(work, edition, s.title, b.dataset.cite);
   }));
@@ -165,6 +194,19 @@ function offerNote(el, art, editionId, k, opts) {
   };
   pop.querySelector('button').addEventListener('click', save);
   input.addEventListener('keydown', ev => { if (ev.key === 'Enter') save(); if (ev.key === 'Escape') pop.remove(); });
+}
+
+export function notesBlocks() {
+  const by = new Map();
+  for (const n of mine.notes()) { if (!by.has(n.edition)) by.set(n.edition, []); by.get(n.edition).push(n); }
+  const out = [{ h: 1, text: 'Notes from Atrium' }, { p: 'Quotations are copied from the hosted editions named below; notes are the reader\'s own.', small: true }];
+  for (const [ed, list] of by) {
+    const f = findEdition(ed);
+    out.push({ h: 2, text: f ? f.work.title + ', ' + f.edition.label : ed });
+    if (f) out.push({ p: citation(f.work, f.edition, '', 'chicago'), small: true });
+    for (const n of list) { out.push({ quote: n.quote }); out.push({ p: `Section ${n.section + 1}, paragraph ${n.para + 1}.${n.note ? ' ' + n.note : ''}` }); }
+  }
+  return out;
 }
 
 export function notesMarkdown() {

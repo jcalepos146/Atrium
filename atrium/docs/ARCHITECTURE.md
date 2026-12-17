@@ -35,7 +35,7 @@ The brief invites TypeScript, React or Next.js, Tailwind, PostgreSQL, Meilisearc
 | Front end | Static HTML, CSS and native ES modules, no framework, no build step | Matches the other projects; nothing to install; loads in any browser; easy to audit | If the desk and graph views outgrow plain modules (phase V), move to TypeScript with a small view library; keep routes and storage keys |
 | Catalog | JSON built by `tools/build_catalog.py` | One source of truth, diffable in review, served statically | Past roughly 50,000 works, shard by collection |
 | Database | SQLite from `schema/atrium.sql` (built, not committed) | The normalized model, queryable offline; the same file serves a desktop build | PostgreSQL only if a shared server becomes necessary |
-| Full-text search | Planned: Pagefind over hosted texts (Bibliotheca Catholica already uses it) | Static, no server, proven in the family | Meilisearch or Typesense if a server exists |
+| Full-text search | A static inverted index of the hosted texts in two-letter shards (`tools/build_search.py`, 8.9 MB, 3.4 MB compressed); the client loads only the shards a query needs and reads the passages from the checked texts | Static, no server, no text copied into the index | Meilisearch or Typesense if a server exists, or when the corpus passes about a million paragraphs |
 | Vector search | Planned, phase VIII, only over indexed passages, results always shown with their source | | |
 | 3D | Three.js, vendored, lazy-loaded on `#/hall` only | Plain WebGL with mature instancing; no framework lock-in; the hall stays optional | Babylon.js if physics or editor tooling becomes necessary |
 | Desktop | Planned: Tauri wrapping the same static app and SQLite file | Small, local-first | |
@@ -60,14 +60,15 @@ Routes and the module contract are fixed in [CONTRACT.md](CONTRACT.md).
 | Area | Route | State |
 |---|---|---|
 | Discover | `#/` | Implemented, tested |
-| My Library (kept, progress, notes, lists, history) | `#/library/<tab>` | Implemented; bookmarks and history tested |
+| My Library (kept, progress, notes, lists, history) | `#/mine/<tab>` | Implemented; bookmarks and history tested |
 | Collections A to Z | `#/collections`, `#/collection/<code>` | Implemented, tested |
-| Authors, author pages | `#/authors`, `#/person/<id>` | Implemented, tested |
+| Authors, author pages | `#/people`, `#/person/<id>` | Implemented, tested |
 | Works, work pages | `#/works`, `#/work/<id>` | Implemented, tested |
 | Reader | `#/read/<edition>/<section>` | Implemented, tested (checksum, position, citation) |
-| Research Desk | `#/desk` | Implemented, not yet in the automated test |
-| Search over catalog and passages | `#/search/<q>` | Implemented, tested; full text is phase III |
-| Grand Reading Hall | `#/hall` | Being built by the second agent on `atrium-hall` |
+| Research Desk, with linked positions | `#/desk` | Implemented, tested |
+| Search over the catalog and passages | `#/find/<q>` | Implemented, tested |
+| Search inside the hosted texts | `#/find/<q>/texts` | Implemented, tested (static index, `tools/build_search.py`) |
+| Grand Reading Hall | `#/hall` | Implemented and tested by the second agent (see HALL.md) |
 | Progress dashboard | `#/dashboard` | Implemented, tested |
 
 Storage keys are `atrium:*`. The prototype's keys (`shelf`, `recent`, `compact`) are migrated once and left in place, so the migration can be undone.
@@ -82,10 +83,10 @@ Two agents work in parallel under [CONTRACT.md](CONTRACT.md): Claude on the cata
 |---|---|---|
 | I | Consolidation, inventory, shared data model, preservation, tests | Catalog, schema, inventory and tests implemented; broken-link and OCR measurement not yet |
 | II | Launcher, redesigned library, author profiles, collections | Implemented in first form |
-| III | Full-text search, reading workspace, parallel texts, annotations, citations | Reader, notes, citations and a two-pane desk implemented; full-text search, synchronized parallel texts and DOCX export not yet |
+| III | Full-text search, reading workspace, parallel texts, annotations, citations | Implemented and tested: search inside the texts, paragraph links, notes with Markdown and Word export, Chicago, BibTeX and RIS citations, a two-pane desk with linked positions. Not yet: Latin and English side by side for one work (it needs aligned editions), OCR beside scans |
 | IV | Ingestion, downloadable collections, offline, synchronization | Not started (manifests with checksums are designed in SCHEMA.md) |
 | V | Knowledge graph, controversy explorer | Schema table only |
-| VI | 3D Grand Reading Hall | In progress (second agent) |
+| VI | 3D Grand Reading Hall | Proof of concept implemented and tested (second agent) |
 | VII | More rooms, personal study | Not started |
 | VIII | Source-grounded AI assistant | Not started; must retrieve from indexed sources and show them |
 | IX | Desktop, performance, accessibility, security, deployment | Not started |

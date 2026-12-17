@@ -88,6 +88,16 @@ ERA = {'apostolic': 'B', 'ante-nicene': 'C', 'post-nicene': 'C', 'desert': 'C', 
        '19th-century': 'X', '20th-century': 'X'}
 
 
+# Lectionarium file prefix -> (tradition as described, collections beyond Y)
+LECT_TRADITION = {
+    'bcp1784': ('Methodist (Wesley)', []), 'bcp': ('Anglican', ['J']), 'dayhours': ('Anglican', ['J']), 'lutheran': ('Lutheran', ['H']),
+    'byz': ('Eastern Orthodox', ['T']), 'coptic': ('Coptic Orthodox', ['U']), 'eastsyriac': ('Church of the East (East Syriac)', []),
+    'mercersburg': ('German Reformed (Mercersburg)', ['I']), 'rca1882': ('Reformed Church in America', ['I']),
+    'ambrosian': ('Catholic, Ambrosian rite', []), 'ordo': ('Catholic, Roman and other Latin uses', []), 'votive': ('Catholic, Roman rite', []),
+    'monastic': ('Catholic, monastic office', []),
+}
+
+
 def place(w):
     """Collections for a work, each with the rule that placed it."""
     out = {}
@@ -99,8 +109,12 @@ def place(w):
         out['D'] = 'conciliar-text'
     if w['kind'] == 'liturgy' or w.get('category') == 'Liturgy':
         out['Y'] = 'kind-liturgy'
+    for code in w.get('lectCollections', []):
+        out[code] = 'lect-tradition'
     if w.get('category') == 'Philosophy':
         out['Z'] = 'bc-category-philosophy'
+    if w.get('category') == 'Controversy':
+        out['G'] = 'category-controversy'
     if w.get('category') in ('Spiritual life', 'Monastic life'):
         out['W'] = 'bc-category-spiritual'
     if w.get('authorEra') in ERA and not (ERA[w['authorEra']] == 'X' and w.get('tradition') not in ('Catholic tradition', 'Catholic')):
@@ -248,28 +262,40 @@ def from_lect(path, cat, inv):
     cat['traditions'] = [{'id': 'lect:tradition/' + t['id'], 'name': t['name'], 'family': t.get('family'), 'parent': ('lect:tradition/' + t['parent']) if t.get('parent') else None,
                           'kind': t.get('kind'), 'selfDescription': t.get('self_description'), 'alsoCalled': t.get('also_called', []),
                           'url': 'https://jcalepos146.github.io/LECTIONARIUM/#/t/' + t['id']} for t in trad]
-    books = 0
+    books, skipped = 0, []
     for f in sorted(os.listdir(os.path.join(path, 'data'))):
-        if not f.endswith('.json'):
+        if not f.endswith('.json') or f in ('traditions.json', 'text-sources.json'):
             continue
         try:
             dd = read(os.path.join(path, 'data', f))
         except Exception:
+            inv['problems'].append(f'lect data/{f}: not valid JSON')
             continue
-        meta = dd if isinstance(dd, dict) else {}
-        title = meta.get('title') or meta.get('name')
-        src = meta.get('source') or meta.get('sources')
-        if not title or not src:
+        src = dd.get('source') if isinstance(dd, dict) else None
+        if not src:
+            skipped.append(f)
             continue
+        stem = f[:-5]
+        if isinstance(src, dict):
+            title, url, note = src.get('title') or stem, src.get('url') or src.get('repository'), src.get('note') or src.get('licence') or ''
+        else:
+            title = re.split(r'\.\s+(?:Public domain|Text|Read|Transcribed)|;\s', src)[0].strip().rstrip('.')
+            m = re.search(r'https://\S+', src)
+            url, note = dd.get('url') or (m.group(0).rstrip(').,') if m else None), src
+        if url and not url.startswith('https://'):
+            url = None
+        if title.startswith('http'):   # the source record is only a link: name the text by its file and the link's project
+            title = stem.replace('-', ' ').capitalize() + ' (data from ' + re.sub(r'^https?://(www\.)?(github\.com/)?', '', title).split('/')[-1] + ')'
+        trad, codes = LECT_TRADITION.get(next((k for k in LECT_TRADITION if stem.startswith(k)), ''), ('', []))
         books += 1
-        wid = 'lect:book/' + f[:-5]
-        url = src if isinstance(src, str) else (src[0].get('url') if isinstance(src, list) and src and isinstance(src[0], dict) else None)
-        cat['works'][wid] = {'id': wid, 'source': 'lect', 'title': str(title), 'kind': 'liturgy', 'authority': 'liturgical', 'personIds': [],
-                             'author': None, 'category': 'Liturgy', 'description': str(meta.get('about') or meta.get('description') or '')[:400],
-                             'editions': [{'id': wid.replace('book', 'edition'), 'label': 'Source', 'source': url,
-                                           'rights': {'basis': 'link-only', 'hosting': 'link', 'statement': 'As recorded in Lectionarium.', 'decidedBy': 'lect'}}] if isinstance(url, str) and url.startswith('https://') else [],
+        wid = 'lect:book/' + stem
+        cat['works'][wid] = {'id': wid, 'source': 'lect', 'title': title[:200], 'kind': 'liturgy', 'authority': 'liturgical', 'personIds': [],
+                             'author': None, 'category': 'Liturgy', 'tradition': trad, 'year': year_of(title), 'lectCollections': codes,
+                             'description': f'Liturgical text used by Lectionarium ({f}). Its source as Lectionarium records it: {note[:300]}',
+                             'editions': [{'id': 'lect:edition/' + stem, 'label': 'Source of the Lectionarium text', 'source': url or 'https://github.com/jcalepos146/LECTIONARIUM/blob/main/data/' + f,
+                                           'rights': {'basis': 'link-only', 'hosting': 'link', 'statement': str(dd.get('rights') or 'As recorded in Lectionarium: ' + note[:200]), 'decidedBy': 'lect'}}],
                              'links': {'lect': 'https://jcalepos146.github.io/LECTIONARIUM/'}}
-    inv['sources']['lect'] = {'traditions': len(trad), 'liturgicalBooksWithSourceRecord': books}
+    inv['sources']['lect'] = {'traditions': len(trad), 'liturgicalTexts': books, 'filesWithoutSourceRecord': len(skipped)}
 
 
 def from_fig(path, cat, inv, passages):
@@ -299,28 +325,55 @@ def from_fig(path, cat, inv, passages):
     inv['sources']['fig'] = {'books': len(m['books']), 'commentaryTranslated': done}
 
 
-def from_snapshots(cat, inv, passages):
-    """Bossuet sections and quiz questions, from the Atrium snapshots of those projects (their sources are single HTML files)."""
+def from_snapshots(cat, inv, passages, bossuet=None):
+    """Bossuet sections and quiz questions, from the Atrium snapshots of those projects (their sources are single HTML files).
+    With the Bossuet repository at hand, its translation is also hosted here: the page becomes a text the reader opens
+    (tools/import_bossuet.py), and each section passage points at its paragraph."""
     snap = read(os.path.join(SNAP, 'catalog.json'))
     entries, trad, sections = snap
     bw = 'bossuet:work/rule-of-faith-and-grace'
-    cat['works'][bw] = {'id': bw, 'source': 'bossuet', 'title': 'The Rule of Faith and Grace (from the History of the Variations)', 'kind': 'treatise', 'authority': 'none',
-                        'personIds': ['bc:person/jacques-benigne-bossuet'] if 'bc:person/jacques-benigne-bossuet' in cat['persons'] else [],
-                        'author': 'Jacques-Bénigne Bossuet', 'description': f'{len(sections)} reading sections on grace, the Eucharist and authority.',
-                        'editions': [], 'links': {'bossuet': 'https://jcalepos146.github.io/Bossuet-Rule-of-Faith-and-Grace/'}}
+    work = {'id': bw, 'source': 'bossuet', 'title': 'The Rule of Faith and Grace (from the History of the Variations)', 'kind': 'treatise', 'authority': 'none',
+            'personIds': ['bc:person/jacques-benigne-bossuet'] if 'bc:person/jacques-benigne-bossuet' in cat['persons'] else [],
+            'author': 'Jacques-Bénigne Bossuet', 'year': 1688, 'category': 'Controversy', 'tradition': 'Catholic tradition',
+            'description': f'Eight selections, in English, from the History of the Variations of the Protestant Churches (1688): {len(sections)} sections on '
+                           'justification, grace, the Eucharist, the rule of faith and the authority of the Church.',
+            'editions': [], 'links': {'bossuet': 'https://jcalepos146.github.io/Bossuet-Rule-of-Faith-and-Grace/'}}
+    cat['works'][bw] = work
+    anchors = {}
+    if bossuet:
+        sys.path.insert(0, HERE)
+        import import_bossuet
+        text, heads, anchors = import_bossuet.convert(bossuet)
+        raw = text.encode('utf-8')
+        os.makedirs(os.path.join(DIST, '..', 'texts'), exist_ok=True)
+        open(os.path.join(DIST, '..', import_bossuet.FILE), 'wb').write(raw)
+        work['editions'].append({
+            'id': 'bossuet:edition/rule-of-faith-and-grace-en', 'label': 'The Rule of Faith and Grace, selected English translation', 'language': 'English',
+            'translator': None, 'source': import_bossuet.REPOSITORY, 'sourceTitle': 'The Rule of Faith and Grace: Selected Theological Translations from Bossuet\'s History of the Variations',
+            'credit': 'Translated for The Rule of Faith and Grace', 'checked': inv['built'],
+            'rights': {'basis': 'permission', 'hosting': 'hosted', 'decidedBy': 'owner',
+                       'statement': 'A new English translation, hosted here at the direction of the owner of the project that made it (December 17, 2026). '
+                                    'Bossuet\'s French text of 1688 is in the public domain; the translation is not, and keeps the terms of its project.'},
+            'text': {'url': None, 'path': import_bossuet.FILE, 'local': import_bossuet.FILE, 'sha256': hashlib.sha256(raw).hexdigest(),
+                     'media': 'text/plain', 'heads': heads}})
+        inv['sources']['bossuet'] = {'sections': len(sections), 'paragraphs': len(text.split('\n\n')), 'via': 'the project repository (index.html)'}
+    else:
+        inv['sources']['bossuet'] = {'sections': len(sections), 'via': 'atrium/dist/catalog.json snapshot'}
+    ed = work['editions'][0]['id'] if work['editions'] else None
     for s in sections:
-        passages.append(['bossuet:section/' + s[0], s[2], 'bossuet', '§ ' + str(s[1])])
+        row = ['bossuet:section/' + s[0], s[2], 'bossuet', '§ ' + str(s[1])]
+        if ed and s[0] in anchors:
+            row.append(f'read/{ed}/g{anchors[s[0]]}')
+        passages.append(row)
     qs = read(os.path.join(SNAP, 'questions.json'))
-    inv['sources']['bossuet'] = {'sections': len(sections), 'via': 'atrium/dist/catalog.json snapshot'}
     inv['sources']['quiz'] = {'questions': len(qs), 'via': 'atrium/dist/questions.json snapshot'}
-    return entries, trad, sections, qs
+    return entries, trad, sections, qs, anchors, ed
 
 
 APPS = [
     ('app:denzinger', 'Eodem Sensu', 'Dogmatic theology', 'https://jcalepos146.github.io/denzinger/', 'app0'),
     ('app:lectionarium', 'Lectionarium', 'Liturgy and prayer', 'https://jcalepos146.github.io/LECTIONARIUM/', 'app1'),
-    ('app:bossuet', 'The Rule of Faith and Grace', 'Jacques-Bénigne Bossuet', 'https://jcalepos146.github.io/Bossuet-Rule-of-Faith-and-Grace/', 'app2'),
-    ('app:bibliotheca', 'Bibliotheca Catholica', 'Doctors and authors', 'https://bibliothecacatholica.com/', 'app3'),
+    ('app:bibliotheca', 'Bibliotheca Catholica', 'The reading room: doctors and authors', '/bibliotheca/', 'app3'),
     ('app:quiz', 'Theology Quiz', 'Personal assessment', 'https://jcalepos146.github.io/Definitive-Catholic-Theology-Quiz/', 'app4'),
     ('app:figueiredo', 'The Figueiredo Bible', 'Scripture and commentary', 'https://jcalepos146.github.io/The-Figueiredo-Modernized-Polygot-Bible/', None),
 ]
@@ -355,7 +408,7 @@ def reconcile(cat, inv):
                 cat['works'][other].setdefault('sameAs', []).append(w['id'])
 
 
-def legacy(cat, entries, trad, sections, qs):
+def legacy(cat, entries, trad, sections, qs, anchors=None, bossuet_edition=None):
     out = {}
     for pid in cat['persons']:
         if pid.startswith('bc:person/'):
@@ -371,6 +424,12 @@ def legacy(cat, entries, trad, sections, qs):
         out['t-' + t[0]] = 'lect:tradition/' + t[0]
     for s in sections:
         out[s[0]] = 'bossuet:section/' + s[0]
+    # the Bossuet page's other anchors (parts, books, notes) open the hosted text at that paragraph
+    if bossuet_edition:
+        for a, g in (anchors or {}).items():
+            out.setdefault(a, f'read/{bossuet_edition}/g{g}')
+    # the prototype's card for the Rule of Faith and Grace: the work, now in the library
+    out['app2'] = 'bossuet:work/rule-of-faith-and-grace'
     for q in qs:
         out['q' + str(q[0])] = 'quiz:question/' + str(q[0])
     for k in range(13):
@@ -389,7 +448,7 @@ def build(args):
     from_denz(args.denz, cat, inv, passages)
     from_lect(args.lect, cat, inv)
     from_fig(args.fig, cat, inv, passages)
-    entries, trad, sections, qs = from_snapshots(cat, inv, passages)
+    entries, trad, sections, qs, anchors, bed = from_snapshots(cat, inv, passages, args.bossuet)
     reconcile(cat, inv)
     # works inherit person facts for placement, then collections
     members = collections.defaultdict(list)
@@ -433,7 +492,7 @@ def build(args):
                      'worksWithoutCollection': sum(1 for w in works if not w['collections'])}
     inv['rights'] = dict(collections.Counter(e['rights']['basis'] for e in eds))
     inv['idClashes'] = [k for k, v in collections.Counter(e['id'] for e in eds).items() if v > 1]
-    leg = legacy(cat, entries, trad, sections, qs)
+    leg = legacy(cat, entries, trad, sections, qs, anchors, bed)
     os.makedirs(DIST, exist_ok=True)
     dump = lambda name, o: open(os.path.join(DIST, name), 'w', encoding='utf-8').write(json.dumps(o, ensure_ascii=False, separators=(',', ':')))
     dump('catalog.json', out)
@@ -485,7 +544,7 @@ def build_db(cat, passages, leg):
             if e.get('text'):
                 db.execute('INSERT INTO item (id, edition_id, media, url, sha256) VALUES (?,?,?,?,?)', (e['id'] + '#text', e['id'], 'text/plain', e['text']['url'] or e['text']['path'], e['text']['sha256']))
     work_ids = {w['id'] for w in cat['works']}
-    for k, (pid, title, src, extra) in enumerate(passages):
+    for k, (pid, title, src, extra, *_) in enumerate(passages):
         wid = {'denz': None, 'fig': 'fig:work/douay-rheims-1899', 'bossuet': 'bossuet:work/rule-of-faith-and-grace'}[src]
         if wid in work_ids:
             db.execute('INSERT INTO passage (id, work_id, locator, title, ord) VALUES (?,?,?,?,?)', (pid, wid, pid.split('/', 1)[1], title, k))

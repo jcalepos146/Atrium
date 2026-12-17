@@ -51,7 +51,7 @@ out += ['', '## Identifier systems', '',
         '## Problems found', '']
 out += [f'- {p}' for p in inv['problems']] or ['None in this build.']
 out += ['', '## Known gaps in this inventory', '',
-        '- Lectionarium: its liturgical books are not yet read as works (its data files do not share one title and source field); only its 142 traditions are.',
+        '- Lectionarium: three data files have no source record (`bcp-hc`, `devotional-companions`, `orders`) and are not catalogued as works.',
         '- Bossuet and the quiz are read from the Atrium snapshots of their single-page apps, not parsed from their repositories.',
         '- Denzinger was read from the `theologians-in-translation` branch (PR #46), which adds its 35 translated works; on `main` those works are absent.',
         '- Not measured yet: broken links, OCR quality, storage per collection. See BACKLOG.md.', '']
