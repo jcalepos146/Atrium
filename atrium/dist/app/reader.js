@@ -1,4 +1,4 @@
-// The reader: a hosted edition, loaded from the project that hosts it, checked against the catalog's SHA-256,
+// Hosted editions are packaged with Atrium and verified before display.
 // shown with its notices, divided into sections, with highlights, notes and citations kept on this device.
 import { D, esc, enc, mine, here } from './data.js';
 
@@ -14,35 +14,30 @@ async function sha256(buf) {
   return [...new Uint8Array(h)].map(b => b.toString(16).padStart(2, '0')).join('');
 }
 
-// Load the text. The text archive comes first, as on the source site; a local copy kept with Atrium is the fallback.
-export async function loadText(edition) {
-  if (cache.has(edition.id)) return cache.get(edition.id);
-  const tries = [[edition.text.url, 'text archive']];
-  // a text kept with Atrium itself names its own path (texts/...); copies of other projects' texts sit beside index.html
-  const local = edition.text.local || (edition.text.path ? edition.text.path.split('/').pop() : null);
-  if (local) tries.push([here(local), 'copy kept with Atrium']);
-  let last;
-  for (const [url, from] of tries) {
-    if (!url) continue;
-    try {
-      const r = await fetch(url);
-      if (!r.ok) { last = new Error(`${from}: ${r.status}`); continue; }
-      const buf = await r.arrayBuffer();
-      const digest = crypto.subtle ? await sha256(buf) : null;
-      const text = new TextDecoder('utf-8').decode(buf);
-      const paras = paragraphs(text);
-      const out = { text, from, url, digest, verified: digest === edition.text.sha256, paras, sections: split(paras, edition.text.heads) };
-      cache.set(edition.id, out);
-      return out;
-    } catch (e) { last = e; }
-  }
-  throw last || new Error('no source for this text');
+export function textUrl(edition) {
+  const path=edition.text?.local || edition.text?.path;
+  if(edition.rights.hosting!=='hosted'||! /^(?:data\/)?texts\/[\w.-]+\.txt$/.test(path))
+    throw Error('No packaged text for this edition');
+  return here(path);
 }
 
-// Sections: headings the text itself sets on lines of their own (BOOK, CHAPTER, PART, LETTER, SERMON, roman numerals),
-// otherwise blocks of about 40 paragraphs. Paragraphs are runs of lines separated by a blank line.
+export async function loadText(edition) {
+  const url=textUrl(edition);
+  if(cache.has(edition.id))return cache.get(edition.id);
+  const response=await fetch(url);
+  if(!response.ok)throw Error('Local text returned '+response.status);
+  if(!crypto.subtle)throw Error('Use HTTPS or localhost to verify the text');
+  const buf=await response.arrayBuffer();
+  const digest=await sha256(buf);
+  if(digest!==edition.text.sha256)throw Error('Checksum mismatch for '+edition.id);
+  const text=new TextDecoder('utf-8').decode(buf);
+  const paras=paragraphs(text);
+  const out={text,from:'Atrium library',url,digest,verified:true,paras,sections:split(paras,edition.text.heads)};
+  cache.set(edition.id,out);
+  return out;
+}
+
 const HEAD = /^(?:(?:BOOK|PART|CHAPTER|CHAP\.|LETTER|SERMON|LECTURE|SECTION|ARTICLE|QUESTION|PREFACE|INTRODUCTION|APPENDIX)\b.{0,70}|[IVXLC]{1,7}\.?)$/;
-// The paragraph split must stay identical to tools/build_search.py, which numbers paragraphs the same way.
 export function paragraphs(text) {
   return text.replace(/\r\n?/g, '\n').split(/\n\s*\n/).map(p => p.replace(/\s*\n\s*/g, ' ').trim()).filter(Boolean);
 }
@@ -96,7 +91,7 @@ export function citation(work, edition, section, style) {
   const title = edition.sourceTitle || work.title;
   const accessed = new Date().toISOString().slice(0, 10);
   const loc = section ? section : '';
-  const url = edition.text ? edition.text.url : edition.source;
+  const url = edition.text ? textUrl(edition) : edition.source;
   const printing = edition.credit || edition.label;
   if (style === 'chicago') {
     return `${author ? author + '. ' : ''}${title}.${translator ? ' Translated by ' + translator.replace(/,\s*\d.*$/, '') + '.' : ''} ${printing}.${loc ? ' ' + loc + '.' : ''} ${url} (accessed ${accessed}).`;
@@ -123,7 +118,7 @@ export async function renderReader(el, editionId, sectionRaw, opts = {}, focus) 
   let t;
   try { t = await loadText(edition); }
   catch (e) {
-    el.innerHTML = `<p class="empty">The text could not be loaded (${esc(e.message)}). It is hosted by Bibliotheca Catholica; <a href="${esc(edition.source)}" rel="noopener">its source</a> lists other copies.</p>`;
+    el.innerHTML = `<p class="empty">The text could not be loaded (${esc(e.message)}). Return to the <a href="#/work/${enc(work.id)}">work record</a>.</p>`;
     return;
   }
   const saved = mine.progress()[editionId];

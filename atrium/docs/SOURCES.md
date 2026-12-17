@@ -12,7 +12,7 @@ Only the selected reference fields belong in the public build. Never copy the in
 
 ## Test
 
-Serve with `python3 -m http.server 8766 --bind 127.0.0.1 --directory dist`. Run `node tests/sources.smoke.cjs` with Playwright and Chromium installed. PW_CHROME can specify a browser executable. The test blocks external requests, checks the citation path, opens a calendar day, loads the assessment and portraits, verifies a Bossuet section, and visits all seven projects at mobile width.
+Serve with `python3 -m http.server 8766 --bind 127.0.0.1 --directory /tmp/atrium-site`. Run `node tests/sources.smoke.cjs` with Playwright and Chromium installed. PW_CHROME can specify a browser executable. The test blocks external requests, checks the citation path, opens a calendar day, loads the assessment and portraits, verifies a Bossuet section, and visits all seven projects at mobile width.
 
 ## Historical scan pilot
 
@@ -26,4 +26,10 @@ Run `python3 tests/test_google_books.py` and, with the server above, `node tests
 
 ## Independence check
 
-This pilot adds two links to the 98 edition records across 83 PRDL topics. The base catalog stays unchanged. The two scan pages require Google for external reading. The public catalog still uses 166 remote text URLs, plus the local Bossuet text. Original project and archive citations still lead offsite. Keep the companion repositories available pending a full dependency audit. Private builds incorporating the new app or hall must also package app/volumes.js and app/scans.js.
+Run `python3 tools/stage_public.py /tmp/atrium-site` from atrium into a new directory. This uses the maintained public distribution, root notices, and 166 original texts under data/texts in this repository. The local Bossuet edition brings the total to 167. The stage checks each SHA-256 before publishing. Reader loads, citations, and downloads use the packaged files. A missing or altered payload fails closed. The standalone Pages job uses the same stage.
+
+Start the local server above, then run `node tests/independent.cjs`. The browser blocks cross-origin requests and verifies every hosted file against its catalog digest. It visits work, tradition, case, passage, app, and credit views and checks for links to retired projects. The quiz and 3D hall must load locally. Run the other Playwright suites in .github/workflows/standalone.yml for notes, legacy addresses, search, saved state, the research desk, and simulated external scans.
+
+Original project URLs remain in source metadata as provenance. The public catalog contains 445 link-only editions. This includes translations with publication permission limited to their originating site. The case summaries and Bible index do not convey rights to publish complete source texts. The private archive preserves the original code and files separately. Neither a saved source tree nor the study reader reproduces every specialist interface. Keep companion sites available if readers still need those public features.
+
+PRDL and Google Books are external research providers. Their scans are outside the offline package. The catalog and linked edition notices work without either provider. Rebuilding the source catalog requires the recorded source checkouts. Publishing the staged library does not.

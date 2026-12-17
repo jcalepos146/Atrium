@@ -1,4 +1,4 @@
-import { D, enc, esc, fold, here } from './data.js';
+import { archived, D, enc, esc, fold, here } from './data.js';
 
 const groups = {
   all: 'All sources', denz: 'Denzinger', lect: 'Lectionarium', fig: 'Bible',
@@ -128,7 +128,7 @@ function detail(r, db, page, mark) {
     actions=button(work('fig:work/douay-rheims-1899'),'Bible record')+button(work('fig:work/figueiredo-commentary'),'Commentary');
   } else if (kind==='Tradition') {
     const t=D.traditions.get(id);
-    html=`<p>${esc(t.selfDescription || '')}</p>`+(db.data.traditions[key][1]||[]).filter(u=>typeof u==='string'&&/^https:\/\//.test(u)).map(u=>`<p><a href="${esc(u)}">${esc(u)}</a></p>`).join('');
+    html=`<p>${esc(t.selfDescription || '')}</p>`+(db.data.traditions[key][1]||[]).filter(u=>typeof u==='string'&&!archived(u)&&/^https:\/\//.test(u)).map(u=>`<p><a href="${esc(u)}">${esc(u)}</a></p>`).join('');
     actions=button('#/tradition/'+enc(id),'Related traditions');
     save='';
   } else if (kind==='Lectionary day') {
@@ -151,6 +151,9 @@ function detail(r, db, page, mark) {
     <section id="source-text"></section>${html}
     <p class="small">${esc(id)} · <a href="#/credits">Sources and rights</a></p></article>`,
     `<a href="#/sources">Sources</a> / <a href="#/sources/${source}">${groups[source]}</a>`);
+  if (!db.files[id] && ['Entry','Bible book'].includes(kind)) {
+    document.getElementById('source-text').textContent='Reference index only. This build does not include the source text.';
+  }
   if (db.files[id]) privateReader(document.getElementById('source-text'),db.files[id]);
 }
 

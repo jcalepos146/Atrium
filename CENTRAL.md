@@ -47,6 +47,11 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-17, Codex | Standalone Atrium delivery
+
+- Standalone Pages packages all 167 hosted editions from this checkout and verifies hashes. Source addresses remain provenance. See atrium/docs/SOURCES.md.
+- Browser independence test checked 4,589 routes and 167 files with outside requests blocked. Do not infer rights to publish other source texts.
+
 ### 2026-12-17, Codex | Lounge and Ultra Light
 
 - Open #/lounge for the controller launcher or #/hall/ultra for the smallest rendering budget. See atrium/docs/HALL.md.
@@ -56,11 +61,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 - Two reviewed Google Books links on PRDL records, opt-in preview checks, painted panels, and shelf guidance. See atrium/docs/SOURCES.md and HALL.md.
 - Hall, sources, scan, and import tests passed locally. Provider quota blocked live API verification. Test hardware performance and real preview rendering next.
-
-### 2026-12-17, Codex | Sistine Hall study
-
-- Hall module adds two perspectives, a searchable terminal, reserve shelving, and a six-book wheel. See atrium/docs/HALL.md for QA images and controls.
-- Hall smoke passed in software Chromium. Hardware performance and historical fidelity remain open.
 
 ## Open items
 
