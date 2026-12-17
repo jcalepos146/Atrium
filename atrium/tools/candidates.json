@@ -1,0 +1,707 @@
+{
+ "records": [
+  {
+   "repo": "GITenberg/Institutes-of-the-Christian-Religion-Vol-2-of-2_64392",
+   "path": "64392-0.txt",
+   "source": "https://www.gutenberg.org/ebooks/64392",
+   "hash": "73df0f1e8a7f9ebf73a2e61f526e618bd6890fff39fb1eb87a832ca7dd6b00ef"
+  },
+  {
+   "repo": "GITenberg/Institutes-of-the-Christian-Religion--Vol.-1-of-2-_45001",
+   "path": "45001-0.txt",
+   "source": "https://www.gutenberg.org/ebooks/45001",
+   "hash": "47c938ab7a959467fe4e1422f2b6f3027de9813baaaa7a69639d3fd3f02191b3"
+  },
+  {
+   "repo": "GITenberg/Luther-s-Little-Instruction-Book--The-Small-Catechism-of-Martin-Luther_1670",
+   "path": "1670.txt",
+   "source": "https://www.gutenberg.org/ebooks/1670",
+   "hash": "ed76084380beeddf769ede78b2560aa814593f1e9c739e8b30224ac079ac8299"
+  },
+  {
+   "repo": "GITenberg/Selections-from-the-Table-Talk-of-Martin-Luther_9841",
+   "path": "9841.txt",
+   "source": "https://www.gutenberg.org/ebooks/9841",
+   "hash": "f965db952a68cdb8e142cc8f015a64b9d8210d2af4bb64209c97d76cb144cacd"
+  },
+  {
+   "repo": "GITenberg/Works-of-Martin-Luther-with-Introductions-and-Notes--Volume-II-_34904",
+   "path": "34904-0.txt",
+   "source": "https://www.gutenberg.org/ebooks/34904",
+   "hash": "ca2f5c0176c30520092cac48eb74791db6bf06a24b9c401c8ad487a086d66e11"
+  },
+  {
+   "repo": "GITenberg/Concerning-Christian-Liberty--with-Letter-of-Martin-Luther-to-Pope-Leo-X._1911",
+   "path": "1911.txt",
+   "source": "https://www.gutenberg.org/ebooks/1911",
+   "hash": "bf35d1ea90953b520e0530a5212d3eb8dc9a1626d31119d01ee1073b0b8755ce"
+  },
+  {
+   "repo": "GITenberg/Disputation-of-Doctor-Martin-Luther-on-the-Power-and-Efficacy-of-Indulgences_274",
+   "path": "274.txt",
+   "source": "https://www.gutenberg.org/ebooks/274",
+   "hash": "fd978ba581c9701484d69d4414ea9c94675c564afe77df5951811b3a5c670eb9"
+  },
+  {
+   "repo": "GITenberg/Works-of-Martin-Luther-with-Introductions-and-Notes--Volume-I-_31604",
+   "path": "31604-0.txt",
+   "source": "https://www.gutenberg.org/ebooks/31604",
+   "hash": "2a942d7510ecf8c8e43f7eda0f0cdf9e3310de7245881bcd9f5d65ceb303d392"
+  },
+  {
+   "repo": "GITenberg/Martin-Luther-s-Large-Catechism-translated-by-Bente-and-Dau_1722",
+   "path": "1722.txt",
+   "source": "https://www.gutenberg.org/ebooks/1722",
+   "hash": "124b3f83720b4ac03f457fdfde648a798869947d2fd85cab90c10d04e5d78812"
+  },
+  {
+   "repo": "GITenberg/Die-Augsburger-Confession_607",
+   "path": "607.txt",
+   "source": "https://www.gutenberg.org/ebooks/607",
+   "hash": "609d05abe3078ab58cabaae47fe1a8dd881a5f6f50889a5836f9021b6bfaa483"
+  },
+  {
+   "repo": "GITenberg/The-Apology-of-the-Augsburg-Confession_6744",
+   "path": "6744.txt",
+   "source": "https://www.gutenberg.org/ebooks/6744",
+   "hash": "7c18180f56ab804bf7fff7f751bfcc3e5ab8e6eaacd0fc970e64d3c1c161bbcf"
+  },
+  {
+   "repo": "GITenberg/The-Augsburg-Confession--13-The-confession-of-faith-which-was-submitted-to-His-Imperial-Majesty__275",
+   "path": "275.txt",
+   "source": "https://www.gutenberg.org/ebooks/275",
+   "hash": "5272084fd2d7bfb27e4944bdce22c38dc870e0238703f38b003a0451fa51065f"
+  },
+  {
+   "repo": "GITenberg/The-Works-of-John-Knox-Volume-2--of-6-_40886",
+   "path": "40886-0.txt",
+   "source": "https://www.gutenberg.org/ebooks/40886",
+   "hash": "af9734fc00b8a81f3a739a26b43ba47d6960a7863b18523d5dcd3abbc0dc42ba"
+  },
+  {
+   "repo": "GITenberg/The-Works-of-John-Knox-Vol.-1--of-6-_21938",
+   "path": "21938.txt",
+   "source": "https://www.gutenberg.org/ebooks/21938",
+   "hash": "75f3648f9e1f43b4ef77cb0249158b4b878639d258fff9afb23277f1ad181d98"
+  },
+  {
+   "repo": "GITenberg/The-Pilgrim-s-Progress-by-John-Bunyan_39452",
+   "path": "39452.txt",
+   "source": "https://www.gutenberg.org/ebooks/39452",
+   "hash": "27dbf58f0357291e0cc5d61ecd72a24bfd0805f5542844a81e69cb85128cd94c"
+  },
+  {
+   "repo": "GITenberg/Grace-Abounding-to-the-Chief-of-Sinners_654",
+   "path": "654-0.txt",
+   "source": "https://www.gutenberg.org/ebooks/654",
+   "hash": "1e0f354579ecf05e0fa871f29ca6fe7e0af02329d80c1e52daf66b17f5571be1"
+  },
+  {
+   "repo": "GITenberg/Pascal-s-Pens-es_18269",
+   "path": "18269.txt",
+   "source": "https://www.gutenberg.org/ebooks/18269",
+   "hash": "2c1d47b27117ab0af3a8b5bb9d9adbab63f799f7ea2f9087214fe65b1a2c7f9f"
+  },
+  {
+   "repo": "GITenberg/The-provincial-letters-of-Blaise-Pascal-b-A-new-translation-with-historical-introduction-and-__73959",
+   "path": "73959-0.txt",
+   "source": "https://www.gutenberg.org/ebooks/73959",
+   "hash": "d4ba8b38303eeb39dac2002f873610852470d58f8268f1955d7cc943706c9c78"
+  },
+  {
+   "repo": "GITenberg/The-Colloquies-of-Erasmus-Volume-I._14031",
+   "path": "14031.txt",
+   "source": "https://www.gutenberg.org/ebooks/14031",
+   "hash": "fed09900045b66ae98d67bde80701a03796b1405c7d37aa9d285d4695246489b"
+  },
+  {
+   "repo": "GITenberg/The-Praise-of-Folly_9371",
+   "path": "9371.txt",
+   "source": "https://www.gutenberg.org/ebooks/9371",
+   "hash": "dd9d2559e50e6baaa38e37a3460938065faf74943d7d03f22a52b89173c22f40"
+  },
+  {
+   "repo": "GITenberg/Selected-Sermons-of-Jonathan-Edwards_34632",
+   "path": "34632.txt",
+   "source": "https://www.gutenberg.org/ebooks/34632",
+   "hash": "ee2d14bf8326a42f85afc82873601c41b7fdc6875e858a35e1a9c6a833bc817f"
+  },
+  {
+   "repo": "GITenberg/Paradise-Lost_20",
+   "path": "20.txt",
+   "source": "https://www.gutenberg.org/ebooks/20",
+   "hash": "93ec3b4c8ca9ef0ae0438823fc5ec6105029afdf4303c97779123fd80954492c"
+  },
+  {
+   "repo": "GITenberg/The-Works-of-the-Rev-John-Wesley-Vol-1-of-32_59743",
+   "path": "59743-0.txt",
+   "source": "https://www.gutenberg.org/ebooks/59743",
+   "hash": "59280ad172bd7ffdc80e345845c2bbd794bb5e595b311b4ab94773b4b2c9db50"
+  },
+  {
+   "repo": "GITenberg/The-Works-of-the-Rev-John-Wesley-Vol-2-of-32_63452",
+   "path": "63452-0.txt",
+   "source": "https://www.gutenberg.org/ebooks/63452",
+   "hash": "b587299b9268885b8246dee77c08216a515227aea45ad1bdd5828d078891a22c"
+  },
+  {
+   "repo": "GITenberg/The-Works-of-the-Rev-John-Wesley-Vol-03-of-32_63909",
+   "path": "63909-0.txt",
+   "source": "https://www.gutenberg.org/ebooks/63909",
+   "hash": "9e05d1f89386f41c96f45f6fbe8ad872f472296f52c3eeabbca6456c308e4ce4"
+  },
+  {
+   "repo": "GITenberg/The-works-of-the-Rev-John-Wesley-Vol-04-of-32_68320",
+   "path": "68320-0.txt",
+   "source": "https://www.gutenberg.org/ebooks/68320",
+   "hash": "ecadc4c1043c5f941c1969ab0e42b22d20ad91688c64798f0d98c11f21cbf0fc"
+  },
+  {
+   "repo": "GITenberg/The-works-of-the-Rev-John-Wesley-Vol-05-of-32_68742",
+   "path": "68742-0.txt",
+   "source": "https://www.gutenberg.org/ebooks/68742",
+   "hash": "33d4599cb72cf36fb18366489fb75b45c91c9f8700f6a78942d71465c0bf27ad"
+  },
+  {
+   "repo": "GITenberg/The-works-of-the-Rev-John-Wesley-Vol-06-of-32_71946",
+   "path": "71946-0.txt",
+   "source": "https://www.gutenberg.org/ebooks/71946",
+   "hash": "335454c2fcf676890851e9481eda9468fc23a5ef27b110a0a3ab265a4c7f794e"
+  },
+  {
+   "repo": "GITenberg/The-works-of-the-Rev-John-Wesley-Vol-07-of-32_73261",
+   "path": "73261-0.txt",
+   "source": "https://www.gutenberg.org/ebooks/73261",
+   "hash": "41c365b508ed2b59f2dc7fde7c0e243f9f26d2bf5e6dc05ba15d2b474a2e5e89"
+  },
+  {
+   "repo": "GITenberg/The-works-of-the-Rev-John-Wesley-Vol-08-of-32_73353",
+   "path": "73353-0.txt",
+   "source": "https://www.gutenberg.org/ebooks/73353",
+   "hash": "1cb4d00ab614682a9b63e046f1a019f7dd6d9bfe49e88b3f3598ab7b23259777"
+  },
+  {
+   "repo": "GITenberg/The-works-of-the-Rev-John-Wesley-Vol-09-of-32_73419",
+   "path": "73419-0.txt",
+   "source": "https://www.gutenberg.org/ebooks/73419",
+   "hash": "5ca985e525bc5a86ad6cd5eeeaf433101f1ec4c2e1d3666a98c5e90e87d92e0d"
+  },
+  {
+   "repo": "GITenberg/The-works-of-the-Rev-John-Wesley-Vol-10-of-32_73519",
+   "path": "73519-0.txt",
+   "source": "https://www.gutenberg.org/ebooks/73519",
+   "hash": "bda59add62797a619e7dcb19c5639f04d1a4a7e1fea302fda3451fd9850cf741"
+  },
+  {
+   "repo": "GITenberg/The-works-of-the-Rev-John-Wesley-Vol-11-of-32_73617",
+   "path": "73617-0.txt",
+   "source": "https://www.gutenberg.org/ebooks/73617",
+   "hash": "09df66b546fb1928fb959a04ecd629ca487da9a338ac4b3164590923f04da773"
+  },
+  {
+   "repo": "GITenberg/The-works-of-the-Rev-John-Wesley-Vol-12-of-32_73657",
+   "path": "73657-0.txt",
+   "source": "https://www.gutenberg.org/ebooks/73657",
+   "hash": "76881af25646495bdc2689cc2e7143ef462f38ebb83a59cb7b384130375ad994"
+  },
+  {
+   "repo": "GITenberg/The-works-of-the-Rev-John-Wesley-Vol-13-of-32_73797",
+   "path": "73797-0.txt",
+   "source": "https://www.gutenberg.org/ebooks/73797",
+   "hash": "0fdedf6e0a822249e6408d897b01aa5674482b10a62da05f50b4bc2ca465bd13"
+  },
+  {
+   "repo": "GITenberg/The-works-of-the-Rev-John-Wesley-Vol-14-of-32_73833",
+   "path": "73833-0.txt",
+   "source": "https://www.gutenberg.org/ebooks/73833",
+   "hash": "365f8d9d5d008dfee45af517494146c105aea8a80297e50753c587b1afb2d3b0"
+  },
+  {
+   "repo": "jcalepos146/bibliotheca-catholica",
+   "path": "data/texts/pg-3296.txt",
+   "source": "https://www.gutenberg.org/ebooks/3296",
+   "hash": "ef3fa6267968c875def9091a1882d14b525a85bbf6996a3e2f130a775b2e22d2"
+  },
+  {
+   "repo": "jcalepos146/bibliotheca-catholica",
+   "path": "data/texts/ccel-npnf102-doctrine.txt",
+   "source": "https://www.ccel.org/ccel/schaff/npnf102.html",
+   "hash": "3d3f5411ae851572805e2a1ee62b0073d27fb85c2cb6af1c852968d1c6e8caad"
+  },
+  {
+   "repo": "jcalepos146/bibliotheca-catholica",
+   "path": "data/texts/pg-1653.txt",
+   "source": "https://www.gutenberg.org/ebooks/1653",
+   "hash": "7631799607b0ede62f1bd7ed2a8eb62d89524451a3c41e9ad2b5cbf4c2aa5383"
+  },
+  {
+   "repo": "jcalepos146/bibliotheca-catholica",
+   "path": "data/texts/pg-8120.txt",
+   "source": "https://www.gutenberg.org/ebooks/8120",
+   "hash": "3420485ba9b861cc44ac80833e3d9864683784e93e0f68f6ba5fc44c407a33bc"
+  },
+  {
+   "repo": "jcalepos146/bibliotheca-catholica",
+   "path": "data/texts/pg-70790-r2.txt",
+   "source": "https://bibliothecacatholica.com/credits/#ed-pg-70790-r2",
+   "hash": "dc8cbbe36ae032be4d32893d7f4f983b646e3fff7a0a67059c95a0d3e441a0f6"
+  },
+  {
+   "repo": "jcalepos146/bibliotheca-catholica",
+   "path": "data/texts/pg-52057-r2.txt",
+   "source": "https://bibliothecacatholica.com/credits/#ed-pg-52057-r2",
+   "hash": "c75040a3abc94d7be89bcc29b0206fe82b99b0d95325a1bdcb59fedadc1564f1"
+  },
+  {
+   "repo": "jcalepos146/bibliotheca-catholica",
+   "path": "data/texts/pg-17611.txt",
+   "source": "https://www.gutenberg.org/ebooks/17611",
+   "hash": "c9443221a31768991db4bbe37e6ed035b278143a6728af64dc8ba0cf8e79154d"
+  },
+  {
+   "repo": "jcalepos146/bibliotheca-catholica",
+   "path": "data/texts/pg-17897.txt",
+   "source": "https://www.gutenberg.org/ebooks/17897",
+   "hash": "9722b299e1a91c43f989a282ebd857c92fdde442611035cba002f94b817c2be0"
+  },
+  {
+   "repo": "jcalepos146/bibliotheca-catholica",
+   "path": "data/texts/pg-18755.txt",
+   "source": "https://www.gutenberg.org/ebooks/18755",
+   "hash": "eeea1030b31e6c5d4b6fb7522770f108902d704cb2eee56bae1b10b1afa57b6f"
+  },
+  {
+   "repo": "jcalepos146/bibliotheca-catholica",
+   "path": "data/texts/pg-19950.txt",
+   "source": "https://www.gutenberg.org/ebooks/19950",
+   "hash": "4adb238f7c98be1c4c7d71275d29d479d923d2c447d16a692365c79ada81cdb5"
+  },
+  {
+   "repo": "jcalepos146/bibliotheca-catholica",
+   "path": "data/texts/ia-summa-supplement.txt",
+   "source": "https://archive.org/details/summatheologicao0000unse_f4n0",
+   "hash": "0b924be164199ec94207cc66fe0e3712f2a0325d09c71ea4da60dd073e2b0586"
+  },
+  {
+   "repo": "jcalepos146/bibliotheca-catholica",
+   "path": "data/texts/pg-22295.txt",
+   "source": "https://www.gutenberg.org/ebooks/22295",
+   "hash": "97039fc2a806568693df12797f12e0db2cf98f1213dfdddc7a0c8e9dd25c217b"
+  },
+  {
+   "repo": "jcalepos146/bibliotheca-catholica",
+   "path": "data/texts/pg-45304-r2.txt",
+   "source": "https://bibliothecacatholica.com/credits/#ed-pg-45304-r2",
+   "hash": "b2a9719643be8f95040f7e31350a0ee88c4869da768abc66529073d2e40863a6"
+  },
+  {
+   "repo": "jcalepos146/bibliotheca-catholica",
+   "path": "data/texts/pg-45305.txt",
+   "source": "https://www.gutenberg.org/ebooks/45305",
+   "hash": "612d851c4be99c3684110c67e796af572d7bd75503b8e87d94004ddc76310e5f"
+  },
+  {
+   "repo": "jcalepos146/bibliotheca-catholica",
+   "path": "data/texts/pg-72411.txt",
+   "source": "https://www.gutenberg.org/ebooks/72411",
+   "hash": "18684ebb448fe34ec152f2a0645c1d8bd85cd0d1b2281929467833036e74352f"
+  },
+  {
+   "repo": "jcalepos146/bibliotheca-catholica",
+   "path": "data/texts/peo-trent-1848-r2.txt",
+   "source": "https://www.papalencyclicals.net/councils/trent.htm",
+   "hash": "a276393839a4f271e5f68ffa756229b2819b4bce4cc077d6e7c68446d5cf65af"
+  },
+  {
+   "repo": "jcalepos146/bibliotheca-catholica",
+   "path": "data/texts/ia-introductiontodefran.txt",
+   "source": "https://archive.org/details/introductiontodefran",
+   "hash": "2734737f7575a802626eb992181f4fa2ebc580e28319dcd5daab841d1abcd4f3"
+  },
+  {
+   "repo": "jcalepos146/bibliotheca-catholica",
+   "path": "data/texts/ia-interiorcastleor00tere.txt",
+   "source": "https://archive.org/details/interiorcastleor00tere",
+   "hash": "3bd58e5914a92ef6f93792b368972148f0d09b296d3afd8507a17c8bb17aed11"
+  },
+  {
+   "repo": "jcalepos146/bibliotheca-catholica",
+   "path": "data/texts/ia-darknightofsoul00sain.txt",
+   "source": "https://archive.org/details/darknightofsoul00sain",
+   "hash": "e064a5b31354d7a26cb08414fcceff15f3a6e6e2062eb55f6e09f8c1576a733a"
+  },
+  {
+   "repo": "jcalepos146/bibliotheca-catholica",
+   "path": "data/texts/ia-stanselmeproslog00anseuoft.txt",
+   "source": "https://archive.org/details/stanselmeproslog00anseuoft",
+   "hash": "793ab262692c244eeffbda23725feb66671739e0ce94bf16557fd10306c5246e"
+  },
+  {
+   "repo": "jcalepos146/bibliotheca-catholica",
+   "path": "data/texts/ia-thewayofperfecti00tereuoft.txt",
+   "source": "https://archive.org/details/thewayofperfecti00tereuoft",
+   "hash": "7ce7846adeab97d82f4a75b7517214cd3b106b3dee7295c13777589f644cd14b"
+  },
+  {
+   "repo": "jcalepos146/bibliotheca-catholica",
+   "path": "data/texts/ia-ascentofmountcar00johnuoft.txt",
+   "source": "https://archive.org/details/ascentofmountcar00johnuoft",
+   "hash": "1a4beb33eabe4a75979e1ef405ec30f5ebe8260461d3eef88750c6146ea72d5c"
+  },
+  {
+   "repo": "jcalepos146/bibliotheca-catholica",
+   "path": "data/texts/ia-bub_gb_OccCAAAAQAAJ.txt",
+   "source": "https://archive.org/details/bub_gb_OccCAAAAQAAJ",
+   "hash": "1e7193dedbfd6f41c03f8fee9d9cba287f5dcbe3b483343825c3484ca2325e94"
+  },
+  {
+   "repo": "jcalepos146/bibliotheca-catholica",
+   "path": "data/texts/ia-saintbernardlove00bernuoft.txt",
+   "source": "https://archive.org/details/saintbernardlove00bernuoft",
+   "hash": "45137b60dfbb5c1a34151871339d8af8bbe4579fdc3b6fdd42b1796cecf9603b"
+  },
+  {
+   "repo": "textcreationpartnership/A17659",
+   "path": "A17659.xml",
+   "source": "https://github.com/textcreationpartnership/A17659",
+   "hash": "8b57de61bc21343ca685abc8c4c1a6b128f955d81c1faf87e0836887ffc046dc"
+  },
+  {
+   "repo": "textcreationpartnership/A17662",
+   "path": "A17662.xml",
+   "source": "https://github.com/textcreationpartnership/A17662",
+   "hash": "90124aa3bf17f7dcb5cab40719ed362c91c0018194b7397884b58f6b10daf5a4"
+  },
+  {
+   "repo": "textcreationpartnership/A07972",
+   "path": "A07972.xml",
+   "source": "https://github.com/textcreationpartnership/A07972",
+   "hash": "b8fed73e614cdd2eb29b55a3862e3e97ddd2e1499347e487bab69cd4ed4d75f1"
+  },
+  {
+   "repo": "textcreationpartnership/A08025",
+   "path": "A08025.xml",
+   "source": "https://github.com/textcreationpartnership/A08025",
+   "hash": "f26665b7f6ce357cf7c326aeca6cd81d40335242bf85553a285741ac1fa2d1d5"
+  },
+  {
+   "repo": "textcreationpartnership/A14133",
+   "path": "A14133.xml",
+   "source": "https://github.com/textcreationpartnership/A14133",
+   "hash": "bfe115d6f2b17ad6168a94db0b3082653d2136d860bb07d950a9b293bdd3c9e2"
+  },
+  {
+   "repo": "textcreationpartnership/A14135",
+   "path": "A14135.xml",
+   "source": "https://github.com/textcreationpartnership/A14135",
+   "hash": "714263aa13dcc3f72538d6bf36575ced08eb973d45ca4e4259fd22184158dd3d"
+  },
+  {
+   "repo": "textcreationpartnership/A14136",
+   "path": "A14136.xml",
+   "source": "https://github.com/textcreationpartnership/A14136",
+   "hash": "6fe490fea8010bb1d44288493423d70668041f602b0ddf8fd03b8c999600e344"
+  },
+  {
+   "repo": "textcreationpartnership/A14212",
+   "path": "A14212.xml",
+   "source": "https://github.com/textcreationpartnership/A14212",
+   "hash": "501144e73c013abb35119dd0e0acb0da8510b3c89e062272d4fdfcce070401a7"
+  },
+  {
+   "repo": "textcreationpartnership/A25280",
+   "path": "A25280.xml",
+   "source": "https://github.com/textcreationpartnership/A25280",
+   "hash": "5cec7783350e793bcf2a33d25769335e5c017cb1e7196607cbf8ed5cbd533e4e"
+  },
+  {
+   "repo": "textcreationpartnership/A25291",
+   "path": "A25291.xml",
+   "source": "https://github.com/textcreationpartnership/A25291",
+   "hash": "a0ae970efd52b9f16ae27173541277b00006a2d0ccb8135e6d68fe755a8fac57"
+  },
+  {
+   "repo": "textcreationpartnership/A26862",
+   "path": "A26862.xml",
+   "source": "https://github.com/textcreationpartnership/A26862",
+   "hash": "dd379d4df945dee12b6c363d5a16483d0214349a2da995ab042af9f6a50e9d1d"
+  },
+  {
+   "repo": "textcreationpartnership/A26974",
+   "path": "A26974.xml",
+   "source": "https://github.com/textcreationpartnership/A26974",
+   "hash": "2baf288e035675599fedd54afa71a147d7e93bf2e67e789b0e87a4825181d9b3"
+  },
+  {
+   "repo": "textcreationpartnership/A26977",
+   "path": "A26977.xml",
+   "source": "https://github.com/textcreationpartnership/A26977",
+   "hash": "d5ab99a7e010c5027615c7ef2ca6d2cf3ea65b1096e7fd1f1b6f3efe8e1a1ca9"
+  },
+  {
+   "repo": "textcreationpartnership/A27017",
+   "path": "A27017.xml",
+   "source": "https://github.com/textcreationpartnership/A27017",
+   "hash": "8bf6c70d87f1506b6886a501a070203a352d99f3010957d732439fafa84e0005"
+  },
+  {
+   "repo": "textcreationpartnership/A27064",
+   "path": "A27064.xml",
+   "source": "https://github.com/textcreationpartnership/A27064",
+   "hash": "3748edd678bee3f80d7e4c6b62eb522d9a2d927c504ca6589c069a52d0099003"
+  },
+  {
+   "repo": "textcreationpartnership/A26951",
+   "path": "A26951.xml",
+   "source": "https://github.com/textcreationpartnership/A26951",
+   "hash": "8c03b1b5f7fc6844ab7038672d75164a1e0f8668d52055e3a9f403f51905ff53"
+  },
+  {
+   "repo": "textcreationpartnership/A17216",
+   "path": "A17216.xml",
+   "source": "https://github.com/textcreationpartnership/A17216",
+   "hash": "e6bed064f48282f747a0f3af51e927ded971d1a4e206fabe0b47ef028208d047"
+  },
+  {
+   "repo": "textcreationpartnership/A15877",
+   "path": "A15877.xml",
+   "source": "https://github.com/textcreationpartnership/A15877",
+   "hash": "92f5a30b7700b8f6221dd18efff5cff2469c1a9981f5d4f9a78f02cb0a484f2b"
+  },
+  {
+   "repo": "textcreationpartnership/A03585",
+   "path": "A03585.xml",
+   "source": "https://github.com/textcreationpartnership/A03585",
+   "hash": "74310c45f40fab6179181622472cc676cd06344177cab08ef36be1c1a13c08aa"
+  },
+  {
+   "repo": "textcreationpartnership/A03586",
+   "path": "A03586.xml",
+   "source": "https://github.com/textcreationpartnership/A03586",
+   "hash": "989b3ac1b219dabe48d339b3b027a3cc5150422394736f1fe5c656bb9da24f85"
+  },
+  {
+   "repo": "textcreationpartnership/A03590",
+   "path": "A03590.xml",
+   "source": "https://github.com/textcreationpartnership/A03590",
+   "hash": "661a16e61cd0b26d2c28729aa2f430c3b7da40afe693a9342c8854bd21febcb0"
+  },
+  {
+   "repo": "textcreationpartnership/A90278",
+   "path": "A90278.xml",
+   "source": "https://github.com/textcreationpartnership/A90278",
+   "hash": "cde9ca9ca95d5e49434e476482cc3e67a96baa645e351968154edcf364f52ffa"
+  },
+  {
+   "repo": "textcreationpartnership/A53669",
+   "path": "A53669.xml",
+   "source": "https://github.com/textcreationpartnership/A53669",
+   "hash": "e74d7c2ef43552e70fe1b29356275eb88bff878c8eb9363f8eda4ec3dba1496e"
+  },
+  {
+   "repo": "textcreationpartnership/A53685",
+   "path": "A53685.xml",
+   "source": "https://github.com/textcreationpartnership/A53685",
+   "hash": "25ab59ed1294e02e698ccd5389335e59d4dc9e93c5eca5aba634173dacf87224"
+  },
+  {
+   "repo": "textcreationpartnership/A53686",
+   "path": "A53686.xml",
+   "source": "https://github.com/textcreationpartnership/A53686",
+   "hash": "b5e5f19b7949d3edd47deb2836889a9ec8933eaf700faea8c75d889c97291e33"
+  },
+  {
+   "repo": "textcreationpartnership/A53688",
+   "path": "A53688.xml",
+   "source": "https://github.com/textcreationpartnership/A53688",
+   "hash": "117aecabe6acd617326377ff51f949da4bdd99632b8a5afcb4063ed185203327"
+  },
+  {
+   "repo": "textcreationpartnership/A53713",
+   "path": "A53713.xml",
+   "source": "https://github.com/textcreationpartnership/A53713",
+   "hash": "31cd5b1c03644e81739fc78f19b8c427b67d9fe300133e576852d06b73da1f20"
+  },
+  {
+   "repo": "textcreationpartnership/A09339",
+   "path": "A09339.xml",
+   "source": "https://github.com/textcreationpartnership/A09339",
+   "hash": "7f6e78ed2196e7bd1bdf1d3dff372cf1ffc8065fae50f73de775397d28df07dd"
+  },
+  {
+   "repo": "textcreationpartnership/A09362",
+   "path": "A09362.xml",
+   "source": "https://github.com/textcreationpartnership/A09362",
+   "hash": "37f6a56646e365a833c33d08e081745ba96e04d0cbd02a5abc161fbf06df0f0b"
+  },
+  {
+   "repo": "textcreationpartnership/A09365",
+   "path": "A09365.xml",
+   "source": "https://github.com/textcreationpartnership/A09365",
+   "hash": "5cc990d39a0e3dde757409cc7902e349f589ae92ca2d4ac1acf4b610a141661a"
+  },
+  {
+   "repo": "textcreationpartnership/A09462",
+   "path": "A09462.xml",
+   "source": "https://github.com/textcreationpartnership/A09462",
+   "hash": "623834a89ef9ee9f1b64ff898aa9b2b0991732fd3e77d0106f8317685bf08605"
+  },
+  {
+   "repo": "textcreationpartnership/A01638",
+   "path": "A01638.xml",
+   "source": "https://github.com/textcreationpartnership/A01638",
+   "hash": "624f2996509f42ed61a623232b3769bb7d34a5386eb740e5e2e299872cfc322d"
+  },
+  {
+   "repo": "textcreationpartnership/A01645",
+   "path": "A01645.xml",
+   "source": "https://github.com/textcreationpartnership/A01645",
+   "hash": "4daf5870491094ae661c1d5160ebb1c91f0ca9e53a962117fafdefa161f05876"
+  },
+  {
+   "repo": "textcreationpartnership/A01648",
+   "path": "A01648.xml",
+   "source": "https://github.com/textcreationpartnership/A01648",
+   "hash": "eea0bd0d6cd018532b8afd4f623a09645483f575a0fbb86fd853c2af7096321a"
+  },
+  {
+   "repo": "textcreationpartnership/A25846",
+   "path": "A25846.xml",
+   "source": "https://github.com/textcreationpartnership/A25846",
+   "hash": "2b2cd888bd8344188def27f5d8c85176f34f2c9f26b739cc6956250fc017bee0"
+  },
+  {
+   "repo": "textcreationpartnership/A25851",
+   "path": "A25851.xml",
+   "source": "https://github.com/textcreationpartnership/A25851",
+   "hash": "8351931b80296223ec3019cf17f33fa5dabbee58887797e19929dae85d4e6c79"
+  },
+  {
+   "repo": "textcreationpartnership/A25853",
+   "path": "A25853.xml",
+   "source": "https://github.com/textcreationpartnership/A25853",
+   "hash": "e98306f84f9b94edf1dd2c196f9ff642a70b47b763c3c2c34b0997203207c1d8"
+  },
+  {
+   "repo": "textcreationpartnership/A28837",
+   "path": "A28837.xml",
+   "source": "https://github.com/textcreationpartnership/A28837",
+   "hash": "70b1f5292b985470453150f301617fb79687c6feb91504df252de3b2b2c76b6f"
+  },
+  {
+   "repo": "textcreationpartnership/A28839",
+   "path": "A28839.xml",
+   "source": "https://github.com/textcreationpartnership/A28839",
+   "hash": "cd2e2c5aad82101b15aa70fac775ef2ab4475d0753b729b3f2b78c5636c75a54"
+  },
+  {
+   "repo": "textcreationpartnership/A28844",
+   "path": "A28844.xml",
+   "source": "https://github.com/textcreationpartnership/A28844",
+   "hash": "4a1db80708f8fe29768e89d329195572b13696c92425d2a9dc96129341b4ab45"
+  },
+  {
+   "repo": "textcreationpartnership/A28845",
+   "path": "A28845.xml",
+   "source": "https://github.com/textcreationpartnership/A28845",
+   "hash": "2ee14b809205002865a1cb819c431cd3c5dcaf8d85923afca24c784d987d5d72"
+  },
+  {
+   "repo": "textcreationpartnership/A28847",
+   "path": "A28847.xml",
+   "source": "https://github.com/textcreationpartnership/A28847",
+   "hash": "e9660c41f458e524bcaef1a678bddb14ddb23f0561669c3642f01bd769cc636d"
+  },
+  {
+   "repo": "textcreationpartnership/A02267",
+   "path": "A02267.xml",
+   "source": "https://github.com/textcreationpartnership/A02267",
+   "hash": "f263f8b5dcd0348c2cee515840f506f7cf663e45cdf85282ae088ecb427d77cf"
+  },
+  {
+   "repo": "textcreationpartnership/A85746",
+   "path": "A85746.xml",
+   "source": "https://github.com/textcreationpartnership/A85746",
+   "hash": "2455f8df6eb7bf47467aabfa01b08a15ed08f9ece51c3cfe3d706d678f31626e"
+  },
+  {
+   "repo": "textcreationpartnership/A28139",
+   "path": "A28139.xml",
+   "source": "https://github.com/textcreationpartnership/A28139",
+   "hash": "226e3f2d5dbd940e2d4966ad9917c5886d287574d2cc272325b51a82fb711e25"
+  }
+ ],
+ "revision": "49d9f63fe17126ad4229a66b2c2c208f21bee69c",
+ "files": {
+  "src/data/fulltexts/african-code-scripture-grace.en.json": "4792d2f0ed543a4fd53d9732765207777725a776e6e4c2bb064a6cb6a11daf18",
+  "src/data/fulltexts/arles-314.en.json": "cb258d8b659f80d4621dbb08807e8f3ae478dc18435b460ae2d6728d1d331edf",
+  "src/data/fulltexts/arles-314.la.json": "7fa3c2e99fcea1f1fd15d7f00f3680984c2fc99dae9cf557368aacef53a44fb7",
+  "src/data/fulltexts/athanasian-creed.en.json": "fdad04d8f8493911bec2758b91c4412e5c1f0e847ab2100f9d74cf1aa8637ae0",
+  "src/data/fulltexts/athanasian-creed.la.json": "f9952290955cf194a50e654a847e0c6b299c0065f3ee4177b8843d4b02af577d",
+  "src/data/fulltexts/boniface-ii-per-filium-531.en.json": "cfc7ace415d093b333d7b8661a153c985ee490c9b636c512946e89c8bb334cc7",
+  "src/data/fulltexts/boniface-ii-per-filium-531.la.json": "c825c1d883aa740f1be00d4c486e7cf811d23670395dbd439b7f8308f85ee177",
+  "src/data/fulltexts/boniface-retro-maioribus-422.en.json": "81ba928cb1bce6614b87ca9842a2e19e4aeb034f668e406206550fae93daa00a",
+  "src/data/fulltexts/boniface-retro-maioribus-422.la.json": "fa6cd7ec89b266a12809af6f3b2ccecb89c20f774f5c3cc585a4617e9311e75e",
+  "src/data/fulltexts/braga-i-561.en.json": "5dec753701edf90c8adfe6e01a561e827c5766db1f2af1745921115759a2abf2",
+  "src/data/fulltexts/braga-i-561.la.json": "465d4650a4d3ae2c5c7c4c9d0fd969b576c0c7beff83c5c04466a417ebea2bfc",
+  "src/data/fulltexts/cantate-domino.la.json": "6374a677c791983a8e1f64713a471964cbb6f93fa2257f75eacfeb063eb088ea",
+  "src/data/fulltexts/celestine-cuperemus-428.en.json": "d748ebfe86f77baccb179c5eb56af7e3a7d63108629be65833c56e72b420f7b1",
+  "src/data/fulltexts/celestine-cuperemus-428.la.json": "847c7fb1302a8a77e0f731f9a95bcc7b8c42575f3406f35b5948bccfc7a2baaa",
+  "src/data/fulltexts/chalcedon-451.en.json": "5627d4f824db03be0339d6884d9452e47707f25e737b4db839627ea8c50fabbd",
+  "src/data/fulltexts/chalcedon-to-leo-451.en.json": "000c4290034dd67707603b467d8cb3558c4e5112e82bc820b35e64ca0c59a5aa",
+  "src/data/fulltexts/clement-corinthians.en.json": "ba579e9ae343bc589e84ea23487748bb4432c04c9171e9caf59a604ca1481155",
+  "src/data/fulltexts/constantinople-382-synodal.en.json": "240ff5539688c865c17b6557edae4c59d9d63cb382f5143b00fb90ca3168335c",
+  "src/data/fulltexts/constantinople-i-381.en.json": "6a1185d00138dbf81acfaf358f02f527327d7b46ddf68441b191a65460a5e679",
+  "src/data/fulltexts/constantinople-ii-553.en.json": "31633f57e6228117d990da2e81afc219fad36edf7e0dbb93006d95b5e5bb2060",
+  "src/data/fulltexts/constantinople-iii-681.en.json": "38a63b42b598ba4967f0addf00c29d27add4be50ba7458c259ed5f7d6abb5101",
+  "src/data/fulltexts/cornelius-to-cyprian-251.en.json": "19a3a8a9b0ece390b53a6ddcd3ed0d0d745c797dc5b0c92dc8738d5f89ed797d",
+  "src/data/fulltexts/cornelius-to-fabius-251.en.json": "1844fa8aa5c7f283c09204416acb1451cb6b0ac11b3c2a5738f6b3ba9cdfa378",
+  "src/data/fulltexts/dionysius-sabellians-260.en.json": "9cdbdbb04a960cdf5b77ec0facd6be3e2e28b9e495ea9c68690806680faf9c78",
+  "src/data/fulltexts/elvira.en.json": "fbd432fa9366568b96e26267e21d8463553d0c74ce004532288ef60cd152783b",
+  "src/data/fulltexts/elvira.la.json": "18bd601bf5a56f6c0816df87ff23957590686eb3b0a553c09b381a0689267d10",
+  "src/data/fulltexts/ephesus-431.en.json": "e8a32d15efe8ff9ca1d2347a1a1b57d6a5667f7fe821f7404cf4cb3ffce4c4b9",
+  "src/data/fulltexts/exultate-deo.la.json": "a3e5737ce10430e7f0cdc952fbf21a29d52a2692c6a9b89163181e2b172a26c7",
+  "src/data/fulltexts/gregory-to-eulogius-600.en.json": "ad1b7fd7938d33b10a98e1c3fd247b63a24d324cfd8166e344da34db7d05efaa",
+  "src/data/fulltexts/gregory-to-quiricus-601.en.json": "aac560bdfd8c5532d6c6b5a36c23b2c3d476538f067a2c9f63f61a90570aafe6",
+  "src/data/fulltexts/hormisdas-sicut-rationi-520.en.json": "f5bb9c087fa8a2c7345fad68bb47e7f06713a544925bd0aae64b6faf07ef1557",
+  "src/data/fulltexts/hormisdas-sicut-rationi-520.la.json": "9f6a558840c6fc362b37fd18671168dd52f92083dc475a70c2d115ac70269cf9",
+  "src/data/fulltexts/indiculus-gratia.en.json": "d3db94ff06ba8460572eeb8329bf32e2b376985376aa9525b6ac0fc5f4a2ebff",
+  "src/data/fulltexts/indiculus-gratia.la.json": "9948d414c10eb5e4f1b24d8ffbf7a613718e17ff1f48d6a5a71acbfcbc547ac7",
+  "src/data/fulltexts/innocent-in-requirendis-417.en.json": "3ada31f1f167f746fb4d9dcb15f663bc076fa78cb167e231346f5a76d6eeddd8",
+  "src/data/fulltexts/innocent-in-requirendis-417.la.json": "2420f804c224d6f31eb293167794a50dbb4f8134f2fe40ba6430275440413298",
+  "src/data/fulltexts/innocent-to-decentius-416.en.json": "dac6c6a6990c640d6d4c793c642906d05d552aa965f7613b2c7a97c0eda0861e",
+  "src/data/fulltexts/innocent-to-decentius-416.la.json": "60a28599929ed66f124cdb12f6bbd798d85b05d2c20aed36d03b959f8f098f3e",
+  "src/data/fulltexts/innocent-to-exuperius-405.en.json": "deffd0b7c5c23a2658fb929ed6c7748dd8d5aa3e96db3594fbacb62e158cdb6a",
+  "src/data/fulltexts/innocent-to-exuperius-405.la.json": "5002c68f9a387a076d5b87c7ee13b2f7bc9920c9a0cb17a1fafdb97424e3806c",
+  "src/data/fulltexts/innocent-to-victricius-404.en.json": "b72688b61ef96e16f99449eb1b75ebb773866c20dc9007f811d7ae1129f4f9f5",
+  "src/data/fulltexts/innocent-to-victricius-404.la.json": "b87d3a021c521823c19671a3f01a0c767f643f1da05275bff81924b42b4bb35c",
+  "src/data/fulltexts/julius-to-eusebians-341.en.json": "eb8e2d0772c5645c8212b184724bc3e83a5cb7adf640d4c84141fa7520c98d85",
+  "src/data/fulltexts/justinian-origen-543.en.json": "0c06061389e70f138841e54cf42785da75f7d36991d3e8c4b5f18b7a61a12070",
+  "src/data/fulltexts/laetentur-caeli.la.json": "4d93feb682da37bf3f47fd8ff324469253844bc11161b73cf731954c197aabac",
+  "src/data/fulltexts/leo-to-theodore-452.en.json": "bdf3b4baf21777432e5951c4560bfd2d980d656dad2bbbf6f8bd8107e51df7b0",
+  "src/data/fulltexts/moyses-vir-dei.la.json": "7ab40fea828223bc2533817864dc0dc38e3392af86a76a6b44b79ea9abeb8fc9",
+  "src/data/fulltexts/nicaea-i-325.en.json": "056f0a30a607a735196dda5f4567afe45516b52842869b4a8146d2f628c30810",
+  "src/data/fulltexts/nicaea-ii-787.en.json": "eaf3eae9acb89eb4205ee10ced68287a49470df360121200ce965a41e331fe7f",
+  "src/data/fulltexts/orange-ii-529.en.json": "a2d1f7366e61c8891416185c936bccb10b1d571d89715b82305a226c125a3bbe",
+  "src/data/fulltexts/orange-ii-529.la.json": "6f5d86e836cd5dbaf36ffda962041aacf618f6d4cb5d406953bf028b06503baa",
+  "src/data/fulltexts/pastor-aeternus.la.json": "f388e9e1be4f24bd061464a083261aceb4c728767e6aefc8dd7d8d7a707e2d71",
+  "src/data/fulltexts/quas-primas.la.json": "3e1f0aa56bee37147cf8314a2ae1f4f01b1b9725adbb3b1487e59d6cf6dab16d",
+  "src/data/fulltexts/rerum-novarum.la.json": "b0dd5b607b983c530b1ebc857b6349fe8f6387458eb11da228621ed4e2e8f348",
+  "src/data/fulltexts/sardica-343.en.json": "631ca4f1f34202209fb5b19606c5e65484af4811e45674f139dbd607c31a21b1",
+  "src/data/fulltexts/siricius-to-himerius-385.en.json": "81df39f213f247e8f480f5faeb31fe49c00cd6b730681a56c154f9a15d4f09b3",
+  "src/data/fulltexts/siricius-to-himerius-385.la.json": "2e5b2fcf868575e07c7a589433f5236b90e156f32531209afd7c7e000694f60e",
+  "src/data/fulltexts/stephen-baptism-256.en.json": "da1ef09893b9acc072935d8436f788aa4c308299ee090ea7d4c5e86c9083b8e9",
+  "src/data/fulltexts/toledo-xi-675.en.json": "bb9cb2280a9789706017df24769b770340f25862b23c1781d5256f33c21c9313",
+  "src/data/fulltexts/toledo-xi-675.la.json": "afa0309dcc87661290afee1ad45375b2c86526b306e0b98220383321561a92fa",
+  "src/data/fulltexts/toledo-xv-688.en.json": "2edeb2d7a7c769641589a50d7da66096b4ff4012bbda881eab42a635fc341a1e",
+  "src/data/fulltexts/toledo-xv-688.la.json": "6a0c239177b8241c941d341f5e7d2c7b0b1c96945235b5729a761b5948b5f597",
+  "src/data/fulltexts/toledo-xvi-693.en.json": "339a4b2669e12464aeb7b7ee93b8c453d38ed612e9ae0777482a4819bdd0b2ca",
+  "src/data/fulltexts/toledo-xvi-693.la.json": "100c52d230d796e10e713e015226546372c2fc546df2ac91f2d6225373a955f2",
+  "src/data/fulltexts/tome-of-damasus.en.json": "acc46b64c4dc862a647e2a1ff3063bb57e96611c7b92e5621b80769e53ef3843",
+  "src/data/fulltexts/tome-of-damasus.la.json": "92d59ada227216fc4a15962192e57606a7fcdf0c9acfe7e4fb8fae14c5819d55",
+  "src/data/fulltexts/tome-of-leo.en.json": "9501b2ce4414ee456af5a7275552583a691eeecb651d3e836abef435e190f359",
+  "src/data/fulltexts/vigilius-decretal-553.en.json": "47396ce367b751ea4e5a66ccda12fdf12b46273c0f8189d5ea5df27182461ff4",
+  "src/data/fulltexts/zosimus-quamvis-patrum-418.en.json": "c19ac9bd2c0143b379af074223aba75a0cb903a95164047b9c006cf4f694889e",
+  "src/data/fulltexts/zosimus-quamvis-patrum-418.la.json": "4c27be886fc11199994ba12156530d3e09e37c8e7bb3ca71b30d8f00f384ec90"
+ }
+}
