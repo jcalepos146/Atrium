@@ -16,9 +16,17 @@ Click the first computer or press C on the canvas. Find a title or subject and v
 
 V switches to an over-the-shoulder visitor. At the entrance the visitor moves forward to give the camera clearance. It falls back to first person near obstacles. The avatar and walking cycle are preliminary. The computer and wheel use accessible HTML dialogs. Travel from search results is instant.
 
+## Lightweight retro mode
+
+Open `atrium.html#/hall/retro` or `hall/dev.html?quality=retro`. A cold start uses the low complexity room, disables antialiasing and shadows, caps the drawing buffer at 560 by 384, sets the far plane to 26 scene units, and uses warm distance fog and pixelated upscaling. HTML controls, catalog entries, and the book list retain native resolution. Press R to switch rendering in place. This preserves the original geometry and WebGL antialias setting, so use the dedicated route for the lightest build. H hides the interface. Use focus or arrow keys to change the wheel selection. Moving the pointer across another button no longer changes it.
+
+Run `node tests/retro.smoke.cjs` against the same local server as the sources test. It starts at the retro route, searches for Milton, crosses another title, opens the selected work, and checks the scan page without contacting Google. The visual reference is an early 3D role-playing game style. No third-party game content is used.
+
+[Retro screenshot](../dist/hall/qa/next-retro.jpg)
+
 ## Measurements and reproduction
 
-Run `node tests/hall.smoke.cjs` from atrium with Playwright installed. Set CHROMIUM_PATH and SOFTWARE_GL=1 for a local software renderer. The three quality runs passed at 1100 by 760. At medium quality on SwiftShader, the baseline recorded 90 intervals in 10.133 seconds (8.88 fps, mean 112.59 ms, p95 183.4 ms). The final run recorded 98 intervals in 10.133 seconds (9.67 fps, mean 103.40 ms, p95 300.1 ms). Movement drops to a maximum pixel ratio of 0.72 after four slow frames, then restores full resolution on stop. These single runs do not establish a hardware speedup. Tail latency increased. The 60 fps laptop target remains unverified. The harness and hall files total 42,470 bytes before compression, excluding shared assets, volume data, and QA images.
+Run `node tests/hall.smoke.cjs` from atrium with Playwright installed. Set CHROMIUM_PATH and SOFTWARE_GL=1 for a local software renderer. The four quality runs passed at 1100 by 760. At medium quality on SwiftShader, the baseline recorded 90 intervals in 10.133 seconds (8.88 fps, mean 112.59 ms, p95 183.4 ms). Two paired runs measured medium at 10.33 and 10.31 fps versus retro at 30.60 and 32.39 fps. The final medium run recorded 104 intervals in 10.083 seconds (mean 96.95 ms, p95 200 ms). Retro recorded 325 in 10.033 seconds (mean 30.87 ms, p95 50 ms). Medium movement drops to a maximum pixel ratio of 0.72 after four slow frames, then restores full resolution on stop. These software runs do not establish a hardware speedup. Tail latency increased. The 60 fps laptop target remains unverified. The harness and hall files total 44,158 bytes before compression, excluding shared assets, volume data, and QA images.
 
 [before](../dist/hall/qa/next-before.jpg) · [low](../dist/hall/qa/next-low.jpg) · [medium](../dist/hall/qa/next-medium.jpg) · [high](../dist/hall/qa/next-high.jpg)
 

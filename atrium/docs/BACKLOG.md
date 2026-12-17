@@ -29,3 +29,4 @@ Planned means proposed. Designed means a written specification exists. Implement
 - Tested with test_google_books.py and scans.smoke.cjs. Two reviewed catalog links, candidate extraction from saved HTML, checksum cache, and simulated preview decisions.
 - Planned. Check live embedding in a supported region and test an authorized PRDL export before scaling acquisition. Record mismatches and retain every original identifier.
 - Planned. Benchmark on laptop hardware, review vault proportions against measured references, stabilize shelf addresses across catalog growth, and prototype a seated reading desk.
+- Tested with retro.smoke.cjs and hall.smoke.cjs. Cold retro launch, in-place switching, wheel selection during pointer travel, and navigation to the Milton scan page.
