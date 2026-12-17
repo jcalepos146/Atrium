@@ -47,6 +47,11 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-17, Codex | Pages checkout and app covers
+
+- Pages previously omitted accessions.py and build_search.py. Include the tools directory in both sparse checkouts. Check Publish Atrium after merge.
+- Illustrated covers at #/apps use existing Atrium art. Original private projects stay off Pages.
+
 ### 2026-12-17, Codex | Apps and public accessions
 
 - Standalone packaging applies the 445 decisions in atrium/dist/data/accessions.json and builds search from local files. Keep the baseline and accession decisions paired.
@@ -56,11 +61,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 - Standalone Pages packages all 167 hosted editions from this checkout and verifies hashes. Source addresses remain provenance. See atrium/docs/SOURCES.md.
 - Browser independence test checked 4,589 routes and 167 files with outside requests blocked. Do not infer rights to publish other source texts.
-
-### 2026-12-17, Codex | Lounge and Ultra Light
-
-- Open #/lounge for the controller launcher or #/hall/ultra for the smallest rendering budget. See atrium/docs/HALL.md.
-- Local smoke passed for five profiles and simulated controller input. Real GPU and controller checks remain open.
 
 ## Open items
 

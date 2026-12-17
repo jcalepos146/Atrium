@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['atrium/dist/**', 'data/texts/**', 'atrium/tools/stage_public.py', '.github/workflows/atrium-pages.yml']
+    paths: ['atrium/dist/**', 'data/texts/**', 'atrium/tools/**', '.github/workflows/atrium-pages.yml']
 permissions:
   contents: read
 concurrency:
@@ -19,7 +19,7 @@ jobs:
           persist-credentials: false
           sparse-checkout: |
             /atrium/dist/
-            /atrium/tools/stage_public.py
+            /atrium/tools/
             /data/texts/
             /LICENSE
             /LICENSING.md
