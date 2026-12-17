@@ -6,7 +6,7 @@ const {chromium} = require('playwright');
 const {once} = require('node:events');
 const dist = path.resolve(__dirname, '../dist');
 const catalog = JSON.parse(fs.readFileSync(path.join(dist, 'data/catalog.json')));
-const works = code => catalog.works.filter(w => w.collections.includes(code));
+const works = code => catalog.works.filter(w => code==='RES' ? !w.collections.length : w.collections.includes(code));
 const width = 1100, height = 760;
 
 async function checkCases(p) {
@@ -44,7 +44,7 @@ async function run() {
       const start=await checkCases(p);
       assert(start.includes('A'));
       assert.equal(await p.locator('select').first().locator('option').count(),
-        catalog.collections.filter(c=>works(c.code).length).length);
+        catalog.collections.filter(c=>works(c.code).length).length+Number(works("RES").length>0));
       const info=await canvas.evaluate(c=>{
         const gl=window.testContext=c.getContext('webgl2');
         return [gl.drawingBufferWidth,gl.drawingBufferHeight,gl.isContextLost()];
@@ -52,6 +52,24 @@ async function run() {
       assert(info[0]>0 && info[1]>0 && !info[2]);
       console.log(quality,info);
       await p.screenshot({path:path.join(process.env.HALL_SHOTS||require('node:os').tmpdir(),'hall-'+quality+'.png')});
+      if(quality==='low'){
+        await p.touchscreen.tap(280,490);
+        const search=p.getByLabel('Search the catalog');
+        await search.fill('990.1.01',{timeout:3500});
+        await p.locator('.ah-results button').first().click();
+        await p.waitForFunction(()=>document.querySelector('canvas').dataset.cases.includes('RES'));
+        await checkCases(p);
+        await p.getByText('Shelf wheel').click();
+        assert.equal(await p.locator('.ah-ring button').count(),6);
+        await p.getByText('Next six').click();
+        assert.equal(await p.locator('.ah-ring button').first().innerText(),'7');
+        await p.keyboard.press('Escape');
+        await p.getByLabel('Collection',{exact:true}).selectOption('col:A');
+      }
+      if(quality==='high'){
+        await p.getByText('Third person').click();
+        await p.getByText('First person').click();
+      }
       await canvas.focus();
       if(quality==='medium'){
         await p.keyboard.down('w');
@@ -81,6 +99,8 @@ async function run() {
       else await p.mouse.click(...target);
       const dialog=p.locator('dialog[open]');
       await dialog.waitFor({timeout:4000});
+      assert.equal(await p.locator('.ah-ring button').count(),2);
+      await p.locator('.ah-ring button').first().click();
       const work=works('B')[0];
       assert.equal(await dialog.locator('h2').textContent(),work.title);
       assert.equal(await dialog.getByText('Read',{exact:true}).count(),0);
