@@ -46,13 +46,35 @@ class AssembleDist(unittest.TestCase):
     def test_atrium_ships_from_its_build_folder_only(self):
         # Atrium, the unified library, is published at /atrium/ from atrium/dist; its tools, tests, and docs are not
         paths = A.atrium_paths()
-        self.assertIn(Path('atrium/dist/index.html'), paths)
+        self.assertIn(Path(A.ATRIUM_PAGE), paths)
         self.assertIn(Path('atrium/dist/texts/bossuet-rule-of-faith-and-grace.txt'), paths)
         self.assertTrue(all(p.as_posix().startswith(A.ATRIUM_SRC + '/') for p in paths))
         self.assertFalse([p for p in paths if p.as_posix().startswith(A.ATRIUM_SKIP)])
-        for f in ('atrium/tools/build_catalog.py', 'atrium/tests/test_catalog.py', 'atrium/README.md', 'atrium/dist/index.html'):
+        for f in ('atrium/tools/build_catalog.py', 'atrium/tests/test_catalog.py', 'atrium/README.md', A.ATRIUM_PAGE):
             self.assertFalse(A.is_public(Path(f), ROUTES), f)
         self.assertIn('atrium/index.html', A.REQUIRED_DIST_FILES)
+        # index.html files are build output and never tracked (validate.yml), Atrium's page included
+        self.assertFalse([p for p in paths if p.name == 'index.html'])
+
+    def test_atrium_is_the_home_page(self):
+        page = (ROOT / A.ATRIUM_PAGE).read_text(encoding='utf-8')
+        home = A.atrium_home(page)
+        for f in ('/atrium/tokens.css', '/atrium/style.css', '/atrium/app.js'):
+            self.assertIn(f, home)
+        self.assertIn('<link rel="canonical" href="https://bibliothecacatholica.com/">', home)
+        self.assertIn("location.replace('/bibliotheca/'", home, 'old /#/... addresses go to the reading room')
+        self.assertIn('href="/bibliotheca/"', home, 'Atrium links to the reading room home')
+        self.assertIn('bibliotheca/index.html', A.REQUIRED_DIST_FILES)
+
+    def test_reading_room_home_moves_to_bibliotheca(self):
+        tpl = (ROOT / 'tools/templates/index.html').read_text(encoding='utf-8')
+        out = A.reading_room_home(tpl)
+        self.assertEqual(out.count('<base href="/">'), 1)
+        self.assertIn('<link rel="canonical" href="https://bibliothecacatholica.com/bibliotheca/">', out)
+        self.assertIn('<meta property="og:url" content="https://bibliothecacatholica.com/bibliotheca/">', out)
+        self.assertEqual(out.count('googletagmanager.com/gtag/js'), tpl.count('googletagmanager.com/gtag/js'), 'the one Google tag stays')
+        self.assertIn('<a class="brand" href="/bibliotheca/"', out)
+        self.assertIn('<a href="/">Atrium: all the projects</a>', out)
 
 
 if __name__ == '__main__':

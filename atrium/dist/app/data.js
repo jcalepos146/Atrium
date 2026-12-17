@@ -17,8 +17,12 @@ export const D = {
   byPerson: new Map(), byCollection: new Map(), traditions: new Map(), status: null, inventory: null,
 };
 
+// Atrium's own files, wherever the page that loads it sits (the site's home page loads them from /atrium/)
+export const BASE = new URL('../', import.meta.url).href;
+export const here = path => new URL(path, BASE).href;
+
 async function json(path) {
-  const r = await fetch(path);
+  const r = await fetch(here(path));
   if (!r.ok) throw new Error(`${path}: ${r.status}`);
   return r.json();
 }

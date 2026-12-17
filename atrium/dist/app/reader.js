@@ -1,6 +1,6 @@
 // The reader: a hosted edition, loaded from the project that hosts it, checked against the catalog's SHA-256,
 // shown with its notices, divided into sections, with highlights, notes and citations kept on this device.
-import { D, esc, enc, mine } from './data.js';
+import { D, esc, enc, mine, here } from './data.js';
 
 const cache = new Map();
 
@@ -20,7 +20,7 @@ export async function loadText(edition) {
   const tries = [[edition.text.url, 'text archive']];
   // a text kept with Atrium itself names its own path (texts/...); copies of other projects' texts sit beside index.html
   const local = edition.text.local || (edition.text.path ? edition.text.path.split('/').pop() : null);
-  if (local) tries.push([local, 'copy kept with Atrium']);
+  if (local) tries.push([here(local), 'copy kept with Atrium']);
   let last;
   for (const [url, from] of tries) {
     if (!url) continue;

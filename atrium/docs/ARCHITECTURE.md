@@ -60,14 +60,14 @@ Routes and the module contract are fixed in [CONTRACT.md](CONTRACT.md).
 | Area | Route | State |
 |---|---|---|
 | Discover | `#/` | Implemented, tested |
-| My Library (kept, progress, notes, lists, history) | `#/library/<tab>` | Implemented; bookmarks and history tested |
+| My Library (kept, progress, notes, lists, history) | `#/mine/<tab>` | Implemented; bookmarks and history tested |
 | Collections A to Z | `#/collections`, `#/collection/<code>` | Implemented, tested |
-| Authors, author pages | `#/authors`, `#/person/<id>` | Implemented, tested |
+| Authors, author pages | `#/people`, `#/person/<id>` | Implemented, tested |
 | Works, work pages | `#/works`, `#/work/<id>` | Implemented, tested |
 | Reader | `#/read/<edition>/<section>` | Implemented, tested (checksum, position, citation) |
 | Research Desk, with linked positions | `#/desk` | Implemented, tested |
-| Search over the catalog and passages | `#/search/<q>` | Implemented, tested |
-| Search inside the hosted texts | `#/search/<q>/texts` | Implemented, tested (static index, `tools/build_search.py`) |
+| Search over the catalog and passages | `#/find/<q>` | Implemented, tested |
+| Search inside the hosted texts | `#/find/<q>/texts` | Implemented, tested (static index, `tools/build_search.py`) |
 | Grand Reading Hall | `#/hall` | Implemented and tested by the second agent (see HALL.md) |
 | Progress dashboard | `#/dashboard` | Implemented, tested |
 

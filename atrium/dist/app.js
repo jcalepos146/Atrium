@@ -1,9 +1,9 @@
 // Atrium: the library app. Hash routes (see docs/CONTRACT.md):
-//   #/  #/library  #/collections  #/collection/<code>  #/authors  #/person/<id>  #/works  #/work/<id>
-//   #/read/<editionId>[/<section>]  #/desk  #/search/<q>  #/passage/<id>  #/tradition/<id>  #/app/<id>
+//   #/  #/mine  #/collections  #/collection/<code>  #/people  #/person/<id>  #/works  #/work/<id>
+//   #/read/<editionId>[/<section>]  #/desk  #/find/<q>  #/passage/<id>  #/tradition/<id>  #/app/<id>
 //   #/hall  #/dashboard  #/credits  #/assessment
 // Old prototype addresses (#w-confessions, #a-thomas-aquinas, #d-1839, #app0 …) are redirected through data/legacy.json.
-import { D, esc, enc, fold, load, loadStatus, mine, personGroup, resolveLegacy, search, store, worksOfPerson } from './app/data.js';
+import { D, esc, enc, fold, here, load, loadStatus, mine, personGroup, resolveLegacy, search, store, worksOfPerson } from './app/data.js';
 import { citation, findEdition, notesBlocks, notesMarkdown, renderReader } from './app/reader.js';
 import { docx } from './app/docx.js';
 import { fullText, passages } from './app/search.js';
@@ -74,7 +74,7 @@ function viewHome() {
     </section>
     <section><h2 class="rule">Recently added</h2>${more(recent, workRow, 8)}<p class="small">English translations of conciliar and Gallican theologians, from Eodem Sensu.</p></section>
     <section><h2 class="rule">Read here</h2>${more(readable.slice().sort((a, b) => fold(a.title) < fold(b.title) ? -1 : 1), workRow, 12)}</section>`);
-  document.getElementById('bigsearch').addEventListener('submit', ev => { ev.preventDefault(); const v = document.getElementById('bq').value.trim(); if (v) location.hash = '#/search/' + enc(v); });
+  document.getElementById('bigsearch').addEventListener('submit', ev => { ev.preventDefault(); const v = document.getElementById('bq').value.trim(); if (v) location.hash = '#/find/' + enc(v); });
 }
 
 function viewCollections() {
@@ -95,7 +95,7 @@ function viewCollection(code) {
 }
 
 function viewAuthors() {
-  navOn('authors');
+  navOn('people');
   const saved = store.get('authorFilter', '');
   page('Authors', `<h1 class="title">Authors</h1><p class="lede">${D.cat.persons.filter(p => !p.sameAs).length} authors after reconciliation across the projects. Names are given as each source gives them; an author's tradition is described in that source's words.</p>
     <div class="filter"><input type="search" id="af" value="${esc(saved)}" placeholder="Filter by name, era or tradition" aria-label="Filter authors"><label><input type="checkbox" id="ad"> Doctors of the Church</label><span class="count" id="ac" role="status"></span></div><div id="al"></div>`);
@@ -111,7 +111,7 @@ function viewAuthors() {
 }
 
 function viewPerson(id) {
-  navOn('authors');
+  navOn('people');
   const group = personGroup(id);
   const p = group.find(x => !x.sameAs) || D.persons.get(id);
   if (!p) return notFound();
@@ -126,7 +126,7 @@ function viewPerson(id) {
       ${p.tradition ? `<dt>Tradition</dt><dd>${esc(p.tradition)} <span class="small">(as the source describes it)</span></dd>` : ''}
       ${links.length ? `<dt>Elsewhere</dt><dd>${links.map(([k, u]) => `<a href="${esc(u)}" rel="noopener">${esc(k.replace(/_url$/, '').replace(/_/g, ' '))}</a>`).join(' · ')}</dd>` : ''}
     </dl>
-    <h2 class="rule">Works in the catalog</h2>${works.length ? more(works, workRow) : '<p class="empty">No work by this author is catalogued yet.</p>'}`, crumb('#/authors', 'Authors'));
+    <h2 class="rule">Works in the catalog</h2>${works.length ? more(works, workRow) : '<p class="empty">No work by this author is catalogued yet.</p>'}`, crumb('#/people', 'Authors'));
 }
 
 function viewWorks() {
@@ -207,7 +207,7 @@ function bindLists() {
 }
 
 function viewLibrary(tab) {
-  navOn('library');
+  navOn('mine');
   tab = tab || 'kept';
   const tabs = [['kept', 'Kept'], ['progress', 'Reading progress'], ['notes', 'Notes'], ['lists', 'Reading lists'], ['history', 'History']];
   let body = '';
@@ -230,7 +230,7 @@ function viewLibrary(tab) {
     body = h.length ? `<p><button class="link" id="clearh">Clear history</button></p><ul class="recs">${h.map(x => rec(x.id)).join('')}</ul>` : '<p class="empty">Nothing opened yet on this device.</p>';
   }
   page('My Library', `<h1 class="title">My Library</h1><p class="lede">Kept on this device only. Nothing is sent anywhere.</p>
-    <nav class="tabs">${tabs.map(([k, v]) => `<a class="tab ${k === tab ? 'on' : ''}" href="#/library/${k}">${v}</a>`).join('')}</nav>${body}`);
+    <nav class="tabs">${tabs.map(([k, v]) => `<a class="tab ${k === tab ? 'on' : ''}" href="#/mine/${k}">${v}</a>`).join('')}</nav>${body}`);
   const ex = document.getElementById('exportmd');
   if (ex) ex.addEventListener('click', () => download('atrium-notes.md', notesMarkdown(), 'text/markdown'));
   const exd = document.getElementById('exportdocx');
@@ -290,9 +290,9 @@ function viewSearch(qs, tab) {
   const r = search(qs);
   q.value = qs;
   tab = tab || 'catalog';
-  const tabs = `<nav class="tabs"><a class="tab ${tab === 'catalog' ? 'on' : ''}" href="#/search/${enc(qs)}">In the catalog</a><a class="tab ${tab === 'texts' ? 'on' : ''}" href="#/search/${enc(qs)}/texts">Inside the texts</a></nav>`;
+  const tabs = `<nav class="tabs"><a class="tab ${tab === 'catalog' ? 'on' : ''}" href="#/find/${enc(qs)}">In the catalog</a><a class="tab ${tab === 'texts' ? 'on' : ''}" href="#/find/${enc(qs)}/texts">Inside the texts</a></nav>`;
   if (tab === 'texts') return viewSearchTexts(qs, tabs);
-  page('Search', `<h1 class="title">Search</h1>${tabs}<p class="lede">${r.works.length} works, ${r.persons.length} authors and ${r.passages.length} passages for “${esc(qs)}”. <a href="#/search/${enc(qs)}/texts">Search inside the ${D.cat.works.filter(w => w.hosted.length).length} texts</a> as well.</p>
+  page('Search', `<h1 class="title">Search</h1>${tabs}<p class="lede">${r.works.length} works, ${r.persons.length} authors and ${r.passages.length} passages for “${esc(qs)}”. <a href="#/find/${enc(qs)}/texts">Search inside the ${D.cat.works.filter(w => w.hosted.length).length} texts</a> as well.</p>
     ${r.works.length ? `<h2 class="rule">Works</h2>${more(r.works, workRow, 20)}` : ''}
     ${r.persons.length ? `<h2 class="rule">Authors</h2>${more(r.persons, personRow, 20)}` : ''}
     ${r.passages.length ? `<h2 class="rule">Passages</h2>${more(r.passages, p => `<li class="rec"><a href="#/passage/${enc(p[0])}"><span class="t">${esc(p[1])}</span><span class="m">${esc(p[0])}${p[3] ? ' · ' + esc(p[3]) : ''}</span></a>${mark(p[0])}</li>`, 30)}` : ''}
@@ -426,7 +426,7 @@ async function route() {
   document.querySelectorAll('.notepop').forEach(x => x.remove());
   const raw = location.hash.replace(/^#/, '');
   if (raw && !raw.startsWith('/')) {        // a prototype address
-    const to = raw === 'home' ? '#/' : raw === 'saved' ? '#/library/kept' : raw === 'history' ? '#/library/history' : raw === 'credits' ? '#/credits' : raw === 'assessment' ? '#/assessment' : resolveLegacy(raw);
+    const to = raw === 'home' ? '#/' : raw === 'saved' ? '#/mine/kept' : raw === 'history' ? '#/mine/history' : raw === 'credits' ? '#/credits' : raw === 'assessment' ? '#/assessment' : resolveLegacy(raw);
     if (to) { location.replace(to); return; }
   }
   const parts = raw.replace(/^\//, '').split('/');
@@ -437,21 +437,21 @@ async function route() {
     if (!kind) viewHome();
     else if (kind === 'collections') viewCollections();
     else if (kind === 'collection') viewCollection(a);
-    else if (kind === 'authors') viewAuthors();
+    else if (kind === 'people') viewAuthors();
     else if (kind === 'person') viewPerson(a);
     else if (kind === 'works') viewWorks();
     else if (kind === 'work') viewWork(a);
     else if (kind === 'read') await viewRead(a, b, rest[2]);
     else if (kind === 'desk') { if (a === 'left' || a === 'right') { deskPos[a] = b; deskPos.moved = a; } await viewDesk(); }
-    else if (kind === 'library') viewLibrary(a);
-    else if (kind === 'search') { const texts = rest[rest.length - 1] === 'texts'; await viewSearch(decodeURIComponent(texts ? rest.slice(0, -1).join('/') : rest.join('/')), texts ? 'texts' : 'catalog'); }
+    else if (kind === 'mine') viewLibrary(a);
+    else if (kind === 'find') { const texts = rest[rest.length - 1] === 'texts'; await viewSearch(decodeURIComponent(texts ? rest.slice(0, -1).join('/') : rest.join('/')), texts ? 'texts' : 'catalog'); }
     else if (kind === 'passage') viewPassage(a);
     else if (kind === 'tradition') viewTradition(a);
     else if (kind === 'app') viewApp(a);
     else if (kind === 'hall') await viewHall();
     else if (kind === 'dashboard') await viewDashboard();
     else if (kind === 'credits') viewCredits();
-    else if (kind === 'assessment') page('Assessment', '<iframe class="quiz" title="Theology assessment" src="quiz.html"></iframe>', crumb('#/app/app%3Aquiz', 'Theology Quiz'));
+    else if (kind === 'assessment') page('Assessment', '<iframe class="quiz" title="Theology assessment" src="' + here('quiz.html') + '"></iframe>', crumb('#/app/app%3Aquiz', 'Theology Quiz'));
     else notFound();
   } catch (e) {
     page('Error', `<h1 class="title">Something went wrong</h1><p>${esc(e.message)}</p>`);
@@ -465,7 +465,7 @@ document.addEventListener('click', ev => {
   const on = mine.toggleBookmark(b.dataset.mark);
   document.querySelectorAll(`[data-mark="${CSS.escape(b.dataset.mark)}"]`).forEach(x => { x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); x.textContent = on ? 'Kept' : 'Keep'; });
 });
-document.getElementById('find').addEventListener('submit', ev => { ev.preventDefault(); const v = q.value.trim(); if (v) location.hash = '#/search/' + enc(v); });
+document.getElementById('find').addEventListener('submit', ev => { ev.preventDefault(); const v = q.value.trim(); if (v) location.hash = '#/find/' + enc(v); });
 document.addEventListener('keydown', ev => { if (ev.key === '/' && !/input|textarea|select/i.test(document.activeElement.tagName)) { ev.preventDefault(); q.focus(); } });
 document.getElementById('theme').addEventListener('click', () => {
   const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';

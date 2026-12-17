@@ -2,7 +2,7 @@
 //   python3 -m http.server 8766 -d dist &   then   node tests/smoke.cjs
 // Needs Playwright (npm install --no-save playwright) and Chrome or Chromium. PW_CHROME=/path/to/chrome to choose one.
 const { chromium } = require(process.env.PW_MODULE || 'playwright');
-const BASE = process.env.ATRIUM_URL || 'http://localhost:8766/';
+const BASE = process.env.ATRIUM_URL || 'http://localhost:8766/atrium.html';
 const fail = m => { console.error('FAIL ' + m); process.exitCode = 1; };
 (async () => {
   const browser = await chromium.launch(process.env.PW_CHROME ? { executablePath: process.env.PW_CHROME } : {});
@@ -17,11 +17,11 @@ const fail = m => { console.error('FAIL ' + m); process.exitCode = 1; };
   await p.goto(BASE + '#w-confessions'); await p.waitForSelector('h1.title');
   if ((await p.textContent('h1.title')).trim() !== 'Confessions') fail('legacy #w-confessions');
   // prototype bookmarks were carried over
-  await p.goto(BASE + '#/library/kept'); await p.waitForSelector('main h1');
+  await p.goto(BASE + '#/mine/kept'); await p.waitForSelector('main h1');
   if ((await p.$$('main .rec')).length !== 2) fail('migrated bookmarks');
   // every main view renders real records
   for (const [hash, sel, min] of [['#/', '.alpha li', 26], ['#/collections', '.alpha li', 26], ['#/collection/R', '.rec', 10],
-    ['#/authors', '.rec', 50], ['#/works', '.rec', 50], ['#/search/Bossuet', '.rec', 3], ['#/dashboard', 'table.grid tr', 5]]) {
+    ['#/people', '.rec', 50], ['#/works', '.rec', 50], ['#/find/Bossuet', '.rec', 3], ['#/dashboard', 'table.grid tr', 5]]) {
     await p.goto(BASE + hash); await p.waitForSelector(sel);
     const n = (await p.$$(sel)).length;
     if (n < min) fail(`${hash}: ${n} < ${min}`);
@@ -35,14 +35,14 @@ const fail = m => { console.error('FAIL ' + m); process.exitCode = 1; };
   if (!prog['bc:edition/pg-3296']) fail('reading position kept');
 
   // full-text search finds passages inside the hosted texts, and a result opens the reader at its paragraph
-  await p.goto(BASE + '#/search/' + encodeURIComponent('transubstantiation') + '/texts');
+  await p.goto(BASE + '#/find/' + encodeURIComponent('transubstantiation') + '/texts');
   await p.waitForSelector('.snips a', { timeout: 60000 });
   if (!/texts? holds? every word/.test(await p.textContent('main .lede'))) fail('full-text lede');
   const deep = await p.getAttribute('.snips a', 'href');
   await p.goto(BASE + deep); await p.waitForSelector('.text p.found', { timeout: 60000 });
   if (!/transubstantiation/i.test(await p.textContent('.text p.found'))) fail('deep link lands on the matching paragraph');
   // common content words stay searchable
-  await p.goto(BASE + '#/search/' + encodeURIComponent('grace church') + '/texts'); await p.waitForSelector('main .lede', { timeout: 60000 });
+  await p.goto(BASE + '#/find/' + encodeURIComponent('grace church') + '/texts'); await p.waitForSelector('main .lede', { timeout: 60000 });
   if (/Not searched/.test(await p.textContent('main'))) fail('grace and church must be searched');
 
   // a corrupted copy is caught: serve altered bytes for one text and expect the mismatch badge
@@ -62,7 +62,7 @@ const fail = m => { console.error('FAIL ' + m); process.exitCode = 1; };
   await p.evaluate(() => { const el = document.querySelector('.text p[data-i="0"]'); const r = document.createRange(); r.setStart(el.firstChild, 0); r.setEnd(el.firstChild, 30); const s = getSelection(); s.removeAllRanges(); s.addRange(r); el.closest('article').dispatchEvent(new MouseEvent('mouseup', { bubbles: true })); });
   await p.fill('.notepop input', 'smoke note'); await p.click('.notepop button');
   await p.waitForSelector('.text p.noted');
-  await p.goto(BASE + '#/library/notes'); await p.waitForSelector('.notes .note');
+  await p.goto(BASE + '#/mine/notes'); await p.waitForSelector('.notes .note');
   if (!/smoke note/.test(await p.textContent('.notes'))) fail('note listed in My Library');
   const [md] = await Promise.all([p.waitForEvent('download'), p.click('#exportmd')]);
   const [dx] = await Promise.all([p.waitForEvent('download'), p.click('#exportdocx')]);

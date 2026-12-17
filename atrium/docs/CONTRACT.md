@@ -16,7 +16,7 @@ Never force-push either branch. Rebase `atrium-hall` on `atrium-phase1` only whe
 | Path | Owner |
 |---|---|
 | `atrium/tools/build_catalog.py`, `atrium/schema/`, `atrium/dist/data/` | Claude |
-| `atrium/dist/index.html`, `atrium/dist/app.js`, `atrium/dist/app/*`, `atrium/dist/style.css`, `atrium/dist/tokens.css` | Claude |
+| `atrium/dist/atrium.html`, `atrium/dist/app.js`, `atrium/dist/app/*`, `atrium/dist/style.css`, `atrium/dist/tokens.css` | Claude |
 | `atrium/dist/hall/*`, `atrium/dist/vendor/*` | GPT |
 | `atrium/tests/hall.smoke.cjs` | GPT |
 | `atrium/tests/test_catalog.py`, `atrium/tests/smoke.cjs` | Claude |
@@ -40,7 +40,7 @@ Identifiers are namespaced (`bc:`, `denz:`, `lect:`, `fig:`, `bossuet:`, `prdl:`
 
 ## App routes the hall links to
 
-Hash routes in `atrium/dist/index.html`:
+Hash routes in `atrium/dist/atrium.html` (the site's home page):
 
 | Route | Opens |
 |---|---|

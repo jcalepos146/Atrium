@@ -47,10 +47,10 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
-### 2026-12-17, Claude (Claude Code): Atrium, the unified library, joins the site (branch `unified-site`)
+### 2026-12-17, Claude (Claude Code): Atrium is the home page (branch `unified-site`)
 
-- `atrium/` (the catalog of all six theological projects, its reader, search and hall) now ships at `/atrium/` (`tools/assemble_dist.py`), linked from the Explore menu and the footer. The rest of the site and its URLs are unchanged.
-- The Rule of Faith and Grace (Bossuet) is a work in Atrium's library: its translation is hosted at `atrium/dist/texts/` on the owner's permission, divided as its project divides it; old page anchors open the reader. Owner decision left open: whether `/` itself becomes Atrium.
+- `tools/assemble_dist.py` writes Atrium (`atrium/dist/atrium.html`, files at `/atrium/`) as `/`, and the reading room's built home as `/bibliotheca/` (base `/`, its own canonical, the one Google tag kept). Atrium's page sends old `/#/...` reading room addresses to `/bibliotheca/` with the same hash; its own routes avoid those names. The reading room logo goes to `/bibliotheca/`; the menu and footer link to Atrium.
+- Bossuet's Rule of Faith and Grace is hosted in Atrium on the owner's permission. The footer now says hosted texts are public domain in the US except those marked as hosted with permission. Open: Atrium's page sends no page views (new analytics is an owner decision).
 
 ### 2026-12-14, Claude (Claude Code): second pass, 10 more own editions (branch `claude/strip-gutenberg-pass2`)
 

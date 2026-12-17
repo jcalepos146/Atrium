@@ -2,16 +2,17 @@
 // The index says which blocks of 40 paragraphs hold every query word; the passages themselves are then found by
 // reading those texts (loaded and checked against their checksums by the reader), so what is shown is the text.
 import { findEdition, loadText } from './reader.js';
+import { here } from './data.js';
 
 let meta = null;
 const shards = new Map();
 
 async function getMeta() {
-  if (!meta) { const r = await fetch('data/search/meta.json'); if (!r.ok) throw new Error('the search index is not built'); meta = await r.json(); }
+  if (!meta) { const r = await fetch(here('data/search/meta.json')); if (!r.ok) throw new Error('the search index is not built'); meta = await r.json(); }
   return meta;
 }
 async function shard(prefix) {
-  if (!shards.has(prefix)) shards.set(prefix, fetch('data/search/' + prefix + '.json').then(r => r.ok ? r.json() : {}));
+  if (!shards.has(prefix)) shards.set(prefix, fetch(here('data/search/' + prefix + '.json')).then(r => r.ok ? r.json() : {}));
   return shards.get(prefix);
 }
 const decode = s => { let n = 0; return s.split(',').map(x => (n += parseInt(x, 16))); };

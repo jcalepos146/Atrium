@@ -25,7 +25,7 @@ class Licensing(unittest.TestCase):
             f=footer(R(p))
             with self.subTest(p):
                 self.assertIn('<a href="/licensing/">Licensing &amp; credits</a>',f);self.assertNotIn('LICENSING.md',f);self.assertIn('https://creativecommons.org/licenses/by-sa/4.0/',f)
-                self.assertIn('code MIT, open data CC0, site writing CC BY 4.0, hosted texts public domain in the US',f)
+                self.assertIn('code MIT, open data CC0, site writing CC BY 4.0, hosted texts public domain in the US, except texts marked as hosted with permission, which keep their own terms.',f)
                 self.assertIn('href="https://en.wikipedia.org/"',f)
                 self.assertIn('is an independent project and is not affiliated with other projects of a similar name',f)
                 self.assertNotIn('—',f[f.index('non-affiliation'):])

@@ -1,12 +1,14 @@
 # Bibliotheca Catholica
 
-[Open the library](https://bibliothecacatholica.com) · [Report a problem or correction](https://github.com/BibliothecaCatholica/bibliotheca-catholica/issues/new?template=site_problem.yml) · [Browse the source code](https://github.com/BibliothecaCatholica/bibliotheca-catholica)
+[Open the new website](https://bibliothecacatholica.com/) · [Bibliotheca Catholica reading room](https://bibliothecacatholica.com/bibliotheca/) · [Report a problem or correction](https://github.com/BibliothecaCatholica/bibliotheca-catholica/issues/new?template=site_problem.yml) · [Browse the source code](https://github.com/jcalepos146/bibliotheca-catholica)
 
 Bibliotheca Catholica is a free Catholic **reading room and curated resource index**, a library of libraries. It helps readers find classic texts, compare editions, follow sourced links to original documents, and discover authors, saints, reference works, and media. Coverage is selective, not exhaustive; inclusion is not endorsement.
 
 ## Atrium: one library for the theological projects
 
-[Atrium](atrium/README.md), published at `/atrium/`, brings this library and its sister projects into one catalog: Eodem Sensu (Denzinger), Lectionarium, the Figueiredo Bible, the Definitive Catholic Theology Quiz, and The Rule of Faith and Grace, with PRDL's author index. It reads the hosted texts with their checksums checked, searches inside them, and keeps notes and a research desk on the reader's device. Bossuet's Rule of Faith and Grace is read there as a work in the library. Each project keeps its own repository, rules, and notices.
+**[Open the new website: bibliothecacatholica.com](https://bibliothecacatholica.com/)**
+
+The home page is [Atrium](atrium/README.md), which brings this library and its sister projects into one catalog: Eodem Sensu (Denzinger), Lectionarium, the Figueiredo Bible, the Definitive Catholic Theology Quiz, and The Rule of Faith and Grace, with PRDL's author index. It reads the hosted texts with their checksums checked, searches inside them, and keeps notes and a research desk on the reader's device. Bossuet's Rule of Faith and Grace is read there as a work in the library. The Bibliotheca Catholica reading room keeps its own home at [/bibliotheca/](https://bibliothecacatholica.com/bibliotheca/), and every reading room page and address still works. Each project keeps its own repository, rules, and notices.
 
 ## Contributor starting point
 

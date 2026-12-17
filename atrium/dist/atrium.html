@@ -5,6 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atrium</title>
 <meta name="description" content="Atrium: a research library of Christian theology, uniting Bibliotheca Catholica, Eodem Sensu, Lectionarium, the Figueiredo Bible and related projects.">
+<script>
+// On the site, Atrium is the home page, and the Bibliotheca Catholica reading room keeps its own home at /bibliotheca/.
+// Addresses of that reading room's views (/#/work/confessions, /#/library, /#/isidore/...) are sent there, so every old link
+// still opens what it opened before. Atrium's own routes never use those names; its work and reader ids carry a colon.
+(function () {
+  var OLD = ['about', 'author', 'authors', 'books', 'data', 'disclosure', 'doctors', 'editions', 'guides', 'isidore', 'libraries', 'library',
+    'licensing', 'magisterium', 'media', 'policy', 'prayers', 'projects', 'rare', 'read', 'reading', 'references', 'related', 'rights', 'rites',
+    'saints', 'scripture', 'search', 'substacks', 'support', 'takedown', 'timeline', 'work', 'councils', 'summa', 'study', '404'];
+  function old(hash) {
+    var m = /^#\/([^\/?]+)(.*)$/.exec(hash || '');
+    if (!m || OLD.indexOf(m[1]) < 0) return false;
+    return !((m[1] === 'read' || m[1] === 'work') && /:|%3a/i.test(m[2]));
+  }
+  function send() { if (location.pathname === '/' && old(location.hash)) location.replace('/bibliotheca/' + location.search + location.hash); }
+  send();
+  window.addEventListener('hashchange', send);
+})();
+</script>
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -17,13 +35,14 @@
       <span><b>Atrium</b><small>Library of Christian Theology</small></span>
     </a>
     <form class="find" id="find" role="search"><input id="q" type="search" placeholder="Search the library" aria-label="Search the library" autocomplete="off"><kbd aria-hidden="true">/</kbd></form>
+    <a class="out" href="/bibliotheca/">Bibliotheca Catholica</a>
     <button class="theme" id="theme" type="button" aria-label="Switch between light and dark">◐</button>
   </div>
   <nav class="wrap nav" aria-label="Library">
     <a href="#/" data-nav="discover">Discover</a>
-    <a href="#/library" data-nav="library">My Library</a>
+    <a href="#/mine" data-nav="mine">My Library</a>
     <a href="#/collections" data-nav="collections">Collections</a>
-    <a href="#/authors" data-nav="authors">Authors</a>
+    <a href="#/people" data-nav="people">Authors</a>
     <a href="#/works" data-nav="works">Works</a>
     <a href="#/desk" data-nav="desk">Research Desk</a>
     <a href="#/hall" data-nav="hall">Reading Hall</a>
@@ -32,7 +51,7 @@
 </header>
 <main id="main" class="wrap" tabindex="-1"><p class="loading">Opening the library…</p></main>
 <footer class="wrap foot">
-  <p>Atrium unites independent projects; each keeps its own rules, rights decisions and notices. <a href="#/credits">Sources and credits</a>. Bookmarks, notes and reading positions stay on this device.</p>
+  <p>Atrium unites independent projects; each keeps its own rules, rights decisions and notices. <a href="#/credits">Sources and credits</a>. The <a href="/bibliotheca/">Bibliotheca Catholica reading room</a> keeps its own home. Bookmarks, notes and reading positions stay on this device.</p>
 </footer>
 <script type="module" src="app.js"></script>
 </body>

@@ -373,7 +373,7 @@ def from_snapshots(cat, inv, passages, bossuet=None):
 APPS = [
     ('app:denzinger', 'Eodem Sensu', 'Dogmatic theology', 'https://jcalepos146.github.io/denzinger/', 'app0'),
     ('app:lectionarium', 'Lectionarium', 'Liturgy and prayer', 'https://jcalepos146.github.io/LECTIONARIUM/', 'app1'),
-    ('app:bibliotheca', 'Bibliotheca Catholica', 'Doctors and authors', 'https://bibliothecacatholica.com/', 'app3'),
+    ('app:bibliotheca', 'Bibliotheca Catholica', 'The reading room: doctors and authors', '/bibliotheca/', 'app3'),
     ('app:quiz', 'Theology Quiz', 'Personal assessment', 'https://jcalepos146.github.io/Definitive-Catholic-Theology-Quiz/', 'app4'),
     ('app:figueiredo', 'The Figueiredo Bible', 'Scripture and commentary', 'https://jcalepos146.github.io/The-Figueiredo-Modernized-Polygot-Bible/', None),
 ]
