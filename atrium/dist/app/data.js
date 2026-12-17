@@ -123,3 +123,6 @@ export function search(q, limit = 400) {
   const passages = D.passages.filter(p => hit(fold(p[1] + ' ' + p[0]))).slice(0, limit);
   return { works, persons, passages };
 }
+
+// Original addresses remain in catalog metadata for provenance only.
+export const archived = url => /^(?:https?:)?\/\/(?:jcalepos146\.github\.io|(?:raw\.githubusercontent\.com|github\.com)\/jcalepos146|(?:texts\.)?bibliothecacatholica\.com)(?:\/|$)/i.test(url);

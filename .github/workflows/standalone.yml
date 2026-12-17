@@ -1,0 +1,34 @@
+name: Standalone library
+on:
+  push:
+    branches: [codex/independent-library]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  standalone:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            /atrium/
+            /data/texts/
+            /LICENSE
+            /LICENSING.md
+          sparse-checkout-cone-mode: false
+      - run: python3 atrium/tools/stage_public.py public
+      - name: Test packaged site against blocked origins
+        run: |
+          npm install --prefix "$RUNNER_TEMP/runner" --ignore-scripts --no-audit --no-fund playwright@1.56.1
+          export NODE_PATH="$RUNNER_TEMP/runner/node_modules" PW_CHROME="$(which google-chrome)" SOFTWARE_GL=1
+          python3 -m http.server 8766 --bind 127.0.0.1 -d public >/tmp/http.log 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          export ATRIUM_URL=http://127.0.0.1:8766/index.html
+          for suite in independent sources.smoke smoke retro.smoke lounge.smoke scans.smoke; do
+            echo "Testing $suite"
+            node "atrium/tests/$suite.cjs"
+          done

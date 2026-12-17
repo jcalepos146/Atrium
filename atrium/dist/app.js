@@ -1,6 +1,7 @@
 import {lounge,controls} from './app/lounge.js';
 const loungeControls=controls();
 let fromLounge=false;
+import {archived} from './app/data.js';
 import {scan, scanLinks} from './app/scans.js';
 // Atrium: the library app. Hash routes (see docs/CONTRACT.md):
 //   #/  #/mine  #/collections  #/collection/<code>  #/people  #/person/<id>  #/works  #/work/<id>
@@ -9,7 +10,7 @@ import {scan, scanLinks} from './app/scans.js';
 // Old prototype addresses (#w-confessions, #a-thomas-aquinas, #d-1839, #app0 …) are redirected through data/legacy.json.
 import { sources } from './app/sources.js';
 import { D, esc, enc, fold, here, load, loadStatus, mine, personGroup, resolveLegacy, search, store, worksOfPerson } from './app/data.js';
-import { citation, findEdition, notesBlocks, notesMarkdown, renderReader } from './app/reader.js';
+import { textUrl, citation, findEdition, notesBlocks, notesMarkdown, renderReader } from './app/reader.js';
 import { docx } from './app/docx.js';
 import { fullText, passages } from './app/search.js';
 
@@ -66,7 +67,7 @@ function viewHome() {
     <section class="front">
       <p class="eyebrow">A research library of Christian theology</p>
       <h1 class="display">Atrium</h1>
-      <p class="lede">${D.cat.works.length.toLocaleString('en')} works and ${D.cat.persons.filter(p => !p.sameAs).length.toLocaleString('en')} authors from six independent projects, with ${readable.length} texts you can read here, checked against their checksums, and ${D.passages.length.toLocaleString('en')} citable passages. Catholic theology is the centre; other traditions speak in their own sources and terms.</p>
+      <p class="lede">${D.cat.works.length.toLocaleString('en')} works and ${D.cat.persons.filter(p => !p.sameAs).length.toLocaleString('en')} authors in this catalog, with ${readable.length} texts you can read here, checked against their checksums, and ${D.passages.length.toLocaleString('en')} citable passages. Catholic theology is the centre; other traditions speak in their own sources and terms.</p>
       <form class="bigsearch" id="bigsearch" role="search"><input type="search" id="bq" placeholder="Search works, authors, Denzinger numbers, books of the Bible" aria-label="Search the library"><button class="btn primary">Search</button></form>
     </section>
     ${prog.length ? `<section><h2 class="rule">Continue reading</h2><ul class="recs">${prog.map(([ed, p]) => { const f = findEdition(ed); return f ? `<li class="rec"><a href="#/read/${enc(ed)}/${p.section}"><span class="t">${esc(f.work.title)}</span><span class="m">${esc(f.edition.label)} · section ${p.section + 1} of ${p.of}</span></a></li>` : ''; }).join('')}</ul></section>` : ''}
@@ -123,7 +124,7 @@ function viewPerson(id) {
   if (!p) return notFound();
   mine.visit(p.id);
   const works = worksOfPerson(p.id);
-  const links = group.flatMap(x => Object.entries(x.links || {}).map(([k, u]) => [k, u, x.source]));
+  const links = group.flatMap(x => Object.entries(x.links || {}).filter(([,u])=>!archived(u)).map(([k, u]) => [k, u, x.source]));
   page(p.name, `<h1 class="title">${esc(p.name)}</h1>
     <p class="byline">${esc(years(p))}${p.era ? ' · ' + esc(p.era) : ''}${p.doctor ? ' · Doctor of the Church' : ''} ${mark(p.id)}</p>
     ${p.summary ? `<p class="lede">${esc(p.summary)}</p>` : ''}
@@ -169,14 +170,14 @@ function viewWork(id) {
   const ed = e => `<li class="edition"><div><b>${esc(e.label)}</b>${e.language ? ' · ' + esc(e.language) : ''}${e.translator ? ' · translated by ' + esc(e.translator) : ''}${e.machine ? ' <span class="badge warn">machine translation</span>' : ''}
       <p class="small">${esc(BASIS[e.rights.basis] || e.rights.basis)}. ${esc(e.rights.statement)} <span class="small">(rights decided by ${esc(SOURCE[e.rights.decidedBy] || e.rights.decidedBy)})</span></p>
       ${e.credit ? `<p class="small">${esc(e.credit)}</p>` : ''}${e.text ? `<p class="small">File SHA-256 <code>${esc(e.text.sha256.slice(0, 16))}…</code></p>` : ''}</div>
-      <div class="acts">${e.text ? `<a class="btn primary" href="#/read/${enc(e.id)}">Read</a><a class="btn" href="${esc(e.text.url)}" rel="noopener" download>Download text</a>` : ''}${e.source ? `<a class="btn" href="${esc(e.source)}" rel="noopener">Source</a>` : ''}</div></li>`;
+      <div class="acts">${e.text ? `<a class="btn primary" href="#/read/${enc(e.id)}">Read</a><a class="btn" href="${esc(textUrl(e))}" rel="noopener" download>Download text</a>` : ''}${e.source && !archived(e.source) ? `<a class="btn" href="${esc(e.source)}" rel="noopener">Source</a>` : ''}</div></li>`;
   page(w.title, `<p class="eyebrow">${esc(KIND[w.kind] || w.kind)}${w.authority !== 'none' ? ' · ' + esc(w.authority) + ' text' : ''}</p>
     <h1 class="title">${esc(w.title)}</h1>
     <p class="byline">${people.length ? people.map(p => `<a href="#/person/${enc(p.id)}">${esc(p.name)}</a>`).join(', ') : esc(w.author || '')}${w.year ? ' · ' + w.year : ''} ${mark(w.id)}</p>
     <p><a href="#/reference/${enc(w.id)}">Explore this source →</a></p>
     ${w.description ? `<p class="lede">${esc(w.description)}</p>` : ''}
     <dl class="facts">
-      <dt>Project</dt><dd>${esc(SOURCE[w.source] || w.source)} <code>${esc(w.id)}</code>${Object.entries(w.links || {}).map(([k, u]) => ` · <a href="${esc(u)}" rel="noopener">open in ${esc(SOURCE[k] || k)}</a>`).join('')}</dd>
+      <dt>Project</dt><dd>${esc(SOURCE[w.source] || w.source)} <code>${esc(w.id)}</code>${Object.entries(w.links || {}).filter(([,u])=>!archived(u)).map(([k, u]) => ` · <a href="${esc(u)}" rel="noopener">open in ${esc(SOURCE[k] || k)}</a>`).join('')}</dd>
       <dt>Date</dt><dd>${w.year || not}</dd>
       <dt>Period</dt><dd>${esc(people[0]?.era || '') || not}</dd>
       <dt>Tradition</dt><dd>${esc(w.tradition || people[0]?.tradition || '') || not}</dd>
@@ -188,7 +189,7 @@ function viewWork(id) {
     ${scanLinks(w.id)}
     <h2 class="rule">Editions and translations</h2>${w.editions.length ? `<ul class="editions">${w.editions.map(ed).join('')}</ul>` : '<p class="empty">No edition is recorded for this work yet.</p>'}
     ${entries.length ? `<h2 class="rule">Denzinger passages</h2><ul class="recs">${entries.map(p => `<li class="rec"><a href="#/passage/${enc(p[0])}"><span class="t">${esc(p[1])}</span><span class="m">${esc(p[0].split('/')[1])}</span></a></li>`).join('')}</ul>` : ''}
-    ${cases.length ? `<h2 class="rule">Continuity research</h2><ul class="recs">${cases.map(c => `<li class="rec"><a href="${esc(c.url)}" rel="noopener"><span class="t">${esc(c.id)}. ${esc(c.title)}</span><span class="m">${c.sealed ? 'sealed research' : esc((c.verdict || '').replace(/_/g, ' '))}</span></a></li>`).join('')}</ul>` : ''}
+    ${cases.length ? `<h2 class="rule">Continuity research</h2><ul class="recs">${cases.map(c => `<li class="rec"><a href="#/case/${enc(c.id)}"><span class="t">${esc(c.id)}. ${esc(c.title)}</span><span class="m">${c.sealed ? 'sealed research' : esc((c.verdict || '').replace(/_/g, ' '))}</span></a></li>`).join('')}</ul>` : ''}
     ${same.length ? `<h2 class="rule">The same text in another project</h2><ul class="recs">${same.map(workRow).join('')}</ul>` : ''}
     ${sameAuthor.length ? `<h2 class="rule">More by this author</h2><ul class="recs">${sameAuthor.map(workRow).join('')}</ul>` : ''}
     <p class="small">Works responding to this one, and works it cites, are not recorded yet: the knowledge graph is phase V of the plan.</p>
@@ -348,21 +349,28 @@ async function viewSearchTexts(qs, tabs) {
   main.addEventListener('click', ev => { const b = ev.target.closest('[data-find]'); if (b) show(b.closest('.hit')); });
 }
 
+function viewCase(id) {
+  const item=D.cat.cases.find(c=>c.id===id);
+  if(!item)return notFound();
+  const related=D.cat.works.filter(w=>w.cases?.includes(id));
+  page(item.title,`<p class="eyebrow">Continuity research · ${esc(id)}</p>
+    <h1 class="title">${esc(item.title)}</h1>
+    <p>${item.sealed?'Sealed research':esc((item.verdict||'').replace(/_/g,' '))}</p>
+    <p>Catalog summary. The original case analysis is not included in this record.</p>
+    ${related.length?more(related,workRow):'<a href="#/sources/denz">Explore Denzinger</a>'}`);
+}
+
 function viewPassage(id) {
   const p = D.passageById.get(id);
   if (!p) return notFound();
   mine.visit(id);
   const [, title, src, extra, here] = p;
-  const local = id.split('/').slice(1).join('/');
+
   // a passage whose text is hosted in this library opens in the reader, at its paragraph
   const read = here ? '#/read/' + enc(here.slice(5, here.lastIndexOf('/'))) + '/0/' + here.slice(here.lastIndexOf('/') + 1) : null;
-  const url = src === 'denz' ? `https://jcalepos146.github.io/denzinger/n/${enc(local)}/`
-    : src === 'fig' ? `https://jcalepos146.github.io/The-Figueiredo-Modernized-Polygot-Bible/#${enc(local)}-1`
-    : `https://jcalepos146.github.io/Bossuet-Rule-of-Faith-and-Grace/#${enc(local)}`;
   page(title, `<p class="eyebrow">${esc(SOURCE[src])} passage</p><h1 class="title">${esc(title)}</h1>
     <p class="byline"><code>${esc(id)}</code>${extra ? ' · ' + esc(extra) : ''} ${mark(id)}</p>
-    <p class="lede">${read ? `The text of this passage is hosted in this library, from ${esc(SOURCE[src])}, which keeps its translation and provenance.` : `This passage is read in ${esc(SOURCE[src])}, which holds its text, translation and provenance.`}</p>
-    <p>${read ? `<a class="btn primary" href="${read}">Read it here</a> <a class="btn" href="${url}" rel="noopener">Open in ${esc(SOURCE[src])}</a>` : `<a class="btn primary" href="#/reference/${enc(id)}">Explore references</a> ${src==='fig'?'':`<a class="btn" href="${url}" rel="noopener">Original project</a>`}`}</p>`);
+    <p>${read ? `<a class="btn primary" href="${read}">Read it here</a>` : `<a class="btn primary" href="#/reference/${enc(id)}">Explore references</a>`}</p>`);
 }
 
 function viewTradition(id) {
@@ -373,7 +381,7 @@ function viewTradition(id) {
     ${t.selfDescription ? `<p class="lede">${esc(t.selfDescription)} <span class="small">(the tradition's own description, as Lectionarium records it)</span></p>` : ''}
     ${t.parent && D.traditions.get(t.parent) ? `<p>Within <a href="#/tradition/${enc(t.parent)}">${esc(D.traditions.get(t.parent).name)}</a></p>` : ''}
     ${kids.length ? `<h2 class="rule">Within this tradition</h2><ul class="recs">${kids.map(k => `<li class="rec"><a href="#/tradition/${enc(k.id)}"><span class="t">${esc(k.name)}</span></a></li>`).join('')}</ul>` : ''}
-    <p><a class="btn" href="#/reference/${enc(t.id)}">Sources and regions</a> <a class="btn" href="${esc(t.url)}" rel="noopener">Pray or read in Lectionarium</a></p>`);
+    <p><a class="btn" href="#/reference/${enc(t.id)}">Sources and regions</a> <a class="btn" href="#/sources/lect">Explore Lectionarium</a></p>`);
 }
 
 function projectCode(id) {
@@ -388,8 +396,8 @@ function viewApp(id) {
     'app:lectionarium': `${D.cat.traditions.length} liturgical traditions are in this catalog.`, 'app:figueiredo': 'The Douay-Rheims Bible with Challoner\'s notes and Figueiredo\'s commentary.',
     'app:bibliotheca': `${D.cat.works.filter(w => w.source === 'bc').length} works and their editions are in this catalog.`, 'app:quiz': '' }[id] || '';
   page(a.name, `<p class="eyebrow">Application</p><h1 class="title">${esc(a.name)}</h1><p class="lede">${esc(a.sub)}. ${esc(n)}</p>
-    <p><a class="btn primary" href="#/sources/${projectCode(id)}">Explore in Atrium</a> ${id==='app:figueiredo'?'':'<a class="btn" href="'+esc(a.url)+'" rel="noopener">Original project</a>'}${id === 'app:quiz' ? ' <a class="btn" href="#/assessment">Open the assessment here</a>' : ''}</p>
-    <p class="small">Each application is maintained in its own repository and keeps its own rules, sources and notices.</p>`);
+    <p><a class="btn primary" href="#/sources/${projectCode(id)}">Explore in Atrium</a>${id === 'app:quiz' ? ' <a class="btn" href="#/assessment">Open the assessment here</a>' : ''}</p>
+    <p class="small">Each collection retains its original sources, terms, and notices.</p>`);
 }
 
 async function viewHall(mode) {
@@ -424,9 +432,9 @@ async function viewDashboard() {
 }
 
 function viewCredits() {
-  page('Sources and credits', `<h1 class="title">Sources and credits</h1><p class="lede">Atrium is an interface over independent projects. Each keeps its own rules, rights decisions and notices; Atrium carries them and decides none of them.</p>
-    <table class="grid"><thead><tr><th>Project</th><th>Revision</th><th>Terms of the metadata</th></tr></thead><tbody>${D.cat.sources.map(s => `<tr><td><a href="${esc(s.repository)}" rel="noopener">${esc(s.name)}</a></td><td><code>${esc((s.revision || 'snapshot').slice(0, 10))}</code></td><td>${esc(s.licence)}</td></tr>`).join('')}</tbody></table>
-    <p class="small">Hosted texts load from Bibliotheca Catholica's text archive with their own notices, which govern. Author and work metadata from Bibliotheca Catholica is CC0 1.0. The earlier Atrium's collection illustrations were AI-generated and are no longer shown.</p>`);
+  page('Sources and credits', `<h1 class="title">Sources and credits</h1><p class="lede">Atrium preserves source revisions, rights decisions, and notices. Some records have only bibliographic information.</p>
+    <table class="grid"><thead><tr><th>Project</th><th>Revision</th><th>Terms of the metadata</th></tr></thead><tbody>${D.cat.sources.map(s => `<tr><td><a href="#/sources/${enc(s.id)}">${esc(s.name)}</a></td><td><code>${esc((s.revision || 'snapshot').slice(0, 10))}</code></td><td>${esc(s.licence)}</td></tr>`).join('')}</tbody></table>
+    <p class="small">Hosted texts load from Atrium with their own notices. Author and work metadata from Bibliotheca Catholica is CC0 1.0. The earlier Atrium's collection illustrations were AI-generated and are no longer shown.</p>`);
 }
 
 function notFound() { page('Not found', '<h1 class="title">Not found</h1><p>That record is not in the catalog. <a href="#/">Return to the library</a>.</p>'); }
@@ -459,6 +467,7 @@ async function route() {
     else if (kind === 'person') viewPerson(a);
     else if (kind === 'works') viewWorks();
     else if (kind === 'scan') { navOn('works'); scan(a,page,notFound); }
+    else if (kind === 'case') viewCase(a);
     else if (kind === 'work') viewWork(a);
     else if (kind === 'read') await viewRead(a, b, rest[2]);
     else if (kind === 'desk') { if (a === 'left' || a === 'right') { deskPos[a] = b; deskPos.moved = a; } await viewDesk(); }
