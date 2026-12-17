@@ -25,6 +25,7 @@ export async function mount(container,api) {
         <button class="perspective">Third person</button><button class="browse">Shelf wheel</button></div>
       <span>[ ] cases · C catalog · V view · Gold marks a readable edition.</span>
     </div>
+    <button class="ah-hide" aria-pressed="false">Hide controls</button>
     <dialog aria-label="Book details"></dialog>`;
   const sheet=document.createElement('link');
   sheet.rel='stylesheet';sheet.href=new URL('./hall.css',import.meta.url).href;
@@ -39,6 +40,8 @@ export async function mount(container,api) {
   renderer.shadowMap.enabled=level>0;
   renderer.shadowMap.type=level===2?T.PCFSoftShadowMap:T.BasicShadowMap;
   renderer.shadowMap.autoUpdate=false;
+  const fullRatio=renderer.getPixelRatio();
+  let slowFrames=0,scaled=false;
   const canvas=renderer.domElement;
   canvas.tabIndex=0;
   canvas.setAttribute('aria-label','Hall floor. Use brackets to visit cases, then Tab to select books.');
@@ -49,7 +52,18 @@ export async function mount(container,api) {
   const hall=room(scene,catalog,level,css);
   const {cases}=hall;
   const pos=new T.Vector3(),reader=visitor(scene);
-  let third=false;
+  let third=false,priorPitch=.13,target=null;
+  const marker=new T.Mesh(new T.ConeGeometry(.075,.13,8),new T.MeshBasicMaterial({color:0xffcf55}));
+  marker.rotation.z=Math.PI;marker.visible=false;scene.add(marker);
+  const hide=root.querySelector('.ah-hide');
+  function toggleControls(){
+    const hidden=root.classList.toggle('ah-immersive');
+    hide.textContent=hidden?'Show controls':'Hide controls';
+    hide.setAttribute('aria-pressed',String(hidden));
+    canvas.focus({preventScroll:true});
+  }
+  on(hide,'click',toggleControls);
+  on(books,'change',()=>{target=cases[collections.selectedIndex];dirty=true;});
   pos.set(-1.28,1.68,-.68);
   camera.rotation.order='YXZ';camera.rotation.x=.13;
   const ray=new T.Raycaster(), ndc=new T.Vector2(),keys=new Set();
@@ -70,7 +84,7 @@ export async function mount(container,api) {
   else collections.disabled=books.disabled=inspect.disabled=true;
   function visit(i,index=0){
     if(!cases.length)return;
-    const c=cases[(i+cases.length)%cases.length];select(c,index);
+    const c=cases[(i+cases.length)%cases.length];select(c,index);target=c;
     pos.set(c.side*.96,1.85,c.z);camera.rotation.set(0,-c.side*Math.PI/2,0);
     goal=null;dirty=true;books.focus({preventScroll:true});
   }
@@ -103,7 +117,8 @@ export async function mount(container,api) {
   const view=root.querySelector('.perspective');
   function toggle(){
     third=!third;dirty=true;
-    camera.rotation.x=third?-.23:.13;
+    if(third)priorPitch=camera.rotation.x;
+    camera.rotation.x=third?Math.min(-.19,priorPitch):priorPitch;
     if(third && pos.z> -1.5 && Math.abs(pos.x)<1.48)pos.z=-2.55;
     view.textContent=third?'First person':'Third person';
     canvas.focus({preventScroll:true});
@@ -177,6 +192,7 @@ export async function mount(container,api) {
   on(window,'blur',clear);on(canvas,'blur',clear);
   on(root,'keydown',e=>{
     if(panel.open||e.altKey||e.metaKey||e.ctrlKey)return;
+    if(e.target===canvas&&e.key.toLowerCase()==='h'&&!e.repeat){toggleControls();return;}
     if(e.target===canvas&&e.key.toLowerCase()==='c'){terminal();return;}
     if(e.target===canvas&&e.key.toLowerCase()==='v'&&!e.repeat){toggle();return;}
     if(['[',']'].includes(e.key)){
@@ -225,6 +241,16 @@ export async function mount(container,api) {
 
     }
     const changed=hall.update(pos);
+    marker.visible=Boolean(target?.books&&target.id===collections.value&&books.selectedIndex>=0);
+    if(marker.visible){
+      const m=new T.Matrix4();
+      target.books.getMatrixAt(books.selectedIndex,m);
+      marker.position.setFromMatrixPosition(m);
+      marker.position.x=target.side*5.18;marker.position.y+=.23;
+    }
+    canvas.dataset.walkX=pos.x.toFixed(3);
+    canvas.dataset.view=reader.group.visible?'third':'first';
+    canvas.dataset.target=marker.visible?address(target,books.selectedIndex):'';
     if(changed||Math.abs(pos.z-shadowZ)>3){
       shadowZ=pos.z;hall.sun.position.z=shadowZ+4;hall.sun.target.position.z=shadowZ;
       renderer.shadowMap.needsUpdate=true;
@@ -250,6 +276,18 @@ export async function mount(container,api) {
       const x=pos.x,z=pos.z;walk(dx*t,dz*t);
       if(t===1||(x===pos.x&&z===pos.z))goal=null;
     }
+    // Preserve full resolution for labels when stopped. Only downshift on slow devices.
+    if(level===1){
+      const moving=keys.size>0||goal!==null||pointer?.drag===true;
+      if(!moving)slowFrames=0;
+      else if(dt>.04)slowFrames++;
+      const scale=moving&&slowFrames>=4;
+      if(scale!==scaled){
+        scaled=scale;
+        renderer.setPixelRatio(scaled?Math.min(.72,fullRatio):fullRatio);
+        dirty=true;
+      }
+    }
     if(dirty)draw();
     frame=requestAnimationFrame(tick);
   }
@@ -257,7 +295,7 @@ export async function mount(container,api) {
   return {unmount(){
     if(dead)return;
     dead=true;cancelAnimationFrame(frame);resize.disconnect();abort.abort();
-    panel.close();panel.replaceChildren();reader.dispose();hall.dispose();
+    panel.close();panel.replaceChildren();marker.geometry.dispose();marker.material.dispose();reader.dispose();hall.dispose();
     renderer.dispose();renderer.forceContextLoss();root.remove();
   }};
 }
