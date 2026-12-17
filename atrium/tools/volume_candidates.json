@@ -1,0 +1,30 @@
+[
+  {
+    "id": "5AADAAAAQAAJ",
+    "topic": "prdl:topic/1391",
+    "edition": "prdl:edition/1391-0",
+    "prdl": "https://www.prdl.org/author_view.php?a_id=1391",
+    "url": "https://books.google.com/books?id=5AADAAAAQAAJ",
+    "volumeInfo": {
+      "title": "The pilgrim's progress",
+      "authors": [
+        "John Bunyan"
+      ],
+      "publishedDate": "1820"
+    }
+  },
+  {
+    "id": "j1MCAAAAQAAJ",
+    "topic": "prdl:topic/1118",
+    "edition": "prdl:edition/1118-0",
+    "prdl": "https://www.prdl.org/author_view.php?a_id=1118",
+    "url": "https://books.google.com/books?id=j1MCAAAAQAAJ",
+    "volumeInfo": {
+      "title": "Paradise Lost: A Poem, in Twelve Books, Volume 2",
+      "authors": [
+        "John Milton"
+      ],
+      "publishedDate": "1750"
+    }
+  }
+]

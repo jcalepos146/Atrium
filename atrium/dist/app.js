@@ -1,3 +1,4 @@
+import {scan, scanLinks} from './app/scans.js';
 // Atrium: the library app. Hash routes (see docs/CONTRACT.md):
 //   #/  #/mine  #/collections  #/collection/<code>  #/people  #/person/<id>  #/works  #/work/<id>
 //   #/read/<editionId>[/<section>]  #/desk  #/find/<q>  #/passage/<id>  #/tradition/<id>  #/app/<id>
@@ -181,6 +182,7 @@ function viewWork(id) {
       <dt>Original language</dt><dd>${not}</dd><dt>OCR quality</dt><dd>${not}</dd>
       ${w.fullTexts && w.fullTexts.length ? `<dt>Complete texts</dt><dd>${w.fullTexts.map(esc).join(', ')} in the Source Library</dd>` : ''}
     </dl>
+    ${scanLinks(w.id)}
     <h2 class="rule">Editions and translations</h2>${w.editions.length ? `<ul class="editions">${w.editions.map(ed).join('')}</ul>` : '<p class="empty">No edition is recorded for this work yet.</p>'}
     ${entries.length ? `<h2 class="rule">Denzinger passages</h2><ul class="recs">${entries.map(p => `<li class="rec"><a href="#/passage/${enc(p[0])}"><span class="t">${esc(p[1])}</span><span class="m">${esc(p[0].split('/')[1])}</span></a></li>`).join('')}</ul>` : ''}
     ${cases.length ? `<h2 class="rule">Continuity research</h2><ul class="recs">${cases.map(c => `<li class="rec"><a href="${esc(c.url)}" rel="noopener"><span class="t">${esc(c.id)}. ${esc(c.title)}</span><span class="m">${c.sealed ? 'sealed research' : esc((c.verdict || '').replace(/_/g, ' '))}</span></a></li>`).join('')}</ul>` : ''}
@@ -446,6 +448,7 @@ async function route() {
     else if (kind === 'people') viewAuthors();
     else if (kind === 'person') viewPerson(a);
     else if (kind === 'works') viewWorks();
+    else if (kind === 'scan') { navOn('works'); scan(a,page,notFound); }
     else if (kind === 'work') viewWork(a);
     else if (kind === 'read') await viewRead(a, b, rest[2]);
     else if (kind === 'desk') { if (a === 'left' || a === 'right') { deskPos[a] = b; deskPos.moved = a; } await viewDesk(); }
