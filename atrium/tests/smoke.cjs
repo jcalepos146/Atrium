@@ -45,11 +45,11 @@ const fail = m => { console.error('FAIL ' + m); process.exitCode = 1; };
   await p.goto(BASE + '#/find/' + encodeURIComponent('grace church') + '/texts'); await p.waitForSelector('main .lede', { timeout: 60000 });
   if (/Not searched/.test(await p.textContent('main'))) fail('grace and church must be searched');
 
-  // a corrupted copy is caught: serve altered bytes for one text and expect the mismatch badge
+  // a corrupted copy is caught: serve altered bytes for one text and refuse display
   const ctx2 = await browser.newContext(); const p2 = await ctx2.newPage();
   await p2.route(/pg-3296\.txt$/, async route => { const r = await route.fetch(); const body = (await r.text()).replace('Carthage', 'Kartago'); await route.fulfill({ response: r, body }); });
-  await p2.goto(BASE + '#/read/' + encodeURIComponent('bc:edition/pg-3296') + '/2'); await p2.waitForSelector('.badge', { timeout: 30000 });
-  if (!/differs/.test(await p2.textContent('.badge'))) fail('altered text must show a checksum mismatch');
+  await p2.goto(BASE + '#/read/' + encodeURIComponent('bc:edition/pg-3296') + '/2'); await p2.waitForSelector('#reader .empty', { timeout: 30000 });
+  if (!/Checksum mismatch/.test(await p2.textContent('#reader .empty')) || await p2.locator('.text').count()) fail('altered text must be withheld');
   await ctx2.close();
 
   // a linked (not hosted) edition is never offered as readable

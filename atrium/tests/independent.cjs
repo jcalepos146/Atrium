@@ -35,12 +35,11 @@ const base=process.env.ATRIUM_URL||'http://127.0.0.1:8766/index.html';
       const index=privateBuild?await (await fetch(here('private/index.json'))).json():{};
       const records=Object.keys(index);
       const routes=[...D.cat.works.map(w=>['work',w.id]),...D.cat.cases.map(c=>['case',c.id]),
-        ...D.cat.traditions.map(t=>['tradition',t.id]),...D.cat.apps.map(a=>['app',a.id]),['credits','']];
+        ...D.passages.map(([id])=>['passage',id]),...D.cat.traditions.map(t=>['tradition',t.id]),...D.cat.apps.map(a=>['app',a.id]),['credits','']];
       for(const [kind,id] of routes){
-        await new Promise(resolve=>{
-          window.addEventListener('hashchange',resolve,{once:true});
-          location.hash='#/'+kind+'/'+encodeURIComponent(id);
-        });
+        history.replaceState(null,'','#/'+kind+'/'+encodeURIComponent(id));
+        window.dispatchEvent(new HashChangeEvent('hashchange'));
+        await Promise.resolve();
         if(['Not found','Error'].includes(document.title.split(' · ')[0]))throw Error(kind+' '+id);
         for(const a of document.querySelectorAll('a[href]'))if(archived(a.getAttribute('href')))
           throw Error('Retired link on '+id+' '+a.href);
@@ -58,7 +57,7 @@ const base=process.env.ATRIUM_URL||'http://127.0.0.1:8766/index.html';
         document.querySelector('.source-body p')?.textContent.length>0,id);
     }
     await p.goto(base+'#/read/bc%3Aedition%2Fpg-3296/1');
-    await p.waitForSelector('.text p');assert.match(await p.innerText('.badge'),/matches/);
+    await p.waitForSelector('.text p');assert.match(await p.innerText('.badge'),/matches/i);
     await p.goto(base+'#/assessment');
     await p.frameLocator('iframe.quiz').locator('.start-btn').first().waitFor({state:'attached'});
     await p.goto(base+'#/hall/ultra');await p.waitForSelector('canvas[data-instances]');
