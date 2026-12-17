@@ -29,7 +29,7 @@ export function lounge(page){
     ['dashboard','Progress','Archive and development','hall']
   ];
   const studies=[['denz','Denzinger'],['fig','Scripture'],['lect','Lectionarium'],['bossuet','Bossuet'],
-    ['prdl','PRDL'],['bc','Bibliotheca'],['quiz','Quiz prompts']].map(([id,name])=>['sources/'+id,name,'Explore sources','book']);
+    ['prdl','PRDL'],['bc','Bibliotheca'],['quiz','Quiz prompts']].map(([id,name])=>['apps/'+id,name,'Open app','book']);
   const row=(name,items)=>`<h2>${name}</h2><div class="tv-row">${items.map(tile).join('')}</div>`;
   page('Lounge',`<section class="tv">
     <div class="tv-head"><b>${icon('hall')} ATRIUM</b>
@@ -39,7 +39,7 @@ export function lounge(page){
     <h1>Salone Sistino</h1><p>Walk the aisles, find a shelf, and open a book.</p>
     <div class="tv-modes">${Object.entries(profiles).map(([mode,name])=>`<a href="#/hall/${mode}" data-mode="${mode}">${name}</a>`).join('')}</div></div></div>
     ${recent.length?row('Continue reading',recent):''}
-    ${row('Library',collection)}${row('Study collections',studies)}
+    ${row('Apps',[['apps','App library','Browse all','shelf'],...studies,['apps/vault','Local editions','Read now','book']])}${row('Library',collection)}
     <div class="tv-foot">Arrows or stick to move · Enter or A to open · Escape or B to go back</div>
   </section>`);
   const home=document.querySelector('#tv-home');

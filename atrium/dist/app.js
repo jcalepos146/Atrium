@@ -1,3 +1,4 @@
+import {library} from './app/apps.js';
 import {lounge,controls} from './app/lounge.js';
 const loungeControls=controls();
 let fromLounge=false;
@@ -20,7 +21,7 @@ let hall = null;
 
 const SOURCE = { bc: 'Bibliotheca Catholica', denz: 'Eodem Sensu', lect: 'Lectionarium', fig: 'Figueiredo Bible', bossuet: 'Rule of Faith and Grace', prdl: 'PRDL', quiz: 'Theology Quiz' };
 const KIND = { treatise: 'Treatise', 'conciliar-decree': 'Conciliar text', 'papal-document': 'Papal document', scripture: 'Scripture', liturgy: 'Liturgy', commentary: 'Commentary', 'reading-list': 'Study topic' };
-const BASIS = { 'pd-date': 'Public domain in the US by date', 'pd-nonrenewal': 'Public domain in the US (copyright not renewed)', permission: 'Published with the translator\'s permission', 'open-licence': 'Open licence', 'link-only': 'Linked, not hosted' };
+const BASIS = { 'cc0':'CC0 1.0', 'pd-us':'Public domain in the US', 'pd-date': 'Public domain in the US by date', 'pd-nonrenewal': 'Public domain in the US (copyright not renewed)', permission: 'Published with the translator\'s permission', 'open-licence': 'Open licence', 'link-only': 'Linked, not hosted' };
 
 // ---------------------------------------------------------------- small pieces
 const mark = id => `<button class="mark ${mine.bookmarks().includes(id) ? 'on' : ''}" data-mark="${esc(id)}" aria-pressed="${mine.bookmarks().includes(id)}" title="Keep in My Library">${mine.bookmarks().includes(id) ? 'Kept' : 'Keep'}</button>`;
@@ -72,7 +73,7 @@ function viewHome() {
     </section>
     ${prog.length ? `<section><h2 class="rule">Continue reading</h2><ul class="recs">${prog.map(([ed, p]) => { const f = findEdition(ed); return f ? `<li class="rec"><a href="#/read/${enc(ed)}/${p.section}"><span class="t">${esc(f.work.title)}</span><span class="m">${esc(f.edition.label)} · section ${p.section + 1} of ${p.of}</span></a></li>` : ''; }).join('')}</ul></section>` : ''}
     <section class="source-invite"><div><p class="eyebrow">Source explorer</p><h2>Where is Scripture cited?</h2><p>Follow a verse from the Bible to a council, or look up a Denzinger number.</p></div><div><a href="#/sources/denz/Matthew%2016%3A18">Matthew 16:18</a><a href="#/sources">Browse sources →</a></div></section>
-    <section><h2 class="rule">Projects</h2><ul class="apps">${D.cat.apps.map(a => `<li><a href="#/sources/${projectCode(a.id)}"><b>${esc(a.name)}</b><span>${esc(a.sub)}</span></a></li>`).join('')}<li><a href="#/work/${enc('bossuet:work/rule-of-faith-and-grace')}"><b>The Rule of Faith and Grace</b><span>Bossuet, now read in this library</span></a></li><li><a href="#/hall"><b>Grand Reading Hall</b><span>The library in three dimensions</span></a></li></ul></section>
+    <section><h2 class="rule">Projects</h2><ul class="apps">${D.cat.apps.map(a => `<li><a href="#/apps/${projectCode(a.id)}"><b>${esc(a.name)}</b><span>${esc(a.sub)}</span></a></li>`).join('')}<li><a href="#/work/${enc('bossuet:work/rule-of-faith-and-grace')}"><b>The Rule of Faith and Grace</b><span>Bossuet, now read in this library</span></a></li><li><a href="#/hall"><b>Grand Reading Hall</b><span>The library in three dimensions</span></a></li></ul></section>
     <section><h2 class="rule">Collections</h2><ol class="alpha">${D.cat.collections.map(c => `<li class="${c.count ? '' : 'empty'}"><a href="#/collection/${c.code}"><span class="code">${c.code}</span><span class="t">${esc(c.title)}</span><span class="n">${c.count}</span></a></li>`).join('')}</ol>
       <p class="small">Works are placed by named rules (an author's era, a named school, a project's own category) and the placements are not yet reviewed by hand. Each work's page says which rule placed it.</p></section>
     <section class="two">
@@ -454,13 +455,14 @@ async function route() {
   window.scrollTo(0, 0);
   try {
     const tv=kind==='lounge'||(!raw && store.get('loungeHome',false));
-    if(tv)fromLounge=true;
+    if(tv||kind==='apps')fromLounge=true;
     else if(!kind||kind==='discover')fromLounge=false;
     document.body.classList.toggle('tv-open',tv);
     document.onfullscreenchange=null;
     loungeControls(fromLounge);
     if(tv){navOn('lounge');lounge(page);return;}
     if (!kind||kind==='discover') viewHome();
+    else if (kind === 'apps') { navOn('apps'); await library(a,page); }
     else if (kind === 'collections') viewCollections();
     else if (kind === 'collection') viewCollection(a);
     else if (kind === 'people') viewAuthors();

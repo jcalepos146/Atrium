@@ -23,6 +23,8 @@ def stage(root, out):
     if (out/"CNAME").exists():
         raise ValueError("Unexpected custom domain")
     doc = json.loads((out/"data/catalog.json").read_text())
+    from accessions import apply
+    apply(out, doc)
     checked = {}
     for w in doc["works"]:
         for ed in w["editions"]:
@@ -39,7 +41,7 @@ def stage(root, out):
                     raise ValueError(path)
                 source = dist / path
             else:
-                if w["source"] != "bc" or path.parent != Path("data/texts"):
+                if path.parent != Path("data/texts"):
                     raise ValueError(path)
                 source = root / path
             if source.is_symlink() or source.resolve().parent != source.parent.resolve():
@@ -62,6 +64,16 @@ def stage(root, out):
     page = (page[:start] + page[end:]).replace('href="/bibliotheca/"','href="#/sources/bc"')
     for name in ("index.html","atrium.html"):
         (out/name).write_text(page)
+    from build_search import build
+    build(out, out)
+    for alias,app in {"denzinger":"denz","LECTIONARIUM":"lect","lectionarium":"lect",
+                      "Bossuet-Rule-of-Faith-and-Grace":"bossuet","Definitive-Catholic-Theology-Quiz":"quiz",
+                      "figueiredo":"fig","bibliotheca":"bc","prdl":"prdl","apps":""}.items():
+        dest = out / alias
+        dest.mkdir(exist_ok=True)
+        route = "../#/apps" + ("/"+app if app else "")
+        (dest/"index.html").write_text(f'<!doctype html><meta charset="utf-8"><title>Atrium</title>'
+            f'<meta http-equiv="refresh" content="0;url={route}"><a href="{route}">Open Atrium</a>')
     print(len(checked),"distinct catalog texts staged with verified SHA-256")
 
 
