@@ -59,7 +59,7 @@ def stage(root, out):
     page = (out/"atrium.html").read_text()
     start = page.index("// On the site, Atrium")
     end = page.index("</script>",start)
-    page = page[:start] + page[end:]
+    page = (page[:start] + page[end:]).replace('href="/bibliotheca/"','href="#/sources/bc"')
     for name in ("index.html","atrium.html"):
         (out/name).write_text(page)
     print(len(checked),"distinct catalog texts staged with verified SHA-256")
