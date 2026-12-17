@@ -1,0 +1,63 @@
+name: Publish Atrium
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['atrium/dist/**', '.github/workflows/atrium-pages.yml']
+permissions:
+  contents: read
+concurrency:
+  group: atrium-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.repository == 'jcalepos146/Atrium' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          sparse-checkout: atrium/dist
+          sparse-checkout-cone-mode: false
+      - name: Stage only the public research library
+        run: |
+          set -eu
+          cp -R atrium/dist public
+          rm -rf public/hall/qa
+          test ! -e public/CNAME
+          test -f public/data/search/meta.json
+          test -f public/vendor/three.module.min.js
+          python3 - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          root = Path("public")
+          for name in ("atrium.html", "data/catalog.json", "hall/portal.html"):
+              p = root / name
+              s = p.read_text().replace('"/bibliotheca/"', '"https://bibliothecacatholica.com/"')
+              p.write_text(s.replace("github.com/jcalepos146/bibliotheca-catholica", "github.com/jcalepos146/Atrium"))
+          catalog = json.loads((root / "data/catalog.json").read_text())
+          for work in catalog["works"]:
+              for ed in work["editions"]:
+                  if ed["rights"]["hosting"] != "hosted":
+                      continue
+                  txt = ed["text"]
+                  assert txt["sha256"]
+                  if not txt.get("url"):
+                      assert hashlib.sha256((root / txt["local"]).read_bytes()).hexdigest() == txt["sha256"]
+          (root / "index.html").write_bytes((root / "atrium.html").read_bytes())
+          PY
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
