@@ -1,3 +1,7 @@
+import {lounge,controls} from './app/lounge.js';
+const loungeControls=controls();
+let fromLounge=false;
+import {scan, scanLinks} from './app/scans.js';
 // Atrium: the library app. Hash routes (see docs/CONTRACT.md):
 //   #/  #/mine  #/collections  #/collection/<code>  #/people  #/person/<id>  #/works  #/work/<id>
 //   #/read/<editionId>[/<section>]  #/desk  #/find/<q>  #/passage/<id>  #/tradition/<id>  #/app/<id>
@@ -181,6 +185,7 @@ function viewWork(id) {
       <dt>Original language</dt><dd>${not}</dd><dt>OCR quality</dt><dd>${not}</dd>
       ${w.fullTexts && w.fullTexts.length ? `<dt>Complete texts</dt><dd>${w.fullTexts.map(esc).join(', ')} in the Source Library</dd>` : ''}
     </dl>
+    ${scanLinks(w.id)}
     <h2 class="rule">Editions and translations</h2>${w.editions.length ? `<ul class="editions">${w.editions.map(ed).join('')}</ul>` : '<p class="empty">No edition is recorded for this work yet.</p>'}
     ${entries.length ? `<h2 class="rule">Denzinger passages</h2><ul class="recs">${entries.map(p => `<li class="rec"><a href="#/passage/${enc(p[0])}"><span class="t">${esc(p[1])}</span><span class="m">${esc(p[0].split('/')[1])}</span></a></li>`).join('')}</ul>` : ''}
     ${cases.length ? `<h2 class="rule">Continuity research</h2><ul class="recs">${cases.map(c => `<li class="rec"><a href="${esc(c.url)}" rel="noopener"><span class="t">${esc(c.id)}. ${esc(c.title)}</span><span class="m">${c.sealed ? 'sealed research' : esc((c.verdict || '').replace(/_/g, ' '))}</span></a></li>`).join('')}</ul>` : ''}
@@ -387,20 +392,20 @@ function viewApp(id) {
     <p class="small">Each application is maintained in its own repository and keeps its own rules, sources and notices.</p>`);
 }
 
-async function viewHall() {
+async function viewHall(mode) {
   navOn('hall');
   page('Grand Reading Hall', `<div id="hall" class="hall" role="application" aria-label="Grand Reading Hall"><p class="loading">Opening the hall…</p></div>
-    <p class="small">The hall is optional. Everything in it is also in the ordinary library. <a href="#/">Return to the library</a>.</p>`);
+    <p class="small"><a href="#/hall/ultra">Ultra light</a> · <a href="#/hall/retro">Retro mode</a> · <a href="#/hall">Standard hall</a> · R changes rendering, H hides controls. ${fromLounge?'Sticks walk and look · Bumpers visit cases · A shelf · X catalog · Y view · B back':''} <a href="#/">Return to the library</a>.</p>`);
   try {
     const mod = await import('./hall/hall.js');
-    const prefs = { quality: store.get('quality', 'medium'), reducedMotion: matchMedia('(prefers-reduced-motion: reduce)').matches, sound: false };
+    const prefs = { quality: ['ultra','retro','medium','high'].includes(mode) ? mode : store.get('quality', 'medium'), reducedMotion: matchMedia('(prefers-reduced-motion: reduce)').matches, sound: false };
     hall = await mod.mount(document.getElementById('hall'), {
-      catalog: D.cat, prefs,
+      catalog: D.cat, prefs, lounge:fromLounge,
       openWork: id => { location.hash = '#/work/' + enc(id); },
       openReader: id => { location.hash = '#/read/' + enc(id); },
     });
   } catch (e) {
-    document.getElementById('hall').innerHTML = `<p class="empty">The 3D hall is being built on its own branch and is not in this build yet. Everything it will show is in the <a href="#/collections">collections</a>.</p>`;
+    document.getElementById('hall').innerHTML = `<p class="empty">The 3D hall could not open. Try enabling WebGL or browse the <a href="#/collections">collections</a>.</p>`;
   }
 }
 
@@ -440,12 +445,20 @@ async function route() {
   const a = decodeURIComponent(rest[0] || ''), b = rest[1];
   window.scrollTo(0, 0);
   try {
-    if (!kind) viewHome();
+    const tv=kind==='lounge'||(!raw && store.get('loungeHome',false));
+    if(tv)fromLounge=true;
+    else if(!kind||kind==='discover')fromLounge=false;
+    document.body.classList.toggle('tv-open',tv);
+    document.onfullscreenchange=null;
+    loungeControls(fromLounge);
+    if(tv){navOn('lounge');lounge(page);return;}
+    if (!kind||kind==='discover') viewHome();
     else if (kind === 'collections') viewCollections();
     else if (kind === 'collection') viewCollection(a);
     else if (kind === 'people') viewAuthors();
     else if (kind === 'person') viewPerson(a);
     else if (kind === 'works') viewWorks();
+    else if (kind === 'scan') { navOn('works'); scan(a,page,notFound); }
     else if (kind === 'work') viewWork(a);
     else if (kind === 'read') await viewRead(a, b, rest[2]);
     else if (kind === 'desk') { if (a === 'left' || a === 'right') { deskPos[a] = b; deskPos.moved = a; } await viewDesk(); }
@@ -458,7 +471,7 @@ async function route() {
     else if (kind === 'passage') viewPassage(a);
     else if (kind === 'tradition') viewTradition(a);
     else if (kind === 'app') viewApp(a);
-    else if (kind === 'hall') await viewHall();
+    else if (kind === 'hall') await viewHall(a);
     else if (kind === 'dashboard') await viewDashboard();
     else if (kind === 'credits') viewCredits();
     else if (kind === 'assessment') page('Assessment', '<iframe class="quiz" title="Theology assessment" src="' + here('quiz.html') + '"></iframe>', crumb('#/app/app%3Aquiz', 'Theology Quiz'));
@@ -476,7 +489,7 @@ document.addEventListener('click', ev => {
   document.querySelectorAll(`[data-mark="${CSS.escape(b.dataset.mark)}"]`).forEach(x => { x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); x.textContent = on ? 'Kept' : 'Keep'; });
 });
 document.getElementById('find').addEventListener('submit', ev => { ev.preventDefault(); const v = q.value.trim(); if (v) location.hash = '#/find/' + enc(v); });
-document.addEventListener('keydown', ev => { if (ev.key === '/' && !/input|textarea|select/i.test(document.activeElement.tagName)) { ev.preventDefault(); q.focus(); } });
+document.addEventListener('keydown', ev => { if (ev.key === '/' && !document.querySelector('.tv') && !/input|textarea|select/i.test(document.activeElement.tagName)) { ev.preventDefault(); q.focus(); } });
 document.getElementById('theme').addEventListener('click', () => {
   const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
   document.documentElement.dataset.theme = t; store.set('theme', t);

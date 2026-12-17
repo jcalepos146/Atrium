@@ -47,20 +47,20 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-17, Codex | Lounge and Ultra Light
+
+- Open #/lounge for the controller launcher or #/hall/ultra for the smallest rendering budget. See atrium/docs/HALL.md.
+- Local smoke passed for five profiles and simulated controller input. Real GPU and controller checks remain open.
+
+### 2026-12-17, Codex | Historical scan pilot and hall
+
+- Two reviewed Google Books links on PRDL records, opt-in preview checks, painted panels, and shelf guidance. See atrium/docs/SOURCES.md and HALL.md.
+- Hall, sources, scan, and import tests passed locally. Provider quota blocked live API verification. Test hardware performance and real preview rendering next.
+
 ### 2026-12-17, Codex | Sistine Hall study
 
 - Hall module adds two perspectives, a searchable terminal, reserve shelving, and a six-book wheel. See atrium/docs/HALL.md for QA images and controls.
 - Hall smoke passed in software Chromium. Hardware performance and historical fidelity remain open.
-
-### 2026-12-17, Codex | Atrium source explorer
-
-- Open #/sources for local records, calendar readings, Scripture links, and assessment prompts. See atrium/docs/SOURCES.md for the importer and test.
-- Playwright sources.smoke.cjs passed with outside requests blocked. Edition rights and external archive dependencies remain unchanged.
-
-### 2026-12-17, Codex | Atrium documentation and portal links
-
-- Root and Atrium READMEs describe the unified library, local entry point, and separate edition rights. Retained the reading room counts required by tools/hosted_counts.py.
-- PR #4 separately fixes the tracked index.html and old routes. Review validation before merging. No deployment or DNS changes.
 
 ## Open items
 

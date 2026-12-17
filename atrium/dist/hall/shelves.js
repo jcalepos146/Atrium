@@ -1,3 +1,5 @@
+import {volumes} from '../app/volumes.js';
+const fold=s=>s.normalize('NFD').replace(/\p{M}/gu,'').replace(/[’']/g,'').toLowerCase();
 // Atrium house numbers. Leave gaps for later subjects.
 const numbers = [100,110,120,200,300,310,400,410,420,430,440,450,460,
   500,510,520,530,600,610,620,630,640,700,710,800,900];
@@ -48,18 +50,25 @@ export function stations(panel,cases,visit,present){
     list.className='ah-results';
     function search(){
       list.replaceChildren();
-      const q=input.value.trim().toLowerCase();
+      const q=fold(input.value.trim());
       let last;
       for(const [j,c] of cases.entries()){
         const group=Math.floor(c.number/100),label=divisions[group];
         const go=i=>{panel.close();visit(j,i);};
-        if((c.number+' '+c.title+' '+label).toLowerCase().includes(q)){
+        if(fold(c.number+' '+c.title+' '+label).includes(q)){
           if(last!==group)node(list,'h3',group+'00 · '+label);
           last=group;
           node(list,'button',c.number+' · '+c.title+' ('+c.works.length+')',()=>go(0));
         }else c.works.forEach((w,i)=>{
           const entry=[address(c,i),w.title,w.author].filter(Boolean).join(' · ');
-          if(entry.toLowerCase().includes(q))node(list,'button',entry,()=>go(i));
+          const scans=volumes.filter(v=>v.topic===w.id);
+          const fields=[entry,w.tradition,w.year,w.source,...w.editions.flatMap(e=>[e.language,e.sourceTitle]),
+            ...scans.map(v=>v.title+' '+v.date)];
+          const terms=fold(fields.join(' '));
+          if(q.split(/\s+/).every(t=>terms.includes(t))){
+            const detail=scans.map(v=>v.title+' ('+v.date+')').join(', ');
+            node(list,'button',detail?entry+' · '+detail:entry,()=>go(i));
+          }
         });
       }
       if(!list.childElementCount)node(list,'p','No matches. Try a shorter title.');
@@ -68,6 +77,7 @@ export function stations(panel,cases,visit,present){
   }
   function wheel(c,index){
     const row=Math.floor(index/c.cols);
+    let active=index;
     const first=row*c.cols,end=Math.min(first+c.cols,c.works.length);
     const lo=first+Math.floor((index-first)/size)*size,hi=Math.min(lo+size,end);
     start(c.number+'.'+(row+1)+' · '+c.title);
@@ -77,7 +87,7 @@ export function stations(panel,cases,visit,present){
     name.setAttribute('aria-live','polite');
     const buttons=[];
     function focus(i){
-      name.textContent=address(c,i)+' · '+c.works[i].title;
+      active=i;name.textContent=address(c,i)+' · '+c.works[i].title;
       buttons.forEach((b,k)=>b.setAttribute('aria-pressed',String(k===i-lo)));
     }
     for(let i=lo;i<hi;i++){
@@ -85,7 +95,7 @@ export function stations(panel,cases,visit,present){
       const b=node(ring,'button',String(i-first+1),()=>present(c,i));
       b.style.left=50+40*Math.sin(a)+'%';b.style.top=50-40*Math.cos(a)+'%';
       b.title=c.works[i].title;b.setAttribute('aria-label',address(c,i)+' '+b.title);
-      b.onfocus=b.onmouseenter=()=>focus(i);
+      b.onfocus=()=>focus(i);
       b.onkeydown=e=>{
         const step={ArrowRight:1,ArrowDown:1,ArrowUp:-1,ArrowLeft:-1}[e.key];
         if(step){e.preventDefault();buttons[(i-lo+step+buttons.length)%buttons.length].focus();}
@@ -93,11 +103,12 @@ export function stations(panel,cases,visit,present){
       buttons.push(b);
     }
     const nav=node(panel,'div','');nav.className='ah-turn';
+    node(nav,'button','Inspect selection',()=>present(c,active));
     if(lo>first)node(nav,'button','Previous six',()=>wheel(c,lo-size));
     if(hi<end)node(nav,'button','Next six',()=>wheel(c,hi));
     for(let i=lo;i<hi;i++){
       const b=node(panel,'button',(i-first+1)+' · '+c.works[i].title,()=>present(c,i));
-      b.className='ah-title';b.onmouseenter=b.onfocus=()=>focus(i);
+      b.className='ah-title';b.onfocus=()=>focus(i);
     }
     buttons[index-lo].focus({preventScroll:true});
   }

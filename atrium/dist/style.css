@@ -184,3 +184,42 @@ mark { background: rgba(176, 138, 62, .32); color: inherit; padding: 0 1px; }
 .source-record .btn {line-height:1.4}
 .source-body {white-space:pre-line;line-height:1.7}
 #more-sources[hidden] {display:none}
+
+/* Lounge: large targets and a shared desktop catalog. */
+body.tv-open {background:var(--midnight);color:var(--ivory)}
+.tv-open :is(.masthead,.foot,.skip){display:none}
+.tv-open main.wrap {width:100%;max-width:100%;padding:0}
+.tv {max-width:100rem;margin:auto;padding:1.4rem 5vw 5rem;font:1rem/1.4 var(--sans)}
+.tv .tv-head,.tv-head b,.tv-modes {display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.tv-head b {margin-right:auto;color:var(--gold-soft);letter-spacing:.18em;font:1.65rem var(--display);letter-spacing:.15em}
+.tv svg {width:2rem;height:2rem;stroke:var(--gold-soft);fill:none;stroke-width:1.65;stroke-linejoin:round}
+.tv :is(a,button){color:var(--ivory);text-decoration:none;cursor:pointer;font:inherit}
+.tv-head :is(a,button),.tv-modes a {border:1px solid #ffffff47;background:var(--midnight-2);padding:.72rem 1.1rem;border-radius:.4rem}
+.tv-feature {display:flex;align-items:end;margin:1.65rem 0 2rem;padding:clamp(1.4rem,3vw,3.5rem);min-height:clamp(19rem,38vh,30rem);
+ background:linear-gradient(90deg,#080f22f7,#111d37d9 33%,#12192b16 85%),linear-gradient(0deg,#091222aa,transparent 60%),url('lounge.webp') center 52%/cover;border-radius:1rem;border:1px solid #ffffff36}
+.tv-feature small {letter-spacing:.22em;color:var(--gold-soft);font-weight:bold}
+.tv-feature h1 {font:clamp(2.6rem,5vw,5rem)/1 var(--display);color:var(--ivory);margin:.65rem 0}
+.tv-feature p {margin:.7rem 0 1.6rem;font-size:1.12rem}
+.tv h2 {font:1.7rem var(--display);margin:1.5rem 0 1rem;color:var(--ivory)}
+.tv-row {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
+.tv-tile {display:flex;flex-direction:column;align-items:start;padding:1.2rem 1.4rem;background:linear-gradient(135deg,#253859,#1a2b46);border:1px solid #ffffff26;border-radius:.75rem;min-width:0}
+.tv-tile:nth-child(4n+2){background:linear-gradient(135deg,#642d3e,#382435)}
+.tv-tile:nth-child(4n+3){background:linear-gradient(135deg,#24484a,#1d333c)}
+.tv-tile:nth-child(4n){background:linear-gradient(135deg,#534330,#322c2b)}
+.tv-tile strong {font:1.46rem/1.16 var(--display);margin:.85rem 0 .28rem;overflow-wrap:anywhere;max-width:100%;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tv-tile small {font-size:.94rem;color:#e4e6ed}
+.tv :is(a,button):is(:hover,:focus) {outline:3px solid var(--gold-soft);outline-offset:3px;box-shadow:0 6px 20px #080d1d85}
+.tv .tv-modes a:focus,.tv-head button[aria-pressed=true]{background:var(--gold-soft);color:var(--midnight)}
+.tv-foot {position:fixed;bottom:0;left:0;right:0;background:var(--midnight);text-align:center;color:var(--gold-soft);padding:.8rem;font-size:.94rem;border-top:1px solid #ffffff29}
+.tv :is(a,button){scroll-margin-block:5rem}
+@media(max-width:850px){
+ .tv-row {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tv .tv-head,.tv-modes {gap:.65rem}
+ .tv .tv-head b {width:100%}
+ .tv .tv-head :is(a,button),.tv-modes a{font-size:.86rem;padding:.7rem .56rem}
+ .tv-tile {padding:.85rem}
+ .tv-tile strong{font-size:1.2rem}
+ .tv-foot{font-size:.77rem}
+ .tv-feature {background-position:64% center;box-shadow:inset 0 0 0 100vw #09122261}
+  .tv-feature p {font-size:1rem}
+}

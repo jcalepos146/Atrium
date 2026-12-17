@@ -60,3 +60,22 @@
   .atrium-hall .ah-actions button{flex:1;padding:.2rem;font-size:.78rem}
   .atrium-hall dialog{padding:1rem;max-height:90dvh}
 }
+
+.atrium-hall .ah-hide {position:absolute;right:.75rem;top:.75rem;opacity:.93}
+.atrium-hall.ah-immersive :is(.ah-top,.ah-nav){display:none}
+.atrium-hall .ah-turn button {float:none!important;margin:0}
+.atrium-hall .ah-results button {line-height:1.4}
+@media(max-width:830px){
+  .atrium-hall .ah-top {display:none}
+  .atrium-hall .ah-hide {font-size:.78rem}
+}
+
+.atrium-hall .ah-retro {position:absolute;top:.75rem;left:.75rem}
+.atrium-hall.ah-pixel canvas {image-rendering:pixelated}
+.atrium-hall.ah-pixel :is(.ah-top,.ah-nav,dialog) {
+  border:3px double var(--gold-soft);background:var(--walnut);color:var(--ivory);
+}
+.atrium-hall.ah-pixel :is(.ah-top strong,.ah-nav span,dialog h2,dialog h3) {color:var(--gold-soft)}
+.atrium-hall.ah-pixel button {border-color:var(--gold-soft)}
+.atrium-hall.ah-immersive .ah-retro {display:none}
+@media(max-width:830px){.atrium-hall .ah-retro {font-size:.78rem}}

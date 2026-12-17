@@ -29,7 +29,7 @@ async function run() {
       args:process.env.SOFTWARE_GL ? ['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader'] : []
     });
     console.log('Chromium',browser.version());
-    for (const quality of ['low','medium','high']) {
+    for (const quality of ['low','medium','high','retro','ultra']) {
       const p = await browser.newPage({viewport:{width,height},hasTouch:true,
         reducedMotion:quality==='low'?'reduce':'no-preference'});
       const errors=[],logs=[];
@@ -53,6 +53,14 @@ async function run() {
       console.log(quality,info);
       await p.screenshot({path:path.join(process.env.HALL_SHOTS||require('node:os').tmpdir(),'hall-'+quality+'.png')});
       if(quality==='low'){
+        await canvas.focus();
+        await p.keyboard.down('a');
+        await p.waitForFunction(()=>Number(document.querySelector('canvas').dataset.walkX)<-4.77);
+        await p.keyboard.up('a');
+        assert(+await canvas.getAttribute('data-walk-x')>=-4.9);
+        await p.reload();
+        await p.waitForSelector('canvas[data-instances]');
+        await canvas.evaluate(c=>{window.testContext=c.getContext('webgl2')});
         await p.touchscreen.tap(280,490);
         const search=p.getByLabel('Search the catalog');
         await search.fill('990.1.01',{timeout:3500});
@@ -68,10 +76,29 @@ async function run() {
       }
       if(quality==='high'){
         await p.getByText('Third person').click();
+        await p.waitForSelector('canvas[data-view="third"]');
         await p.getByText('First person').click();
+        await p.waitForSelector('canvas[data-view="first"]');
+        await canvas.press('h');
+        assert.equal(await p.locator('.ah-nav').isVisible(),false);
+        await canvas.press('h');
+        await canvas.press('c');
+        await p.getByLabel('Search the catalog').fill('Milton Paradise 1750');
+        await p.locator('.ah-results button').first().click();
+        await p.waitForFunction(()=>document.querySelector('canvas').dataset.target);
+        assert.match(await p.getByLabel('Book',{exact:true}).locator('option:checked').textContent(),/Creation/);
+        await p.getByLabel('Collection',{exact:true}).selectOption('col:A');
       }
       await canvas.focus();
-      if(quality==='medium'){
+      if(quality==='retro'||quality==='ultra'){
+        if(quality==='ultra')assert(info[0]<=352&&info[1]<=216);
+        assert(info[0]<=560 && info[1]<=384);
+        await canvas.press('r');
+        await p.waitForFunction(()=>document.querySelector('canvas').width>560);
+        await canvas.press('r');
+        await p.waitForFunction(()=>document.querySelector('canvas').width<=560);
+      }
+      if(['medium','retro','ultra'].includes(quality)){
         await p.keyboard.down('w');
         const stats=await p.evaluate(()=>new Promise(resolve=>{
           const intervals=[];
@@ -86,7 +113,8 @@ async function run() {
           });
         }));
         await p.keyboard.up('w');
-        console.log('moving',stats);
+        console.log(quality,'moving',stats);
+        await p.waitForFunction(w=>document.querySelector('canvas').width===w,info[0]);
         await p.waitForFunction(()=>!document.querySelector('canvas').dataset.cases.includes('A'));
         await checkCases(p);
       }

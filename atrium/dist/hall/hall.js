@@ -5,7 +5,8 @@ import {room} from './room.js';
 
 export async function mount(container,api) {
   const {catalog,prefs={}}=api;
-  const level=({low:0,medium:1,high:2})[prefs.quality]??1;
+  const ultra=prefs.quality==='ultra';
+  const level=({ultra:0,low:0,medium:1,high:2,retro:0})[prefs.quality]??1;
   const motion=matchMedia('(prefers-reduced-motion: reduce)');
   const reduced=()=>prefs.reducedMotion||motion.matches;
   const abort=new AbortController();
@@ -25,6 +26,8 @@ export async function mount(container,api) {
         <button class="perspective">Third person</button><button class="browse">Shelf wheel</button></div>
       <span>[ ] cases · C catalog · V view · Gold marks a readable edition.</span>
     </div>
+    <button class="ah-retro" aria-pressed="false">Retro mode</button>
+    <button class="ah-hide" aria-pressed="false">Hide controls</button>
     <dialog aria-label="Book details"></dialog>`;
   const sheet=document.createElement('link');
   sheet.rel='stylesheet';sheet.href=new URL('./hall.css',import.meta.url).href;
@@ -33,30 +36,70 @@ export async function mount(container,api) {
   const panel=root.querySelector('dialog'),inspect=root.querySelector('button');
   const scene=new T.Scene(),camera=new T.PerspectiveCamera(65,1,.055,95);
   let renderer;
-  try{renderer=new T.WebGLRenderer({antialias:level>0,powerPreference:'default'});}
+  try{renderer=new T.WebGLRenderer({antialias:level>0,powerPreference:'high-performance'});}
   catch(err){root.remove();throw err;}
   renderer.setPixelRatio(Math.min(devicePixelRatio,[.8,1.25,2][level]));
   renderer.shadowMap.enabled=level>0;
   renderer.shadowMap.type=level===2?T.PCFSoftShadowMap:T.BasicShadowMap;
   renderer.shadowMap.autoUpdate=false;
+  const fullRatio=renderer.getPixelRatio();
+  let slowFrames=0,scaled=false;
   const canvas=renderer.domElement;
+  canvas.dataset.profile=prefs.quality||'medium';
+  canvas.dataset.power=renderer.getContext().getContextAttributes()?.powerPreference||'default';
   canvas.tabIndex=0;
   canvas.setAttribute('aria-label','Hall floor. Use brackets to visit cases, then Tab to select books.');
   root.prepend(canvas);
   const css=k=>getComputedStyle(root).getPropertyValue(k).trim();
   scene.background=new T.Color(css('--parchment'));
   scene.fog=new T.FogExp2(0xf6dfbc,.018);
-  const hall=room(scene,catalog,level,css);
+  const hall=room(scene,catalog,level,css,ultra);
   const {cases}=hall;
-  const pos=new T.Vector3(),reader=visitor(scene);
-  let third=false;
+  const pos=new T.Vector3(),reader=visitor(scene,ultra);
+  let third=false,priorPitch=.13,target=null;
+  const marker=new T.Mesh(new T.ConeGeometry(.075,.13,8),new T.MeshBasicMaterial({color:0xffcf55}));
+  marker.rotation.z=Math.PI;marker.visible=false;scene.add(marker);
+  const hide=root.querySelector('.ah-hide');
+  function toggleControls(){
+    const hidden=root.classList.toggle('ah-immersive');
+    hide.textContent=hidden?'Show controls':'Hide controls';
+    hide.setAttribute('aria-pressed',String(hidden));
+    canvas.focus({preventScroll:true});
+  }
+  on(hide,'click',toggleControls);
+  on(books,'change',()=>{target=cases[collections.selectedIndex];dirty=true;});
   pos.set(-1.28,1.68,-.68);
   camera.rotation.order='YXZ';camera.rotation.x=.13;
   const ray=new T.Raycaster(), ndc=new T.Vector2(),keys=new Set();
   let pointer=null,goal=null,frame=0,last=0,dead=false,dirty=true,shadowZ=Infinity;
+  const retroButton=root.querySelector('.ah-retro');
+  let retro=false;
+  function retroRatio(){
+    return Math.min(fullRatio,(ultra?352:560)/Math.max(1,root.clientWidth),(ultra?216:384)/Math.max(1,root.clientHeight));
+  }
+  function toggleRetro(){
+    retro=!retro;
+    root.classList.toggle('ah-pixel',retro);
+    retroButton.setAttribute('aria-pressed',String(retro));
+    retroButton.textContent=retro?'Classic mode':(ultra?'Ultra light':'Retro mode');
+    camera.far=retro?(ultra?16:26):95;
+    camera.updateProjectionMatrix();
+    scene.fog.density=retro ? (ultra ? .113 : .072) : .018;
+    scene.fog.color.setHex(retro?0xb9a083:0xf6dfbc);
+    scene.background.set(retro?0xb9a083:css('--parchment'));
+    renderer.shadowMap.enabled=!retro&&level>0;
+    renderer.shadowMap.needsUpdate=true;
+    scaled=false;slowFrames=0;
+    renderer.setPixelRatio(retro?retroRatio():fullRatio);
+    dirty=true;
+    canvas.focus({preventScroll:true});
+  }
+  on(retroButton,'click',toggleRetro);
+  if(ultra||prefs.quality==='retro')toggleRetro();
   const resize=new ResizeObserver(()=>{
     const w=root.clientWidth,h=root.clientHeight;
     if(!w||!h)return;
+    if(retro)renderer.setPixelRatio(retroRatio());
     renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();dirty=true;
   });
   resize.observe(root);
@@ -70,7 +113,7 @@ export async function mount(container,api) {
   else collections.disabled=books.disabled=inspect.disabled=true;
   function visit(i,index=0){
     if(!cases.length)return;
-    const c=cases[(i+cases.length)%cases.length];select(c,index);
+    const c=cases[(i+cases.length)%cases.length];select(c,index);target=c;
     pos.set(c.side*.96,1.85,c.z);camera.rotation.set(0,-c.side*Math.PI/2,0);
     goal=null;dirty=true;books.focus({preventScroll:true});
   }
@@ -103,7 +146,8 @@ export async function mount(container,api) {
   const view=root.querySelector('.perspective');
   function toggle(){
     third=!third;dirty=true;
-    camera.rotation.x=third?-.23:.13;
+    if(third)priorPitch=camera.rotation.x;
+    camera.rotation.x=third?Math.min(-.19,priorPitch):priorPitch;
     if(third && pos.z> -1.5 && Math.abs(pos.x)<1.48)pos.z=-2.55;
     view.textContent=third?'First person':'Third person';
     canvas.focus({preventScroll:true});
@@ -177,6 +221,8 @@ export async function mount(container,api) {
   on(window,'blur',clear);on(canvas,'blur',clear);
   on(root,'keydown',e=>{
     if(panel.open||e.altKey||e.metaKey||e.ctrlKey)return;
+    if(e.target===canvas&&e.key.toLowerCase()==='r'&&!e.repeat){toggleRetro();return;}
+    if(e.target===canvas&&e.key.toLowerCase()==='h'&&!e.repeat){toggleControls();return;}
     if(e.target===canvas&&e.key.toLowerCase()==='c'){terminal();return;}
     if(e.target===canvas&&e.key.toLowerCase()==='v'&&!e.repeat){toggle();return;}
     if(['[',']'].includes(e.key)){
@@ -225,6 +271,16 @@ export async function mount(container,api) {
 
     }
     const changed=hall.update(pos);
+    marker.visible=Boolean(target?.books&&target.id===collections.value&&books.selectedIndex>=0);
+    if(marker.visible){
+      const m=new T.Matrix4();
+      target.books.getMatrixAt(books.selectedIndex,m);
+      marker.position.setFromMatrixPosition(m);
+      marker.position.x=target.side*5.18;marker.position.y+=.23;
+    }
+    canvas.dataset.walkX=pos.x.toFixed(3);
+    canvas.dataset.view=reader.group.visible?'third':'first';
+    canvas.dataset.target=marker.visible?address(target,books.selectedIndex):'';
     if(changed||Math.abs(pos.z-shadowZ)>3){
       shadowZ=pos.z;hall.sun.position.z=shadowZ+4;hall.sun.target.position.z=shadowZ;
       renderer.shadowMap.needsUpdate=true;
@@ -236,12 +292,29 @@ export async function mount(container,api) {
     }
     dirty=false;
   }
+  on(root,'hall-action',e=>{
+    if(panel.open)return;
+    if(e.detail==='Catalog')terminal();
+    if(e.detail==='View')toggle();
+    if(e.detail==='Prev'||e.detail==='Next')visit(collections.selectedIndex+(e.detail==='Next'?1:-1));
+    if(e.detail==='Open'&&books.selectedIndex>=0)wheel(cases[collections.selectedIndex],books.selectedIndex);
+  });
   function tick(now){
     if(dead)return;
     const dt=Math.min(.08,(now-last)/1000);last=now;
-    if(keys.size){
+    const pad=api.lounge&&!panel.open&&document.hasFocus()&&
+      Array.from(navigator.getGamepads?.()||[]).find(p=>p?.mapping==='standard');
+    const axis=i=>pad&&Math.abs(pad.axes[i])>.22?pad.axes[i]:0;
+    const strafe=axis(0),forward=-axis(1),turn=axis(2),tilt=axis(3);
+    if(turn||tilt){
+      camera.rotation.y-=turn*dt*2.2;
+      camera.rotation.x=T.MathUtils.clamp(camera.rotation.x-tilt*dt*1.6,-1.42,1.42);
+      dirty=true;
+    }
+    if(keys.size||strafe||forward){
+      goal=null;
       const down=(a,b)=>Number(keys.has(a)||keys.has(b));
-      const f=down('w','arrowup')-down('s','arrowdown'),r=down('d','arrowright')-down('a','arrowleft');
+      const f=forward+down('w','arrowup')-down('s','arrowdown'),r=strafe+down('d','arrowright')-down('a','arrowleft');
       const angle=camera.rotation.y,k=dt*3.6/Math.max(1,Math.hypot(f,r));
       walk((r*Math.cos(angle)-f*Math.sin(angle))*k,(-f*Math.cos(angle)-r*Math.sin(angle))*k);
     }else if(goal){
@@ -250,6 +323,18 @@ export async function mount(container,api) {
       const x=pos.x,z=pos.z;walk(dx*t,dz*t);
       if(t===1||(x===pos.x&&z===pos.z))goal=null;
     }
+    // Preserve full resolution for labels when stopped. Only downshift on slow devices.
+    if(level===1&&!retro){
+      const moving=Boolean(strafe||forward||turn||tilt)||keys.size>0||goal!==null||pointer?.drag===true;
+      if(!moving)slowFrames=0;
+      else if(dt>.04)slowFrames++;
+      const scale=moving&&slowFrames>=4;
+      if(scale!==scaled){
+        scaled=scale;
+        renderer.setPixelRatio(scaled?Math.min(.72,fullRatio):fullRatio);
+        dirty=true;
+      }
+    }
     if(dirty)draw();
     frame=requestAnimationFrame(tick);
   }
@@ -257,7 +342,7 @@ export async function mount(container,api) {
   return {unmount(){
     if(dead)return;
     dead=true;cancelAnimationFrame(frame);resize.disconnect();abort.abort();
-    panel.close();panel.replaceChildren();reader.dispose();hall.dispose();
+    panel.close();panel.replaceChildren();marker.geometry.dispose();marker.material.dispose();reader.dispose();hall.dispose();
     renderer.dispose();renderer.forceContextLoss();root.remove();
   }};
 }

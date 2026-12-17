@@ -1,7 +1,8 @@
+import {panel} from './panels.js';
 import * as T from '../vendor/three.module.min.js';
 
 // Painted plaster panels. The pigments and motifs are original to Atrium.
-function fresco(g,w,h){
+function fresco(g,w,h,bay){
   g.scale(w/512,h/512);
   g.fillStyle='#ffebc5';g.fillRect(0,0,512,512);
   g.translate(256,256);
@@ -25,20 +26,22 @@ function fresco(g,w,h){
       g.restore();
     }
   }
-  for(const [r,color] of [[134,'#974933'],[128,'#efc675'],[121,'#643c28'],[116,'#71919c']]){
+  for(const [r,color] of [[134,'#974933'],[128,'#efc675'],[121,'#643c28'],[116,['#71919c','#943f2c','#395657','#364b6e'][bay]]]){
     g.fillStyle=color;g.beginPath();g.arc(0,0,r,0,7);g.fill();
   }
-  for(let j=0;j<24;j++){
-    g.rotate(Math.PI/12);g.fillStyle=j%2?'#d2a352':'#fff0c6';
+  const petals=12+bay*4;
+  for(let j=0;j<petals;j++){
+    g.rotate(2*Math.PI/petals);g.fillStyle=j%2?'#d2a352':'#fff0c6';
     g.beginPath();g.moveTo(-10,15);g.lineTo(0,j%2?78:109);g.lineTo(10,15);g.fill();
   }
   g.fillStyle='#ae563a';g.beginPath();g.arc(0,0,32,0,7);g.fill();
 }
-export function salone({level,length,material,paint,mesh,block,trim,gold,stone,ink,light}){
-  const art=material('white',paint(512,512,fresco));
+export function salone({ultra,level,length,material,paint,mesh,block,trim,gold,stone,ink,light}){
+  const vaults=Array.from({length:4},(_,i)=>material('white',paint(ultra?128:512,ultra?128:512,(...a)=>fresco(...a,i))));
+  const panels=Array.from({length:6},(_,i)=>material('white',paint(ultra?48:level?256:128,ultra?192:level?1024:512,(...a)=>panel(...a,i))));
   const red=material('#a94534');
   // Each bay is the intersection of two elliptic barrels.
-  const n=[10,18,28][level],points=[],uv=[],indices=[];
+  const n=ultra?4:[10,18,28][level],points=[],uv=[],indices=[];
   for(let j=0;j<=n;j++)for(let i=0;i<=n;i++){
     const u=2*i/n-1,v=2*j/n-1;
     points.push(3*u,2.3*Math.sqrt(Math.max(0,1-Math.min(u*u,v*v))),5*v);
@@ -50,15 +53,22 @@ export function salone({level,length,material,paint,mesh,block,trim,gold,stone,i
   vault.setAttribute('position',new T.Float32BufferAttribute(points,3));
   vault.setAttribute('uv',new T.Float32BufferAttribute(uv,2));
   vault.setIndex(indices);vault.computeVertexNormals();
-  const rib=new T.TorusGeometry(3,.095,6,36,Math.PI);
+  const rib=new T.TorusGeometry(3,.095,ultra?3:6,ultra?10:36,Math.PI);
   for(let z=0;z>=-length;z-=10){
     for(const x of [-3,3]){
-      mesh(vault,art,x,6.95,z);
+      mesh(vault,vaults[(-z/10+(x>0?1:0))%4],x,6.95,z);
       const edge=mesh(rib,gold,x,6.95,z-5);
       edge.scale.y=.77;
     }
     if(z===-length)break;
     const p=z-5;
+    const art=panels[-z/10%6];
+    for(const s of [-1,1]){
+      for(const [y,d,m] of [[3.91,.38,red],[4.03,.32,gold],[6.75,.36,trim],[6.85,.46,gold],[6.99,.52,red]]){
+        block(m,s*5.91,y,p,d,.10,10);
+      }
+      if(level)for(let j=0;j<40;j++)block(stone,s*5.72,6.65,p-4.9+j*.25,.22,.14,.12);
+    }
     block(stone,0,3.5,p,1,7,1);
     for(const [y,w,h,m] of [[.14,1.38,.28,trim],[.65,1.15,.8,red],[1.1,1.24,.13,gold],
       [5.9,1.13,.13,gold],[6.32,1.18,.7,red],[6.8,1.48,.28,trim],[7,1.62,.14,gold]]){
@@ -69,7 +79,7 @@ export function salone({level,length,material,paint,mesh,block,trim,gold,stone,i
       block(art,s*.51,3.5,p,.016,4.56,.95);
       for(const t of [-1,1])block(red,s*.48,3.5,p+t*.48,.1,4.68,.1);
       for(const dz of [-2.5,2.5])for(const offset of [-1.77,1.77]){
-        block(art,s*5.92,5.4,p+dz+offset,.06,2.7,.74);
+        block(panels[(-z/10+(offset>0?2:1))%6],s*5.92,5.4,p+dz+offset,.06,2.7,.74);
       }
     }
     if(p-10>=-length){

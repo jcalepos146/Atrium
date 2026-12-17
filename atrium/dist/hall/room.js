@@ -48,12 +48,12 @@ function glass(ctx,w,h) {
   for(let i=0;i<=6;i++){ctx.beginPath();ctx.moveTo(0,i*h/6);ctx.lineTo(w,i*h/6);ctx.stroke();}
 }
 
-export function room(scene,catalog,level,css) {
+export function room(scene,catalog,level,css,ultra=false) {
   const cases=classify(catalog);
   const bays=Math.max(1,Math.ceil(cases.length/2)), length=5*bays;
   const cube=new T.BoxGeometry(), batches=new Map(), resources=new Set([cube]);
   const material=(color,map=null,unlit=false)=>{
-    const m=new (unlit?T.MeshBasicMaterial:T.MeshLambertMaterial)({color,map,side:T.DoubleSide});
+    const m=new (unlit||ultra?T.MeshBasicMaterial:T.MeshLambertMaterial)({color,map,side:T.DoubleSide});
     resources.add(m);if(map)resources.add(map);return m;
   };
   const wood=material(css('--walnut-2')), dark=material(css('--walnut')),
@@ -66,7 +66,7 @@ export function room(scene,catalog,level,css) {
   function mesh(geo,mat,x,y,z){
     const o=new T.Mesh(geo,mat); resources.add(geo);o.position.set(x,y,z);scene.add(o);return o;
   }
-  const floorTex=paint(512,512,marble);
+  const floorTex=paint(ultra?128:512,ultra?128:512,marble);
   for(const [t,x,y] of [[floorTex,8,length/1.5]]){
     t.wrapS=t.wrapT=T.RepeatWrapping;t.repeat.set(x,y);
   }
@@ -79,8 +79,8 @@ export function room(scene,catalog,level,css) {
       block(gold,side*(x+.12),.006,-length/2,.025,.01,length);
     }
   }
-  const computer=salone({level,length,material,paint,mesh,block,trim,gold,stone,ink,light});
-  const pane=material('white',paint(256,512,glass),true);
+  const computer=salone({ultra,level,length,material,paint,mesh,block,trim,gold,stone,ink,light});
+  const pane=material('white',paint(ultra?64:256,ultra?128:512,glass),true);
   for(let i=0;i<=bays;i++){
     const z=-5*i;
     for(const s of [-1,1]){
@@ -145,10 +145,10 @@ export function room(scene,catalog,level,css) {
     for(let row=0;row<=6;row++)block(wood,s*5.64,.32+row*.49,z,.64,.075,4.24);
     for(const y of [.17,3.78])block(dark,s*5.63,y,z,.82,.21,4.48);
     block(wood,s*5.63,3.48,z,.7,.45,4.3);
-    const face=paint(1024,108,(ctx,w,h)=>{
+    const face=paint(ultra?512:1024,ultra?54:108,(ctx,w,h)=>{
       ctx.fillStyle=css('--walnut');ctx.fillRect(0,0,w,h);
       ctx.fillStyle=ctx.strokeStyle=css('--gold-soft');ctx.lineWidth=3;ctx.strokeRect(7,7,w-14,h-14);
-      ctx.font='bold 48px '+css('--display');ctx.textAlign='center';ctx.textBaseline='middle';
+      ctx.font=(ultra?'bold 26px ':'bold 48px ')+css('--display');ctx.textAlign='center';ctx.textBaseline='middle';
       ctx.fillText(c.number+'   ·   '+c.title,w/2,h/2,w-50);
     });
     const plaque=mesh(new T.PlaneGeometry(4.14,.434),material('white',face,true),s*5.265,3.49,z);
@@ -182,8 +182,8 @@ export function room(scene,catalog,level,css) {
     let changed=false;
     for(const c of cases){
       const d=Math.hypot(pos.x-c.side*5.4,pos.z-c.z);
-      if(!c.books&&d<10){load(c);changed=true;}
-      else if(c.books&&d>12){unload(c);changed=true;}
+      if(!c.books&&d<(ultra?7:10)){load(c);changed=true;}
+      else if(c.books&&d>(ultra?8:12)){unload(c);changed=true;}
     }
     return changed;
   }
