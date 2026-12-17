@@ -2,7 +2,7 @@
 
 **A research library of Christian theology.** Search across books, councils, biblical commentary, and liturgical texts. Follow a passage back to its edition, compare it with another source, and keep your notes alongside the text.
 
-[Run Atrium](#run-atrium) · [Project guide](atrium/README.md) · [Catalog inventory](atrium/docs/INVENTORY.md) · [Reading Hall](atrium/docs/HALL.md) · [Pull requests](https://github.com/jcalepos146/bibliotheca-catholica/pulls)
+[Open Atrium](https://jcalepos146.github.io/Atrium/) · [Run locally](#run-atrium) · [Project guide](atrium/README.md) · [Catalog inventory](atrium/docs/INVENTORY.md) · [Reading Hall](atrium/docs/HALL.md) · [Pull requests](https://github.com/jcalepos146/Atrium/pulls)
 
 ![Atrium's Grand Reading Hall, with shelves for the collections along a vaulted central aisle](atrium/dist/hall/qa/medium.jpg)
 
@@ -51,4 +51,4 @@ Atrium preserves each source project's notices and edition decisions. The Biblio
 
 ## License
 
-The [MIT license](LICENSE) covers code. Texts, images, and data carry separate terms. See [licensing and credits](LICENSING.md), [edition provenance](atrium/docs/LICENSING-PROVENANCE.md), and the [original reading room guide](https://github.com/jcalepos146/bibliotheca-catholica/blob/43c755f259a3341cd2af4f02ae0e9461b4d145c8/README.md).
+The [MIT license](LICENSE) covers code. Texts, images, and data carry separate terms. See [licensing and credits](LICENSING.md), [edition provenance](atrium/docs/LICENSING-PROVENANCE.md), and the [original reading room guide](https://github.com/jcalepos146/Atrium/blob/43c755f259a3341cd2af4f02ae0e9461b4d145c8/README.md).
