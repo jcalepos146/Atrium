@@ -1,0 +1,2219 @@
+{
+ "bc:edition/athanasius-of-alexandria-on-the-incarnation-of-the-word-newadvent": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.newadvent.org/fathers/2802.htm"
+ },
+ "bc:edition/basil-the-great-de-spiritu-sancto-newadvent": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.newadvent.org/fathers/3203.htm"
+ },
+ "bc:edition/dei-verbum-vatican": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html"
+ },
+ "bc:edition/deus-caritas-est-vatican": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.vatican.va/content/benedict-xvi/en/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html"
+ },
+ "bc:edition/fides-ratio-vatican": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html"
+ },
+ "bc:edition/gaudium-spes-vatican": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html"
+ },
+ "bc:edition/golden-legend-fordham": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://sourcebooks.fordham.edu/basis/goldenlegend/"
+ },
+ "bc:edition/ia-bookofsaintsdict00stau": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/bookofsaintsdict00stau"
+ },
+ "bc:edition/ia-dialogueofseraph00cath": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/dialogueofseraph00cath"
+ },
+ "bc:edition/ia-goldenlegendorli05jaco": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/goldenlegendorli05jaco"
+ },
+ "bc:edition/ia-incredulityoffat0000ches": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/incredulityoffat0000ches"
+ },
+ "bc:edition/ia-legendsmonastic00jame": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/legendsmonastic00jame"
+ },
+ "bc:edition/ia-littleflowersofs00fioriala": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/littleflowersofs00fioriala"
+ },
+ "bc:edition/ia-livesoffathersma01butl-0": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/livesoffathersma01butl_0"
+ },
+ "bc:edition/ia-livesoffathersma02butl-1": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/livesoffathersma02butl_1"
+ },
+ "bc:edition/ia-livesoffathersma04butl-1": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/livesoffathersma04butl_1"
+ },
+ "bc:edition/ia-livesoffathersma05butl-0": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/livesoffathersma05butl_0"
+ },
+ "bc:edition/ia-livesoffathersma06butl-0": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/livesoffathersma06butl_0"
+ },
+ "bc:edition/ia-livesoffathersma10butl-0": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/livesoffathersma10butl_0"
+ },
+ "bc:edition/ia-livesoffathersma11butl-0": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/livesoffathersma11butl_0"
+ },
+ "bc:edition/ia-livesoffathersma12butl-0": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/livesoffathersma12butl_0"
+ },
+ "bc:edition/ia-livesofsaints0013bari": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/livesofsaints0013bari"
+ },
+ "bc:edition/ia-livesofsaints05abari": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/livesofsaints05abari"
+ },
+ "bc:edition/ia-livesofsaints06bari": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/livesofsaints06bari"
+ },
+ "bc:edition/ia-livesofsaints10abari": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/livesofsaints10abari"
+ },
+ "bc:edition/ia-livesofsaints14abari": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/livesofsaints14abari"
+ },
+ "bc:edition/ia-meditationsforev00nepvuoft": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/meditationsforev00nepvuoft"
+ },
+ "bc:edition/ia-newcatholicdicti0000cond": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/newcatholicdicti0000cond"
+ },
+ "bc:edition/ia-pictoriallives00unknuoft": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/pictoriallives00unknuoft"
+ },
+ "bc:edition/ia-romanmartyrology00cath": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/romanmartyrology00cath"
+ },
+ "bc:edition/ia-sacredlegendaryar02jame": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/sacredlegendaryar02jame"
+ },
+ "bc:edition/ia-saintlywomen01dunbuoft": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/saintlywomen01dunbuoft"
+ },
+ "bc:edition/ia-saintlywomen02dunbuoft": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/saintlywomen02dunbuoft"
+ },
+ "bc:edition/ia-saintteresaofavi00wals": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/saintteresaofavi00wals"
+ },
+ "bc:edition/ia-seraphicvirginca00cathuoft": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/seraphicvirginca00cathuoft"
+ },
+ "bc:edition/ia-stanthonyofpadua00hube": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/stanthonyofpadua00hube"
+ },
+ "bc:edition/ia-thecrownofsorrow00gooduoft": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/thecrownofsorrow00gooduoft"
+ },
+ "bc:edition/ia-thegoldenlegendv3": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/TheGoldenLegendV3"
+ },
+ "bc:edition/ia-thegoldenlegendvol1-202609": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/thegoldenlegendvol1_202609"
+ },
+ "bc:edition/ia-thegoldenlegendvol2": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/TheGoldenLegendVol2"
+ },
+ "bc:edition/ia-thegoldenlegendvol4": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/TheGoldenLegendVol4"
+ },
+ "bc:edition/ia-thegoldenlegendvol7": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/TheGoldenLegendVol7"
+ },
+ "bc:edition/ia-theholyangels00okenuoft": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/theholyangels00okenuoft"
+ },
+ "bc:edition/ia-thelegendsofthesa00deleuoft": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/thelegendsofthesa00deleuoft"
+ },
+ "bc:edition/ia-themasss00yorkuoft": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://archive.org/details/themasss00yorkuoft"
+ },
+ "bc:edition/ignatius-of-antioch-epistle-to-the-ephesians-newadvent": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.newadvent.org/fathers/0104.htm"
+ },
+ "bc:edition/ignatius-of-antioch-epistle-to-the-romans-newadvent": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.newadvent.org/fathers/0107.htm"
+ },
+ "bc:edition/john-chrysostom-homilies-on-romans-newadvent": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.newadvent.org/fathers/2102.htm"
+ },
+ "bc:edition/justin-martyr-dialogue-with-trypho-newadvent": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.newadvent.org/fathers/0128.htm"
+ },
+ "bc:edition/justin-martyr-first-apology-newadvent": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.newadvent.org/fathers/0126.htm"
+ },
+ "bc:edition/justin-martyr-second-apology-newadvent": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.newadvent.org/fathers/0127.htm"
+ },
+ "bc:edition/lewis-bibliography-abolition-man": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.dbu.edu/mitchell/c-s-lewis-resources/bibliography.html"
+ },
+ "bc:edition/lewis-bibliography-four-loves": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.dbu.edu/mitchell/c-s-lewis-resources/bibliography.html"
+ },
+ "bc:edition/lewis-bibliography-great-divorce": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.dbu.edu/mitchell/c-s-lewis-resources/bibliography.html"
+ },
+ "bc:edition/lewis-bibliography-mere-christianity": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.dbu.edu/mitchell/c-s-lewis-resources/bibliography.html"
+ },
+ "bc:edition/lewis-bibliography-miracles": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.dbu.edu/mitchell/c-s-lewis-resources/bibliography.html"
+ },
+ "bc:edition/lewis-bibliography-problem-pain": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.dbu.edu/mitchell/c-s-lewis-resources/bibliography.html"
+ },
+ "bc:edition/lewis-bibliography-screwtape-letters": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.dbu.edu/mitchell/c-s-lewis-resources/bibliography.html"
+ },
+ "bc:edition/lewis-bibliography-till-we-have-faces": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.dbu.edu/mitchell/c-s-lewis-resources/bibliography.html"
+ },
+ "bc:edition/lumen-gentium-vatican": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html"
+ },
+ "bc:edition/motc-contzen-politics": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://mindofthechurch.com/works/contzen-politics/"
+ },
+ "bc:edition/motc-holy-library-sixtus": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://mindofthechurch.com/works/the-holy-library/"
+ },
+ "bc:edition/on-christian-doctrine-newadvent": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.newadvent.org/fathers/1202.htm"
+ },
+ "bc:edition/pg-18269": {
+  "basis": "pd-us",
+  "local": "texts/be863330cafa658e6ab10f79c1fdb89502fb13561699c1a6b31745289ae674fd.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/18269/pg18269.txt",
+  "original": "be863330cafa658e6ab10f79c1fdb89502fb13561699c1a6b31745289ae674fd",
+  "sha256": "be863330cafa658e6ab10f79c1fdb89502fb13561699c1a6b31745289ae674fd",
+  "source": "https://www.gutenberg.org/ebooks/18269",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "bc:edition/pg-50040": {
+  "basis": "pd-us",
+  "local": "texts/24b728e4c6c24717e23b264732cbba3842e4c80179b07d7eb7c5bd11a9332275.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/50040/pg50040.txt",
+  "original": "24b728e4c6c24717e23b264732cbba3842e4c80179b07d7eb7c5bd11a9332275",
+  "sha256": "24b728e4c6c24717e23b264732cbba3842e4c80179b07d7eb7c5bd11a9332275",
+  "source": "https://www.gutenberg.org/ebooks/50040",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "bc:edition/pg-5657": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.gutenberg.org/ebooks/5657"
+ },
+ "bc:edition/rerum-novarum-vatican": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html"
+ },
+ "bc:edition/sacrosanctum-concilium-vatican": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html"
+ },
+ "bc:edition/veritatis-splendor-vatican": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html"
+ },
+ "bc:edition/ws-culture-and-the-coming-peril": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://en.wikisource.org/wiki/Culture_and_the_Coming_Peril"
+ },
+ "bc:edition/ws-gloria-in-profundis": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://en.wikisource.org/wiki/Gloria_in_Profundis"
+ },
+ "bc:edition/ws-how-to-help-annexation": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://en.wikisource.org/wiki/How_to_Help_Annexation"
+ },
+ "bc:edition/ws-samuel-johnson-meynell-and-chesterton": {
+  "hold": "Verify exact edition and payload",
+  "source": "https://en.wikisource.org/wiki/Samuel_Johnson_(Meynell_%26_Chesterton)"
+ },
+ "denz:edition/aa-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19651118_apostolicam-actuositatem_en.html"
+ },
+ "denz:edition/african-code-scripture-grace-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/3816.htm"
+ },
+ "denz:edition/african-code-scripture-grace-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/sevenecumenicalc00perc/page/n495"
+ },
+ "denz:edition/ag-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19651207_ad-gentes_en.html"
+ },
+ "denz:edition/agatho-roman-synod-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/patrologiaecursu0087mign/page/n613/mode/2up"
+ },
+ "denz:edition/agatho-roman-synod-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/3813.htm"
+ },
+ "denz:edition/agatho-tome-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/patrologiaecursu0087mign/page/n586/mode/2up"
+ },
+ "denz:edition/agatho-tome-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/3813.htm"
+ },
+ "denz:edition/agatho-tome-2": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_29061896_satis-cognitum.html"
+ },
+ "denz:edition/arles-314-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n126"
+ },
+ "denz:edition/arnauld-overthrow-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/arnauld-overthrow"
+ },
+ "denz:edition/arnauld-phantom-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/arnauld-phantom"
+ },
+ "denz:edition/athanasian-creed-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/creedschristendo02scha/page/n79"
+ },
+ "denz:edition/b16-curia-2005-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/benedict-xvi/en/speeches/2005/december/documents/hf_ben_xvi_spe_20051222_roman-curia.html"
+ },
+ "denz:edition/benedictus-sit-deus-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.papalencyclicals.net/councils/ecum17.htm"
+ },
+ "denz:edition/boniface-ii-per-filium-531-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/sacrorumconcilio0008joan/page/n366"
+ },
+ "denz:edition/boniface-retro-maioribus-422-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/patrologiaecursu20mign/page/n388"
+ },
+ "denz:edition/bossuet-defense-1-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/bossuet-defense-1"
+ },
+ "denz:edition/bossuet-defense-2-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/bossuet-defense-2"
+ },
+ "denz:edition/bossuet-defense-3-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/bossuet-defense-3"
+ },
+ "denz:edition/braga-i-561-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n288"
+ },
+ "denz:edition/cantate-domino-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/eugenius-iv/la/documents/bulla-cantate-domino-4-febr-1442.html"
+ },
+ "denz:edition/cd-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19651028_christus-dominus_en.html"
+ },
+ "denz:edition/celestine-cuperemus-428-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/patrologiaecursu50hammuoft/page/n220"
+ },
+ "denz:edition/cesarini-letter-1432-01-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/cesarini-letter-1432-01"
+ },
+ "denz:edition/cesarini-letter-1432-01-orig": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://books.google.com/books?id=lyU3tPfDyugC&pg=PA95"
+ },
+ "denz:edition/cesarini-letter-1432-06-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/cesarini-letter-1432-06"
+ },
+ "denz:edition/cesarini-letter-1432-06-orig": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://books.google.com/books?id=lyU3tPfDyugC&pg=PA203"
+ },
+ "denz:edition/cesarini-parentini-1435-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/cesarini-parentini-1435"
+ },
+ "denz:edition/cesarini-parentini-1435-orig": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://books.google.com/books?id=HgwTAQAAMAAJ&pg=PA279"
+ },
+ "denz:edition/chalcedon-451-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/3811.htm"
+ },
+ "denz:edition/chalcedon-451-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/sevenecumenicalc00perc/page/n285"
+ },
+ "denz:edition/chalcedon-to-leo-451-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/3604098.htm"
+ },
+ "denz:edition/chalcedon-to-leo-451-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/selectlibraryofn12scha/page/n118"
+ },
+ "denz:edition/clement-corinthians-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/1010.htm"
+ },
+ "denz:edition/clement-corinthians-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/antenicenefather0009unse_s0x0/page/n241"
+ },
+ "denz:edition/constantinople-382-synodal-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/3809.htm"
+ },
+ "denz:edition/constantinople-382-synodal-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/sevenecumenicalc00perc/page/n230"
+ },
+ "denz:edition/constantinople-i-381-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/3808.htm"
+ },
+ "denz:edition/constantinople-i-381-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/sevenecumenicalc00perc/page/n203"
+ },
+ "denz:edition/constantinople-ii-553-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/3812.htm"
+ },
+ "denz:edition/constantinople-ii-553-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/sevenecumenicalc00perc/page/n339"
+ },
+ "denz:edition/constantinople-iii-681-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/3813.htm"
+ },
+ "denz:edition/constantinople-iii-681-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/sevenecumenicalc00perc/page/n367"
+ },
+ "denz:edition/cornelius-to-cyprian-251-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/050645.htm"
+ },
+ "denz:edition/cornelius-to-cyprian-251-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/antenicenefather05robeuoft/page/n350"
+ },
+ "denz:edition/cornelius-to-fabius-251-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/250106.htm"
+ },
+ "denz:edition/cornelius-to-fabius-251-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/cu31924031002102/page/n299"
+ },
+ "denz:edition/crrj-gifts-and-calling-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.christianunity.va/content/unitacristiani/en/commissione-per-i-rapporti-religiosi-con-l-ebraismo/commissione-per-i-rapporti-religiosi-con-l-ebraismo-crre/documenti-della-commissione/en.html"
+ },
+ "denz:edition/cusa-concordantia-1-15-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/cusa-concordantia-1-15"
+ },
+ "denz:edition/dailly-auctoritate-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/dailly-auctoritate"
+ },
+ "denz:edition/dailly-utrum-indoctus-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/dailly-utrum-indoctus"
+ },
+ "denz:edition/dailly-utrum-indoctus-orig": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/IoannisGersoniiOperaOmnia17281/page/n563"
+ },
+ "denz:edition/denys-auctoritate-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/denys-auctoritate"
+ },
+ "denz:edition/deus-caritas-est-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/benedict-xvi/en/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html"
+ },
+ "denz:edition/dh-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html"
+ },
+ "denz:edition/dilexit-nos-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/francesco/en/encyclicals/documents/20241024-enciclica-dilexit-nos.html"
+ },
+ "denz:edition/dionysius-sabellians-260-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/2809.htm"
+ },
+ "denz:edition/dionysius-sabellians-260-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/selectlibraryofn0004henr/page/n521"
+ },
+ "denz:edition/dv-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html"
+ },
+ "denz:edition/elvira-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n158"
+ },
+ "denz:edition/ephesus-431-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/3810.htm"
+ },
+ "denz:edition/ephesus-431-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/sevenecumenicalc00perc/page/n233"
+ },
+ "denz:edition/escobar-gubernaculum-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/escobar-gubernaculum"
+ },
+ "denz:edition/exultate-deo-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/eugenius-iv/la/documents/bulla-exultate-deo-22-nov-1439.html"
+ },
+ "denz:edition/gaudete-et-exsultate-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/francesco/en/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html"
+ },
+ "denz:edition/ge-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_gravissimum-educationis_en.html"
+ },
+ "denz:edition/gerson-auferibilitate-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/gerson-auferibilitate"
+ },
+ "denz:edition/gerson-sermon-1415-07-21-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/gerson-sermon-1415-07-21"
+ },
+ "denz:edition/gerson-sermon-purification-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/gerson-sermon-purification"
+ },
+ "denz:edition/gregory-to-eulogius-600-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/360210039.htm"
+ },
+ "denz:edition/gregory-to-eulogius-600-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/selectlibraryofn13schaff/page/n63"
+ },
+ "denz:edition/gregory-to-quiricus-601-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/360211067.htm"
+ },
+ "denz:edition/gregory-to-quiricus-601-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/selectlibraryofn13schaff/page/n98"
+ },
+ "denz:edition/gs-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html"
+ },
+ "denz:edition/guide-ac-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/benedict-xvi/en/apost_constitutions/documents/hf_ben-xvi_apc_20091104_anglicanorum-coetibus.html"
+ },
+ "denz:edition/guide-al-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/francesco/en/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html"
+ },
+ "denz:edition/guide-ccc-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+ },
+ "denz:edition/guide-di-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20000806_dominus-iesus_en.html"
+ },
+ "denz:edition/guide-dilexi-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/leo-xiv/en/apost_exhortations/documents/20251004-dilexi-te.html"
+ },
+ "denz:edition/guide-dinf-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_en.html"
+ },
+ "denz:edition/guide-fs-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20231218_fiducia-supplicans_en.html"
+ },
+ "denz:edition/guide-ft-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html"
+ },
+ "denz:edition/guide-iuf-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/leo-xiv/en/apost_letters/documents/20251123-in-unitate-fidei.html"
+ },
+ "denz:edition/guide-jddj-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.ewtn.com/catholicism/library/joint-declaration-on-the-doctrine-of-justification-28863"
+ },
+ "denz:edition/guide-ls-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html"
+ },
+ "denz:edition/guide-mpf-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20251104_mater-populi-fidelis_en.html"
+ },
+ "denz:edition/guide-mq-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/paul-vi/la/motu_proprio/documents/hf_p-vi_motu-proprio_19720815_ministeria-quaedam.html"
+ },
+ "denz:edition/guide-sp-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/benedict-xvi/en/motu_proprio/documents/hf_ben-xvi_motu-proprio_20070707_summorum-pontificum.html"
+ },
+ "denz:edition/guide-spd-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/francesco/en/motu_proprio/documents/papa-francesco-motu-proprio-20210110_spiritus-domini.html"
+ },
+ "denz:edition/guide-tc-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/francesco/en/motu_proprio/documents/20210716-motu-proprio-traditionis-custodes.html"
+ },
+ "denz:edition/hormisdas-sicut-rationi-520-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/sacrorumconcilio0008joan/page/n262"
+ },
+ "denz:edition/humani-generis-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/pius-xii/en/encyclicals/documents/hf_p-xii_enc_12081950_humani-generis.html"
+ },
+ "denz:edition/im-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19631204_inter-mirifica_en.html"
+ },
+ "denz:edition/import-acd-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/speeches/1994/november/documents/hf_jp-ii_spe_19941111_dichiarazione-cristologica.html"
+ },
+ "denz:edition/import-as-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/motu_proprio/documents/hf_jp-ii_motu-proprio_22071998_apostolos-suos.html"
+ },
+ "denz:edition/import-atf-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/motu_proprio/documents/hf_jp-ii_motu-proprio_30061998_ad-tuendam-fidem.html"
+ },
+ "denz:edition/import-bom-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/paul-vi/en/speeches/1964/documents/hf_p-vi_spe_19641203_other-religions.html"
+ },
+ "denz:edition/import-ca-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html"
+ },
+ "denz:edition/import-cl-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_30121988_christifideles-laici.html"
+ },
+ "denz:edition/import-cn-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_28051992_communionis-notio_en.html"
+ },
+ "denz:edition/import-cpg-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/paul-vi/en/motu_proprio/documents/hf_p-vi_motu-proprio_19680630_credo.html"
+ },
+ "denz:edition/import-ct-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_16101979_catechesi-tradendae.html"
+ },
+ "denz:edition/import-dc-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/letters/1980/documents/hf_jp-ii_let_19800224_dominicae-cenae.html"
+ },
+ "denz:edition/import-dcpf-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_1998_professio-fidei_en.html"
+ },
+ "denz:edition/import-dd-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/1998/documents/hf_jp-ii_apl_05071998_dies-domini.html"
+ },
+ "denz:edition/import-dea-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/ccatheduc/documents/rc_con_ccatheduc_doc_31031998_directorium-diaconi_en.html"
+ },
+ "denz:edition/import-dev-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_18051986_dominum-et-vivificantem.html"
+ },
+ "denz:edition/import-dm-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html"
+ },
+ "denz:edition/import-dp-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/pontifical_councils/interelg/documents/rc_pc_interelg_doc_19051991_dialogue-and-proclamatio_en.html"
+ },
+ "denz:edition/import-ds-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/1987/documents/hf_jp-ii_apl_19871204_duodecim-saeculum.html"
+ },
+ "denz:edition/import-dver-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19900524_theologian-vocation_en.html"
+ },
+ "denz:edition/import-dvi-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19870222_respect-for-human-life_en.html"
+ },
+ "denz:edition/import-eam-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_22011999_ecclesia-in-america.html"
+ },
+ "denz:edition/import-eas-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_06111999_ecclesia-in-asia.html"
+ },
+ "denz:edition/import-edm-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/pontifical_councils/laity/documents/rc_con_interdic_doc_15081997_en.html"
+ },
+ "denz:edition/import-en-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/paul-vi/en/apost_exhortations/documents/hf_p-vi_exh_19751208_evangelii-nuntiandi.html"
+ },
+ "denz:edition/import-es-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/paul-vi/en/encyclicals/documents/hf_p-vi_enc_06081964_ecclesiam.html"
+ },
+ "denz:edition/import-esc-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19790517_escatologia_en.html"
+ },
+ "denz:edition/import-ev-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html"
+ },
+ "denz:edition/import-fc-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html"
+ },
+ "denz:edition/import-fr-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html"
+ },
+ "denz:edition/import-gs94-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/letters/1994/documents/hf_jp-ii_let_02021994_families.html"
+ },
+ "denz:edition/import-hl-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/ccatheduc/documents/rc_con_ccatheduc_doc_19831101_sexual-education_en.html"
+ },
+ "denz:edition/import-hp-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19861001_homosexual-persons_en.html"
+ },
+ "denz:edition/import-hung-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/pontifical_councils/corunum/documents/rc_pc_corunum_doc_04101996_world-hunger_en.html"
+ },
+ "denz:edition/import-hv-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/paul-vi/en/encyclicals/documents/hf_p-vi_enc_25071968_humanae-vitae.html"
+ },
+ "denz:edition/import-id-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/paul-vi/en/apost_constitutions/documents/hf_p-vi_apc_01011967_indulgentiarum-doctrina.html"
+ },
+ "denz:edition/import-ieb-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19800505_eutanasia_en.html"
+ },
+ "denz:edition/import-ii-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19761015_inter-insigniores_en.html"
+ },
+ "denz:edition/import-imp-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19770513_impotentia_en.html"
+ },
+ "denz:edition/import-lc-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19860322_freedom-liberation_en.html"
+ },
+ "denz:edition/import-le-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html"
+ },
+ "denz:edition/import-ln-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19840806_theology-liberation_en.html"
+ },
+ "denz:edition/import-lp79-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/letters/1979/documents/hf_jp-ii_let_19790409_sacerdoti-giovedi-santo.html"
+ },
+ "denz:edition/import-lw-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/letters/1995/documents/hf_jp-ii_let_29061995_women.html"
+ },
+ "denz:edition/import-mc-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/paul-vi/en/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html"
+ },
+ "denz:edition/import-md-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/1988/documents/hf_jp-ii_apl_15081988_mulieris-dignitatem.html"
+ },
+ "denz:edition/import-mec-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19730705_mysterium-ecclesiae_en.html"
+ },
+ "denz:edition/import-mf-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/paul-vi/en/encyclicals/documents/hf_p-vi_enc_03091965_mysterium.html"
+ },
+ "denz:edition/import-mfd-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19720221_mysterium-filii-dei_en.html"
+ },
+ "denz:edition/import-oa-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/paul-vi/en/apost_letters/documents/hf_p-vi_apl_19710514_octogesima-adveniens.html"
+ },
+ "denz:edition/import-ol-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/1995/documents/hf_jp-ii_apl_19950502_orientale-lumen.html"
+ },
+ "denz:edition/import-os-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/1994/documents/hf_jp-ii_apl_19940522_ordinatio-sacerdotalis.html"
+ },
+ "denz:edition/import-pa-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19801020_pastoralis_actio_en.html"
+ },
+ "denz:edition/import-pdv-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html"
+ },
+ "denz:edition/import-pf-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19880701_professio-fidei_en.html"
+ },
+ "denz:edition/import-ph-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19751229_persona-humana_en.html"
+ },
+ "denz:edition/import-popp-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/paul-vi/en/encyclicals/documents/hf_p-vi_enc_26031967_populorum.html"
+ },
+ "denz:edition/import-psp-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19981031_primato-successore-pietro_en.html"
+ },
+ "denz:edition/import-pue-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/speeches/1979/january/documents/hf_jp-ii_spe_19790128_messico-puebla-episc-latam.html"
+ },
+ "denz:edition/import-qda-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19741118_declaration-abortion_en.html"
+ },
+ "denz:edition/import-rcd-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_14091994_rec-holy-comm-by-divorced_en.html"
+ },
+ "denz:edition/import-rdos-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19951028_dubium-ordinatio-sac_en.html"
+ },
+ "denz:edition/import-rh-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html"
+ },
+ "denz:edition/import-rm-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_07121990_redemptoris-missio.html"
+ },
+ "denz:edition/import-rma-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html"
+ },
+ "denz:edition/import-rp-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html"
+ },
+ "denz:edition/import-sa-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_19850602_slavorum-apostoli.html"
+ },
+ "denz:edition/import-sac-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/paul-vi/en/encyclicals/documents/hf_p-vi_enc_24061967_sacerdotalis.html"
+ },
+ "denz:edition/import-sap-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/apost_constitutions/documents/hf_jp-ii_apc_15041979_sapientia-christiana.html"
+ },
+ "denz:edition/import-sdl-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/apost_constitutions/documents/hf_jp-ii_apc_25011983_sacrae-disciplinae-leges.html"
+ },
+ "denz:edition/import-shen-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/paul-vi/en/speeches/1973/may/documents/hf_p-vi_spe_19730510_dichiarazione-comune.html"
+ },
+ "denz:edition/import-smin-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19830806_sacerdotium-ministeriale_en.html"
+ },
+ "denz:edition/import-srs-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_30121987_sollicitudo-rei-socialis.html"
+ },
+ "denz:edition/import-sui-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/paul-vi/en/apost_constitutions/documents/hf_p-vi_apc_19721130_sacram-unctionem.html"
+ },
+ "denz:edition/import-tma-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/1994/documents/hf_jp-ii_apl_19941110_tertio-millennio-adveniente.html"
+ },
+ "denz:edition/import-uus-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_25051995_ut-unum-sint.html"
+ },
+ "denz:edition/import-vad-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/pontifical_councils/family/documents/rc_pc_family_doc_12021997_vademecum_en.html"
+ },
+ "denz:edition/import-vqa-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/1988/documents/hf_jp-ii_apl_19881204_vicesimus-quintus-annus.html"
+ },
+ "denz:edition/import-vs-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html"
+ },
+ "denz:edition/incarnationis-mysterium-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/bulls/documents/hf_jp-ii_doc_19981129_bolla-incarnationis-mysterium.html"
+ },
+ "denz:edition/indiculus-gratia-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/patrologiaecur51mign/page/n106"
+ },
+ "denz:edition/innocent-in-requirendis-417-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/patrologiaecursu20mign/page/n291"
+ },
+ "denz:edition/innocent-to-decentius-416-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n327"
+ },
+ "denz:edition/innocent-to-exuperius-405-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n331"
+ },
+ "denz:edition/innocent-to-victricius-404-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n329"
+ },
+ "denz:edition/itc-unbaptised-infants-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_con_cfaith_doc_20070419_un-baptised-infants_en.html"
+ },
+ "denz:edition/julius-to-eusebians-341-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/28081.htm"
+ },
+ "denz:edition/julius-to-eusebians-341-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/selectlibraryofn0004henr/page/n407"
+ },
+ "denz:edition/justinian-origen-543-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/3812.htm"
+ },
+ "denz:edition/justinian-origen-543-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/sevenecumenicalc00perc/page/n362"
+ },
+ "denz:edition/kleutgen-relatio-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/kleutgen-relatio"
+ },
+ "denz:edition/kleutgen-relatio-orig": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://gallica.bnf.fr/ark:/12148/bpt6k516404/f170.item"
+ },
+ "denz:edition/laetentur-caeli-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/eugenius-iv/la/documents/bulla-laetentur-caeli-6-iulii-1439.html"
+ },
+ "denz:edition/lateran-649-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.jstor.org/stable/jj.38238618"
+ },
+ "denz:edition/laudate-deum-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/francesco/en/apost_exhortations/documents/20231004-laudate-deum.html"
+ },
+ "denz:edition/leo-to-theodore-452-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/3604108.htm"
+ },
+ "denz:edition/leo-to-theodore-452-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/selectlibraryofn12scha/page/n125"
+ },
+ "denz:edition/lg-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html"
+ },
+ "denz:edition/lumen-fidei-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html"
+ },
+ "denz:edition/mediator-dei-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/pius-xii/en/encyclicals/documents/hf_p-xii_enc_20111947_mediator-dei.html"
+ },
+ "denz:edition/molanus-new-explanation-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/molanus-new-explanation"
+ },
+ "denz:edition/molanus-private-thoughts-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/molanus-private-thoughts"
+ },
+ "denz:edition/moyses-vir-dei-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/eugenius-iv/la/documents/decretum-moyses-vir-4-sept-1439.html"
+ },
+ "denz:edition/multa-et-admirabilia-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.papalencyclicals.net/councils/ecum17.htm"
+ },
+ "denz:edition/na-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html"
+ },
+ "denz:edition/nicaea-i-325-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/3801.htm"
+ },
+ "denz:edition/nicaea-i-325-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/sevenecumenicalc00perc/page/n43"
+ },
+ "denz:edition/nicaea-ii-787-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/3819.htm"
+ },
+ "denz:edition/nicaea-ii-787-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/sevenecumenicalc00perc/page/n563"
+ },
+ "denz:edition/nicole-unity-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/nicole-unity"
+ },
+ "denz:edition/nicole-unity-orig": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://books.google.com/books?id=2RFcAAAAQAAJ"
+ },
+ "denz:edition/oe-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html"
+ },
+ "denz:edition/orange-ii-529-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/sacrorumconcilio0008joan/page/n354"
+ },
+ "denz:edition/ot-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19651028_optatam-totius_en.html"
+ },
+ "denz:edition/palomar-quaestio-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/palomar-quaestio"
+ },
+ "denz:edition/palomar-quaestio-orig": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.digitale-sammlungen.de/en/view/bsb10031708?page=434,435"
+ },
+ "denz:edition/pastor-aeternus-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/archive/hist_councils/i-vatican-council/documents/vat-i_const_18700718_pastor-aeternus_la.html"
+ },
+ "denz:edition/pc-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19651028_perfectae-caritatis_en.html"
+ },
+ "denz:edition/po-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19651207_presbyterorum-ordinis_en.html"
+ },
+ "denz:edition/quas-primas-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_11121925_quas-primas.html"
+ },
+ "denz:edition/rerum-novarum-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html"
+ },
+ "denz:edition/richer-defensio-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/richer-defensio"
+ },
+ "denz:edition/richer-gerson-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/richer-gerson"
+ },
+ "denz:edition/richer-libellus-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/richer-libellus"
+ },
+ "denz:edition/rosarium-virginis-mariae-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/2002/documents/hf_jp-ii_apl_20021016_rosarium-virginis-mariae.html"
+ },
+ "denz:edition/sacramentum-caritatis-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/benedict-xvi/en/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html"
+ },
+ "denz:edition/salvifici-doloris-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html"
+ },
+ "denz:edition/sardica-343-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/3815.htm"
+ },
+ "denz:edition/sardica-343-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/sevenecumenicalc00perc/page/n457"
+ },
+ "denz:edition/sc-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html"
+ },
+ "denz:edition/siricius-to-himerius-385-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n322"
+ },
+ "denz:edition/statius-assertions-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/statius-assertions"
+ },
+ "denz:edition/statius-assertions-orig": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/actaconciliicons02counuoft/page/704"
+ },
+ "denz:edition/stephen-baptism-256-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/050673.htm"
+ },
+ "denz:edition/stephen-baptism-256-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/antenicenefather05robeuoft/page/n418"
+ },
+ "denz:edition/stephen-prague-sermon-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/stephen-prague-sermon"
+ },
+ "denz:edition/tamburini-praelectiones-2-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/tamburini-praelectiones-2"
+ },
+ "denz:edition/tamburini-praelectiones-3-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/tamburini-praelectiones-3"
+ },
+ "denz:edition/tamburini-praelectiones-4-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/tamburini-praelectiones-4"
+ },
+ "denz:edition/tamburini-vera-idea-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/tamburini-vera-idea"
+ },
+ "denz:edition/toledo-xi-675-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n233"
+ },
+ "denz:edition/toledo-xv-688-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n262"
+ },
+ "denz:edition/toledo-xvi-693-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n271"
+ },
+ "denz:edition/tome-of-damasus-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n321"
+ },
+ "denz:edition/tome-of-leo-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/3604028.htm"
+ },
+ "denz:edition/tome-of-leo-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/3811.htm"
+ },
+ "denz:edition/torquemada-summa-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/torquemada-summa"
+ },
+ "denz:edition/trautmansdorf-toleration-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/trautmansdorf-toleration"
+ },
+ "denz:edition/ugoni-synodia-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/ugoni-synodia"
+ },
+ "denz:edition/ugoni-synodia-orig": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.digitale-sammlungen.de/en/view/bsb10142954?page=2,3"
+ },
+ "denz:edition/ur-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html"
+ },
+ "denz:edition/vigilius-decretal-553-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.newadvent.org/fathers/3812.htm"
+ },
+ "denz:edition/vigilius-decretal-553-1": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/sevenecumenicalc00perc/page/n339"
+ },
+ "denz:edition/vita-consecrata-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_25031996_vita-consecrata.html"
+ },
+ "denz:edition/zabarella-schism-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/zabarella-schism"
+ },
+ "denz:edition/zinelli-relatio-en": {
+  "hold": "Obtain permission extending to Atrium",
+  "source": "https://jcalepos146.github.io/denzinger/sources/#/work/zinelli-relatio"
+ },
+ "denz:edition/zosimus-quamvis-patrum-418-0": {
+  "hold": "Require matching dated transcription or wider permission",
+  "source": "https://archive.org/details/patrologiaecursu20mign/page/n339"
+ },
+ "fig:edition/dr-1899": {
+  "basis": "pd-us",
+  "local": "texts/65ffc9eff384c1c8ffe1cbd2bf58964b228f8057c516ac7594196068f6a65c4b.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/8300/pg8300.txt",
+  "original": "65ffc9eff384c1c8ffe1cbd2bf58964b228f8057c516ac7594196068f6a65c4b",
+  "sha256": "65ffc9eff384c1c8ffe1cbd2bf58964b228f8057c516ac7594196068f6a65c4b",
+  "source": "https://www.gutenberg.org/ebooks/8300",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "fig:edition/testamento-velho": {
+  "hold": "Require specific source volume",
+  "source": "https://archive.org/search?query=creator%3A%22Pereira+de+Figueiredo%2C+Antonio%2C+1725-1797%22"
+ },
+ "lect:edition/ambrosian-1954": {
+  "hold": "Separate historical readings from modern editorial material",
+  "source": "https://archive.org/details/missale-ambrosianum-1954"
+ },
+ "lect:edition/bcp1549": {
+  "hold": "Separate historical readings from modern editorial material",
+  "source": "https://github.com/jcalepos146/LECTIONARIUM/blob/main/data/bcp1549.json"
+ },
+ "lect:edition/bcp1552": {
+  "hold": "Separate historical readings from modern editorial material",
+  "source": "https://github.com/jcalepos146/LECTIONARIUM/blob/main/data/bcp1552.json"
+ },
+ "lect:edition/bcp1559": {
+  "hold": "Separate historical readings from modern editorial material",
+  "source": "https://github.com/jcalepos146/LECTIONARIUM/blob/main/data/bcp1559.json"
+ },
+ "lect:edition/bcp1662": {
+  "hold": "Separate historical readings from modern editorial material",
+  "source": "https://github.com/jcalepos146/LECTIONARIUM/blob/main/data/bcp1662.json"
+ },
+ "lect:edition/bcp1784": {
+  "hold": "Separate historical readings from modern editorial material",
+  "source": "https://github.com/jcalepos146/LECTIONARIUM/blob/main/data/bcp1784.json"
+ },
+ "lect:edition/bcp1784-psalter": {
+  "hold": "Separate historical readings from modern editorial material",
+  "source": "https://github.com/jcalepos146/LECTIONARIUM/blob/main/data/bcp1784-psalter.json"
+ },
+ "lect:edition/bcp1918": {
+  "hold": "Separate historical readings from modern editorial material",
+  "source": "https://github.com/jcalepos146/LECTIONARIUM/blob/main/data/bcp1918.json"
+ },
+ "lect:edition/bcp1928": {
+  "hold": "Separate historical readings from modern editorial material",
+  "source": "https://github.com/jcalepos146/LECTIONARIUM/blob/main/data/bcp1928.json"
+ },
+ "lect:edition/bcp1929": {
+  "hold": "Separate historical readings from modern editorial material",
+  "source": "https://github.com/jcalepos146/LECTIONARIUM/blob/main/data/bcp1929.json"
+ },
+ "lect:edition/bcp1979": {
+  "hold": "Separate historical readings from modern editorial material",
+  "source": "https://github.com/jcalepos146/LECTIONARIUM/blob/main/data/bcp1979.json"
+ },
+ "lect:edition/bcp1979-lectionary": {
+  "hold": "Separate historical readings from modern editorial material",
+  "source": "https://justus.anglican.org/resources/bcp/lectionary.pdf"
+ },
+ "lect:edition/bcp1979-occasions": {
+  "hold": "Separate historical readings from modern editorial material",
+  "source": "https://justus.anglican.org/resources/bcp/lectionary.pdf"
+ },
+ "lect:edition/byz-liturgy": {
+  "hold": "Separate historical readings from modern editorial material",
+  "source": "https://archive.org/details/cu31924029363128"
+ },
+ "lect:edition/coptic-lectionary": {
+  "hold": "Separate historical readings from modern editorial material",
+  "source": "https://github.com/pierresaid/katameros-api"
+ },
+ "lect:edition/dayhours": {
+  "hold": "Separate historical readings from modern editorial material",
+  "source": "https://archive.org/details/thedayhours00unknuoft"
+ },
+ "lect:edition/eastsyriac-1894": {
+  "hold": "Separate historical readings from modern editorial material",
+  "source": "https://archive.org/details/eastsyriandailyo00macluoft/page/264"
+ },
+ "lect:edition/lutheran-csb": {
+  "hold": "Separate historical readings from modern editorial material",
+  "source": "https://github.com/jcalepos146/LECTIONARIUM/blob/main/data/lutheran-csb.json"
+ },
+ "lect:edition/mercersburg": {
+  "hold": "Separate historical readings from modern editorial material",
+  "source": "https://github.com/jcalepos146/LECTIONARIUM/blob/main/data/mercersburg.json"
+ },
+ "lect:edition/monastic-build": {
+  "hold": "Separate historical readings from modern editorial material",
+  "source": "https://github.com/DivinumOfficium/divinum-officium"
+ },
+ "lect:edition/ordo-rites": {
+  "hold": "Separate historical readings from modern editorial material",
+  "source": "https://github.com/jcalepos146/LECTIONARIUM/blob/main/data/ordo-rites.json"
+ },
+ "lect:edition/rca1882-lessons": {
+  "hold": "Separate historical readings from modern editorial material",
+  "source": "https://github.com/jcalepos146/LECTIONARIUM/blob/main/data/rca1882-lessons.json"
+ },
+ "lect:edition/votive-trad": {
+  "hold": "Separate historical readings from modern editorial material",
+  "source": "https://github.com/DivinumOfficium/divinum-officium"
+ },
+ "prdl:edition/1-0": {
+  "basis": "pd-us",
+  "local": "texts/a1e35c9f41d978f7b3257f9115b59acfd2a80c41ae11736628710b773cef1003.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/64392/pg64392.txt",
+  "original": "a1e35c9f41d978f7b3257f9115b59acfd2a80c41ae11736628710b773cef1003",
+  "sha256": "a1e35c9f41d978f7b3257f9115b59acfd2a80c41ae11736628710b773cef1003",
+  "source": "https://www.gutenberg.org/ebooks/64392",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/1-1": {
+  "basis": "pd-us",
+  "local": "texts/7318da7684a4b9e9cf55bd7d0eb0da19c16dec59117ff51cda2050f5f601f9e9.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/45001/pg45001.txt",
+  "original": "7318da7684a4b9e9cf55bd7d0eb0da19c16dec59117ff51cda2050f5f601f9e9",
+  "sha256": "7318da7684a4b9e9cf55bd7d0eb0da19c16dec59117ff51cda2050f5f601f9e9",
+  "source": "https://www.gutenberg.org/ebooks/45001",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/1-2": {
+  "basis": "cc0",
+  "local": "texts/e5496d194e9f3cc34b77a78c8a7ec9aba91a85e0e01731a81cc13e29813f94e2.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A17659/master/A17659.xml",
+  "original": "8b57de61bc21343ca685abc8c4c1a6b128f955d81c1faf87e0836887ffc046dc",
+  "sha256": "e5496d194e9f3cc34b77a78c8a7ec9aba91a85e0e01731a81cc13e29813f94e2",
+  "source": "https://github.com/textcreationpartnership/A17659",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/1-3": {
+  "basis": "cc0",
+  "local": "texts/5935558ccdf2ef926c921ef78f634d03adce127e07fb116e7941fb34a17cc059.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A17662/master/A17662.xml",
+  "original": "90124aa3bf17f7dcb5cab40719ed362c91c0018194b7397884b58f6b10daf5a4",
+  "sha256": "5935558ccdf2ef926c921ef78f634d03adce127e07fb116e7941fb34a17cc059",
+  "source": "https://github.com/textcreationpartnership/A17662",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/1118-0": {
+  "basis": "pd-us",
+  "local": "texts/0f9ea80219fd1f8a7602c49165c7fb600b345bccd59c8c0fb801ae9afde12375.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/20/pg20.txt",
+  "original": "0f9ea80219fd1f8a7602c49165c7fb600b345bccd59c8c0fb801ae9afde12375",
+  "sha256": "0f9ea80219fd1f8a7602c49165c7fb600b345bccd59c8c0fb801ae9afde12375",
+  "source": "https://www.gutenberg.org/ebooks/20",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/113-0": {
+  "basis": "cc0",
+  "local": "texts/beafd46d0f21d3cada3bac281fe48f3c18e9793a627c26a1b1b8bd42c2df94d8.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A25280/master/A25280.xml",
+  "original": "5cec7783350e793bcf2a33d25769335e5c017cb1e7196607cbf8ed5cbd533e4e",
+  "sha256": "beafd46d0f21d3cada3bac281fe48f3c18e9793a627c26a1b1b8bd42c2df94d8",
+  "source": "https://github.com/textcreationpartnership/A25280",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/113-1": {
+  "basis": "cc0",
+  "local": "texts/021f642337e89ed54d51f65b0ae29589da8fb6de8713be75c54e6b337767900a.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A25291/master/A25291.xml",
+  "original": "a0ae970efd52b9f16ae27173541277b00006a2d0ccb8135e6d68fe755a8fac57",
+  "sha256": "021f642337e89ed54d51f65b0ae29589da8fb6de8713be75c54e6b337767900a",
+  "source": "https://github.com/textcreationpartnership/A25291",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/12-0": {
+  "basis": "cc0",
+  "local": "texts/1c6a37e7f86b9bd21a6d008fa7e815f36079b87439540838429f3e675ea788b2.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A07972/master/A07972.xml",
+  "original": "b8fed73e614cdd2eb29b55a3862e3e97ddd2e1499347e487bab69cd4ed4d75f1",
+  "sha256": "1c6a37e7f86b9bd21a6d008fa7e815f36079b87439540838429f3e675ea788b2",
+  "source": "https://github.com/textcreationpartnership/A07972",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/12-1": {
+  "basis": "cc0",
+  "local": "texts/58b35152f811552ac242d5654e2a78e484aa1214dbcd6057337c35fde995d988.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A08025/master/A08025.xml",
+  "original": "f26665b7f6ce357cf7c326aeca6cd81d40335242bf85553a285741ac1fa2d1d5",
+  "sha256": "58b35152f811552ac242d5654e2a78e484aa1214dbcd6057337c35fde995d988",
+  "source": "https://github.com/textcreationpartnership/A08025",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/1207-0": {
+  "reuse": "bc:edition/pg-17611",
+  "sha256": "c9443221a31768991db4bbe37e6ed035b278143a6728af64dc8ba0cf8e79154d",
+  "source": "https://www.gutenberg.org/ebooks/17611"
+ },
+ "prdl:edition/1207-1": {
+  "reuse": "bc:edition/pg-17897",
+  "sha256": "9722b299e1a91c43f989a282ebd857c92fdde442611035cba002f94b817c2be0",
+  "source": "https://www.gutenberg.org/ebooks/17897"
+ },
+ "prdl:edition/1207-2": {
+  "reuse": "bc:edition/pg-18755",
+  "sha256": "eeea1030b31e6c5d4b6fb7522770f108902d704cb2eee56bae1b10b1afa57b6f",
+  "source": "https://www.gutenberg.org/ebooks/18755"
+ },
+ "prdl:edition/1207-3": {
+  "reuse": "bc:edition/pg-19950",
+  "sha256": "4adb238f7c98be1c4c7d71275d29d479d923d2c447d16a692365c79ada81cdb5",
+  "source": "https://www.gutenberg.org/ebooks/19950"
+ },
+ "prdl:edition/1207-4": {
+  "reuse": "bc:edition/ia-summa-supplement",
+  "sha256": "0b924be164199ec94207cc66fe0e3712f2a0325d09c71ea4da60dd073e2b0586",
+  "source": "https://archive.org/details/summatheologicao0000unse_f4n0"
+ },
+ "prdl:edition/1207-5": {
+  "reuse": "bc:edition/pg-22295",
+  "sha256": "97039fc2a806568693df12797f12e0db2cf98f1213dfdddc7a0c8e9dd25c217b",
+  "source": "https://www.gutenberg.org/ebooks/22295"
+ },
+ "prdl:edition/1215-0": {
+  "reuse": "bc:edition/pg-3296",
+  "sha256": "ef3fa6267968c875def9091a1882d14b525a85bbf6996a3e2f130a775b2e22d2",
+  "source": "https://www.gutenberg.org/ebooks/3296"
+ },
+ "prdl:edition/1215-1": {
+  "reuse": "bc:edition/ccel-npnf102-doctrine",
+  "sha256": "3d3f5411ae851572805e2a1ee62b0073d27fb85c2cb6af1c852968d1c6e8caad",
+  "source": "https://www.ccel.org/ccel/schaff/npnf102.html"
+ },
+ "prdl:edition/1215-2": {
+  "reuse": "bc:edition/pg-45304-r2",
+  "sha256": "b2a9719643be8f95040f7e31350a0ee88c4869da768abc66529073d2e40863a6",
+  "source": "https://bibliothecacatholica.com/credits/#ed-pg-45304-r2"
+ },
+ "prdl:edition/1215-3": {
+  "reuse": "bc:edition/pg-45305",
+  "sha256": "612d851c4be99c3684110c67e796af572d7bd75503b8e87d94004ddc76310e5f",
+  "source": "https://www.gutenberg.org/ebooks/45305"
+ },
+ "prdl:edition/133-0": {
+  "basis": "cc0",
+  "local": "texts/259b88be9c6e2b344bda9c0ad39e4bfa04bc0e72f85618870f49ab9b0c5b3898.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A26862/master/A26862.xml",
+  "original": "dd379d4df945dee12b6c363d5a16483d0214349a2da995ab042af9f6a50e9d1d",
+  "sha256": "259b88be9c6e2b344bda9c0ad39e4bfa04bc0e72f85618870f49ab9b0c5b3898",
+  "source": "https://github.com/textcreationpartnership/A26862",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/133-1": {
+  "basis": "cc0",
+  "local": "texts/43b3af6ea2833d2e733901d3a8403314c84ec29f8e7c3ca4f0ead3bc6871c537.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A26974/master/A26974.xml",
+  "original": "2baf288e035675599fedd54afa71a147d7e93bf2e67e789b0e87a4825181d9b3",
+  "sha256": "43b3af6ea2833d2e733901d3a8403314c84ec29f8e7c3ca4f0ead3bc6871c537",
+  "source": "https://github.com/textcreationpartnership/A26974",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/133-2": {
+  "basis": "cc0",
+  "local": "texts/6490cd2e184b2e5da3d0311532453b76298d78fc1ffbb1853b4ae8cd568e8638.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A26977/master/A26977.xml",
+  "original": "d5ab99a7e010c5027615c7ef2ca6d2cf3ea65b1096e7fd1f1b6f3efe8e1a1ca9",
+  "sha256": "6490cd2e184b2e5da3d0311532453b76298d78fc1ffbb1853b4ae8cd568e8638",
+  "source": "https://github.com/textcreationpartnership/A26977",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/133-3": {
+  "basis": "cc0",
+  "local": "texts/4a858aa7ddf704cd8a6dac2d157bdd88444a8d169a3027c809597319b7b0ac0a.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A27017/master/A27017.xml",
+  "original": "8bf6c70d87f1506b6886a501a070203a352d99f3010957d732439fafa84e0005",
+  "sha256": "4a858aa7ddf704cd8a6dac2d157bdd88444a8d169a3027c809597319b7b0ac0a",
+  "source": "https://github.com/textcreationpartnership/A27017",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/133-4": {
+  "basis": "cc0",
+  "local": "texts/0696573203671fe872073279075cff66dfbd367022cfee40eb5f359c56bcb7c2.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A27064/master/A27064.xml",
+  "original": "3748edd678bee3f80d7e4c6b62eb522d9a2d927c504ca6589c069a52d0099003",
+  "sha256": "0696573203671fe872073279075cff66dfbd367022cfee40eb5f359c56bcb7c2",
+  "source": "https://github.com/textcreationpartnership/A27064",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/133-5": {
+  "basis": "cc0",
+  "local": "texts/37450c7bebfa4f1b4e5fd7baeceaca9bf6b3eab068d5ad7e36559b20fdff703e.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A26951/master/A26951.xml",
+  "original": "8c03b1b5f7fc6844ab7038672d75164a1e0f8668d52055e3a9f403f51905ff53",
+  "sha256": "37450c7bebfa4f1b4e5fd7baeceaca9bf6b3eab068d5ad7e36559b20fdff703e",
+  "source": "https://github.com/textcreationpartnership/A26951",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/1391-0": {
+  "basis": "pd-us",
+  "local": "texts/727ef3a46c82f4c2701582032e39344d51a58deb73572a36780416d67fcbd77e.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/39452/pg39452.txt",
+  "original": "727ef3a46c82f4c2701582032e39344d51a58deb73572a36780416d67fcbd77e",
+  "sha256": "727ef3a46c82f4c2701582032e39344d51a58deb73572a36780416d67fcbd77e",
+  "source": "https://www.gutenberg.org/ebooks/39452",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/1391-1": {
+  "basis": "pd-us",
+  "local": "texts/d8a435e82bc4b95b81a19cf3adb412c920098099f16fe920b6fa646d012d1dbb.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/654/pg654.txt",
+  "original": "d8a435e82bc4b95b81a19cf3adb412c920098099f16fe920b6fa646d012d1dbb",
+  "sha256": "d8a435e82bc4b95b81a19cf3adb412c920098099f16fe920b6fa646d012d1dbb",
+  "source": "https://www.gutenberg.org/ebooks/654",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/175-0": {
+  "basis": "cc0",
+  "local": "texts/00b4cfee6fb8d6e03e81daa4716d6edcfb45fac5ad12393f61679ba5671d4012.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A17216/master/A17216.xml",
+  "original": "e6bed064f48282f747a0f3af51e927ded971d1a4e206fabe0b47ef028208d047",
+  "sha256": "00b4cfee6fb8d6e03e81daa4716d6edcfb45fac5ad12393f61679ba5671d4012",
+  "source": "https://github.com/textcreationpartnership/A17216",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/262-0": {
+  "basis": "cc0",
+  "local": "texts/b8e72aa0cb584e370817b30c8a1fcee51e6fa101579db877f9bbbf0e77588e41.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A15877/master/A15877.xml",
+  "original": "92f5a30b7700b8f6221dd18efff5cff2469c1a9981f5d4f9a78f02cb0a484f2b",
+  "sha256": "b8e72aa0cb584e370817b30c8a1fcee51e6fa101579db877f9bbbf0e77588e41",
+  "source": "https://github.com/textcreationpartnership/A15877",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/267-0": {
+  "basis": "pd-us",
+  "local": "texts/39f34350045b3d857222e9352a6075272236515ad77eb97769ae46e6fadf9bfa.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/34632/pg34632.txt",
+  "original": "39f34350045b3d857222e9352a6075272236515ad77eb97769ae46e6fadf9bfa",
+  "sha256": "39f34350045b3d857222e9352a6075272236515ad77eb97769ae46e6fadf9bfa",
+  "source": "https://www.gutenberg.org/ebooks/34632",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/3016-0": {
+  "basis": "pd-us",
+  "local": "texts/5b8ca0a9ae0cad6764d778cbba2e268a849faebcae0f4da547f08a793eea2c03.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/59743/pg59743.txt",
+  "original": "5b8ca0a9ae0cad6764d778cbba2e268a849faebcae0f4da547f08a793eea2c03",
+  "sha256": "5b8ca0a9ae0cad6764d778cbba2e268a849faebcae0f4da547f08a793eea2c03",
+  "source": "https://www.gutenberg.org/ebooks/59743",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/3016-1": {
+  "basis": "pd-us",
+  "local": "texts/8fd534e8b301eb160c559e8bf9aeb2532429a52a537fe342d33a492df12e8352.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/63452/pg63452.txt",
+  "original": "8fd534e8b301eb160c559e8bf9aeb2532429a52a537fe342d33a492df12e8352",
+  "sha256": "8fd534e8b301eb160c559e8bf9aeb2532429a52a537fe342d33a492df12e8352",
+  "source": "https://www.gutenberg.org/ebooks/63452",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/3016-10": {
+  "basis": "pd-us",
+  "local": "texts/123478eda2b5b11f6d79e322af1829757b8826812c69bdd66a8c70e05c2d2108.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/73617/pg73617.txt",
+  "original": "123478eda2b5b11f6d79e322af1829757b8826812c69bdd66a8c70e05c2d2108",
+  "sha256": "123478eda2b5b11f6d79e322af1829757b8826812c69bdd66a8c70e05c2d2108",
+  "source": "https://www.gutenberg.org/ebooks/73617",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/3016-11": {
+  "basis": "pd-us",
+  "local": "texts/fc611b65e7380f400d3c786eba1f68b6d549f0643069c0f54573a6242de1496b.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/73657/pg73657.txt",
+  "original": "fc611b65e7380f400d3c786eba1f68b6d549f0643069c0f54573a6242de1496b",
+  "sha256": "fc611b65e7380f400d3c786eba1f68b6d549f0643069c0f54573a6242de1496b",
+  "source": "https://www.gutenberg.org/ebooks/73657",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/3016-12": {
+  "basis": "pd-us",
+  "local": "texts/c60e21567eeb07efbfb7faa4c496c13daabc2a8e84152e463b680844a74c02e1.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/73797/pg73797.txt",
+  "original": "c60e21567eeb07efbfb7faa4c496c13daabc2a8e84152e463b680844a74c02e1",
+  "sha256": "c60e21567eeb07efbfb7faa4c496c13daabc2a8e84152e463b680844a74c02e1",
+  "source": "https://www.gutenberg.org/ebooks/73797",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/3016-13": {
+  "basis": "pd-us",
+  "local": "texts/efa1ac51b4ea16f95d58a1ba4f11228cc629f588f0907f8e3fcaba3b43a6dfae.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/73833/pg73833.txt",
+  "original": "efa1ac51b4ea16f95d58a1ba4f11228cc629f588f0907f8e3fcaba3b43a6dfae",
+  "sha256": "efa1ac51b4ea16f95d58a1ba4f11228cc629f588f0907f8e3fcaba3b43a6dfae",
+  "source": "https://www.gutenberg.org/ebooks/73833",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/3016-2": {
+  "basis": "pd-us",
+  "local": "texts/d7a7e53001b25bc611d098d7083f4bdd0fd202c769f870c10f2a2968c9082323.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/63909/pg63909.txt",
+  "original": "d7a7e53001b25bc611d098d7083f4bdd0fd202c769f870c10f2a2968c9082323",
+  "sha256": "d7a7e53001b25bc611d098d7083f4bdd0fd202c769f870c10f2a2968c9082323",
+  "source": "https://www.gutenberg.org/ebooks/63909",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/3016-3": {
+  "basis": "pd-us",
+  "local": "texts/82264a615471e8333445c64af8b7dd7b9e42655f63e68d4e92d101cdc17a87b1.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/68320/pg68320.txt",
+  "original": "82264a615471e8333445c64af8b7dd7b9e42655f63e68d4e92d101cdc17a87b1",
+  "sha256": "82264a615471e8333445c64af8b7dd7b9e42655f63e68d4e92d101cdc17a87b1",
+  "source": "https://www.gutenberg.org/ebooks/68320",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/3016-4": {
+  "basis": "pd-us",
+  "local": "texts/7d1f41fa3bbf19458639e4b28e7573c974c37f3b5b0d2e0d7c17e61d358f38da.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/68742/pg68742.txt",
+  "original": "7d1f41fa3bbf19458639e4b28e7573c974c37f3b5b0d2e0d7c17e61d358f38da",
+  "sha256": "7d1f41fa3bbf19458639e4b28e7573c974c37f3b5b0d2e0d7c17e61d358f38da",
+  "source": "https://www.gutenberg.org/ebooks/68742",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/3016-5": {
+  "basis": "pd-us",
+  "local": "texts/7795a920e69ab5b18d3a35d2094e2de701835e61faec505cb889a43265a60a16.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/71946/pg71946.txt",
+  "original": "7795a920e69ab5b18d3a35d2094e2de701835e61faec505cb889a43265a60a16",
+  "sha256": "7795a920e69ab5b18d3a35d2094e2de701835e61faec505cb889a43265a60a16",
+  "source": "https://www.gutenberg.org/ebooks/71946",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/3016-6": {
+  "basis": "pd-us",
+  "local": "texts/8665eda772551390797c8c92a32cf62e22e3670dbb5437599919a61b241797b6.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/73261/pg73261.txt",
+  "original": "8665eda772551390797c8c92a32cf62e22e3670dbb5437599919a61b241797b6",
+  "sha256": "8665eda772551390797c8c92a32cf62e22e3670dbb5437599919a61b241797b6",
+  "source": "https://www.gutenberg.org/ebooks/73261",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/3016-7": {
+  "basis": "pd-us",
+  "local": "texts/80341370c57dd9244b555294d5ccbe2b430318fe43bd5e98d2ff7a02ab697bc8.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/73353/pg73353.txt",
+  "original": "80341370c57dd9244b555294d5ccbe2b430318fe43bd5e98d2ff7a02ab697bc8",
+  "sha256": "80341370c57dd9244b555294d5ccbe2b430318fe43bd5e98d2ff7a02ab697bc8",
+  "source": "https://www.gutenberg.org/ebooks/73353",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/3016-8": {
+  "basis": "pd-us",
+  "local": "texts/4631deb7eacd0888d49966ea9d541669609d199f4b5b013fadfa17cdded50c8a.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/73419/pg73419.txt",
+  "original": "4631deb7eacd0888d49966ea9d541669609d199f4b5b013fadfa17cdded50c8a",
+  "sha256": "4631deb7eacd0888d49966ea9d541669609d199f4b5b013fadfa17cdded50c8a",
+  "source": "https://www.gutenberg.org/ebooks/73419",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/3016-9": {
+  "basis": "pd-us",
+  "local": "texts/14957036ef1580d3c2d659ae15d7bc9e62ad1775806d5bfa2b64555a8c1bb084.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/73519/pg73519.txt",
+  "original": "14957036ef1580d3c2d659ae15d7bc9e62ad1775806d5bfa2b64555a8c1bb084",
+  "sha256": "14957036ef1580d3c2d659ae15d7bc9e62ad1775806d5bfa2b64555a8c1bb084",
+  "source": "https://www.gutenberg.org/ebooks/73519",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/3074-0": {
+  "reuse": "bc:edition/pg-72411",
+  "sha256": "18684ebb448fe34ec152f2a0645c1d8bd85cd0d1b2281929467833036e74352f",
+  "source": "https://www.gutenberg.org/ebooks/72411"
+ },
+ "prdl:edition/347-0": {
+  "basis": "cc0",
+  "local": "texts/b32ece0ac95d5b02a276114eee2c48ec29cd70399d01b94647dfe35ab264e4d9.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A03585/master/A03585.xml",
+  "original": "74310c45f40fab6179181622472cc676cd06344177cab08ef36be1c1a13c08aa",
+  "sha256": "b32ece0ac95d5b02a276114eee2c48ec29cd70399d01b94647dfe35ab264e4d9",
+  "source": "https://github.com/textcreationpartnership/A03585",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/347-1": {
+  "basis": "cc0",
+  "local": "texts/7da84a9fc164a91699177fa38874b9e06a2e3735057facd9aacae18897f46584.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A03586/master/A03586.xml",
+  "original": "989b3ac1b219dabe48d339b3b027a3cc5150422394736f1fe5c656bb9da24f85",
+  "sha256": "7da84a9fc164a91699177fa38874b9e06a2e3735057facd9aacae18897f46584",
+  "source": "https://github.com/textcreationpartnership/A03586",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/347-2": {
+  "basis": "cc0",
+  "local": "texts/a66a920ea06a1409c95ae81df1556396ac3ba443175645069e7ea36d0beef8da.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A03590/master/A03590.xml",
+  "original": "661a16e61cd0b26d2c28729aa2f430c3b7da40afe693a9342c8854bd21febcb0",
+  "sha256": "a66a920ea06a1409c95ae81df1556396ac3ba443175645069e7ea36d0beef8da",
+  "source": "https://github.com/textcreationpartnership/A03590",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/375-0": {
+  "basis": "pd-us",
+  "local": "texts/05db8ba48a19c2332edc3d58db549ea635b88fe4a29be59908c14dfaae3b02e8.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/40886/pg40886.txt",
+  "original": "05db8ba48a19c2332edc3d58db549ea635b88fe4a29be59908c14dfaae3b02e8",
+  "sha256": "05db8ba48a19c2332edc3d58db549ea635b88fe4a29be59908c14dfaae3b02e8",
+  "source": "https://www.gutenberg.org/ebooks/40886",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/375-1": {
+  "basis": "pd-us",
+  "local": "texts/dbad2e5ce096b97ab9cf42cabb811f041dce9c8c9bd0572756155a8abfed56fc.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/21938/pg21938.txt",
+  "original": "dbad2e5ce096b97ab9cf42cabb811f041dce9c8c9bd0572756155a8abfed56fc",
+  "sha256": "dbad2e5ce096b97ab9cf42cabb811f041dce9c8c9bd0572756155a8abfed56fc",
+  "source": "https://www.gutenberg.org/ebooks/21938",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/441-0": {
+  "basis": "cc0",
+  "local": "texts/31b1a9f708ae3c8fa3661306bbe3a3293e2f177116d6b3424e0ef46cdac45f8c.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A90278/master/A90278.xml",
+  "original": "cde9ca9ca95d5e49434e476482cc3e67a96baa645e351968154edcf364f52ffa",
+  "sha256": "31b1a9f708ae3c8fa3661306bbe3a3293e2f177116d6b3424e0ef46cdac45f8c",
+  "source": "https://github.com/textcreationpartnership/A90278",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/441-1": {
+  "basis": "cc0",
+  "local": "texts/9aa60184cdb17860a7d4216e65cc9e533befac2c7739ed702501d26ffbeaeb62.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A53669/master/A53669.xml",
+  "original": "e74d7c2ef43552e70fe1b29356275eb88bff878c8eb9363f8eda4ec3dba1496e",
+  "sha256": "9aa60184cdb17860a7d4216e65cc9e533befac2c7739ed702501d26ffbeaeb62",
+  "source": "https://github.com/textcreationpartnership/A53669",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/441-2": {
+  "basis": "cc0",
+  "local": "texts/cb9f9f7d9e50e92ec3eaf8ddad8215fbedbd605a62937eb714814197f5edeff0.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A53685/master/A53685.xml",
+  "original": "25ab59ed1294e02e698ccd5389335e59d4dc9e93c5eca5aba634173dacf87224",
+  "sha256": "cb9f9f7d9e50e92ec3eaf8ddad8215fbedbd605a62937eb714814197f5edeff0",
+  "source": "https://github.com/textcreationpartnership/A53685",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/441-3": {
+  "basis": "cc0",
+  "local": "texts/218223444e9cdf4931d64b56750593404b85245067cbf4592c0075b7f03fdba5.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A53686/master/A53686.xml",
+  "original": "b5e5f19b7949d3edd47deb2836889a9ec8933eaf700faea8c75d889c97291e33",
+  "sha256": "218223444e9cdf4931d64b56750593404b85245067cbf4592c0075b7f03fdba5",
+  "source": "https://github.com/textcreationpartnership/A53686",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/441-4": {
+  "basis": "cc0",
+  "local": "texts/f3bd84e278776a2cbad96755e90260ddccc9128dacf612aec06eecea022e0908.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A53688/master/A53688.xml",
+  "original": "117aecabe6acd617326377ff51f949da4bdd99632b8a5afcb4063ed185203327",
+  "sha256": "f3bd84e278776a2cbad96755e90260ddccc9128dacf612aec06eecea022e0908",
+  "source": "https://github.com/textcreationpartnership/A53688",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/441-5": {
+  "basis": "cc0",
+  "local": "texts/c32fc1ba0396aebe890b9230f0abc5455f62d59869744d545d00781ce66ac73b.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A53713/master/A53713.xml",
+  "original": "31cd5b1c03644e81739fc78f19b8c427b67d9fe300133e576852d06b73da1f20",
+  "sha256": "c32fc1ba0396aebe890b9230f0abc5455f62d59869744d545d00781ce66ac73b",
+  "source": "https://github.com/textcreationpartnership/A53713",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/451-0": {
+  "basis": "cc0",
+  "local": "texts/924610e194a2285b1a26f671fcddc1f8fc925cf8f2df1347bbe8d71bdb72422c.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A09339/master/A09339.xml",
+  "original": "7f6e78ed2196e7bd1bdf1d3dff372cf1ffc8065fae50f73de775397d28df07dd",
+  "sha256": "924610e194a2285b1a26f671fcddc1f8fc925cf8f2df1347bbe8d71bdb72422c",
+  "source": "https://github.com/textcreationpartnership/A09339",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/451-1": {
+  "basis": "cc0",
+  "local": "texts/f746d21df8089680e2b964773498ed965528cc17bef0c39692ba92ec1b7e9e23.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A09362/master/A09362.xml",
+  "original": "37f6a56646e365a833c33d08e081745ba96e04d0cbd02a5abc161fbf06df0f0b",
+  "sha256": "f746d21df8089680e2b964773498ed965528cc17bef0c39692ba92ec1b7e9e23",
+  "source": "https://github.com/textcreationpartnership/A09362",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/451-2": {
+  "basis": "cc0",
+  "local": "texts/79eba4122356e2c5a79f5afcecd1a83f5676741c0eb0b547d8fde17f84930251.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A09365/master/A09365.xml",
+  "original": "5cc990d39a0e3dde757409cc7902e349f589ae92ca2d4ac1acf4b610a141661a",
+  "sha256": "79eba4122356e2c5a79f5afcecd1a83f5676741c0eb0b547d8fde17f84930251",
+  "source": "https://github.com/textcreationpartnership/A09365",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/451-3": {
+  "basis": "cc0",
+  "local": "texts/2bdf9511e12dc178c5bbe56508b51d10db679c3d021a9ff4e31c3d2aeaf0a0b3.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A09462/master/A09462.xml",
+  "original": "623834a89ef9ee9f1b64ff898aa9b2b0991732fd3e77d0106f8317685bf08605",
+  "sha256": "2bdf9511e12dc178c5bbe56508b51d10db679c3d021a9ff4e31c3d2aeaf0a0b3",
+  "source": "https://github.com/textcreationpartnership/A09462",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/4782-0": {
+  "reuse": "bc:edition/ia-darknightofsoul00sain",
+  "sha256": "e064a5b31354d7a26cb08414fcceff15f3a6e6e2062eb55f6e09f8c1576a733a",
+  "source": "https://archive.org/details/darknightofsoul00sain"
+ },
+ "prdl:edition/4782-1": {
+  "reuse": "bc:edition/ia-ascentofmountcar00johnuoft",
+  "sha256": "1a4beb33eabe4a75979e1ef405ec30f5ebe8260461d3eef88750c6146ea72d5c",
+  "source": "https://archive.org/details/ascentofmountcar00johnuoft"
+ },
+ "prdl:edition/53-0": {
+  "basis": "cc0",
+  "local": "texts/59a5788dee0714e9383646707cfa1a4d702b54719f2ef2a3dbb4ecf4f2d70c91.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A14133/master/A14133.xml",
+  "original": "bfe115d6f2b17ad6168a94db0b3082653d2136d860bb07d950a9b293bdd3c9e2",
+  "sha256": "59a5788dee0714e9383646707cfa1a4d702b54719f2ef2a3dbb4ecf4f2d70c91",
+  "source": "https://github.com/textcreationpartnership/A14133",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/53-1": {
+  "basis": "cc0",
+  "local": "texts/68edfab622816d4f34388504e76113f6a06ffacc0bc53a5a4809a725f9a383d0.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A14135/master/A14135.xml",
+  "original": "714263aa13dcc3f72538d6bf36575ced08eb973d45ca4e4259fd22184158dd3d",
+  "sha256": "68edfab622816d4f34388504e76113f6a06ffacc0bc53a5a4809a725f9a383d0",
+  "source": "https://github.com/textcreationpartnership/A14135",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/53-2": {
+  "basis": "cc0",
+  "local": "texts/9fd73ae17c4866229e812f0a7c022997c71547a6d4812db1feb2665a6999e029.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A14136/master/A14136.xml",
+  "original": "6fe490fea8010bb1d44288493423d70668041f602b0ddf8fd03b8c999600e344",
+  "sha256": "9fd73ae17c4866229e812f0a7c022997c71547a6d4812db1feb2665a6999e029",
+  "source": "https://github.com/textcreationpartnership/A14136",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/54-0": {
+  "basis": "cc0",
+  "local": "texts/07eb20f66bd4bd7279fbf65d6488844f03ea8bc3b93f7c5b7cec7968f3f967aa.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A14212/master/A14212.xml",
+  "original": "501144e73c013abb35119dd0e0acb0da8510b3c89e062272d4fdfcce070401a7",
+  "sha256": "07eb20f66bd4bd7279fbf65d6488844f03ea8bc3b93f7c5b7cec7968f3f967aa",
+  "source": "https://github.com/textcreationpartnership/A14212",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/558-0": {
+  "basis": "cc0",
+  "local": "texts/134ac62ae81e083904579f60546246946e92543bd2c5aadf6d956ab1de65b70d.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A01638/master/A01638.xml",
+  "original": "624f2996509f42ed61a623232b3769bb7d34a5386eb740e5e2e299872cfc322d",
+  "sha256": "134ac62ae81e083904579f60546246946e92543bd2c5aadf6d956ab1de65b70d",
+  "source": "https://github.com/textcreationpartnership/A01638",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/558-1": {
+  "basis": "cc0",
+  "local": "texts/d38a9e2ec56ab164fafae7cdddfcc51e8e570ab63e959f12bf69dbffa432d01c.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A01645/master/A01645.xml",
+  "original": "4daf5870491094ae661c1d5160ebb1c91f0ca9e53a962117fafdefa161f05876",
+  "sha256": "d38a9e2ec56ab164fafae7cdddfcc51e8e570ab63e959f12bf69dbffa432d01c",
+  "source": "https://github.com/textcreationpartnership/A01645",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/558-2": {
+  "basis": "cc0",
+  "local": "texts/6b5c2db12ea67d016980ad1eb156fe59b360a90902c8c2a6666e9e30e7c3b907.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A01648/master/A01648.xml",
+  "original": "eea0bd0d6cd018532b8afd4f623a09645483f575a0fbb86fd853c2af7096321a",
+  "sha256": "6b5c2db12ea67d016980ad1eb156fe59b360a90902c8c2a6666e9e30e7c3b907",
+  "source": "https://github.com/textcreationpartnership/A01648",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/645-0": {
+  "basis": "cc0",
+  "local": "texts/5eb8cd1ff3be8d4d0dfd86ddb6feb9a63d90ebd200b191dc8dd772075ec684ef.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A25846/master/A25846.xml",
+  "original": "2b2cd888bd8344188def27f5d8c85176f34f2c9f26b739cc6956250fc017bee0",
+  "sha256": "5eb8cd1ff3be8d4d0dfd86ddb6feb9a63d90ebd200b191dc8dd772075ec684ef",
+  "source": "https://github.com/textcreationpartnership/A25846",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/645-1": {
+  "basis": "cc0",
+  "local": "texts/c165c96e138fabdcb462ee0ad81fdf67e5878a8a9eb25976cdb46bcd6a33b6a7.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A25851/master/A25851.xml",
+  "original": "8351931b80296223ec3019cf17f33fa5dabbee58887797e19929dae85d4e6c79",
+  "sha256": "c165c96e138fabdcb462ee0ad81fdf67e5878a8a9eb25976cdb46bcd6a33b6a7",
+  "source": "https://github.com/textcreationpartnership/A25851",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/645-2": {
+  "basis": "cc0",
+  "local": "texts/f79962cb52e59f4c1e3df6cb8ed4bf6742a90e408721ac202146b21be1c8965d.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A25853/master/A25853.xml",
+  "original": "e98306f84f9b94edf1dd2c196f9ff642a70b47b763c3c2c34b0997203207c1d8",
+  "sha256": "f79962cb52e59f4c1e3df6cb8ed4bf6742a90e408721ac202146b21be1c8965d",
+  "source": "https://github.com/textcreationpartnership/A25853",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/671-0": {
+  "basis": "cc0",
+  "local": "texts/84ae4c8155fa8191f6e4f5705a0047f8a3dd34143c923d8155cf9e11492e610b.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A28837/master/A28837.xml",
+  "original": "70b1f5292b985470453150f301617fb79687c6feb91504df252de3b2b2c76b6f",
+  "sha256": "84ae4c8155fa8191f6e4f5705a0047f8a3dd34143c923d8155cf9e11492e610b",
+  "source": "https://github.com/textcreationpartnership/A28837",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/671-1": {
+  "basis": "cc0",
+  "local": "texts/b849e94e9a4db7afadba3f49ba9bc74c2fe00ee8a6a486a968a5cc58fb7b7ea7.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A28839/master/A28839.xml",
+  "original": "cd2e2c5aad82101b15aa70fac775ef2ab4475d0753b729b3f2b78c5636c75a54",
+  "sha256": "b849e94e9a4db7afadba3f49ba9bc74c2fe00ee8a6a486a968a5cc58fb7b7ea7",
+  "source": "https://github.com/textcreationpartnership/A28839",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/671-2": {
+  "basis": "cc0",
+  "local": "texts/7e5b0557dc2e0ddc14eab17a45c7d6b6267d7e0bd1540945731f393ec370511d.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A28844/master/A28844.xml",
+  "original": "4a1db80708f8fe29768e89d329195572b13696c92425d2a9dc96129341b4ab45",
+  "sha256": "7e5b0557dc2e0ddc14eab17a45c7d6b6267d7e0bd1540945731f393ec370511d",
+  "source": "https://github.com/textcreationpartnership/A28844",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/671-3": {
+  "basis": "cc0",
+  "local": "texts/64463ce36c60d48fe7ae7f358936f0ca3fd0ed5879be0d712eaa202ee50f4fbb.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A28845/master/A28845.xml",
+  "original": "2ee14b809205002865a1cb819c431cd3c5dcaf8d85923afca24c784d987d5d72",
+  "sha256": "64463ce36c60d48fe7ae7f358936f0ca3fd0ed5879be0d712eaa202ee50f4fbb",
+  "source": "https://github.com/textcreationpartnership/A28845",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/671-4": {
+  "basis": "cc0",
+  "local": "texts/587433b716bc452eb4ae6ea793ed9a07950b3706cc01869b8a22042de0247156.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A28847/master/A28847.xml",
+  "original": "e9660c41f458e524bcaef1a678bddb14ddb23f0561669c3642f01bd769cc636d",
+  "sha256": "587433b716bc452eb4ae6ea793ed9a07950b3706cc01869b8a22042de0247156",
+  "source": "https://github.com/textcreationpartnership/A28847",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/715-0": {
+  "reuse": "bc:edition/ia-introductiontodefran",
+  "sha256": "2734737f7575a802626eb992181f4fa2ebc580e28319dcd5daab841d1abcd4f3",
+  "source": "https://archive.org/details/introductiontodefran"
+ },
+ "prdl:edition/733-0": {
+  "basis": "pd-us",
+  "local": "texts/f88af710fc5514b2ca3e32defdc707d42761d25032394595c2accd29fc9f72fa.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/14031/pg14031.txt",
+  "original": "f88af710fc5514b2ca3e32defdc707d42761d25032394595c2accd29fc9f72fa",
+  "sha256": "f88af710fc5514b2ca3e32defdc707d42761d25032394595c2accd29fc9f72fa",
+  "source": "https://www.gutenberg.org/ebooks/14031",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/733-1": {
+  "basis": "pd-us",
+  "local": "texts/8964ae61f38257e329e4254e5d153c6fb37da80d20a3c2a000e57b6470c7e8e6.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/9371/pg9371.txt",
+  "original": "8964ae61f38257e329e4254e5d153c6fb37da80d20a3c2a000e57b6470c7e8e6",
+  "sha256": "8964ae61f38257e329e4254e5d153c6fb37da80d20a3c2a000e57b6470c7e8e6",
+  "source": "https://www.gutenberg.org/ebooks/9371",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/8-0": {
+  "basis": "pd-us",
+  "local": "texts/2fe33092a3cdad3504c5f2b3f4245e92145c36338a7189af4cca5d48b8e33fb8.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/1670/pg1670.txt",
+  "original": "2fe33092a3cdad3504c5f2b3f4245e92145c36338a7189af4cca5d48b8e33fb8",
+  "sha256": "2fe33092a3cdad3504c5f2b3f4245e92145c36338a7189af4cca5d48b8e33fb8",
+  "source": "https://www.gutenberg.org/ebooks/1670",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/8-1": {
+  "basis": "pd-us",
+  "local": "texts/f31867bd960028e9320968f02b21711449115cc4853a1263212aa8f8caf9232c.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/9841/pg9841.txt",
+  "original": "f31867bd960028e9320968f02b21711449115cc4853a1263212aa8f8caf9232c",
+  "sha256": "f31867bd960028e9320968f02b21711449115cc4853a1263212aa8f8caf9232c",
+  "source": "https://www.gutenberg.org/ebooks/9841",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/8-2": {
+  "basis": "pd-us",
+  "local": "texts/7540e008f8daf0d4b9afca49a21fe654903704bafee3dd97abed77b55aff0232.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/34904/pg34904.txt",
+  "original": "7540e008f8daf0d4b9afca49a21fe654903704bafee3dd97abed77b55aff0232",
+  "sha256": "7540e008f8daf0d4b9afca49a21fe654903704bafee3dd97abed77b55aff0232",
+  "source": "https://www.gutenberg.org/ebooks/34904",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/8-3": {
+  "basis": "pd-us",
+  "local": "texts/1aaf0b96df39a7b3fa74e5956b1dcc1633b798ccb6813c876926f07f9ef0dfb8.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/1911/pg1911.txt",
+  "original": "1aaf0b96df39a7b3fa74e5956b1dcc1633b798ccb6813c876926f07f9ef0dfb8",
+  "sha256": "1aaf0b96df39a7b3fa74e5956b1dcc1633b798ccb6813c876926f07f9ef0dfb8",
+  "source": "https://www.gutenberg.org/ebooks/1911",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/8-4": {
+  "basis": "pd-us",
+  "local": "texts/edb5dbcb5363073aa8392f40ebc9696ed566dc7e4143bce23440cff1f411b1c2.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/274/pg274.txt",
+  "original": "edb5dbcb5363073aa8392f40ebc9696ed566dc7e4143bce23440cff1f411b1c2",
+  "sha256": "edb5dbcb5363073aa8392f40ebc9696ed566dc7e4143bce23440cff1f411b1c2",
+  "source": "https://www.gutenberg.org/ebooks/274",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/8-5": {
+  "basis": "pd-us",
+  "local": "texts/0fdbb2efd6da7dc94919afe0be2c2603fec944f388751618e61b87c2927237f1.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/31604/pg31604.txt",
+  "original": "0fdbb2efd6da7dc94919afe0be2c2603fec944f388751618e61b87c2927237f1",
+  "sha256": "0fdbb2efd6da7dc94919afe0be2c2603fec944f388751618e61b87c2927237f1",
+  "source": "https://www.gutenberg.org/ebooks/31604",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/8-6": {
+  "basis": "pd-us",
+  "local": "texts/a1f3497a3e9a6a3024be1419fd588098d0949db9b966108f86750ae04eefd09f.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/1722/pg1722.txt",
+  "original": "a1f3497a3e9a6a3024be1419fd588098d0949db9b966108f86750ae04eefd09f",
+  "sha256": "a1f3497a3e9a6a3024be1419fd588098d0949db9b966108f86750ae04eefd09f",
+  "source": "https://www.gutenberg.org/ebooks/1722",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/845-0": {
+  "basis": "pd-us",
+  "local": "texts/be863330cafa658e6ab10f79c1fdb89502fb13561699c1a6b31745289ae674fd.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/18269/pg18269.txt",
+  "original": "be863330cafa658e6ab10f79c1fdb89502fb13561699c1a6b31745289ae674fd",
+  "sha256": "be863330cafa658e6ab10f79c1fdb89502fb13561699c1a6b31745289ae674fd",
+  "source": "https://www.gutenberg.org/ebooks/18269",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/845-1": {
+  "basis": "pd-us",
+  "local": "texts/f3288d0f75bb0a7429c2e86692b34125686c180b2595fca5009c03d3ced8f571.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/73959/pg73959.txt",
+  "original": "f3288d0f75bb0a7429c2e86692b34125686c180b2595fca5009c03d3ced8f571",
+  "sha256": "f3288d0f75bb0a7429c2e86692b34125686c180b2595fca5009c03d3ced8f571",
+  "source": "https://www.gutenberg.org/ebooks/73959",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/9-0": {
+  "basis": "pd-us",
+  "local": "texts/82f6e968afd4e88a75d982913cf104f082bcce1b872318ecb5fd522325c169cf.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/607/pg607.txt",
+  "original": "82f6e968afd4e88a75d982913cf104f082bcce1b872318ecb5fd522325c169cf",
+  "sha256": "82f6e968afd4e88a75d982913cf104f082bcce1b872318ecb5fd522325c169cf",
+  "source": "https://www.gutenberg.org/ebooks/607",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/9-1": {
+  "basis": "pd-us",
+  "local": "texts/6b974571ae4499ce385ddb140a47228f871a9c4512d62aafe7ea383d5aa57757.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/6744/pg6744.txt",
+  "original": "6b974571ae4499ce385ddb140a47228f871a9c4512d62aafe7ea383d5aa57757",
+  "sha256": "6b974571ae4499ce385ddb140a47228f871a9c4512d62aafe7ea383d5aa57757",
+  "source": "https://www.gutenberg.org/ebooks/6744",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/9-2": {
+  "basis": "pd-us",
+  "local": "texts/48d8cbd13722e0217d7522ce9fdd7a7cde6e3efeec7ef1206f8c7b7c90eb555a.txt",
+  "origin": "https://www.gutenberg.org/cache/epub/275/pg275.txt",
+  "original": "48d8cbd13722e0217d7522ce9fdd7a7cde6e3efeec7ef1206f8c7b7c90eb555a",
+  "sha256": "48d8cbd13722e0217d7522ce9fdd7a7cde6e3efeec7ef1206f8c7b7c90eb555a",
+  "source": "https://www.gutenberg.org/ebooks/275",
+  "statement": "Project Gutenberg lists this edition as public domain in the USA. Original file and license retained. Check local law elsewhere."
+ },
+ "prdl:edition/908-0": {
+  "reuse": "bc:edition/pg-8120",
+  "sha256": "3420485ba9b861cc44ac80833e3d9864683784e93e0f68f6ba5fc44c407a33bc",
+  "source": "https://www.gutenberg.org/ebooks/8120"
+ },
+ "prdl:edition/908-1": {
+  "reuse": "bc:edition/ia-interiorcastleor00tere",
+  "sha256": "3bd58e5914a92ef6f93792b368972148f0d09b296d3afd8507a17c8bb17aed11",
+  "source": "https://archive.org/details/interiorcastleor00tere"
+ },
+ "prdl:edition/908-2": {
+  "reuse": "bc:edition/ia-thewayofperfecti00tereuoft",
+  "sha256": "7ce7846adeab97d82f4a75b7517214cd3b106b3dee7295c13777589f644cd14b",
+  "source": "https://archive.org/details/thewayofperfecti00tereuoft"
+ },
+ "prdl:edition/952-0": {
+  "basis": "cc0",
+  "local": "texts/cd7ae37190e18d017c1364d133e3b5557c59d3a9f3b6df50f1aac1b76cf6c2fb.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A02267/master/A02267.xml",
+  "original": "f263f8b5dcd0348c2cee515840f506f7cf663e45cdf85282ae088ecb427d77cf",
+  "sha256": "cd7ae37190e18d017c1364d133e3b5557c59d3a9f3b6df50f1aac1b76cf6c2fb",
+  "source": "https://github.com/textcreationpartnership/A02267",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/952-1": {
+  "basis": "cc0",
+  "local": "texts/3c904c94f65842f63bf3fbca13bf802c8df3fcb062941dd92cdd52360e9fa14c.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A85746/master/A85746.xml",
+  "original": "2455f8df6eb7bf47467aabfa01b08a15ed08f9ece51c3cfe3d706d678f31626e",
+  "sha256": "3c904c94f65842f63bf3fbca13bf802c8df3fcb062941dd92cdd52360e9fa14c",
+  "source": "https://github.com/textcreationpartnership/A85746",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "prdl:edition/976-0": {
+  "basis": "cc0",
+  "local": "texts/c4c77be08cc14a607f84b63a92adefa7088d0d028f8d9680808181df5e69cf8e.txt",
+  "origin": "https://raw.githubusercontent.com/textcreationpartnership/A28139/master/A28139.xml",
+  "original": "226e3f2d5dbd940e2d4966ad9917c5886d287574d2cc272325b51a82fb711e25",
+  "sha256": "c4c77be08cc14a607f84b63a92adefa7088d0d028f8d9680808181df5e69cf8e",
+  "source": "https://github.com/textcreationpartnership/A28139",
+  "statement": "Text Creation Partnership, Phase I. CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/"
+ }
+}
