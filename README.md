@@ -48,7 +48,7 @@ See the [Atrium development guide](atrium/README.md) for catalog rebuilds and te
 
 ## Sources and rights
 
-Atrium preserves each source project's notices and edition decisions. The Bibliotheca Catholica collection contributes 221 individual work records, including 168 locally readable editions in the standalone build. Bossuet's translation has its own permission record. The reader checks downloaded text against the edition's SHA-256 digest.
+Atrium preserves each source project's notices and edition decisions. The Bibliotheca Catholica collection contributes 221 individual work records, including 166 hosted reading editions. The 166 hosted text editions in that collection are delivered locally with the original notices. The standalone build adds two more Bibliotheca editions for a total of 168. Bossuet's translation has its own permission record. The reader checks downloaded text against the edition's SHA-256 digest.
 
 ## License
 
