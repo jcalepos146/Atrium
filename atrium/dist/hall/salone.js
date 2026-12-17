@@ -36,12 +36,12 @@ function fresco(g,w,h,bay){
   }
   g.fillStyle='#ae563a';g.beginPath();g.arc(0,0,32,0,7);g.fill();
 }
-export function salone({level,length,material,paint,mesh,block,trim,gold,stone,ink,light}){
-  const vaults=Array.from({length:4},(_,i)=>material('white',paint(512,512,(...a)=>fresco(...a,i))));
-  const panels=Array.from({length:6},(_,i)=>material('white',paint(level?256:128,level?1024:512,(...a)=>panel(...a,i))));
+export function salone({ultra,level,length,material,paint,mesh,block,trim,gold,stone,ink,light}){
+  const vaults=Array.from({length:4},(_,i)=>material('white',paint(ultra?128:512,ultra?128:512,(...a)=>fresco(...a,i))));
+  const panels=Array.from({length:6},(_,i)=>material('white',paint(ultra?48:level?256:128,ultra?192:level?1024:512,(...a)=>panel(...a,i))));
   const red=material('#a94534');
   // Each bay is the intersection of two elliptic barrels.
-  const n=[10,18,28][level],points=[],uv=[],indices=[];
+  const n=ultra?4:[10,18,28][level],points=[],uv=[],indices=[];
   for(let j=0;j<=n;j++)for(let i=0;i<=n;i++){
     const u=2*i/n-1,v=2*j/n-1;
     points.push(3*u,2.3*Math.sqrt(Math.max(0,1-Math.min(u*u,v*v))),5*v);
@@ -53,7 +53,7 @@ export function salone({level,length,material,paint,mesh,block,trim,gold,stone,i
   vault.setAttribute('position',new T.Float32BufferAttribute(points,3));
   vault.setAttribute('uv',new T.Float32BufferAttribute(uv,2));
   vault.setIndex(indices);vault.computeVertexNormals();
-  const rib=new T.TorusGeometry(3,.095,6,36,Math.PI);
+  const rib=new T.TorusGeometry(3,.095,ultra?3:6,ultra?10:36,Math.PI);
   for(let z=0;z>=-length;z-=10){
     for(const x of [-3,3]){
       mesh(vault,vaults[(-z/10+(x>0?1:0))%4],x,6.95,z);

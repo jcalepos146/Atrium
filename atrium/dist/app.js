@@ -1,3 +1,6 @@
+import {lounge,controls} from './app/lounge.js';
+const loungeControls=controls();
+let fromLounge=false;
 import {scan, scanLinks} from './app/scans.js';
 // Atrium: the library app. Hash routes (see docs/CONTRACT.md):
 //   #/  #/mine  #/collections  #/collection/<code>  #/people  #/person/<id>  #/works  #/work/<id>
@@ -392,12 +395,12 @@ function viewApp(id) {
 async function viewHall(mode) {
   navOn('hall');
   page('Grand Reading Hall', `<div id="hall" class="hall" role="application" aria-label="Grand Reading Hall"><p class="loading">Opening the hall…</p></div>
-    <p class="small"><a href="#/hall/retro">Start in lightweight retro mode</a> · <a href="#/hall">Standard hall</a> · R changes rendering, H hides controls. <a href="#/">Return to the library</a>.</p>`);
+    <p class="small"><a href="#/hall/ultra">Ultra light</a> · <a href="#/hall/retro">Retro mode</a> · <a href="#/hall">Standard hall</a> · R changes rendering, H hides controls. ${fromLounge?'Sticks walk and look · Bumpers visit cases · A shelf · X catalog · Y view · B back':''} <a href="#/">Return to the library</a>.</p>`);
   try {
     const mod = await import('./hall/hall.js');
-    const prefs = { quality: mode === 'retro' ? 'retro' : store.get('quality', 'medium'), reducedMotion: matchMedia('(prefers-reduced-motion: reduce)').matches, sound: false };
+    const prefs = { quality: ['ultra','retro','medium','high'].includes(mode) ? mode : store.get('quality', 'medium'), reducedMotion: matchMedia('(prefers-reduced-motion: reduce)').matches, sound: false };
     hall = await mod.mount(document.getElementById('hall'), {
-      catalog: D.cat, prefs,
+      catalog: D.cat, prefs, lounge:fromLounge,
       openWork: id => { location.hash = '#/work/' + enc(id); },
       openReader: id => { location.hash = '#/read/' + enc(id); },
     });
@@ -442,7 +445,14 @@ async function route() {
   const a = decodeURIComponent(rest[0] || ''), b = rest[1];
   window.scrollTo(0, 0);
   try {
-    if (!kind) viewHome();
+    const tv=kind==='lounge'||(!raw && store.get('loungeHome',false));
+    if(tv)fromLounge=true;
+    else if(!kind||kind==='discover')fromLounge=false;
+    document.body.classList.toggle('tv-open',tv);
+    document.onfullscreenchange=null;
+    loungeControls(fromLounge);
+    if(tv){navOn('lounge');lounge(page);return;}
+    if (!kind||kind==='discover') viewHome();
     else if (kind === 'collections') viewCollections();
     else if (kind === 'collection') viewCollection(a);
     else if (kind === 'people') viewAuthors();
@@ -479,7 +489,7 @@ document.addEventListener('click', ev => {
   document.querySelectorAll(`[data-mark="${CSS.escape(b.dataset.mark)}"]`).forEach(x => { x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); x.textContent = on ? 'Kept' : 'Keep'; });
 });
 document.getElementById('find').addEventListener('submit', ev => { ev.preventDefault(); const v = q.value.trim(); if (v) location.hash = '#/find/' + enc(v); });
-document.addEventListener('keydown', ev => { if (ev.key === '/' && !/input|textarea|select/i.test(document.activeElement.tagName)) { ev.preventDefault(); q.focus(); } });
+document.addEventListener('keydown', ev => { if (ev.key === '/' && !document.querySelector('.tv') && !/input|textarea|select/i.test(document.activeElement.tagName)) { ev.preventDefault(); q.focus(); } });
 document.getElementById('theme').addEventListener('click', () => {
   const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
   document.documentElement.dataset.theme = t; store.set('theme', t);

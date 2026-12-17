@@ -5,7 +5,8 @@ import {room} from './room.js';
 
 export async function mount(container,api) {
   const {catalog,prefs={}}=api;
-  const level=({low:0,medium:1,high:2,retro:0})[prefs.quality]??1;
+  const ultra=prefs.quality==='ultra';
+  const level=({ultra:0,low:0,medium:1,high:2,retro:0})[prefs.quality]??1;
   const motion=matchMedia('(prefers-reduced-motion: reduce)');
   const reduced=()=>prefs.reducedMotion||motion.matches;
   const abort=new AbortController();
@@ -35,7 +36,7 @@ export async function mount(container,api) {
   const panel=root.querySelector('dialog'),inspect=root.querySelector('button');
   const scene=new T.Scene(),camera=new T.PerspectiveCamera(65,1,.055,95);
   let renderer;
-  try{renderer=new T.WebGLRenderer({antialias:level>0,powerPreference:'default'});}
+  try{renderer=new T.WebGLRenderer({antialias:level>0,powerPreference:'high-performance'});}
   catch(err){root.remove();throw err;}
   renderer.setPixelRatio(Math.min(devicePixelRatio,[.8,1.25,2][level]));
   renderer.shadowMap.enabled=level>0;
@@ -44,15 +45,17 @@ export async function mount(container,api) {
   const fullRatio=renderer.getPixelRatio();
   let slowFrames=0,scaled=false;
   const canvas=renderer.domElement;
+  canvas.dataset.profile=prefs.quality||'medium';
+  canvas.dataset.power=renderer.getContext().getContextAttributes()?.powerPreference||'default';
   canvas.tabIndex=0;
   canvas.setAttribute('aria-label','Hall floor. Use brackets to visit cases, then Tab to select books.');
   root.prepend(canvas);
   const css=k=>getComputedStyle(root).getPropertyValue(k).trim();
   scene.background=new T.Color(css('--parchment'));
   scene.fog=new T.FogExp2(0xf6dfbc,.018);
-  const hall=room(scene,catalog,level,css);
+  const hall=room(scene,catalog,level,css,ultra);
   const {cases}=hall;
-  const pos=new T.Vector3(),reader=visitor(scene);
+  const pos=new T.Vector3(),reader=visitor(scene,ultra);
   let third=false,priorPitch=.13,target=null;
   const marker=new T.Mesh(new T.ConeGeometry(.075,.13,8),new T.MeshBasicMaterial({color:0xffcf55}));
   marker.rotation.z=Math.PI;marker.visible=false;scene.add(marker);
@@ -72,16 +75,16 @@ export async function mount(container,api) {
   const retroButton=root.querySelector('.ah-retro');
   let retro=false;
   function retroRatio(){
-    return Math.min(fullRatio,560/Math.max(1,root.clientWidth),384/Math.max(1,root.clientHeight));
+    return Math.min(fullRatio,(ultra?352:560)/Math.max(1,root.clientWidth),(ultra?216:384)/Math.max(1,root.clientHeight));
   }
   function toggleRetro(){
     retro=!retro;
     root.classList.toggle('ah-pixel',retro);
     retroButton.setAttribute('aria-pressed',String(retro));
-    retroButton.textContent=retro?'Classic mode':'Retro mode';
-    camera.far=retro?26:95;
+    retroButton.textContent=retro?'Classic mode':(ultra?'Ultra light':'Retro mode');
+    camera.far=retro?(ultra?16:26):95;
     camera.updateProjectionMatrix();
-    scene.fog.density=retro ? .072 : .018;
+    scene.fog.density=retro ? (ultra ? .113 : .072) : .018;
     scene.fog.color.setHex(retro?0xb9a083:0xf6dfbc);
     scene.background.set(retro?0xb9a083:css('--parchment'));
     renderer.shadowMap.enabled=!retro&&level>0;
@@ -92,7 +95,7 @@ export async function mount(container,api) {
     canvas.focus({preventScroll:true});
   }
   on(retroButton,'click',toggleRetro);
-  if(prefs.quality==='retro')toggleRetro();
+  if(ultra||prefs.quality==='retro')toggleRetro();
   const resize=new ResizeObserver(()=>{
     const w=root.clientWidth,h=root.clientHeight;
     if(!w||!h)return;
@@ -289,12 +292,29 @@ export async function mount(container,api) {
     }
     dirty=false;
   }
+  on(root,'hall-action',e=>{
+    if(panel.open)return;
+    if(e.detail==='Catalog')terminal();
+    if(e.detail==='View')toggle();
+    if(e.detail==='Prev'||e.detail==='Next')visit(collections.selectedIndex+(e.detail==='Next'?1:-1));
+    if(e.detail==='Open'&&books.selectedIndex>=0)wheel(cases[collections.selectedIndex],books.selectedIndex);
+  });
   function tick(now){
     if(dead)return;
     const dt=Math.min(.08,(now-last)/1000);last=now;
-    if(keys.size){
+    const pad=api.lounge&&!panel.open&&document.hasFocus()&&
+      Array.from(navigator.getGamepads?.()||[]).find(p=>p?.mapping==='standard');
+    const axis=i=>pad&&Math.abs(pad.axes[i])>.22?pad.axes[i]:0;
+    const strafe=axis(0),forward=-axis(1),turn=axis(2),tilt=axis(3);
+    if(turn||tilt){
+      camera.rotation.y-=turn*dt*2.2;
+      camera.rotation.x=T.MathUtils.clamp(camera.rotation.x-tilt*dt*1.6,-1.42,1.42);
+      dirty=true;
+    }
+    if(keys.size||strafe||forward){
+      goal=null;
       const down=(a,b)=>Number(keys.has(a)||keys.has(b));
-      const f=down('w','arrowup')-down('s','arrowdown'),r=down('d','arrowright')-down('a','arrowleft');
+      const f=forward+down('w','arrowup')-down('s','arrowdown'),r=strafe+down('d','arrowright')-down('a','arrowleft');
       const angle=camera.rotation.y,k=dt*3.6/Math.max(1,Math.hypot(f,r));
       walk((r*Math.cos(angle)-f*Math.sin(angle))*k,(-f*Math.cos(angle)-r*Math.sin(angle))*k);
     }else if(goal){
@@ -305,7 +325,7 @@ export async function mount(container,api) {
     }
     // Preserve full resolution for labels when stopped. Only downshift on slow devices.
     if(level===1&&!retro){
-      const moving=keys.size>0||goal!==null||pointer?.drag===true;
+      const moving=Boolean(strafe||forward||turn||tilt)||keys.size>0||goal!==null||pointer?.drag===true;
       if(!moving)slowFrames=0;
       else if(dt>.04)slowFrames++;
       const scale=moving&&slowFrames>=4;

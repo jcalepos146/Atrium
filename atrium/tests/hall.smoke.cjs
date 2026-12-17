@@ -29,7 +29,7 @@ async function run() {
       args:process.env.SOFTWARE_GL ? ['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader'] : []
     });
     console.log('Chromium',browser.version());
-    for (const quality of ['low','medium','high','retro']) {
+    for (const quality of ['low','medium','high','retro','ultra']) {
       const p = await browser.newPage({viewport:{width,height},hasTouch:true,
         reducedMotion:quality==='low'?'reduce':'no-preference'});
       const errors=[],logs=[];
@@ -90,14 +90,15 @@ async function run() {
         await p.getByLabel('Collection',{exact:true}).selectOption('col:A');
       }
       await canvas.focus();
-      if(quality==='retro'){
+      if(quality==='retro'||quality==='ultra'){
+        if(quality==='ultra')assert(info[0]<=352&&info[1]<=216);
         assert(info[0]<=560 && info[1]<=384);
         await canvas.press('r');
         await p.waitForFunction(()=>document.querySelector('canvas').width>560);
         await canvas.press('r');
         await p.waitForFunction(()=>document.querySelector('canvas').width<=560);
       }
-      if(quality==='medium'||quality==='retro'){
+      if(['medium','retro','ultra'].includes(quality)){
         await p.keyboard.down('w');
         const stats=await p.evaluate(()=>new Promise(resolve=>{
           const intervals=[];
