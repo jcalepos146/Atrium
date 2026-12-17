@@ -65,7 +65,7 @@ function viewHome() {
       <form class="bigsearch" id="bigsearch" role="search"><input type="search" id="bq" placeholder="Search works, authors, Denzinger numbers, books of the Bible" aria-label="Search the library"><button class="btn primary">Search</button></form>
     </section>
     ${prog.length ? `<section><h2 class="rule">Continue reading</h2><ul class="recs">${prog.map(([ed, p]) => { const f = findEdition(ed); return f ? `<li class="rec"><a href="#/read/${enc(ed)}/${p.section}"><span class="t">${esc(f.work.title)}</span><span class="m">${esc(f.edition.label)} · section ${p.section + 1} of ${p.of}</span></a></li>` : ''; }).join('')}</ul></section>` : ''}
-    <section><h2 class="rule">Applications</h2><ul class="apps">${D.cat.apps.map(a => `<li><a href="#/app/${enc(a.id)}"><b>${esc(a.name)}</b><span>${esc(a.sub)}</span></a></li>`).join('')}<li><a href="#/hall"><b>Grand Reading Hall</b><span>The library in three dimensions</span></a></li></ul></section>
+    <section><h2 class="rule">Applications</h2><ul class="apps">${D.cat.apps.map(a => `<li><a href="#/app/${enc(a.id)}"><b>${esc(a.name)}</b><span>${esc(a.sub)}</span></a></li>`).join('')}<li><a href="#/work/${enc('bossuet:work/rule-of-faith-and-grace')}"><b>The Rule of Faith and Grace</b><span>Bossuet, now read in this library</span></a></li><li><a href="#/hall"><b>Grand Reading Hall</b><span>The library in three dimensions</span></a></li></ul></section>
     <section><h2 class="rule">Collections</h2><ol class="alpha">${D.cat.collections.map(c => `<li class="${c.count ? '' : 'empty'}"><a href="#/collection/${c.code}"><span class="code">${c.code}</span><span class="t">${esc(c.title)}</span><span class="n">${c.count}</span></a></li>`).join('')}</ol>
       <p class="small">Works are placed by named rules (an author's era, a named school, a project's own category) and the placements are not yet reviewed by hand. Each work's page says which rule placed it.</p></section>
     <section class="two">
@@ -344,15 +344,17 @@ function viewPassage(id) {
   const p = D.passageById.get(id);
   if (!p) return notFound();
   mine.visit(id);
-  const [, title, src, extra] = p;
+  const [, title, src, extra, here] = p;
   const local = id.split('/').slice(1).join('/');
+  // a passage whose text is hosted in this library opens in the reader, at its paragraph
+  const read = here ? '#/read/' + enc(here.slice(5, here.lastIndexOf('/'))) + '/0/' + here.slice(here.lastIndexOf('/') + 1) : null;
   const url = src === 'denz' ? `https://jcalepos146.github.io/denzinger/n/${enc(local)}/`
     : src === 'fig' ? `https://jcalepos146.github.io/The-Figueiredo-Modernized-Polygot-Bible/#${enc(local)}-1`
     : `https://jcalepos146.github.io/Bossuet-Rule-of-Faith-and-Grace/#${enc(local)}`;
   page(title, `<p class="eyebrow">${esc(SOURCE[src])} passage</p><h1 class="title">${esc(title)}</h1>
     <p class="byline"><code>${esc(id)}</code>${extra ? ' · ' + esc(extra) : ''} ${mark(id)}</p>
-    <p class="lede">This passage is read in ${esc(SOURCE[src])}, which holds its text, translation and provenance.</p>
-    <p><a class="btn primary" href="${url}" rel="noopener">Open in ${esc(SOURCE[src])}</a></p>`);
+    <p class="lede">${read ? `The text of this passage is hosted in this library, from ${esc(SOURCE[src])}, which keeps its translation and provenance.` : `This passage is read in ${esc(SOURCE[src])}, which holds its text, translation and provenance.`}</p>
+    <p>${read ? `<a class="btn primary" href="${read}">Read it here</a> <a class="btn" href="${url}" rel="noopener">Open in ${esc(SOURCE[src])}</a>` : `<a class="btn primary" href="${url}" rel="noopener">Open in ${esc(SOURCE[src])}</a>`}</p>`);
 }
 
 function viewTradition(id) {
@@ -367,11 +369,13 @@ function viewTradition(id) {
 }
 
 function viewApp(id) {
+  // The Rule of Faith and Grace was an application here; it is now a work in the library, read in the reader.
+  if (id === 'app:bossuet') { location.replace('#/work/' + enc('bossuet:work/rule-of-faith-and-grace')); return; }
   const a = D.cat.apps.find(x => x.id === id);
   if (!a) return notFound();
   const n = { 'app:denzinger': `${D.inventory ? '' : ''}${D.passages.filter(p => p[2] === 'denz').length.toLocaleString('en')} Denzinger passages and ${D.cat.works.filter(w => w.source === 'denz').length} documents and works are in this catalog.`,
     'app:lectionarium': `${D.cat.traditions.length} liturgical traditions are in this catalog.`, 'app:figueiredo': 'The Douay-Rheims Bible with Challoner\'s notes and Figueiredo\'s commentary.',
-    'app:bibliotheca': `${D.cat.works.filter(w => w.source === 'bc').length} works and their editions are in this catalog.`, 'app:bossuet': `${D.passages.filter(p => p[2] === 'bossuet').length} reading sections are in this catalog.`, 'app:quiz': '' }[id] || '';
+    'app:bibliotheca': `${D.cat.works.filter(w => w.source === 'bc').length} works and their editions are in this catalog.`, 'app:quiz': '' }[id] || '';
   page(a.name, `<p class="eyebrow">Application</p><h1 class="title">${esc(a.name)}</h1><p class="lede">${esc(a.sub)}. ${esc(n)}</p>
     <p><a class="btn primary" href="${esc(a.url)}" rel="noopener">Open ${esc(a.name)}</a>${id === 'app:quiz' ? ' <a class="btn" href="#/assessment">Open the assessment here</a>' : ''}</p>
     <p class="small">Each application is maintained in its own repository and keeps its own rules, sources and notices.</p>`);

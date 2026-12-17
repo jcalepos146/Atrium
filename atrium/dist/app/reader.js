@@ -18,7 +18,8 @@ async function sha256(buf) {
 export async function loadText(edition) {
   if (cache.has(edition.id)) return cache.get(edition.id);
   const tries = [[edition.text.url, 'text archive']];
-  const local = edition.text.path ? edition.text.path.split('/').pop() : null;
+  // a text kept with Atrium itself names its own path (texts/...); copies of other projects' texts sit beside index.html
+  const local = edition.text.local || (edition.text.path ? edition.text.path.split('/').pop() : null);
   if (local) tries.push([local, 'copy kept with Atrium']);
   let last;
   for (const [url, from] of tries) {
@@ -30,7 +31,7 @@ export async function loadText(edition) {
       const digest = crypto.subtle ? await sha256(buf) : null;
       const text = new TextDecoder('utf-8').decode(buf);
       const paras = paragraphs(text);
-      const out = { text, from, url, digest, verified: digest === edition.text.sha256, paras, sections: split(paras) };
+      const out = { text, from, url, digest, verified: digest === edition.text.sha256, paras, sections: split(paras, edition.text.heads) };
       cache.set(edition.id, out);
       return out;
     } catch (e) { last = e; }
@@ -45,8 +46,21 @@ const HEAD = /^(?:(?:BOOK|PART|CHAPTER|CHAP\.|LETTER|SERMON|LECTURE|SECTION|ARTI
 export function paragraphs(text) {
   return text.replace(/\r\n?/g, '\n').split(/\n\s*\n/).map(p => p.replace(/\s*\n\s*/g, ' ').trim()).filter(Boolean);
 }
-function split(paras) {
+function split(paras, heads) {
   const sections = [];
+  // An edition may name its own sections, as the project that made it divides the work: [paragraph, title, own],
+  // where own marks a paragraph that is itself the heading (shown as the title, as the headings found below are).
+  if (heads && heads.length) {
+    const at = new Map(heads.map(h => [h[0], h]));
+    let cur = { title: 'Opening and notices', paras: [], gs: [] };
+    paras.forEach((p, g) => {
+      const h = at.get(g);
+      if (h) { if (cur.paras.length) sections.push(cur); cur = { title: h[1], paras: [], gs: [], head: g }; if (h[2]) return; }
+      cur.paras.push(p); cur.gs.push(g);
+    });
+    sections.push(cur);
+    return sections.filter(s => s.paras.length);
+  }
   let cur = { title: 'Opening and notices', paras: [], gs: [] };
   paras.forEach((p, g) => {
     if (p.length < 80 && HEAD.test(p) && cur.paras.length) {

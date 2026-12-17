@@ -47,6 +47,11 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-17, Claude (Claude Code): Atrium, the unified library, joins the site (branch `unified-site`)
+
+- `atrium/` (the catalog of all six theological projects, its reader, search and hall) now ships at `/atrium/` (`tools/assemble_dist.py`), linked from the Explore menu and the footer. The rest of the site and its URLs are unchanged.
+- The Rule of Faith and Grace (Bossuet) is a work in Atrium's library: its translation is hosted at `atrium/dist/texts/` on the owner's permission, divided as its project divides it; old page anchors open the reader. Owner decision left open: whether `/` itself becomes Atrium.
+
 ### 2026-12-14, Claude (Claude Code): second pass, 10 more own editions (branch `claude/strip-gutenberg-pass2`)
 
 - Same tool on 10 editions with no structure, EPUB or PDF (pg-70790, 1004, 78085, 45304, 46947, 45604, 48395, 22112, 7165, 70690), so no redirects or R2 work. Left: Summa Part I (pg-17611, wired into Summa tooling and tests), Orthodoxy (scan-bound formatting), pg-18482 (body names Gutenberg), the Confessions.
@@ -54,10 +59,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 ### 2026-12-14, Claude (Claude Code): our own editions of 25 Gutenberg texts (branch `claude/strip-gutenberg-editions`)
 
 - `tools/strip_gutenberg.py` makes `pg-N-r2`: our preamble, the original body (a credit or closing line naming Gutenberg is dropped and logged), no Gutenberg header or licence, a new notice kind (`BC_NOTICE`), the printing from the home-PC run record. The old edition is retired and kept. EPUBs (R2 and `/downloads`), covers, redirects and 13 PDFs rebuilt. Not done: the 13 HTML-mode and scan-formatted Gutenberg editions (Orthodoxy, Summa, Newman volumes), the Confessions (its Latin pairing is built from the Gutenberg text), and 18 with no named printing.
-### 2026-12-14, Claude (Claude Code): chapter maps batches 6 and 7 (#304, branch `claude/project-thread-fuc3mz`)
-
-- Sabatier and Life and Legends of St. Francis (#304); Legends of the Madonna (10 sections) and von Hügel (3 parts; the papers could be split later). Next by hand: Sacred and Legendary Art, newer scan editions. Maps only; no words or CSS.
-
 ## Open items
 
 - Parked items, owners, and next steps: [HOLDS.md](HOLDS.md).

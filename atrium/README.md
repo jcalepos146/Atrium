@@ -49,3 +49,9 @@ The earlier prototype's snapshot files (`dist/catalog.json`, `library.json`, `au
 ## Rights
 
 Atrium hosts no text. Hosted texts load from Bibliotheca Catholica's text archive with their notices, which govern, and are checked against their SHA-256. Every edition shows the rights statement of the project that decided it. Author and work metadata from Bibliotheca Catholica is CC0 1.0. See https://bibliothecacatholica.com/licensing/.
+
+## On the site, and the works hosted here
+
+The deploy (`tools/assemble_dist.py`) publishes `atrium/dist` at `/atrium/`; tools, tests, schema, docs and the hall's QA screenshots stay in the repository. The site's Explore menu and footer link to it.
+
+The Rule of Faith and Grace, Bossuet's selections from the *History of the Variations* in a new English translation, is a work in this library, not a separate application. `tools/import_bossuet.py` turns the project's page into `dist/texts/bossuet-rule-of-faith-and-grace.txt` without rewriting it, and the edition record carries its own sections (the parts and numbered sections as the project divides them) and its checksum. It is hosted on permission (the owner's direction, December 17, 2026); the translation keeps its project's terms. Old addresses still land: the page's anchors open the reader at that paragraph, each section passage has a Read it here button, and the old application card opens the work.

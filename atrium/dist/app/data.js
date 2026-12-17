@@ -61,7 +61,7 @@ export function worksOfPerson(id) {
 export function resolveLegacy(old) {
   const n = D.legacy[old];
   if (!n) return null;
-  if (n.startsWith('read/')) { const rest = n.slice(5), k = rest.lastIndexOf('/'); return '#/read/' + enc(rest.slice(0, k)) + '/' + rest.slice(k + 1); }
+  if (n.startsWith('read/')) { const rest = n.slice(5), k = rest.lastIndexOf('/'), last = rest.slice(k + 1); return '#/read/' + enc(rest.slice(0, k)) + (/^g\d+$/.test(last) ? '/0/' : '/') + last; }
   if (D.works.has(n)) return '#/work/' + enc(n);
   if (D.persons.has(n)) return '#/person/' + enc(n);
   if (D.traditions.has(n)) return '#/tradition/' + enc(n);

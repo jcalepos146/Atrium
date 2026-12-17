@@ -4,6 +4,10 @@
 
 Bibliotheca Catholica is a free Catholic **reading room and curated resource index**, a library of libraries. It helps readers find classic texts, compare editions, follow sourced links to original documents, and discover authors, saints, reference works, and media. Coverage is selective, not exhaustive; inclusion is not endorsement.
 
+## Atrium: one library for the theological projects
+
+[Atrium](atrium/README.md), published at `/atrium/`, brings this library and its sister projects into one catalog: Eodem Sensu (Denzinger), Lectionarium, the Figueiredo Bible, the Definitive Catholic Theology Quiz, and The Rule of Faith and Grace, with PRDL's author index. It reads the hosted texts with their checksums checked, searches inside them, and keeps notes and a research desk on the reader's device. Bossuet's Rule of Faith and Grace is read there as a work in the library. Each project keeps its own repository, rules, and notices.
+
 ## Contributor starting point
 
 Read [AGENTS](AGENTS.md) and [CENTRAL](CENTRAL.md), then the relevant [topic documentation](docs/README.md). Use [OPERATIONS](docs/OPERATIONS.md) for the current validation sequence and recovery procedures. Historical reviews describe their dated snapshots.

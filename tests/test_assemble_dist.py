@@ -40,8 +40,19 @@ class AssembleDist(unittest.TestCase):
         # a new top-level tracked path must be added to one list or the other on purpose
         tops = {p.parts[0] for p in TRACKED}
         known = (set(A.PUBLIC_DIRS) | set(ROUTES) | set(A.PUBLIC_ROOT_FILES) | {r.split('/')[0] for r in A.REPO_ONLY}
-                 | {'docs'})
+                 | {'docs', A.ATRIUM_SRC.split('/')[0]})
         self.assertEqual(sorted(tops - known), [])
+
+    def test_atrium_ships_from_its_build_folder_only(self):
+        # Atrium, the unified library, is published at /atrium/ from atrium/dist; its tools, tests, and docs are not
+        paths = A.atrium_paths()
+        self.assertIn(Path('atrium/dist/index.html'), paths)
+        self.assertIn(Path('atrium/dist/texts/bossuet-rule-of-faith-and-grace.txt'), paths)
+        self.assertTrue(all(p.as_posix().startswith(A.ATRIUM_SRC + '/') for p in paths))
+        self.assertFalse([p for p in paths if p.as_posix().startswith(A.ATRIUM_SKIP)])
+        for f in ('atrium/tools/build_catalog.py', 'atrium/tests/test_catalog.py', 'atrium/README.md', 'atrium/dist/index.html'):
+            self.assertFalse(A.is_public(Path(f), ROUTES), f)
+        self.assertIn('atrium/index.html', A.REQUIRED_DIST_FILES)
 
 
 if __name__ == '__main__':

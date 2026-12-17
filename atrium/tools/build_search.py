@@ -75,7 +75,8 @@ def main():
     post = collections.defaultdict(list)
     editions, shas, blocks = [], [], []
     for e in sorted(hosted, key=lambda e: e['id']):
-        path = os.path.join(args.bc, e['text']['path'])
+        # texts kept with Atrium itself (texts/...) sit in dist/; the others are read from the Bibliotheca Catholica checkout
+        path = os.path.join(ATRIUM, 'dist', e['text']['local']) if e['text'].get('local') else os.path.join(args.bc, e['text']['path'])
         raw = open(path, 'rb').read()
         digest = hashlib.sha256(raw).hexdigest()
         if digest != e['text']['sha256']:

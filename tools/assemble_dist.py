@@ -56,6 +56,7 @@ REQUIRED_DIST_FILES = (
     'index.html',
     'study/index.html',
     'drafts/index.html',
+    'atrium/index.html',
 )
 
 
@@ -73,6 +74,11 @@ PUBLIC_ROOT_FILES = frozenset({
 PUBLIC_DIRS = ('.well-known', 'assets', 'fonts', 'scripts', 'styles', 'pagefind', 'downloads', 'data', 'study', 'drafts')
 # Inside data/: build inputs no page links or fetches (source records live on texts.bibliothecacatholica.com).
 BUILD_ONLY_DIRS = ('data/sources', 'data/structured', 'data/rites-src')
+# Atrium, the unified library of the theological projects (atrium/README.md), ships from its own build folder at /atrium/.
+# Its tools, tests, schema, and docs stay in the repository; so do the hall's QA screenshots.
+ATRIUM_SRC = 'atrium/dist'
+ATRIUM_AT = 'atrium'
+ATRIUM_SKIP = ('atrium/dist/hall/qa/',)
 # Single files outside those directories that the site links.
 PUBLIC_EXTRA_FILES = frozenset({
     'docs/CATALOG.md',  # "Sources & editorial notes" on the Open Data page (openData() in app.js)
@@ -155,6 +161,20 @@ def collect_paths() -> list[Path]:
     return sorted(rel for rel in chosen if is_public(rel, routes))
 
 
+def atrium_paths() -> list[Path]:
+    """Tracked files of Atrium's build folder, published under /atrium/."""
+    ls = subprocess.run(['git', 'ls-files', '-z', '--', ATRIUM_SRC], cwd=ROOT, capture_output=True, check=True)
+    out = []
+    for raw in ls.stdout.split(b'\0'):
+        if not raw:
+            continue
+        rel = Path(raw.decode('utf-8'))
+        if any(rel.as_posix().startswith(s) for s in ATRIUM_SKIP) or _should_skip(rel.relative_to(ATRIUM_SRC).parts) or not (ROOT / rel).is_file():
+            continue
+        out.append(rel)
+    return sorted(out)
+
+
 def assemble() -> int:
     if DIST.exists():
         shutil.rmtree(DIST)
@@ -165,6 +185,13 @@ def assemble() -> int:
         dst = DIST / rel
         dst.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(ROOT / rel, dst)
+
+    atrium = atrium_paths()
+    for rel in atrium:
+        dst = DIST / ATRIUM_AT / rel.relative_to(ATRIUM_SRC)
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(ROOT / rel, dst)
+    files = files + atrium
 
     missing = [req for req in REQUIRED_DIST_FILES if not (DIST / req).is_file()]
     if missing:

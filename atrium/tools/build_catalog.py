@@ -113,6 +113,8 @@ def place(w):
         out[code] = 'lect-tradition'
     if w.get('category') == 'Philosophy':
         out['Z'] = 'bc-category-philosophy'
+    if w.get('category') == 'Controversy':
+        out['G'] = 'category-controversy'
     if w.get('category') in ('Spiritual life', 'Monastic life'):
         out['W'] = 'bc-category-spiritual'
     if w.get('authorEra') in ERA and not (ERA[w['authorEra']] == 'X' and w.get('tradition') not in ('Catholic tradition', 'Catholic')):
@@ -323,27 +325,54 @@ def from_fig(path, cat, inv, passages):
     inv['sources']['fig'] = {'books': len(m['books']), 'commentaryTranslated': done}
 
 
-def from_snapshots(cat, inv, passages):
-    """Bossuet sections and quiz questions, from the Atrium snapshots of those projects (their sources are single HTML files)."""
+def from_snapshots(cat, inv, passages, bossuet=None):
+    """Bossuet sections and quiz questions, from the Atrium snapshots of those projects (their sources are single HTML files).
+    With the Bossuet repository at hand, its translation is also hosted here: the page becomes a text the reader opens
+    (tools/import_bossuet.py), and each section passage points at its paragraph."""
     snap = read(os.path.join(SNAP, 'catalog.json'))
     entries, trad, sections = snap
     bw = 'bossuet:work/rule-of-faith-and-grace'
-    cat['works'][bw] = {'id': bw, 'source': 'bossuet', 'title': 'The Rule of Faith and Grace (from the History of the Variations)', 'kind': 'treatise', 'authority': 'none',
-                        'personIds': ['bc:person/jacques-benigne-bossuet'] if 'bc:person/jacques-benigne-bossuet' in cat['persons'] else [],
-                        'author': 'Jacques-Bénigne Bossuet', 'description': f'{len(sections)} reading sections on grace, the Eucharist and authority.',
-                        'editions': [], 'links': {'bossuet': 'https://jcalepos146.github.io/Bossuet-Rule-of-Faith-and-Grace/'}}
+    work = {'id': bw, 'source': 'bossuet', 'title': 'The Rule of Faith and Grace (from the History of the Variations)', 'kind': 'treatise', 'authority': 'none',
+            'personIds': ['bc:person/jacques-benigne-bossuet'] if 'bc:person/jacques-benigne-bossuet' in cat['persons'] else [],
+            'author': 'Jacques-Bénigne Bossuet', 'year': 1688, 'category': 'Controversy', 'tradition': 'Catholic tradition',
+            'description': f'Eight selections, in English, from the History of the Variations of the Protestant Churches (1688): {len(sections)} sections on '
+                           'justification, grace, the Eucharist, the rule of faith and the authority of the Church.',
+            'editions': [], 'links': {'bossuet': 'https://jcalepos146.github.io/Bossuet-Rule-of-Faith-and-Grace/'}}
+    cat['works'][bw] = work
+    anchors = {}
+    if bossuet:
+        sys.path.insert(0, HERE)
+        import import_bossuet
+        text, heads, anchors = import_bossuet.convert(bossuet)
+        raw = text.encode('utf-8')
+        os.makedirs(os.path.join(DIST, '..', 'texts'), exist_ok=True)
+        open(os.path.join(DIST, '..', import_bossuet.FILE), 'wb').write(raw)
+        work['editions'].append({
+            'id': 'bossuet:edition/rule-of-faith-and-grace-en', 'label': 'The Rule of Faith and Grace, selected English translation', 'language': 'English',
+            'translator': None, 'source': import_bossuet.REPOSITORY, 'sourceTitle': 'The Rule of Faith and Grace: Selected Theological Translations from Bossuet\'s History of the Variations',
+            'credit': 'Translated for The Rule of Faith and Grace', 'checked': inv['built'],
+            'rights': {'basis': 'permission', 'hosting': 'hosted', 'decidedBy': 'owner',
+                       'statement': 'A new English translation, hosted here at the direction of the owner of the project that made it (December 17, 2026). '
+                                    'Bossuet\'s French text of 1688 is in the public domain; the translation is not, and keeps the terms of its project.'},
+            'text': {'url': None, 'path': import_bossuet.FILE, 'local': import_bossuet.FILE, 'sha256': hashlib.sha256(raw).hexdigest(),
+                     'media': 'text/plain', 'heads': heads}})
+        inv['sources']['bossuet'] = {'sections': len(sections), 'paragraphs': len(text.split('\n\n')), 'via': 'the project repository (index.html)'}
+    else:
+        inv['sources']['bossuet'] = {'sections': len(sections), 'via': 'atrium/dist/catalog.json snapshot'}
+    ed = work['editions'][0]['id'] if work['editions'] else None
     for s in sections:
-        passages.append(['bossuet:section/' + s[0], s[2], 'bossuet', '§ ' + str(s[1])])
+        row = ['bossuet:section/' + s[0], s[2], 'bossuet', '§ ' + str(s[1])]
+        if ed and s[0] in anchors:
+            row.append(f'read/{ed}/g{anchors[s[0]]}')
+        passages.append(row)
     qs = read(os.path.join(SNAP, 'questions.json'))
-    inv['sources']['bossuet'] = {'sections': len(sections), 'via': 'atrium/dist/catalog.json snapshot'}
     inv['sources']['quiz'] = {'questions': len(qs), 'via': 'atrium/dist/questions.json snapshot'}
-    return entries, trad, sections, qs
+    return entries, trad, sections, qs, anchors, ed
 
 
 APPS = [
     ('app:denzinger', 'Eodem Sensu', 'Dogmatic theology', 'https://jcalepos146.github.io/denzinger/', 'app0'),
     ('app:lectionarium', 'Lectionarium', 'Liturgy and prayer', 'https://jcalepos146.github.io/LECTIONARIUM/', 'app1'),
-    ('app:bossuet', 'The Rule of Faith and Grace', 'Jacques-Bénigne Bossuet', 'https://jcalepos146.github.io/Bossuet-Rule-of-Faith-and-Grace/', 'app2'),
     ('app:bibliotheca', 'Bibliotheca Catholica', 'Doctors and authors', 'https://bibliothecacatholica.com/', 'app3'),
     ('app:quiz', 'Theology Quiz', 'Personal assessment', 'https://jcalepos146.github.io/Definitive-Catholic-Theology-Quiz/', 'app4'),
     ('app:figueiredo', 'The Figueiredo Bible', 'Scripture and commentary', 'https://jcalepos146.github.io/The-Figueiredo-Modernized-Polygot-Bible/', None),
@@ -379,7 +408,7 @@ def reconcile(cat, inv):
                 cat['works'][other].setdefault('sameAs', []).append(w['id'])
 
 
-def legacy(cat, entries, trad, sections, qs):
+def legacy(cat, entries, trad, sections, qs, anchors=None, bossuet_edition=None):
     out = {}
     for pid in cat['persons']:
         if pid.startswith('bc:person/'):
@@ -395,6 +424,12 @@ def legacy(cat, entries, trad, sections, qs):
         out['t-' + t[0]] = 'lect:tradition/' + t[0]
     for s in sections:
         out[s[0]] = 'bossuet:section/' + s[0]
+    # the Bossuet page's other anchors (parts, books, notes) open the hosted text at that paragraph
+    if bossuet_edition:
+        for a, g in (anchors or {}).items():
+            out.setdefault(a, f'read/{bossuet_edition}/g{g}')
+    # the prototype's card for the Rule of Faith and Grace: the work, now in the library
+    out['app2'] = 'bossuet:work/rule-of-faith-and-grace'
     for q in qs:
         out['q' + str(q[0])] = 'quiz:question/' + str(q[0])
     for k in range(13):
@@ -413,7 +448,7 @@ def build(args):
     from_denz(args.denz, cat, inv, passages)
     from_lect(args.lect, cat, inv)
     from_fig(args.fig, cat, inv, passages)
-    entries, trad, sections, qs = from_snapshots(cat, inv, passages)
+    entries, trad, sections, qs, anchors, bed = from_snapshots(cat, inv, passages, args.bossuet)
     reconcile(cat, inv)
     # works inherit person facts for placement, then collections
     members = collections.defaultdict(list)
@@ -457,7 +492,7 @@ def build(args):
                      'worksWithoutCollection': sum(1 for w in works if not w['collections'])}
     inv['rights'] = dict(collections.Counter(e['rights']['basis'] for e in eds))
     inv['idClashes'] = [k for k, v in collections.Counter(e['id'] for e in eds).items() if v > 1]
-    leg = legacy(cat, entries, trad, sections, qs)
+    leg = legacy(cat, entries, trad, sections, qs, anchors, bed)
     os.makedirs(DIST, exist_ok=True)
     dump = lambda name, o: open(os.path.join(DIST, name), 'w', encoding='utf-8').write(json.dumps(o, ensure_ascii=False, separators=(',', ':')))
     dump('catalog.json', out)
@@ -509,7 +544,7 @@ def build_db(cat, passages, leg):
             if e.get('text'):
                 db.execute('INSERT INTO item (id, edition_id, media, url, sha256) VALUES (?,?,?,?,?)', (e['id'] + '#text', e['id'], 'text/plain', e['text']['url'] or e['text']['path'], e['text']['sha256']))
     work_ids = {w['id'] for w in cat['works']}
-    for k, (pid, title, src, extra) in enumerate(passages):
+    for k, (pid, title, src, extra, *_) in enumerate(passages):
         wid = {'denz': None, 'fig': 'fig:work/douay-rheims-1899', 'bossuet': 'bossuet:work/rule-of-faith-and-grace'}[src]
         if wid in work_ids:
             db.execute('INSERT INTO passage (id, work_id, locator, title, ord) VALUES (?,?,?,?,?)', (pid, wid, pid.split('/', 1)[1], title, k))

@@ -76,6 +76,22 @@ const fail = m => { console.error('FAIL ' + m); process.exitCode = 1; };
   await p.goto(BASE + '#/desk'); await p.waitForSelector('#pl .text p'); await p.waitForSelector('#pr .text p');
   await p.goto(BASE + '#/desk/left/4'); await p.waitForFunction(() => document.querySelector('#pr .sec') && document.querySelector('#pr .sec').value === '4', null, { timeout: 30000 }).catch(() => fail('linked desk: right side follows the left'));
 
+  // The Rule of Faith and Grace is a work in the library: hosted here, checked, divided as its project divides it
+  const BED = encodeURIComponent('bossuet:edition/rule-of-faith-and-grace-en');
+  await p.goto(BASE + '#/work/' + encodeURIComponent('bossuet:work/rule-of-faith-and-grace')); await p.waitForSelector('h1.title');
+  if (!(await p.$(`a[href^="#/read/${BED}"]`))) fail('Bossuet work offers the reader');
+  await p.goto(BASE + '#/read/' + BED + '/1'); await p.waitForSelector('.text p', { timeout: 30000 });
+  if (!/matches/.test(await p.textContent('.badge'))) fail('Bossuet checksum badge: ' + await p.textContent('.badge'));
+  if (!/Part I\. Righteousness Imputed/.test(await p.textContent('main'))) fail('Bossuet sections follow the parts');
+  // a section passage opens in the reader at its paragraph, and the old page and card addresses still land
+  await p.goto(BASE + '#/passage/' + encodeURIComponent('bossuet:section/chunk-i-viii-luther-s-special-faith-and-the-certainty-of-justification'));
+  await p.waitForSelector('a.btn.primary');
+  await p.click('a.btn.primary'); await p.waitForSelector('.text p.focus, .text p', { timeout: 30000 });
+  if (!/Special Faith/.test(await p.textContent('main'))) fail('Bossuet passage opens at its section');
+  await p.goto(BASE + '#chunk-viii'); await p.waitForFunction(() => location.hash.startsWith('#/read/'), null, { timeout: 15000 }).catch(() => fail('legacy #chunk-viii'));
+  await p.goto(BASE + '#app2'); await p.waitForFunction(() => location.hash.startsWith('#/work/'), null, { timeout: 15000 }).catch(() => fail('legacy #app2'));
+  await p.goto(BASE + '#/app/' + encodeURIComponent('app:bossuet')); await p.waitForFunction(() => location.hash.startsWith('#/work/'), null, { timeout: 15000 }).catch(() => fail('#/app/app:bossuet'));
+
   // the hall route never breaks the app, with or without the module
   await p.goto(BASE + '#/hall'); await p.waitForTimeout(1000);
   if (!(await p.$('#hall'))) fail('hall container');
