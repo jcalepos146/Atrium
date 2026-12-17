@@ -95,7 +95,7 @@ export function stations(panel,cases,visit,present){
       const b=node(ring,'button',String(i-first+1),()=>present(c,i));
       b.style.left=50+40*Math.sin(a)+'%';b.style.top=50-40*Math.cos(a)+'%';
       b.title=c.works[i].title;b.setAttribute('aria-label',address(c,i)+' '+b.title);
-      b.onfocus=b.onmouseenter=()=>focus(i);
+      b.onfocus=()=>focus(i);
       b.onkeydown=e=>{
         const step={ArrowRight:1,ArrowDown:1,ArrowUp:-1,ArrowLeft:-1}[e.key];
         if(step){e.preventDefault();buttons[(i-lo+step+buttons.length)%buttons.length].focus();}
@@ -108,7 +108,7 @@ export function stations(panel,cases,visit,present){
     if(hi<end)node(nav,'button','Next six',()=>wheel(c,hi));
     for(let i=lo;i<hi;i++){
       const b=node(panel,'button',(i-first+1)+' · '+c.works[i].title,()=>present(c,i));
-      b.className='ah-title';b.onmouseenter=b.onfocus=()=>focus(i);
+      b.className='ah-title';b.onfocus=()=>focus(i);
     }
     buttons[index-lo].focus({preventScroll:true});
   }

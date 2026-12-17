@@ -389,20 +389,20 @@ function viewApp(id) {
     <p class="small">Each application is maintained in its own repository and keeps its own rules, sources and notices.</p>`);
 }
 
-async function viewHall() {
+async function viewHall(mode) {
   navOn('hall');
   page('Grand Reading Hall', `<div id="hall" class="hall" role="application" aria-label="Grand Reading Hall"><p class="loading">Opening the hall…</p></div>
-    <p class="small">The hall is optional. Everything in it is also in the ordinary library. <a href="#/">Return to the library</a>.</p>`);
+    <p class="small"><a href="#/hall/retro">Start in lightweight retro mode</a> · <a href="#/hall">Standard hall</a> · R changes rendering, H hides controls. <a href="#/">Return to the library</a>.</p>`);
   try {
     const mod = await import('./hall/hall.js');
-    const prefs = { quality: store.get('quality', 'medium'), reducedMotion: matchMedia('(prefers-reduced-motion: reduce)').matches, sound: false };
+    const prefs = { quality: mode === 'retro' ? 'retro' : store.get('quality', 'medium'), reducedMotion: matchMedia('(prefers-reduced-motion: reduce)').matches, sound: false };
     hall = await mod.mount(document.getElementById('hall'), {
       catalog: D.cat, prefs,
       openWork: id => { location.hash = '#/work/' + enc(id); },
       openReader: id => { location.hash = '#/read/' + enc(id); },
     });
   } catch (e) {
-    document.getElementById('hall').innerHTML = `<p class="empty">The 3D hall is being built on its own branch and is not in this build yet. Everything it will show is in the <a href="#/collections">collections</a>.</p>`;
+    document.getElementById('hall').innerHTML = `<p class="empty">The 3D hall could not open. Try enabling WebGL or browse the <a href="#/collections">collections</a>.</p>`;
   }
 }
 
@@ -461,7 +461,7 @@ async function route() {
     else if (kind === 'passage') viewPassage(a);
     else if (kind === 'tradition') viewTradition(a);
     else if (kind === 'app') viewApp(a);
-    else if (kind === 'hall') await viewHall();
+    else if (kind === 'hall') await viewHall(a);
     else if (kind === 'dashboard') await viewDashboard();
     else if (kind === 'credits') viewCredits();
     else if (kind === 'assessment') page('Assessment', '<iframe class="quiz" title="Theology assessment" src="' + here('quiz.html') + '"></iframe>', crumb('#/app/app%3Aquiz', 'Theology Quiz'));

@@ -5,7 +5,7 @@ import {room} from './room.js';
 
 export async function mount(container,api) {
   const {catalog,prefs={}}=api;
-  const level=({low:0,medium:1,high:2})[prefs.quality]??1;
+  const level=({low:0,medium:1,high:2,retro:0})[prefs.quality]??1;
   const motion=matchMedia('(prefers-reduced-motion: reduce)');
   const reduced=()=>prefs.reducedMotion||motion.matches;
   const abort=new AbortController();
@@ -25,6 +25,7 @@ export async function mount(container,api) {
         <button class="perspective">Third person</button><button class="browse">Shelf wheel</button></div>
       <span>[ ] cases · C catalog · V view · Gold marks a readable edition.</span>
     </div>
+    <button class="ah-retro" aria-pressed="false">Retro mode</button>
     <button class="ah-hide" aria-pressed="false">Hide controls</button>
     <dialog aria-label="Book details"></dialog>`;
   const sheet=document.createElement('link');
@@ -68,9 +69,34 @@ export async function mount(container,api) {
   camera.rotation.order='YXZ';camera.rotation.x=.13;
   const ray=new T.Raycaster(), ndc=new T.Vector2(),keys=new Set();
   let pointer=null,goal=null,frame=0,last=0,dead=false,dirty=true,shadowZ=Infinity;
+  const retroButton=root.querySelector('.ah-retro');
+  let retro=false;
+  function retroRatio(){
+    return Math.min(fullRatio,560/Math.max(1,root.clientWidth),384/Math.max(1,root.clientHeight));
+  }
+  function toggleRetro(){
+    retro=!retro;
+    root.classList.toggle('ah-pixel',retro);
+    retroButton.setAttribute('aria-pressed',String(retro));
+    retroButton.textContent=retro?'Classic mode':'Retro mode';
+    camera.far=retro?26:95;
+    camera.updateProjectionMatrix();
+    scene.fog.density=retro ? .072 : .018;
+    scene.fog.color.setHex(retro?0xb9a083:0xf6dfbc);
+    scene.background.set(retro?0xb9a083:css('--parchment'));
+    renderer.shadowMap.enabled=!retro&&level>0;
+    renderer.shadowMap.needsUpdate=true;
+    scaled=false;slowFrames=0;
+    renderer.setPixelRatio(retro?retroRatio():fullRatio);
+    dirty=true;
+    canvas.focus({preventScroll:true});
+  }
+  on(retroButton,'click',toggleRetro);
+  if(prefs.quality==='retro')toggleRetro();
   const resize=new ResizeObserver(()=>{
     const w=root.clientWidth,h=root.clientHeight;
     if(!w||!h)return;
+    if(retro)renderer.setPixelRatio(retroRatio());
     renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();dirty=true;
   });
   resize.observe(root);
@@ -192,6 +218,7 @@ export async function mount(container,api) {
   on(window,'blur',clear);on(canvas,'blur',clear);
   on(root,'keydown',e=>{
     if(panel.open||e.altKey||e.metaKey||e.ctrlKey)return;
+    if(e.target===canvas&&e.key.toLowerCase()==='r'&&!e.repeat){toggleRetro();return;}
     if(e.target===canvas&&e.key.toLowerCase()==='h'&&!e.repeat){toggleControls();return;}
     if(e.target===canvas&&e.key.toLowerCase()==='c'){terminal();return;}
     if(e.target===canvas&&e.key.toLowerCase()==='v'&&!e.repeat){toggle();return;}
@@ -277,7 +304,7 @@ export async function mount(container,api) {
       if(t===1||(x===pos.x&&z===pos.z))goal=null;
     }
     // Preserve full resolution for labels when stopped. Only downshift on slow devices.
-    if(level===1){
+    if(level===1&&!retro){
       const moving=keys.size>0||goal!==null||pointer?.drag===true;
       if(!moving)slowFrames=0;
       else if(dt>.04)slowFrames++;
