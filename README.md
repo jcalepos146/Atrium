@@ -22,11 +22,11 @@ Links marked local require the [Atrium server](#run-atrium).
 | Project | What you can explore |
 | --- | --- |
 | [Bibliotheca Catholica](https://bibliothecacatholica.com/) | The source reading room, authors, works, and editions |
-| [Eodem Sensu](https://github.com/jcalepos146/denzinger) | Denzinger entries, councils, and doctrinal documents |
-| [Lectionarium](https://github.com/jcalepos146/LECTIONARIUM) | Liturgical traditions, books, and prayers |
-| The Figueiredo Bible | Scripture and commentary in the [local reader catalog](http://127.0.0.1:8000/atrium.html#/work/fig%3Awork%2Ffigueiredo-commentary) |
-| [The Rule of Faith and Grace](https://github.com/jcalepos146/Bossuet-Rule-of-Faith-and-Grace) | Bossuet selections available in the Atrium reader |
-| [Theology Quiz](https://github.com/jcalepos146/Definitive-Catholic-Theology-Quiz) | A personal theology assessment |
+| [Eodem Sensu](https://jcalepos146.github.io/Atrium/#/sources/denz) | Denzinger entries, councils, and doctrinal documents |
+| [Lectionarium](https://jcalepos146.github.io/Atrium/#/sources/lect) | Liturgical traditions, books, and prayers |
+| [The Figueiredo Bible](https://jcalepos146.github.io/Atrium/#/sources/fig) | Bible book index and citation links |
+| [The Rule of Faith and Grace](https://jcalepos146.github.io/Atrium/#/sources/bossuet) | Bossuet selections available in the Atrium reader |
+| [Theology Quiz](https://jcalepos146.github.io/Atrium/#/assessment) | A personal theology assessment |
 | [Post-Reformation Digital Library](https://www.prdl.org/) | An author index with links to further research |
 
 ## Run Atrium
@@ -34,12 +34,13 @@ Links marked local require the [Atrium server](#run-atrium).
 From the repository root with Python 3 installed, run the following command.
 
 ```sh
-python3 -m http.server 8000 --bind 127.0.0.1 --directory atrium/dist
+python3 atrium/tools/stage_public.py /tmp/atrium-site
+python3 -m http.server 8000 --bind 127.0.0.1 --directory /tmp/atrium-site
 ```
 
 Open [Atrium locally](http://127.0.0.1:8000/atrium.html). Try [the catalog](http://127.0.0.1:8000/atrium.html#/works), [Bossuet](http://127.0.0.1:8000/atrium.html#/work/bossuet%3Awork%2Frule-of-faith-and-grace), or [the hall](http://127.0.0.1:8000/atrium.html#/hall). These links require the local server. Some editions load from an external archive. Bookmarks, reading positions, and notes stay in this browser.
 
-The [site assembler](tools/assemble_dist.py) puts Atrium at `/` and the original reading room at `/bibliotheca/` in the full build. Serving only `atrium/dist` runs the research app. The public Bibliotheca Catholica website is maintained separately from this fork.
+The [site assembler](tools/assemble_dist.py) puts Atrium at `/` and the original reading room at `/bibliotheca/` in the full build. Use a new output directory each time. The standalone Pages build packages all approved texts from this checkout. The public Bibliotheca Catholica website is maintained separately from this fork.
 
 ## Contribute
 
@@ -47,7 +48,7 @@ See the [Atrium development guide](atrium/README.md) for catalog rebuilds and te
 
 ## Sources and rights
 
-Atrium preserves each source project's notices and edition decisions. The Bibliotheca Catholica collection contributes 221 individual work records, including 166 hosted reading editions. The 166 hosted text editions in that collection are delivered through the [text archive](https://texts.bibliothecacatholica.com/). Bossuet's translation has its own permission record. The reader checks downloaded text against the edition's SHA-256 digest.
+Atrium preserves each source project's notices and edition decisions. The Bibliotheca Catholica collection contributes 221 individual work records, including 166 hosted reading editions. The 166 hosted text editions in that collection are delivered locally with the original notices. Bossuet's translation has its own permission record. The reader checks downloaded text against the edition's SHA-256 digest.
 
 ## License
 

@@ -26,11 +26,22 @@ jobs:
         run: |
           npm install --prefix "$RUNNER_TEMP/runner" --ignore-scripts --no-audit --no-fund playwright@1.62.1
           export NODE_PATH="$RUNNER_TEMP/runner/node_modules" PW_CHROME="$(which google-chrome)" SOFTWARE_GL=1
+          "$RUNNER_TEMP/runner/node_modules/.bin/playwright" install --only-shell chromium
           python3 -m http.server 8766 --bind 127.0.0.1 -d public >/tmp/http.log 2>&1 &
           server=$!
           trap 'kill "$server"' EXIT
           export ATRIUM_URL=http://127.0.0.1:8766/index.html
           for suite in independent sources.smoke smoke retro.smoke lounge.smoke scans.smoke; do
             echo "Testing $suite"
-            node "atrium/tests/$suite.cjs"
+            if [ "$suite" = scans.smoke ]; then
+              env -u PW_CHROME node "atrium/tests/$suite.cjs"
+            else
+              node "atrium/tests/$suite.cjs"
+            fi
           done
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: Atrium-standalone
+          path: public/
+          retention-days: 14
+          if-no-files-found: error
