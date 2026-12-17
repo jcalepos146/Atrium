@@ -3,7 +3,7 @@ on:
   push:
     branches: [codex/independent-library, codex/library-apps]
   pull_request:
-    paths: ['atrium/dist/**','atrium/tests/**','atrium/tools/stage_public.py','data/texts/**']
+    paths: ['atrium/dist/**','atrium/tests/**','atrium/tools/**','.github/workflows/atrium-pages.yml','.github/workflows/standalone.yml','data/texts/**']
   workflow_dispatch:
 permissions:
   contents: read
@@ -16,7 +16,9 @@ jobs:
         with:
           persist-credentials: false
           sparse-checkout: |
-            /atrium/
+            /atrium/dist/
+            /atrium/tools/
+            /atrium/tests/
             /data/texts/
             /LICENSE
             /LICENSING.md

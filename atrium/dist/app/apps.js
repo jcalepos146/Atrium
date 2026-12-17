@@ -1,3 +1,4 @@
+import {bindCovers} from '../covers.js';
 import {D,esc,enc,fold,store} from './data.js';
 
 const apps = {
@@ -14,10 +15,17 @@ import {sourceRows} from './sources.js';
 
 export async function library(id,page){
   if(!Object.hasOwn(apps,id)){
+    if(!document.querySelector('#covers-css')){
+      const link=document.createElement('link');
+      link.id='covers-css'; link.rel='stylesheet'; link.href=new URL('../covers.css',import.meta.url);
+      document.head.append(link);
+    }
     const cards=Object.entries(apps).map(([key,[name,hint]],i)=>
-      `<a href="#/apps/${key}"><small>ATRIUM / 0${i+1}</small><strong>${name}</strong><span>${hint}</span></a>`);
+      `<a href="#/apps/${key}" data-id="${key}" title="${hint}"><small>✠ · ${['I','II','III','IV','V','VI','VII','VIII'][i]}</small><b>${name}</b></a>`);
     page('Apps',`<p class="eyebrow">Atrium · <a href="#/lounge">Lounge</a></p><h1>App library</h1>
-      <div class="app-deck">${cards.join('')}</div>`);
+      <div class="app-deck" style="display:block"><div class="at-covers">${cards.join('')}</div></div>
+      <p id="cover-description"></p>`);
+    bindCovers(document.querySelector('.at-covers'),document.querySelector('#cover-description'));
     return;
   }
   const [name,hint]=apps[id], rows=[];
