@@ -2,6 +2,8 @@ name: Standalone library
 on:
   push:
     branches: [codex/independent-library]
+  pull_request:
+    paths: ['atrium/dist/**','atrium/tests/**','atrium/tools/stage_public.py','data/texts/**']
   workflow_dispatch:
 permissions:
   contents: read
@@ -22,7 +24,7 @@ jobs:
       - run: python3 atrium/tools/stage_public.py public
       - name: Test packaged site against blocked origins
         run: |
-          npm install --prefix "$RUNNER_TEMP/runner" --ignore-scripts --no-audit --no-fund playwright@1.56.1
+          npm install --prefix "$RUNNER_TEMP/runner" --ignore-scripts --no-audit --no-fund playwright@1.62.1
           export NODE_PATH="$RUNNER_TEMP/runner/node_modules" PW_CHROME="$(which google-chrome)" SOFTWARE_GL=1
           python3 -m http.server 8766 --bind 127.0.0.1 -d public >/tmp/http.log 2>&1 &
           server=$!

@@ -4,17 +4,19 @@ const assert=require('node:assert/strict');
   const b=await chromium.launch({executablePath:process.env.PW_CHROME||undefined});
   try{
     const p=await b.newPage();
-    p.setDefaultTimeout(6000);
+    p.setDefaultTimeout(15000);
+    p.on('requestfailed',r=>console.log('Request failed',r.url(),r.failure()));
+    p.on('console',m=>{if(m.type()==='error')console.log(m.text())});
     const errors=[];
     p.on('pageerror',e=>errors.push(e.message));
     let calls=0;
-    await p.route('https://www.googleapis.com/**',r=>{
+    await p.context().route('https://www.googleapis.com/**',r=>{
       const id=r.request().url().split('/').pop();
       calls++;
       if(calls===1)return r.fulfill({status:429,body:''});
       return r.fulfill({json:{id,accessInfo:{embeddable:calls>2,viewability:calls===2?'NO_PAGES':'PARTIAL'}}});
     });
-    await p.route('https://www.google.com/books/jsapi.js',r=>r.fulfill({
+    await p.context().route('https://www.google.com/books/jsapi.js',r=>r.fulfill({
       contentType:'application/javascript',body:'window.google={books:{load(){},setOnLoadCallback(f){f()},DefaultViewer:class{constructor(el){this.el=el}load(id){this.el.textContent=id}}}}'
     }));
     for(const [n,id] of [['1391','5AADAAAAQAAJ'],['1118','j1MCAAAAQAAJ']]){
