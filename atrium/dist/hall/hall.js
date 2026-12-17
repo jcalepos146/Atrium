@@ -1,3 +1,5 @@
+import {visitor} from './reader.js';
+import {stations,address} from './shelves.js';
 import * as T from '../vendor/three.module.min.js';
 import {room} from './room.js';
 
@@ -12,14 +14,16 @@ export async function mount(container,api) {
   root.className='atrium-hall';
   root.setAttribute('aria-label','Grand Reading Hall');
   root.innerHTML=`
-    <div class="ah-top"><strong>Grand Reading Hall</strong>
-      <span>Drag to look. Walk with WASD or the arrows. Tap the floor to move.</span>
+    <div class="ah-top"><strong>Sistine Hall study</strong>
+      <span>Drag to look · WASD to walk · Tap the computer or a spine</span>
     </div>
     <div class="ah-nav">
       <label>Collection <select aria-label="Collection"></select></label>
       <label>Book <select aria-label="Book"></select></label>
       <button type="button">Inspect</button>
-      <span>[ and ] change cases. Enter inspects a book. Gold marks a readable edition.</span>
+      <div class="ah-actions"><button class="terminal">Catalog computer</button>
+        <button class="perspective">Third person</button><button class="browse">Shelf wheel</button></div>
+      <span>[ ] cases · C catalog · V view · Gold marks a readable edition.</span>
     </div>
     <dialog aria-label="Book details"></dialog>`;
   const sheet=document.createElement('link');
@@ -44,8 +48,9 @@ export async function mount(container,api) {
   scene.fog=new T.FogExp2(0xf6dfbc,.018);
   const hall=room(scene,catalog,level,css);
   const {cases}=hall;
-  const pos=camera.position;
-  pos.set(0,1.68,-.95);
+  const pos=new T.Vector3(),reader=visitor(scene);
+  let third=false;
+  pos.set(-1.28,1.68,-.68);
   camera.rotation.order='YXZ';camera.rotation.x=.13;
   const ray=new T.Raycaster(), ndc=new T.Vector2(),keys=new Set();
   let pointer=null,goal=null,frame=0,last=0,dead=false,dirty=true,shadowZ=Infinity;
@@ -55,25 +60,25 @@ export async function mount(container,api) {
     renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();dirty=true;
   });
   resize.observe(root);
-  for(const c of cases)collections.add(new Option(c.code+' · '+c.title,c.id));
+  for(const c of cases)collections.add(new Option(c.number+' · '+c.title,c.id));
   function select(c,index=0){
     collections.value=c.id;
-    books.replaceChildren(...c.works.map(w=>new Option(w.title,w.id)));
+    books.replaceChildren(...c.works.map((w,i)=>new Option(address(c,i)+" · "+w.title,w.id)));
     books.selectedIndex=index;
   }
   if(cases.length)select(cases[0]);
   else collections.disabled=books.disabled=inspect.disabled=true;
-  function visit(i){
+  function visit(i,index=0){
     if(!cases.length)return;
-    const c=cases[(i+cases.length)%cases.length];select(c);
-    pos.set(c.side*.74,1.85,c.z);camera.rotation.set(0,-c.side*Math.PI/2,0);
+    const c=cases[(i+cases.length)%cases.length];select(c,index);
+    pos.set(c.side*.96,1.85,c.z);camera.rotation.set(0,-c.side*Math.PI/2,0);
     goal=null;dirty=true;books.focus({preventScroll:true});
   }
   function present(c,i){
     if(!c)return;
     const w=c.works[i];if(!w)return;
     select(c,i);goal=null;keys.clear();
-    panel.replaceChildren();
+    panel.replaceChildren();panel.setAttribute("aria-label","Book details");
     function line(tag,value,action){
       const el=document.createElement(tag);el.textContent=value;
       if(action)el.onclick=action;
@@ -92,8 +97,22 @@ export async function mount(container,api) {
       line('p',e.rights.hosting+' · '+e.rights.statement);
       if(e.rights.hosting==='hosted')line('button','Read',()=>api.openReader(e.id));
     }
-    panel.showModal();panel.scrollTop=0;close.focus();
+    if(!panel.open)panel.showModal();panel.scrollTop=0;close.focus();
   }
+  const {terminal,wheel}=stations(panel,cases,visit,present);
+  const view=root.querySelector('.perspective');
+  function toggle(){
+    third=!third;dirty=true;
+    camera.rotation.x=third?-.23:.13;
+    if(third && pos.z> -1.5 && Math.abs(pos.x)<1.48)pos.z=-2.55;
+    view.textContent=third?'First person':'Third person';
+    canvas.focus({preventScroll:true});
+  }
+  on(view,'click',toggle);
+  on(root.querySelector('.terminal'),'click',terminal);
+  on(root.querySelector('.browse'),'click',()=>{
+    if(books.selectedIndex>=0)wheel(cases[collections.selectedIndex],books.selectedIndex);
+  });
   const open=()=>present(cases[collections.selectedIndex],books.selectedIndex);
   on(inspect,'click',open);
   on(collections,'change',()=>visit(collections.selectedIndex));
@@ -103,9 +122,32 @@ export async function mount(container,api) {
     const r=canvas.getBoundingClientRect();
     ndc.set((e.clientX-r.left)*2/r.width-1,1-(e.clientY-r.top)*2/r.height);
     ray.setFromCamera(ndc,camera);
-    const h=ray.intersectObjects([...hall.pick,hall.floor],false)[0];
+    const h=ray.intersectObjects([hall.computer,...hall.pick,hall.floor],false)[0];
+    // Include the shelf lip and spaces between spines in the touch target.
+    if(!h||h.object===hall.floor){
+      const {origin,direction}=ray.ray;
+      const side=Math.sign(direction.x);
+      const t=(side*5.29-origin.x)/direction.x;
+      if(t>0 && t<(h?.distance??Infinity)){
+        const point=ray.ray.at(t,new T.Vector3());
+        const c=cases.find(c=>c.books&&c.side===side&&Math.abs(point.z-c.z)<2.2);
+        if(c){
+          const row=Math.floor((point.y-.30)/.49)-c.offset;
+          if(row>=0&&row<c.rows){
+            const pitch=Math.min(.235,3.93/c.cols);
+            const col=Math.floor((point.z-c.z)*side/pitch+Math.min(c.works.length,c.cols)/2);
+            const i=Math.min(c.works.length-1,row*c.cols+T.MathUtils.clamp(col,0,c.cols-1));
+            select(c,i);wheel(c,i);return;
+          }
+        }
+      }
+    }
     if(!h)return;
-    if(h.object!==hall.floor)present(h.object.userData.case,h.instanceId);
+    if(h.object===hall.computer)terminal();
+    else if(h.object!==hall.floor){
+      const c=h.object.userData.case;
+      select(c,h.instanceId);wheel(c,h.instanceId);
+    }
     else {
       goal=h.point;
       if(reduced()){walk(goal.x-pos.x,goal.z-pos.z);goal=null;}
@@ -135,6 +177,8 @@ export async function mount(container,api) {
   on(window,'blur',clear);on(canvas,'blur',clear);
   on(root,'keydown',e=>{
     if(panel.open||e.altKey||e.metaKey||e.ctrlKey)return;
+    if(e.target===canvas&&e.key.toLowerCase()==='c'){terminal();return;}
+    if(e.target===canvas&&e.key.toLowerCase()==='v'&&!e.repeat){toggle();return;}
     if(['[',']'].includes(e.key)){
       e.preventDefault();visit(collections.selectedIndex+(e.key==='['?-1:1));return;
     }
@@ -149,18 +193,37 @@ export async function mount(container,api) {
   });
   on(window,'keyup',e=>keys.delete(e.key.toLowerCase()));
   // Substeps prevent instant floor moves from crossing a desk.
+  function clearAt(x,z){
+    if(Math.abs(x)<.91&&Math.abs((-z%10)-5)<.91)return false;
+    return Math.abs(x)<1.48||Math.abs(x)>3.82||Math.abs((-z%5)-2.5)>.71;
+  }
   function walk(dx,dz){
     const steps=Math.max(1,Math.ceil(Math.hypot(dx,dz)/.12));
-    const clearAt=(x,z)=>Math.abs(x)<1.48||Math.abs(x)>3.82||Math.abs((-z%5)-2.5)>.71;
+    const before=pos.clone();
     for(let i=0;i<steps;i++){
       const x=T.MathUtils.clamp(pos.x+dx/steps,-4.9,4.9);
       const z=T.MathUtils.clamp(pos.z+dz/steps,-hall.length+.58,-.58);
       if(clearAt(x,pos.z))pos.x=x;
       if(clearAt(pos.x,z))pos.z=z;
     }
+    if(!reduced())reader.step(before.distanceTo(pos));
     dirty=true;
   }
   function draw(){
+    camera.position.copy(pos);
+    reader.group.visible=false;
+    if(third){
+      const a=camera.rotation.y;
+      reader.group.position.set(pos.x,0,pos.z);reader.group.rotation.y=a;
+      // Retract to first person when the follow camera would enter solid geometry.
+      for(let i=1;i<=20;i++){
+        const x=pos.x+i*(.09*Math.sin(a)+.023*Math.cos(a));
+        const z=pos.z+i*(.09*Math.cos(a)-.023*Math.sin(a));
+        if(!clearAt(x,z)||Math.abs(x)>5||z>-.35||z< -hall.length+.35)break;
+        if(i>=9){camera.position.set(x,2.02,z);reader.group.visible=true;}
+      }
+
+    }
     const changed=hall.update(pos);
     if(changed||Math.abs(pos.z-shadowZ)>3){
       shadowZ=pos.z;hall.sun.position.z=shadowZ+4;hall.sun.target.position.z=shadowZ;
@@ -194,7 +257,7 @@ export async function mount(container,api) {
   return {unmount(){
     if(dead)return;
     dead=true;cancelAnimationFrame(frame);resize.disconnect();abort.abort();
-    panel.close();panel.replaceChildren();hall.dispose();
+    panel.close();panel.replaceChildren();reader.dispose();hall.dispose();
     renderer.dispose();renderer.forceContextLoss();root.remove();
   }};
 }
