@@ -1,0 +1,11 @@
+.app-deck{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1.2rem}
+.app-deck a{display:flex;flex-direction:column;justify-content:end;min-height:14rem;padding:1.4rem;background:linear-gradient(145deg,var(--midnight-2),var(--midnight));color:var(--ivory);border-radius:.65rem;text-decoration:none;border-top:4px solid var(--gold)}
+.app-deck a:nth-child(3n+2){background:linear-gradient(145deg,var(--burgundy),var(--burgundy-2))}
+.app-deck a:nth-child(3n){background:linear-gradient(145deg,var(--walnut-2),var(--walnut))}
+.app-deck small{margin-bottom:auto;color:var(--gold-soft);letter-spacing:.14em}
+.app-deck strong{font-size:1.65rem;margin:1rem 0 .4rem}
+.app-deck a:is(:focus-visible,:hover){outline:4px solid var(--focus);outline-offset:4px}
+.app-room :is(input,select){max-width:100%;padding:.7rem;background:var(--surface);color:var(--text);font:inherit;border:1px solid var(--muted)}
+.app-room input{width:min(100%,28rem)}
+.app-room .rec a{display:block;overflow-wrap:anywhere}
+.app-room button[hidden]{display:none}

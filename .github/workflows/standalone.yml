@@ -1,7 +1,7 @@
 name: Standalone library
 on:
   push:
-    branches: [codex/independent-library]
+    branches: [codex/independent-library, codex/library-apps]
   pull_request:
     paths: ['atrium/dist/**','atrium/tests/**','atrium/tools/stage_public.py','data/texts/**']
   workflow_dispatch:

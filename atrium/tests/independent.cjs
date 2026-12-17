@@ -47,7 +47,32 @@ const base=process.env.ATRIUM_URL||'http://127.0.0.1:8766/index.html';
       return {texts,routes:routes.length,privateBuild,records:records.length,
         samples:['denz:entry/','denz:doc/','denz:work/','lect:book/','fig:book/'].map(k=>records.find(x=>x.startsWith(k)))};
     });
-    assert(report.texts>=167);
+    assert(report.texts>=288);
+    await p.goto(base+'#/apps');
+    await p.waitForSelector('.app-deck');
+    assert.equal(await p.locator('.app-deck a').count(),8);
+    for(const id of ['denz','lect','fig','bossuet','prdl','bc','quiz','vault']){
+      await p.goto(base+'#/apps/'+id);
+      await p.waitForSelector('[data-app="'+id+'"] .rec a');
+      if(id==='denz'){
+        await p.fill('.app-room input','D 1');
+        await p.waitForSelector('.app-room a[href*="entry%2F1"]');
+      }
+    }
+    await p.goto(new URL('./denzinger/',base).href);
+    await p.waitForSelector('[data-app="denz"]');
+    for(const source of ['prdl','denz','fig']){
+      const key=await p.evaluate(async s=>{
+        const {D}=await import('./app/data.js');
+        return D.cat.works.find(w=>w.source===s&&w.hosted.length).hosted[0].id;
+      },source);
+      await p.goto(base+'#/read/'+encodeURIComponent(key));
+      await p.waitForSelector('.text p');
+      await p.waitForSelector('.badge');
+      assert.match(await p.innerText('.badge'),/matches/i);
+      await p.goto(base+'#/apps');
+      await p.waitForSelector('.app-deck');
+    }
     if(process.env.PRIVATE_BUILD)assert(report.privateBuild&&report.records>=3872);
     else assert(!report.privateBuild);
     if(report.privateBuild)for(const id of report.samples){
