@@ -49,4 +49,6 @@ See the [Atrium development guide](atrium/README.md) for catalog rebuilds and te
 
 Atrium preserves each source project's notices and edition decisions. The Bibliotheca Catholica collection contributes 221 individual work records, including 166 hosted reading editions. The 166 hosted text editions in that collection are delivered through the [text archive](https://texts.bibliothecacatholica.com/). Bossuet's translation has its own permission record. The reader checks downloaded text against the edition's SHA-256 digest.
 
+## License
+
 The [MIT license](LICENSE) covers code. Texts, images, and data carry separate terms. See [licensing and credits](LICENSING.md), [edition provenance](atrium/docs/LICENSING-PROVENANCE.md), and the [original reading room guide](https://github.com/jcalepos146/bibliotheca-catholica/blob/43c755f259a3341cd2af4f02ae0e9461b4d145c8/README.md).
