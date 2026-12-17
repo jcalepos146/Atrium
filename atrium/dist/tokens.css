@@ -1,0 +1,57 @@
+/* Atrium design tokens. Shared by the library app and the 3D hall; change only through docs/DESIGN.md.
+   Colours: midnight blue, burgundy, antique gold, dark walnut, warm parchment, ivory.
+   Contrast: text on --paper and on --ink meets WCAG AA (4.5:1) in both themes. */
+:root {
+  --midnight: #14213a;
+  --midnight-2: #1d2d4d;
+  --burgundy: #7a1f2b;
+  --burgundy-2: #5e1621;
+  --gold: #b08a3e;
+  --gold-soft: #d9c08a;
+  --walnut: #3b2618;
+  --walnut-2: #5a3a24;
+  --parchment: #f3ead8;
+  --ivory: #fbf8f1;
+  --ink: #1f1a16;
+  --muted: #5c5248;
+  --rule: #d8ccb4;
+
+  --paper: var(--ivory);
+  --surface: var(--parchment);
+  --text: var(--ink);
+  --accent: var(--burgundy);
+  --link: var(--burgundy);
+  --focus: #1f5fbf;
+
+  --serif: "EB Garamond", "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --display: "Cormorant Garamond", "EB Garamond", Georgia, serif;
+  --sans: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --step--1: 0.875rem;
+  --step-0: 1.0625rem;
+  --step-1: 1.3rem;
+  --step-2: 1.7rem;
+  --step-3: 2.3rem;
+  --step-4: 3.1rem;
+
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 72px;
+  --radius: 2px;
+  --measure: 68ch;
+  --shadow: 0 1px 0 rgba(59, 38, 24, .08), 0 6px 18px rgba(20, 33, 58, .08);
+}
+:root[data-theme="dark"] {
+  --paper: #10182a;
+  --surface: #172238;
+  --text: #ece4d4;
+  --muted: #b5aa98;
+  --rule: #33415e;
+  --accent: var(--gold-soft);
+  --link: var(--gold-soft);
+  --focus: #8ab4ff;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #10182a; --surface: #172238; --text: #ece4d4; --muted: #b5aa98; --rule: #33415e;
+    --accent: var(--gold-soft); --link: var(--gold-soft); --focus: #8ab4ff;
+  }
+}

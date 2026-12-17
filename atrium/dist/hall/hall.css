@@ -1,0 +1,46 @@
+.atrium-hall {
+  position:relative; isolation:isolate; width:100%; height:100%;
+  min-height:min(36rem,90dvh); overflow:hidden; color:var(--text);
+  font:var(--step--1)/1.4 var(--sans);background:var(--paper);
+}
+.atrium-hall canvas {display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+.atrium-hall canvas:active {cursor:grabbing}
+.atrium-hall :focus-visible {outline:3px solid var(--focus);outline-offset:2px}
+.atrium-hall canvas:focus-visible {outline:3px solid var(--gold-soft);outline-offset:-5px}
+.atrium-hall :is(.ah-top,.ah-nav,dialog) {
+  box-sizing:border-box;border:1px solid var(--rule);background:var(--paper);color:var(--text);
+  border-radius:var(--radius);padding:var(--space-3) var(--space-4);box-shadow:var(--shadow);
+}
+.atrium-hall :is(.ah-top,.ah-nav) {
+  position:absolute;left:50%;transform:translateX(-50%);width:max-content;
+  max-width:calc(100% - 24px);text-align:center;
+}
+.atrium-hall .ah-top {top:var(--space-3);pointer-events:none}
+.atrium-hall .ah-top strong {display:block;font:var(--step-2)/1.1 var(--display);color:var(--accent)}
+.atrium-hall .ah-nav {
+  bottom:var(--space-3);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) auto;
+  align-items:end;gap:var(--space-2);width:min(94%,50rem)
+}
+.atrium-hall .ah-nav span {grid-column:1/-1;color:var(--muted)}
+.atrium-hall label {text-align:left;display:block;min-width:0}
+.atrium-hall :is(select,button) {
+  color:var(--text);background:var(--surface);border:1px solid var(--muted);
+  padding:var(--space-2);font:inherit;min-height:40px;border-radius:var(--radius);cursor:pointer
+}
+.atrium-hall select {display:block;width:100%;text-overflow:ellipsis}
+.atrium-hall button {background:var(--midnight);color:var(--ivory);padding-inline:var(--space-4)}
+.atrium-hall button:hover {background:var(--burgundy)}
+.atrium-hall dialog {width:min(92%,32rem);max-height:75dvh;overflow:auto;overflow-wrap:anywhere;padding:var(--space-5)}
+.atrium-hall dialog::backdrop {background:rgb(10 10 10 / .45)}
+.atrium-hall dialog button:first-child {float:right;margin-left:var(--space-2)}
+.atrium-hall dialog h2 {font:var(--step-2)/1.12 var(--display);margin-top:0}
+.atrium-hall dialog h3 {border-top:1px solid var(--rule);padding-top:var(--space-3)}
+@media(max-width:600px),(max-height:500px){
+  .atrium-hall :is(.ah-top,.ah-nav){padding:var(--space-2);font-size:var(--step--1)}
+  .atrium-hall .ah-top strong{font-size:var(--step-1)}
+  .atrium-hall button{padding:var(--space-2)}
+  .atrium-hall select{font-size:16px}
+}
+@media(max-height:500px){
+  .atrium-hall .ah-top strong,.atrium-hall .ah-nav span{display:none}
+}

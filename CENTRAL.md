@@ -47,6 +47,11 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-17, Claude (Claude Code): Atrium is the home page (branch `unified-site`)
+
+- `tools/assemble_dist.py` writes Atrium (`atrium/dist/atrium.html`, files at `/atrium/`) as `/`, and the reading room's built home as `/bibliotheca/` (base `/`, its own canonical, the one Google tag kept). Atrium's page sends old `/#/...` reading room addresses to `/bibliotheca/` with the same hash; its own routes avoid those names. The reading room logo goes to `/bibliotheca/`; the menu and footer link to Atrium.
+- Bossuet's Rule of Faith and Grace is hosted in Atrium on the owner's permission. The footer now says hosted texts are public domain in the US except those marked as hosted with permission. Open: Atrium's page sends no page views (new analytics is an owner decision).
+
 ### 2026-12-14, Claude (Claude Code): second pass, 10 more own editions (branch `claude/strip-gutenberg-pass2`)
 
 - Same tool on 10 editions with no structure, EPUB or PDF (pg-70790, 1004, 78085, 45304, 46947, 45604, 48395, 22112, 7165, 70690), so no redirects or R2 work. Left: Summa Part I (pg-17611, wired into Summa tooling and tests), Orthodoxy (scan-bound formatting), pg-18482 (body names Gutenberg), the Confessions.
@@ -54,10 +59,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 ### 2026-12-14, Claude (Claude Code): our own editions of 25 Gutenberg texts (branch `claude/strip-gutenberg-editions`)
 
 - `tools/strip_gutenberg.py` makes `pg-N-r2`: our preamble, the original body (a credit or closing line naming Gutenberg is dropped and logged), no Gutenberg header or licence, a new notice kind (`BC_NOTICE`), the printing from the home-PC run record. The old edition is retired and kept. EPUBs (R2 and `/downloads`), covers, redirects and 13 PDFs rebuilt. Not done: the 13 HTML-mode and scan-formatted Gutenberg editions (Orthodoxy, Summa, Newman volumes), the Confessions (its Latin pairing is built from the Gutenberg text), and 18 with no named printing.
-### 2026-12-14, Claude (Claude Code): chapter maps batches 6 and 7 (#304, branch `claude/project-thread-fuc3mz`)
-
-- Sabatier and Life and Legends of St. Francis (#304); Legends of the Madonna (10 sections) and von Hügel (3 parts; the papers could be split later). Next by hand: Sacred and Legendary Art, newer scan editions. Maps only; no words or CSS.
-
 ## Open items
 
 - Parked items, owners, and next steps: [HOLDS.md](HOLDS.md).

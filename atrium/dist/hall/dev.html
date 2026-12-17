@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../tokens.css">
+<title>Grand Reading Hall | Atrium</title>
+<style>body{margin:0}main{height:100dvh}</style>
+<main></main>
+<script type="module">
+import {mount} from './hall.js';
+const params=new URLSearchParams(location.search);
+const catalog=await (await fetch('../data/catalog.json')).json();
+const prefs={quality:params.get('quality')||'medium',reducedMotion:params.has('instant'),sound:false};
+const api={catalog,prefs,openWork:id=>console.log('openWork',id),openReader:id=>console.log('openReader',id)};
+window.hall=await mount(document.querySelector('main'),api);
+</script>
+</html>

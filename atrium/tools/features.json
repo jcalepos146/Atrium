@@ -1,0 +1,104 @@
+{
+ "about": "Feature status for the dashboard. Status is one of planned, designed, implemented, tested, verified. A feature is 'tested' only when an automated test named in 'test' passes, and 'verified' only when someone other than its author has checked it against its acceptance criteria.",
+ "features": [
+  {
+   "id": "catalog",
+   "phase": "I",
+   "name": "Unified catalog from six projects",
+   "status": "tested",
+   "owner": "claude",
+   "acceptance": "build_catalog.py reads all six sources, writes catalog.json, passages.json, legacy.json and inventory.json, and refuses a hosted edition without a checksum",
+   "test": "tests/test_catalog.py"
+  },
+  {
+   "id": "schema",
+   "phase": "I",
+   "name": "Normalized SQLite schema",
+   "status": "tested",
+   "owner": "claude",
+   "acceptance": "build --db loads every catalog record into schema/atrium.sql with foreign keys on",
+   "test": "tests/test_catalog.py"
+  },
+  {
+   "id": "legacy-ids",
+   "phase": "I",
+   "name": "Old Atrium addresses keep working",
+   "status": "tested",
+   "owner": "claude",
+   "acceptance": "every hash the prototype used resolves to a record or a reader position",
+   "test": "tests/test_catalog.py"
+  },
+  {
+   "id": "home",
+   "phase": "II",
+   "name": "Library home (Discover, My Library, Collections, Authors, Works)",
+   "status": "tested",
+   "owner": "claude",
+   "acceptance": "each view lists real catalog records and opens a record page",
+   "test": "tests/smoke.cjs"
+  },
+  {
+   "id": "reader",
+   "phase": "III",
+   "name": "Reader on hosted texts with checksum verification",
+   "status": "tested",
+   "owner": "claude",
+   "acceptance": "opens a hosted edition from the text archive, shows whether its SHA-256 matches the catalog, keeps reading position; an altered copy shows a checksum mismatch; a linked edition is refused",
+   "test": "tests/smoke.cjs"
+  },
+  {
+   "id": "annotations",
+   "phase": "III",
+   "name": "Highlights, notes and citation export",
+   "status": "tested",
+   "owner": "claude",
+   "acceptance": "notes persist on the device and export as Markdown and Word (.docx); citations export as Chicago, BibTeX and RIS with edition and locator",
+   "test": "tests/smoke.cjs"
+  },
+  {
+   "id": "desk",
+   "phase": "III",
+   "name": "Research Desk with two texts side by side",
+   "status": "tested",
+   "owner": "claude",
+   "acceptance": "two editions open at once, each with its own position; linked mode moves the second to the matching section",
+   "test": "tests/smoke.cjs"
+  },
+  {
+   "id": "hall",
+   "phase": "VI",
+   "name": "3D Grand Reading Hall proof of concept",
+   "status": "tested",
+   "owner": "gpt",
+   "acceptance": "shelves built from catalog collections with instanced books; selecting a book opens its record; keyboard, touch, reduced motion and a quality setting work; nothing 3D loads outside #/hall",
+   "test": "tests/hall.smoke.cjs"
+  },
+  {
+   "id": "docs-plan",
+   "phase": "I",
+   "name": "Architecture, inventory and schema (Claude); design, licensing, migration and backlog (GPT)",
+   "status": "implemented",
+   "owner": "shared",
+   "acceptance": "each document exists, cites the measured inventory, and separates planned from implemented",
+   "test": null
+  },
+  {
+   "id": "fulltext",
+   "phase": "III",
+   "name": "Search inside the hosted texts",
+   "status": "tested",
+   "owner": "claude",
+   "acceptance": "a static index (tools/build_search.py) finds every hosted text holding all query words, phrases and prefixes; passages are read from the checked texts; a result opens the reader at its paragraph; common content words such as grace and church stay searchable",
+   "test": "tests/smoke.cjs"
+  },
+  {
+   "id": "lect-books",
+   "phase": "I",
+   "name": "Lectionarium liturgical texts in the catalog",
+   "status": "tested",
+   "owner": "claude",
+   "acceptance": "every Lectionarium data file with a source record becomes a liturgical work with its source and rights statement",
+   "test": "tests/test_catalog.py"
+  }
+ ]
+}
