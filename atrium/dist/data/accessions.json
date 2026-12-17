@@ -338,8 +338,13 @@
   "source": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_29061896_satis-cognitum.html"
  },
  "denz:edition/arles-314-0": {
-  "hold": "Require matching dated transcription or wider permission",
-  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n126"
+  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n126",
+  "origin": "https://github.com/jcalepos146/denzinger/blob/49d9f63fe17126ad4229a66b2c2c208f21bee69c/src/data/fulltexts/arles-314.la.json",
+  "original": "7fa3c2e99fcea1f1fd15d7f00f3680984c2fc99dae9cf557368aacef53a44fb7",
+  "local": "texts/4329730bbbf9fb3a3599e07bc9fc3a8b585ca16fea46e340c0a39d8e1b0b138d.txt",
+  "sha256": "4329730bbbf9fb3a3599e07bc9fc3a8b585ca16fea46e340c0a39d8e1b0b138d",
+  "basis": "pd-date",
+  "statement": "Published 1850; in the public domain in the United States."
  },
  "denz:edition/arnauld-overthrow-en": {
   "hold": "Obtain permission extending to Atrium",
@@ -350,8 +355,13 @@
   "source": "https://jcalepos146.github.io/denzinger/sources/#/work/arnauld-phantom"
  },
  "denz:edition/athanasian-creed-0": {
-  "hold": "Require matching dated transcription or wider permission",
-  "source": "https://archive.org/details/creedschristendo02scha/page/n79"
+  "source": "https://archive.org/details/creedschristendo02scha/page/n79",
+  "origin": "https://github.com/jcalepos146/denzinger/blob/49d9f63fe17126ad4229a66b2c2c208f21bee69c/src/data/fulltexts/athanasian-creed.en.json",
+  "original": "fdad04d8f8493911bec2758b91c4412e5c1f0e847ab2100f9d74cf1aa8637ae0",
+  "local": "texts/272f9dda7ec44acb5070cc031636c7c70af2c35c35a6274ab475462551dbccd8.txt",
+  "sha256": "272f9dda7ec44acb5070cc031636c7c70af2c35c35a6274ab475462551dbccd8",
+  "basis": "pd-date",
+  "statement": "Published 1877; in the public domain in the United States."
  },
  "denz:edition/b16-curia-2005-0": {
   "hold": "Require matching dated transcription or wider permission",
@@ -362,12 +372,22 @@
   "source": "https://www.papalencyclicals.net/councils/ecum17.htm"
  },
  "denz:edition/boniface-ii-per-filium-531-0": {
-  "hold": "Require matching dated transcription or wider permission",
-  "source": "https://archive.org/details/sacrorumconcilio0008joan/page/n366"
+  "source": "https://archive.org/details/sacrorumconcilio0008joan/page/n366",
+  "origin": "https://github.com/jcalepos146/denzinger/blob/49d9f63fe17126ad4229a66b2c2c208f21bee69c/src/data/fulltexts/boniface-ii-per-filium-531.la.json",
+  "original": "c825c1d883aa740f1be00d4c486e7cf811d23670395dbd439b7f8308f85ee177",
+  "local": "texts/978afecb0aa534a52b4f82ec964dd47df112f43da6d3a8b482fb221525989cec.txt",
+  "sha256": "978afecb0aa534a52b4f82ec964dd47df112f43da6d3a8b482fb221525989cec",
+  "basis": "pd-date",
+  "statement": "Published 1762; in the public domain in the United States."
  },
  "denz:edition/boniface-retro-maioribus-422-0": {
-  "hold": "Require matching dated transcription or wider permission",
-  "source": "https://archive.org/details/patrologiaecursu20mign/page/n388"
+  "source": "https://archive.org/details/patrologiaecursu20mign/page/n388",
+  "origin": "https://github.com/jcalepos146/denzinger/blob/49d9f63fe17126ad4229a66b2c2c208f21bee69c/src/data/fulltexts/boniface-retro-maioribus-422.la.json",
+  "original": "fa6cd7ec89b266a12809af6f3b2ccecb89c20f774f5c3cc585a4617e9311e75e",
+  "local": "texts/8fcc43fdd4fd21a69e38f61064b803d589ff2f4ee7fd6cd7359497bfa653b205.txt",
+  "sha256": "8fcc43fdd4fd21a69e38f61064b803d589ff2f4ee7fd6cd7359497bfa653b205",
+  "basis": "pd-date",
+  "statement": "Published 1845; in the public domain in the United States."
  },
  "denz:edition/bossuet-defense-1-en": {
   "hold": "Obtain permission extending to Atrium",
@@ -382,8 +402,13 @@
   "source": "https://jcalepos146.github.io/denzinger/sources/#/work/bossuet-defense-3"
  },
  "denz:edition/braga-i-561-0": {
-  "hold": "Require matching dated transcription or wider permission",
-  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n288"
+  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n288",
+  "origin": "https://github.com/jcalepos146/denzinger/blob/49d9f63fe17126ad4229a66b2c2c208f21bee69c/src/data/fulltexts/braga-i-561.la.json",
+  "original": "465d4650a4d3ae2c5c7c4c9d0fd969b576c0c7beff83c5c04466a417ebea2bfc",
+  "local": "texts/00c2d76ea44b7e520e3cd2156a458d2604fd6f47b7996eba5fe8bf77ebadd83f.txt",
+  "sha256": "00c2d76ea44b7e520e3cd2156a458d2604fd6f47b7996eba5fe8bf77ebadd83f",
+  "basis": "pd-date",
+  "statement": "Published 1850; in the public domain in the United States."
  },
  "denz:edition/cantate-domino-0": {
   "hold": "Require matching dated transcription or wider permission",
@@ -394,8 +419,13 @@
   "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19651028_christus-dominus_en.html"
  },
  "denz:edition/celestine-cuperemus-428-0": {
-  "hold": "Require matching dated transcription or wider permission",
-  "source": "https://archive.org/details/patrologiaecursu50hammuoft/page/n220"
+  "source": "https://archive.org/details/patrologiaecursu50hammuoft/page/n220",
+  "origin": "https://github.com/jcalepos146/denzinger/blob/49d9f63fe17126ad4229a66b2c2c208f21bee69c/src/data/fulltexts/celestine-cuperemus-428.la.json",
+  "original": "847c7fb1302a8a77e0f731f9a95bcc7b8c42575f3406f35b5948bccfc7a2baaa",
+  "local": "texts/cfa5025835b7131cc6321d9b8004ef2847c75680155301eb15eddbcc84a58535.txt",
+  "sha256": "cfa5025835b7131cc6321d9b8004ef2847c75680155301eb15eddbcc84a58535",
+  "basis": "pd-date",
+  "statement": "Published 1846; in the public domain in the United States."
  },
  "denz:edition/cesarini-letter-1432-01-en": {
   "hold": "Obtain permission extending to Atrium",
@@ -542,8 +572,13 @@
   "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html"
  },
  "denz:edition/elvira-0": {
-  "hold": "Require matching dated transcription or wider permission",
-  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n158"
+  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n158",
+  "origin": "https://github.com/jcalepos146/denzinger/blob/49d9f63fe17126ad4229a66b2c2c208f21bee69c/src/data/fulltexts/elvira.la.json",
+  "original": "18bd601bf5a56f6c0816df87ff23957590686eb3b0a553c09b381a0689267d10",
+  "local": "texts/3bd9daee9bdf53d43b3f8873608d99ea74635e651fad19043f43136d314d2460.txt",
+  "sha256": "3bd9daee9bdf53d43b3f8873608d99ea74635e651fad19043f43136d314d2460",
+  "basis": "pd-date",
+  "statement": "Published 1850; in the public domain in the United States."
  },
  "denz:edition/ephesus-431-0": {
   "hold": "Require matching dated transcription or wider permission",
@@ -666,8 +701,13 @@
   "source": "https://www.vatican.va/content/francesco/en/motu_proprio/documents/20210716-motu-proprio-traditionis-custodes.html"
  },
  "denz:edition/hormisdas-sicut-rationi-520-0": {
-  "hold": "Require matching dated transcription or wider permission",
-  "source": "https://archive.org/details/sacrorumconcilio0008joan/page/n262"
+  "source": "https://archive.org/details/sacrorumconcilio0008joan/page/n262",
+  "origin": "https://github.com/jcalepos146/denzinger/blob/49d9f63fe17126ad4229a66b2c2c208f21bee69c/src/data/fulltexts/hormisdas-sicut-rationi-520.la.json",
+  "original": "9f6a558840c6fc362b37fd18671168dd52f92083dc475a70c2d115ac70269cf9",
+  "local": "texts/6b48265e36611c72ffeb9016abbdda3ae6092c3288909504fa81434f8fd1290b.txt",
+  "sha256": "6b48265e36611c72ffeb9016abbdda3ae6092c3288909504fa81434f8fd1290b",
+  "basis": "pd-date",
+  "statement": "Published 1762; in the public domain in the United States."
  },
  "denz:edition/humani-generis-0": {
   "hold": "Require matching dated transcription or wider permission",
@@ -990,24 +1030,49 @@
   "source": "https://www.vatican.va/content/john-paul-ii/en/bulls/documents/hf_jp-ii_doc_19981129_bolla-incarnationis-mysterium.html"
  },
  "denz:edition/indiculus-gratia-0": {
-  "hold": "Require matching dated transcription or wider permission",
-  "source": "https://archive.org/details/patrologiaecur51mign/page/n106"
+  "source": "https://archive.org/details/patrologiaecur51mign/page/n106",
+  "origin": "https://github.com/jcalepos146/denzinger/blob/49d9f63fe17126ad4229a66b2c2c208f21bee69c/src/data/fulltexts/indiculus-gratia.la.json",
+  "original": "9948d414c10eb5e4f1b24d8ffbf7a613718e17ff1f48d6a5a71acbfcbc547ac7",
+  "local": "texts/45ff462a6842438c7a5b91e1b44cf02c6a612ebd6cc3703b6ea47a66a34a2c74.txt",
+  "sha256": "45ff462a6842438c7a5b91e1b44cf02c6a612ebd6cc3703b6ea47a66a34a2c74",
+  "basis": "pd-date",
+  "statement": "Published 1861; in the public domain in the United States."
  },
  "denz:edition/innocent-in-requirendis-417-0": {
-  "hold": "Require matching dated transcription or wider permission",
-  "source": "https://archive.org/details/patrologiaecursu20mign/page/n291"
+  "source": "https://archive.org/details/patrologiaecursu20mign/page/n291",
+  "origin": "https://github.com/jcalepos146/denzinger/blob/49d9f63fe17126ad4229a66b2c2c208f21bee69c/src/data/fulltexts/innocent-in-requirendis-417.la.json",
+  "original": "2420f804c224d6f31eb293167794a50dbb4f8134f2fe40ba6430275440413298",
+  "local": "texts/3ea1d0616064f666dfb01f609e1ceaba05667904d7bc501a5aa490c640052a20.txt",
+  "sha256": "3ea1d0616064f666dfb01f609e1ceaba05667904d7bc501a5aa490c640052a20",
+  "basis": "pd-date",
+  "statement": "Published 1845; in the public domain in the United States."
  },
  "denz:edition/innocent-to-decentius-416-0": {
-  "hold": "Require matching dated transcription or wider permission",
-  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n327"
+  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n327",
+  "origin": "https://github.com/jcalepos146/denzinger/blob/49d9f63fe17126ad4229a66b2c2c208f21bee69c/src/data/fulltexts/innocent-to-decentius-416.la.json",
+  "original": "60a28599929ed66f124cdb12f6bbd798d85b05d2c20aed36d03b959f8f098f3e",
+  "local": "texts/0e35b79d96b7f4d3c9c3f85523fa1bb5a2c78528e2570ab4d5d129ebf3bdf43c.txt",
+  "sha256": "0e35b79d96b7f4d3c9c3f85523fa1bb5a2c78528e2570ab4d5d129ebf3bdf43c",
+  "basis": "pd-date",
+  "statement": "Published 1850; in the public domain in the United States."
  },
  "denz:edition/innocent-to-exuperius-405-0": {
-  "hold": "Require matching dated transcription or wider permission",
-  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n331"
+  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n331",
+  "origin": "https://github.com/jcalepos146/denzinger/blob/49d9f63fe17126ad4229a66b2c2c208f21bee69c/src/data/fulltexts/innocent-to-exuperius-405.la.json",
+  "original": "5002c68f9a387a076d5b87c7ee13b2f7bc9920c9a0cb17a1fafdb97424e3806c",
+  "local": "texts/4210828be96566038bf55e266c0e9e8fb77669b6df64d1ad26fdc67914dd30b6.txt",
+  "sha256": "4210828be96566038bf55e266c0e9e8fb77669b6df64d1ad26fdc67914dd30b6",
+  "basis": "pd-date",
+  "statement": "Published 1850; in the public domain in the United States."
  },
  "denz:edition/innocent-to-victricius-404-0": {
-  "hold": "Require matching dated transcription or wider permission",
-  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n329"
+  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n329",
+  "origin": "https://github.com/jcalepos146/denzinger/blob/49d9f63fe17126ad4229a66b2c2c208f21bee69c/src/data/fulltexts/innocent-to-victricius-404.la.json",
+  "original": "b87d3a021c521823c19671a3f01a0c767f643f1da05275bff81924b42b4bb35c",
+  "local": "texts/35c6bb630010d2deff3eb172debed4e0926b0943110998973311abcf7b8442b4.txt",
+  "sha256": "35c6bb630010d2deff3eb172debed4e0926b0943110998973311abcf7b8442b4",
+  "basis": "pd-date",
+  "statement": "Published 1850; in the public domain in the United States."
  },
  "denz:edition/itc-unbaptised-infants-0": {
   "hold": "Require matching dated transcription or wider permission",
@@ -1118,8 +1183,13 @@
   "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html"
  },
  "denz:edition/orange-ii-529-0": {
-  "hold": "Require matching dated transcription or wider permission",
-  "source": "https://archive.org/details/sacrorumconcilio0008joan/page/n354"
+  "source": "https://archive.org/details/sacrorumconcilio0008joan/page/n354",
+  "origin": "https://github.com/jcalepos146/denzinger/blob/49d9f63fe17126ad4229a66b2c2c208f21bee69c/src/data/fulltexts/orange-ii-529.la.json",
+  "original": "6f5d86e836cd5dbaf36ffda962041aacf618f6d4cb5d406953bf028b06503baa",
+  "local": "texts/3490bd44f136c0873c613bfdff1b717fcada078f76c513f582c553e77e3df785.txt",
+  "sha256": "3490bd44f136c0873c613bfdff1b717fcada078f76c513f582c553e77e3df785",
+  "basis": "pd-date",
+  "statement": "Published 1762; in the public domain in the United States."
  },
  "denz:edition/ot-0": {
   "hold": "Require matching dated transcription or wider permission",
@@ -1190,8 +1260,13 @@
   "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html"
  },
  "denz:edition/siricius-to-himerius-385-0": {
-  "hold": "Require matching dated transcription or wider permission",
-  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n322"
+  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n322",
+  "origin": "https://github.com/jcalepos146/denzinger/blob/49d9f63fe17126ad4229a66b2c2c208f21bee69c/src/data/fulltexts/siricius-to-himerius-385.la.json",
+  "original": "2e5b2fcf868575e07c7a589433f5236b90e156f32531209afd7c7e000694f60e",
+  "local": "texts/e6923c9aeeed6d8bf27977225a40f7b3d1820acdcd6b62d08e2bb3eeba3b3eb2.txt",
+  "sha256": "e6923c9aeeed6d8bf27977225a40f7b3d1820acdcd6b62d08e2bb3eeba3b3eb2",
+  "basis": "pd-date",
+  "statement": "Published 1850; in the public domain in the United States."
  },
  "denz:edition/statius-assertions-en": {
   "hold": "Obtain permission extending to Atrium",
@@ -1230,20 +1305,40 @@
   "source": "https://jcalepos146.github.io/denzinger/sources/#/work/tamburini-vera-idea"
  },
  "denz:edition/toledo-xi-675-0": {
-  "hold": "Require matching dated transcription or wider permission",
-  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n233"
+  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n233",
+  "origin": "https://github.com/jcalepos146/denzinger/blob/49d9f63fe17126ad4229a66b2c2c208f21bee69c/src/data/fulltexts/toledo-xi-675.la.json",
+  "original": "afa0309dcc87661290afee1ad45375b2c86526b306e0b98220383321561a92fa",
+  "local": "texts/f54f88b31858db75d32db44eb44213364e6dcdc809c0b9fb02f8932af3a7a450.txt",
+  "sha256": "f54f88b31858db75d32db44eb44213364e6dcdc809c0b9fb02f8932af3a7a450",
+  "basis": "pd-date",
+  "statement": "Published 1850; in the public domain in the United States."
  },
  "denz:edition/toledo-xv-688-0": {
-  "hold": "Require matching dated transcription or wider permission",
-  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n262"
+  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n262",
+  "origin": "https://github.com/jcalepos146/denzinger/blob/49d9f63fe17126ad4229a66b2c2c208f21bee69c/src/data/fulltexts/toledo-xv-688.la.json",
+  "original": "6a0c239177b8241c941d341f5e7d2c7b0b1c96945235b5729a761b5948b5f597",
+  "local": "texts/dbf7a8fcff8b21bf9400acb4e4359b2fd00676eeb18adcf2041722d141e58878.txt",
+  "sha256": "dbf7a8fcff8b21bf9400acb4e4359b2fd00676eeb18adcf2041722d141e58878",
+  "basis": "pd-date",
+  "statement": "Published 1850; in the public domain in the United States."
  },
  "denz:edition/toledo-xvi-693-0": {
-  "hold": "Require matching dated transcription or wider permission",
-  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n271"
+  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n271",
+  "origin": "https://github.com/jcalepos146/denzinger/blob/49d9f63fe17126ad4229a66b2c2c208f21bee69c/src/data/fulltexts/toledo-xvi-693.la.json",
+  "original": "100c52d230d796e10e713e015226546372c2fc546df2ac91f2d6225373a955f2",
+  "local": "texts/95e1533a4a5dafb5f851446ca1da3d1000e377e870ece2b8b745bebf7efeb3ac.txt",
+  "sha256": "95e1533a4a5dafb5f851446ca1da3d1000e377e870ece2b8b745bebf7efeb3ac",
+  "basis": "pd-date",
+  "statement": "Published 1850; in the public domain in the United States."
  },
  "denz:edition/tome-of-damasus-0": {
-  "hold": "Require matching dated transcription or wider permission",
-  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n321"
+  "source": "https://archive.org/details/patrologiaecursu0084mign/page/n321",
+  "origin": "https://github.com/jcalepos146/denzinger/blob/49d9f63fe17126ad4229a66b2c2c208f21bee69c/src/data/fulltexts/tome-of-damasus.la.json",
+  "original": "92d59ada227216fc4a15962192e57606a7fcdf0c9acfe7e4fb8fae14c5819d55",
+  "local": "texts/f9e697d6cbf69a71d0f22057183e364b627d8eefb91effb3d87bd463ac031996.txt",
+  "sha256": "f9e697d6cbf69a71d0f22057183e364b627d8eefb91effb3d87bd463ac031996",
+  "basis": "pd-date",
+  "statement": "Published 1850; in the public domain in the United States."
  },
  "denz:edition/tome-of-leo-0": {
   "hold": "Require matching dated transcription or wider permission",
@@ -1294,8 +1389,13 @@
   "source": "https://jcalepos146.github.io/denzinger/sources/#/work/zinelli-relatio"
  },
  "denz:edition/zosimus-quamvis-patrum-418-0": {
-  "hold": "Require matching dated transcription or wider permission",
-  "source": "https://archive.org/details/patrologiaecursu20mign/page/n339"
+  "source": "https://archive.org/details/patrologiaecursu20mign/page/n339",
+  "origin": "https://github.com/jcalepos146/denzinger/blob/49d9f63fe17126ad4229a66b2c2c208f21bee69c/src/data/fulltexts/zosimus-quamvis-patrum-418.la.json",
+  "original": "4c27be886fc11199994ba12156530d3e09e37c8e7bb3ca71b30d8f00f384ec90",
+  "local": "texts/433ce91c100ecbbe6ef7af92a519fbd44b471b9157a020885386ddc341b0d5c2.txt",
+  "sha256": "433ce91c100ecbbe6ef7af92a519fbd44b471b9157a020885386ddc341b0d5c2",
+  "basis": "pd-date",
+  "statement": "Published 1845; in the public domain in the United States."
  },
  "fig:edition/dr-1899": {
   "basis": "pd-us",
