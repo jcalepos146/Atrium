@@ -47,6 +47,11 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-17, Codex | Sistine Hall study
+
+- Hall module adds two perspectives, a searchable terminal, reserve shelving, and a six-book wheel. See atrium/docs/HALL.md for QA images and controls.
+- Hall smoke passed in software Chromium. Hardware performance and historical fidelity remain open.
+
 ### 2026-12-17, Codex | Atrium source explorer
 
 - Open #/sources for local records, calendar readings, Scripture links, and assessment prompts. See atrium/docs/SOURCES.md for the importer and test.
@@ -56,11 +61,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 - Root and Atrium READMEs describe the unified library, local entry point, and separate edition rights. Retained the reading room counts required by tools/hosted_counts.py.
 - PR #4 separately fixes the tracked index.html and old routes. Review validation before merging. No deployment or DNS changes.
-
-### 2026-12-17, Claude (Claude Code): Atrium is the home page (branch `unified-site`)
-
-- `tools/assemble_dist.py` writes Atrium (`atrium/dist/atrium.html`, files at `/atrium/`) as `/`, and the reading room's built home as `/bibliotheca/` (base `/`, its own canonical, the one Google tag kept). Atrium's page sends old `/#/...` reading room addresses to `/bibliotheca/` with the same hash; its own routes avoid those names. The reading room logo goes to `/bibliotheca/`; the menu and footer link to Atrium.
-- Bossuet's Rule of Faith and Grace is hosted in Atrium on the owner's permission. The footer now says hosted texts are public domain in the US except those marked as hosted with permission. Open: Atrium's page sends no page views (new analytics is an owner decision).
 
 ## Open items
 

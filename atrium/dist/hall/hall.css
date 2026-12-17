@@ -44,3 +44,19 @@
 @media(max-height:500px){
   .atrium-hall .ah-top strong,.atrium-hall .ah-nav span{display:none}
 }
+
+.atrium-hall .ah-actions,.atrium-hall .ah-turn {display:flex;justify-content:center;gap:.4rem;grid-column:1/-1}
+.atrium-hall .ah-nav {padding:.55rem .85rem}
+.atrium-hall dialog input {width:100%;box-sizing:border-box;padding:.9rem;font:inherit;background:var(--surface);color:var(--text);border:1px solid var(--rule)}
+.atrium-hall dialog :is(.ah-results button,.ah-title) {display:block;width:100%;text-align:left;margin:.3rem 0;float:none;background:var(--surface);color:var(--text);border-color:var(--rule)}
+.atrium-hall dialog :is(.ah-title,.ah-results button):hover {background:var(--burgundy);color:var(--ivory)}
+.atrium-hall .ah-ring {position:relative;clear:both;width:min(100%,19rem);aspect-ratio:1;margin:1rem auto;border-radius:50%;background:radial-gradient(circle,var(--midnight) 54%,var(--gold) 55%,var(--walnut) 56%,var(--walnut-2) 68%,var(--gold) 69%,transparent 70%);color:var(--ivory)}
+.atrium-hall .ah-ring>* {position:absolute;transform:translate(-50%,-50%)}
+.atrium-hall .ah-ring div {top:50%;left:50%;width:54%;text-align:center;font:1.1rem/1.2 var(--display);display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
+.atrium-hall .ah-ring button {border-radius:50%;width:44px;height:44px;padding:0;border:1px solid var(--gold-soft)}
+.atrium-hall .ah-ring button[aria-pressed=true] {background:var(--gold-soft);color:var(--ink)}
+@media(max-width:600px),(max-height:550px){
+  .atrium-hall .ah-nav span,.atrium-hall .ah-top span{display:none}
+  .atrium-hall .ah-actions button{flex:1;padding:.2rem;font-size:.78rem}
+  .atrium-hall dialog{padding:1rem;max-height:90dvh}
+}
