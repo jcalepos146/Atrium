@@ -3,6 +3,7 @@
 //   #/read/<editionId>[/<section>]  #/desk  #/find/<q>  #/passage/<id>  #/tradition/<id>  #/app/<id>
 //   #/hall  #/dashboard  #/credits  #/assessment
 // Old prototype addresses (#w-confessions, #a-thomas-aquinas, #d-1839, #app0 …) are redirected through data/legacy.json.
+import { sources } from './app/sources.js';
 import { D, esc, enc, fold, here, load, loadStatus, mine, personGroup, resolveLegacy, search, store, worksOfPerson } from './app/data.js';
 import { citation, findEdition, notesBlocks, notesMarkdown, renderReader } from './app/reader.js';
 import { docx } from './app/docx.js';
@@ -65,7 +66,8 @@ function viewHome() {
       <form class="bigsearch" id="bigsearch" role="search"><input type="search" id="bq" placeholder="Search works, authors, Denzinger numbers, books of the Bible" aria-label="Search the library"><button class="btn primary">Search</button></form>
     </section>
     ${prog.length ? `<section><h2 class="rule">Continue reading</h2><ul class="recs">${prog.map(([ed, p]) => { const f = findEdition(ed); return f ? `<li class="rec"><a href="#/read/${enc(ed)}/${p.section}"><span class="t">${esc(f.work.title)}</span><span class="m">${esc(f.edition.label)} · section ${p.section + 1} of ${p.of}</span></a></li>` : ''; }).join('')}</ul></section>` : ''}
-    <section><h2 class="rule">Applications</h2><ul class="apps">${D.cat.apps.map(a => `<li><a href="#/app/${enc(a.id)}"><b>${esc(a.name)}</b><span>${esc(a.sub)}</span></a></li>`).join('')}<li><a href="#/work/${enc('bossuet:work/rule-of-faith-and-grace')}"><b>The Rule of Faith and Grace</b><span>Bossuet, now read in this library</span></a></li><li><a href="#/hall"><b>Grand Reading Hall</b><span>The library in three dimensions</span></a></li></ul></section>
+    <section class="source-invite"><div><p class="eyebrow">Source explorer</p><h2>Where is Scripture cited?</h2><p>Follow a verse from the Bible to a council, or look up a Denzinger number.</p></div><div><a href="#/sources/denz/Matthew%2016%3A18">Matthew 16:18</a><a href="#/sources">Browse sources →</a></div></section>
+    <section><h2 class="rule">Projects</h2><ul class="apps">${D.cat.apps.map(a => `<li><a href="#/sources/${projectCode(a.id)}"><b>${esc(a.name)}</b><span>${esc(a.sub)}</span></a></li>`).join('')}<li><a href="#/work/${enc('bossuet:work/rule-of-faith-and-grace')}"><b>The Rule of Faith and Grace</b><span>Bossuet, now read in this library</span></a></li><li><a href="#/hall"><b>Grand Reading Hall</b><span>The library in three dimensions</span></a></li></ul></section>
     <section><h2 class="rule">Collections</h2><ol class="alpha">${D.cat.collections.map(c => `<li class="${c.count ? '' : 'empty'}"><a href="#/collection/${c.code}"><span class="code">${c.code}</span><span class="t">${esc(c.title)}</span><span class="n">${c.count}</span></a></li>`).join('')}</ol>
       <p class="small">Works are placed by named rules (an author's era, a named school, a project's own category) and the placements are not yet reviewed by hand. Each work's page says which rule placed it.</p></section>
     <section class="two">
@@ -167,6 +169,7 @@ function viewWork(id) {
   page(w.title, `<p class="eyebrow">${esc(KIND[w.kind] || w.kind)}${w.authority !== 'none' ? ' · ' + esc(w.authority) + ' text' : ''}</p>
     <h1 class="title">${esc(w.title)}</h1>
     <p class="byline">${people.length ? people.map(p => `<a href="#/person/${enc(p.id)}">${esc(p.name)}</a>`).join(', ') : esc(w.author || '')}${w.year ? ' · ' + w.year : ''} ${mark(w.id)}</p>
+    <p><a href="#/reference/${enc(w.id)}">Explore this source →</a></p>
     ${w.description ? `<p class="lede">${esc(w.description)}</p>` : ''}
     <dl class="facts">
       <dt>Project</dt><dd>${esc(SOURCE[w.source] || w.source)} <code>${esc(w.id)}</code>${Object.entries(w.links || {}).map(([k, u]) => ` · <a href="${esc(u)}" rel="noopener">open in ${esc(SOURCE[k] || k)}</a>`).join('')}</dd>
@@ -354,7 +357,7 @@ function viewPassage(id) {
   page(title, `<p class="eyebrow">${esc(SOURCE[src])} passage</p><h1 class="title">${esc(title)}</h1>
     <p class="byline"><code>${esc(id)}</code>${extra ? ' · ' + esc(extra) : ''} ${mark(id)}</p>
     <p class="lede">${read ? `The text of this passage is hosted in this library, from ${esc(SOURCE[src])}, which keeps its translation and provenance.` : `This passage is read in ${esc(SOURCE[src])}, which holds its text, translation and provenance.`}</p>
-    <p>${read ? `<a class="btn primary" href="${read}">Read it here</a> <a class="btn" href="${url}" rel="noopener">Open in ${esc(SOURCE[src])}</a>` : `<a class="btn primary" href="${url}" rel="noopener">Open in ${esc(SOURCE[src])}</a>`}</p>`);
+    <p>${read ? `<a class="btn primary" href="${read}">Read it here</a> <a class="btn" href="${url}" rel="noopener">Open in ${esc(SOURCE[src])}</a>` : `<a class="btn primary" href="#/reference/${enc(id)}">Explore references</a> ${src==='fig'?'':`<a class="btn" href="${url}" rel="noopener">Original project</a>`}`}</p>`);
 }
 
 function viewTradition(id) {
@@ -365,9 +368,12 @@ function viewTradition(id) {
     ${t.selfDescription ? `<p class="lede">${esc(t.selfDescription)} <span class="small">(the tradition's own description, as Lectionarium records it)</span></p>` : ''}
     ${t.parent && D.traditions.get(t.parent) ? `<p>Within <a href="#/tradition/${enc(t.parent)}">${esc(D.traditions.get(t.parent).name)}</a></p>` : ''}
     ${kids.length ? `<h2 class="rule">Within this tradition</h2><ul class="recs">${kids.map(k => `<li class="rec"><a href="#/tradition/${enc(k.id)}"><span class="t">${esc(k.name)}</span></a></li>`).join('')}</ul>` : ''}
-    <p><a class="btn primary" href="${esc(t.url)}" rel="noopener">Pray or read in Lectionarium</a></p>`);
+    <p><a class="btn" href="#/reference/${enc(t.id)}">Sources and regions</a> <a class="btn" href="${esc(t.url)}" rel="noopener">Pray or read in Lectionarium</a></p>`);
 }
 
+function projectCode(id) {
+  return ({'app:bibliotheca':'bc','app:denzinger':'denz','app:lectionarium':'lect','app:quiz':'quiz','app:figueiredo':'fig'})[id] || 'all';
+}
 function viewApp(id) {
   // The Rule of Faith and Grace was an application here; it is now a work in the library, read in the reader.
   if (id === 'app:bossuet') { location.replace('#/work/' + enc('bossuet:work/rule-of-faith-and-grace')); return; }
@@ -377,7 +383,7 @@ function viewApp(id) {
     'app:lectionarium': `${D.cat.traditions.length} liturgical traditions are in this catalog.`, 'app:figueiredo': 'The Douay-Rheims Bible with Challoner\'s notes and Figueiredo\'s commentary.',
     'app:bibliotheca': `${D.cat.works.filter(w => w.source === 'bc').length} works and their editions are in this catalog.`, 'app:quiz': '' }[id] || '';
   page(a.name, `<p class="eyebrow">Application</p><h1 class="title">${esc(a.name)}</h1><p class="lede">${esc(a.sub)}. ${esc(n)}</p>
-    <p><a class="btn primary" href="${esc(a.url)}" rel="noopener">Open ${esc(a.name)}</a>${id === 'app:quiz' ? ' <a class="btn" href="#/assessment">Open the assessment here</a>' : ''}</p>
+    <p><a class="btn primary" href="#/sources/${projectCode(id)}">Explore in Atrium</a> ${id==='app:figueiredo'?'':'<a class="btn" href="'+esc(a.url)+'" rel="noopener">Original project</a>'}${id === 'app:quiz' ? ' <a class="btn" href="#/assessment">Open the assessment here</a>' : ''}</p>
     <p class="small">Each application is maintained in its own repository and keeps its own rules, sources and notices.</p>`);
 }
 
@@ -445,6 +451,10 @@ async function route() {
     else if (kind === 'desk') { if (a === 'left' || a === 'right') { deskPos[a] = b; deskPos.moved = a; } await viewDesk(); }
     else if (kind === 'mine') viewLibrary(a);
     else if (kind === 'find') { const texts = rest[rest.length - 1] === 'texts'; await viewSearch(decodeURIComponent(texts ? rest.slice(0, -1).join('/') : rest.join('/')), texts ? 'texts' : 'catalog'); }
+    else if (kind === 'sources' || kind === 'reference') {
+      navOn('sources');
+      await sources(a, decodeURIComponent(b || ''), kind === 'reference', page, mark);
+    }
     else if (kind === 'passage') viewPassage(a);
     else if (kind === 'tradition') viewTradition(a);
     else if (kind === 'app') viewApp(a);
