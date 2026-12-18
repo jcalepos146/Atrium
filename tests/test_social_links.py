@@ -3,7 +3,8 @@ import json,re,unittest,pathlib
 ROOT=pathlib.Path(__file__).resolve().parent.parent
 X='https://x.com/BiblioCatholica';NL='https://bibliothecacatholica.substack.com/subscribe'
 SKIP={'node_modules','dist','tools','.validate','.study-index','.epub-build','.local','epub-review'}
-PAGES=[p for p in ROOT.glob('**/index.html') if not (SKIP & set(p.parts)) and p.parts[len(ROOT.parts)] not in ('docs','drafts')]
+PAGES=[p for p in ROOT.glob('**/index.html') if not (SKIP & set(p.parts)) and p.parts[len(ROOT.parts)] not in ('docs','drafts')
+       and not p.is_relative_to(ROOT / 'atrium/desktop/client')]
 def footer(s):
     m=re.search(r'<footer class="footer">.*?</footer>',s,re.S);return m.group(0) if m else ''
 class SocialLinks(unittest.TestCase):

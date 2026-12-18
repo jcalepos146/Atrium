@@ -8,6 +8,10 @@ test('app metadata includes every route and attributed, packaged artwork',async(
   for(const app of apps){
     const credit=artwork[app.art];
     assert(credit?.author&&credit.license&&credit.source.startsWith('https://commons.wikimedia.org/wiki/File:'));
+    if(['aug','ben','bern','fran','thom','jes'].includes(app.art)){
+      const jpeg=await readFile(new URL('../dist/app-art/'+app.art+'.jpg',import.meta.url));
+      assert.equal(jpeg.readUInt16BE(0),0xffd8);continue;
+    }
     const img=await readFile(new URL('../dist/app-art/'+app.art+'.webp',import.meta.url));
     assert.equal(img.toString('ascii',0,4),'RIFF');
     assert.equal(img.toString('ascii',8,12),'WEBP');
@@ -36,6 +40,7 @@ test('record filters respect terms, group, century, and natural sorting',()=>{
 test('existing source layer loads the checked-in catalog and all application source groups',async()=>{
   const {D,load}=await import('../dist/app/data.js');
   const {sourceRows}=await import('../dist/app/sources.js');
+  const oldLocation=globalThis.location;
   const oldFetch=globalThis.fetch,oldStorage=globalThis.localStorage,oldDocument=globalThis.document;
   globalThis.localStorage={getItem(){return null;},setItem(){}};
   globalThis.document={querySelector(){return null;}};
@@ -51,7 +56,29 @@ test('existing source layer loads the checked-in catalog and all application sou
     assert(rows.size>4000);
     const groups=new Set([...rows.values()].map(r=>r.source));
     for(const group of ['bc','denz','fig','lect','bossuet','prdl','quiz'])assert(groups.has(group),group);
+    const {library}=await import('../dist/app/apps.js');
+    for(const id of [...apps.map(a=>a.id),'bossuet']){
+      globalThis.location={hash:'#/apps/'+id};
+      const fields=new Map();
+      const root={addEventListener(){},querySelector(selector){
+        if(!fields.has(selector))fields.set(selector,{value:'',addEventListener(){},focus(){}});
+        return fields.get(selector);
+      }};
+      globalThis.document.querySelector=()=>root;
+      let html;
+      await library(id,(_,content)=>{html=content;});
+      assert(html.includes('data-app="'+(id==='bossuet'?'authors':id)+'"'),id);
+      if(['solemnis','hall'].includes(id))continue;
+      assert.match(fields.get('ul').innerHTML,/app-record/,id);
+      if(id==='bossuet')assert.match(fields.get('ul').innerHTML,/Bossuet/);
+      const search=fields.get('input[type=search]');
+      search.value='zzzzmissingrecord';search.oninput();
+      assert.match(fields.get('ul').innerHTML,/No matching/);
+      fields.get('[data-clear]').onclick();
+      assert.match(fields.get('ul').innerHTML,/app-record/);
+    }
   }finally{
+    if(oldLocation===undefined)delete globalThis.location;else globalThis.location=oldLocation;
     globalThis.fetch=oldFetch;
     if(oldStorage===undefined)delete globalThis.localStorage;else globalThis.localStorage=oldStorage;
     if(oldDocument===undefined)delete globalThis.document;else globalThis.document=oldDocument;

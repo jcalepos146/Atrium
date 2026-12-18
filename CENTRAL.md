@@ -2,7 +2,7 @@
 
 Read AGENTS.md and this file at session start. Read detailed references only for the task at hand. Update this file in place at handoff. Cap (owner rule change, November 14, 2026): handoff entries of at most 5 lines, the 3 newest only, and under 80 lines in all (`tests/test_central.py`). No separate dated report files for handoffs. No secrets, reader notes, or private account records here.
 
-Updated December 17, 2026 (America/Chicago). This is the shared site implementation handoff; the rules are in AGENTS.md (including what to do when an instruction file and the code disagree). Cross-channel routing, editorial coordination, and approval records are kept privately outside this repository.
+Updated December 18, 2026 (America/Chicago). This is the shared site implementation handoff; the rules are in AGENTS.md (including what to do when an instruction file and the code disagree). Cross-channel routing, editorial coordination, and approval records are kept privately outside this repository.
 
 ## Project and authority
 
@@ -47,6 +47,10 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-18, Codex | Implementation
+- Added community listings, opt-in repository metadata sync, desktop snapshot import, collected authors, launcher improvements, and a Commons candidate archive tool. No new text hosting decisions.
+- See atrium/docs/VERIFY.md for checks. Packaged browser checks passed. Windows verification remains open. Review art candidates manually before publication.
+
 ### 2026-12-18, Codex | Web app library
 
 - Redesigned the public app library and improved record navigation, saving, comparison, and verified downloads. Commons artwork is packaged with per-image credits; desktop private projects stay outside Pages.
@@ -56,11 +60,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 - Apps and Lectionarium launch solemnis/. The chapel has opt-in offline storage and a local missal picker. Smoke test with atrium/tests/solemnis.cjs.
 - Desktop source is outside dist. The personal upgrade needs the existing private kit. Check Pages after merge.
-
-### 2026-12-17, Codex | Pages checkout and app covers
-
-- Pages previously omitted accessions.py and build_search.py. Include the tools directory in both sparse checkouts. Check Publish Atrium after merge.
-- Illustrated covers at #/apps use existing Atrium art. Original private projects stay off Pages.
 
 ## Open items
 

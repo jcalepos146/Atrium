@@ -186,6 +186,8 @@ def atrium_paths() -> list[Path]:
 def atrium_home(page: str) -> str:
     """Atrium's page as the site's home: its files load from /atrium/, and it carries the site's name and canonical URL."""
     out = page.replace('href="tokens.css"', 'href="/atrium/tokens.css"').replace('href="style.css"', 'href="/atrium/style.css"')
+    for sheet in ('apps.css', 'community.css'):
+        out = out.replace(f'href="{sheet}"', f'href="/atrium/{sheet}"')
     out = out.replace('src="app.js"', 'src="/atrium/app.js"')
     out = out.replace('<title>Atrium</title>', '<title>Atrium · Bibliotheca Catholica</title>\n<link rel="canonical" href="' + SITE + '">', 1)
     assert '/atrium/app.js' in out and '/atrium/style.css' in out and 'rel="canonical"' in out, 'atrium.html changed shape'

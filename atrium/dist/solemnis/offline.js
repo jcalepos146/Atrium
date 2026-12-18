@@ -1,6 +1,6 @@
 // Cache only the public chapel. No user files, library searches, or other apps.
 const prefix='atrium-solemnis-'+self.registration.scope+'-';
-const version=prefix+'07.1';
+const version=prefix+'07.2';
 const assets=['./','index.html','app.webmanifest','icon-192.png','icon-512.png','missal.css',
  'nativity.js','procession.js','temple.js','solemnis.js','../vendor/three.module.min.js',
  '../art.webp','schola/latin.json','schola/tracks.json'];

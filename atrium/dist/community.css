@@ -1,0 +1,5 @@
+.community section{padding:1rem 0;line-height:1.6;border-top:1px solid var(--rule,#ac9366);overflow-wrap:anywhere}
+.community img{float:left;width:48px;height:60px;object-fit:cover;margin:0 14px 8px 0;border-radius:50% 50% 2px 2px}
+.community button,.community input{margin:.4rem;padding:.55rem;font:inherit;max-width:95%}
+.community ul{max-height:18rem;overflow:auto;clear:both}
+.community [hidden]{display:none}

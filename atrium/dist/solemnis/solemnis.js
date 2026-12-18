@@ -91,6 +91,14 @@ async function init(){
  };
  $('identify').onchange=e=>{$('names').hidden=!e.target.checked;scene?.draw(k,phase(),true)};
  $('view').onchange=e=>scene?.setView(e.target.selectedIndex);
+ for(const id of ['speed','view','sound']){
+  const el=$(id),key='atrium:chapel:'+id;
+  try{
+   const value=localStorage.getItem(key);
+   if([...el.options].some(o=>o.value===value)){el.value=value;el.dispatchEvent(new Event('change'));}
+  }catch{}
+  el.addEventListener('change',()=>{try{localStorage.setItem(key,el.value)}catch{}});
+ }
  $('all').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{put('all','Use browser full screen')}};
  document.onvisibilitychange=()=>{if(document.hidden)run(false)};
  document.onkeydown=e=>{

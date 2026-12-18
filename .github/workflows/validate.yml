@@ -20,7 +20,8 @@ jobs:
       - run: git diff --exit-code
       - name: Generated pages are built, never committed
         run: |
-          test -z "$(git ls-files | grep -E '(^|/)index\.html$|^pagefind/|^(404\.html|sitemap\.xml|robots\.txt|build\.json|docs/static-pages\.txt)$' | grep -v -E '^(tools|tests|src)/')"
+          # The Windows launcher and the two chapel pages are hand-written source files.
+          test -z "$(git ls-files | grep -E '(^|/)index\.html$|^pagefind/|^(404\.html|sitemap\.xml|robots\.txt|build\.json|docs/static-pages\.txt)$' | grep -v -E '^(tools|tests|src)/|^atrium/(desktop/client(/cantus)?|dist/solemnis)/index\.html$')"
           test "$(grep -c '<loc>' sitemap.xml)" -ge 5000
       - run: npm run build:study
       - run: git diff --exit-code -- assets/study assets/libraries study/passages

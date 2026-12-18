@@ -1,4 +1,4 @@
-"""Google Analytics: every HTML page carries exactly one GA4 tag right after <head>."""
+"""Google Analytics: every public reading room page carries exactly one GA4 tag right after <head>."""
 import pathlib, re, unittest
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 GA = 'G-HFG445Y1LT'
@@ -6,7 +6,17 @@ VERIFICATION_FILE = 'google3b007babfa8923a4.html'
 
 class TestAnalytics(unittest.TestCase):
     def pages(self):
-        return [f for f in ROOT.rglob('*.html') if not ({'.git', 'node_modules', '.openai', 'dist', '.validate', '.study-index', '.epub-build', '.local', 'epub-review'} & set(f.relative_to(ROOT).parts)) and f != ROOT / VERIFICATION_FILE]
+        return [f for f in ROOT.rglob('*.html') if not ({'.git', 'node_modules', '.openai', 'dist', '.validate', '.study-index', '.epub-build', '.local', 'epub-review'} & set(f.relative_to(ROOT).parts)) and f != ROOT / VERIFICATION_FILE
+                and not f.is_relative_to(ROOT / 'atrium/desktop/client')]
+
+    def test_private_launcher_has_no_analytics(self):
+        pages = list((ROOT / 'atrium/desktop/client').rglob('*.html'))
+        self.assertIn(ROOT / 'atrium/desktop/client/index.html', pages)
+        for page in pages:
+            with self.subTest(page=str(page.relative_to(ROOT))):
+                text = page.read_text(encoding='utf-8')
+                self.assertNotIn(GA, text)
+                self.assertNotIn('googletagmanager.com', text)
 
     def test_google_verification_file_remains_exact(self):
         self.assertEqual((ROOT / VERIFICATION_FILE).read_bytes(),

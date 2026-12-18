@@ -52,6 +52,11 @@ def personal(kit, target):
             shutil.copytree(HERE/name, target/name, dirs_exist_ok=True)
         for name in SHARED:
             shutil.copy2(DIST/'solemnis'/name, target/'client/cantus'/name)
+        for name in ('community.json','community.mjs','community.css','app/app-catalog.js'):
+            dest = target/'client'/name
+            dest.parent.mkdir(exist_ok=True, parents=True)
+            shutil.copy2(DIST/name, dest)
+        shutil.copytree(DIST/'app-art', target/'client/app-art', dirs_exist_ok=True)
         shutil.copy2(HERE/'Install.cmd', target)
         shutil.copy2(exe, target/'Atrium.exe')
 
