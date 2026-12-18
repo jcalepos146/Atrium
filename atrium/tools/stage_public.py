@@ -16,6 +16,8 @@ def stage(root, out):
         raise ValueError("Unexpected symlink in public input")
     shutil.copytree(dist, out)
     shutil.rmtree(out/"hall/qa", ignore_errors=True)
+    from pack_portraits import pack
+    pack(out)
     for name in ("data/search/meta.json","vendor/three.module.min.js","quiz-assets/portraits.js",
                  "app/volumes.js","lounge.webp","hall/portal.html"):
         if not (out/name).is_file():

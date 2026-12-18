@@ -41,6 +41,18 @@ const base = process.env.ATRIUM_URL || 'http://127.0.0.1:8766/atrium.html';
     await frame.locator('.start-btn').first().waitFor({state:'attached'});
     const quiz=p.frames().find(f=>f.url().includes('quiz.html'));
     await quiz.waitForFunction(()=>Object.keys(window.V11_PORTRAITS || {}).length>0);
+    const verified = await quiz.evaluate(async () => {
+      const entries = Object.values(window.V11_PORTRAITS);
+      for (const {src} of entries) {
+        const url = new URL(src, location.href);
+        if (!src.startsWith('data:image/jpeg;base64,') && (url.origin !== location.origin || !url.pathname.endsWith('.jpg'))) throw Error('Unexpected portrait path');
+        const img = new Image();
+        img.src = src;
+        await img.decode();
+      }
+      return entries.length;
+    });
+    assert(verified >= 104);
     await go('sources/bossuet');
     await p.waitForSelector('.source-list a');
     await p.locator('a[href*="bossuet%3Asection"]').first().click();

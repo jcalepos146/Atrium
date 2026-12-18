@@ -7,6 +7,8 @@ const base=process.env.ATRIUM_URL||'http://127.0.0.1:8766/index.html';
   try{
     const p=await b.newPage({serviceWorkers:'block'});
     const errors=[];
+    let legacyRequests=0;
+    p.on('request',r=>{if(r.url().endsWith('/data/legacy.json'))legacyRequests++;});
     p.on('pageerror',e=>errors.push(e.message));
     p.on('response',r=>{if(r.status()>=400)errors.push(r.url())});
     await p.route(/^https?:/,r=>{
@@ -16,6 +18,12 @@ const base=process.env.ATRIUM_URL||'http://127.0.0.1:8766/index.html';
       }
       return r.continue();
     });
+    await p.goto(base+'#/sources');
+    await p.waitForSelector('.source-list');
+    assert.equal(legacyRequests,0);
+    await p.goto(base+'#w-confessions');
+    await p.waitForURL(url=>url.hash.startsWith('#/work/'));
+    assert.equal(legacyRequests,1);
     await p.goto(base+'#/sources');
     await p.waitForSelector('.source-list');
     const report=await p.evaluate(async()=>{

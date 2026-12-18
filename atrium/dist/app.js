@@ -10,7 +10,7 @@ import {scan, scanLinks} from './app/scans.js';
 //   #/hall  #/dashboard  #/credits  #/assessment
 // Old prototype addresses (#w-confessions, #a-thomas-aquinas, #d-1839, #app0 …) are redirected through data/legacy.json.
 import { sources } from './app/sources.js';
-import { D, esc, enc, fold, here, load, loadStatus, mine, personGroup, resolveLegacy, search, store, worksOfPerson } from './app/data.js';
+import { D, esc, enc, fold, here, load, loadLegacy, loadStatus, mine, personGroup, resolveLegacy, search, store, worksOfPerson } from './app/data.js';
 import { textUrl, citation, findEdition, notesBlocks, notesMarkdown, renderReader } from './app/reader.js';
 import { docx } from './app/docx.js';
 import { fullText, passages } from './app/search.js';
@@ -446,6 +446,14 @@ async function route() {
   document.querySelectorAll('.notepop').forEach(x => x.remove());
   const raw = location.hash.replace(/^#/, '');
   if (raw && !raw.startsWith('/')) {        // a prototype address
+    if (!['home','saved','history','credits','assessment'].includes(raw)) {
+      try { await loadLegacy(); }
+      catch {
+        if (location.hash === '#' + raw) page('Error', '<p class="empty">Could not load the old address list. Reload to retry.</p>');
+        return;
+      }
+      if (location.hash !== '#' + raw) return;
+    }
     const to = raw === 'home' ? '#/' : raw === 'saved' ? '#/mine/kept' : raw === 'history' ? '#/mine/history' : raw === 'credits' ? '#/credits' : raw === 'assessment' ? '#/assessment' : resolveLegacy(raw);
     if (to) { location.replace(to); return; }
   }
