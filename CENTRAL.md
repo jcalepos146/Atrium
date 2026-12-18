@@ -47,6 +47,11 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-18, Codex | Web app library
+
+- Redesigned the public app library and improved record navigation, saving, comparison, and verified downloads. Commons artwork is packaged with per-image credits; desktop private projects stay outside Pages.
+- Four app unit/integration tests pass; the Standalone library workflow now runs app unit and browser smoke tests, including verified download and checksum refusal. Local Chromium is unavailable; await CI and visual review before merge.
+
 ### 2026-12-17, Codex | Solemnis and desktop
 
 - Apps and Lectionarium launch solemnis/. The chapel has opt-in offline storage and a local missal picker. Smoke test with atrium/tests/solemnis.cjs.
@@ -56,11 +61,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 - Pages previously omitted accessions.py and build_search.py. Include the tools directory in both sparse checkouts. Check Publish Atrium after merge.
 - Illustrated covers at #/apps use existing Atrium art. Original private projects stay off Pages.
-
-### 2026-12-17, Codex | Apps and public accessions
-
-- Standalone packaging applies the 445 decisions in atrium/dist/data/accessions.json and builds search from local files. Keep the baseline and accession decisions paired.
-- The blocked-origin test read 288 editions and checked 4,589 routes. App launchers live at #/apps. Private commentary and site-specific permissions remain outside the release.
 
 ## Open items
 

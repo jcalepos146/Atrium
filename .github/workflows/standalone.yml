@@ -23,6 +23,8 @@ jobs:
             /LICENSE
             /LICENSING.md
           sparse-checkout-cone-mode: false
+      - name: App library unit tests
+        run: node --test atrium/tests/apps.unit.mjs
       - run: python3 atrium/tools/stage_public.py public
       - name: Test packaged site against blocked origins
         run: |
@@ -33,7 +35,7 @@ jobs:
           server=$!
           trap 'kill "$server"' EXIT
           export ATRIUM_URL=http://127.0.0.1:8766/index.html
-          for suite in independent sources.smoke smoke retro.smoke lounge.smoke scans.smoke; do
+          for suite in independent apps.smoke sources.smoke smoke retro.smoke lounge.smoke scans.smoke; do
             echo "Testing $suite"
             if [ "$suite" = scans.smoke ]; then
               env -u PW_CHROME node "atrium/tests/$suite.cjs"

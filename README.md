@@ -1,10 +1,14 @@
 # Atrium
 
-**A research library of Christian theology.** Search across books, councils, biblical commentary, and liturgical texts. Follow a passage back to its edition, compare it with another source, and keep your notes alongside the text.
+**Atrium is Catholic research software.** Search across books, councils, biblical commentary, and liturgical texts. Follow a passage back to its edition, compare it with another source, and keep your notes alongside the text.
 
 [Open Atrium](https://jcalepos146.github.io/Atrium/) · [App library](https://jcalepos146.github.io/Atrium/#/apps) · [Lounge](https://jcalepos146.github.io/Atrium/#/lounge) · [Run locally](#run-atrium) · [Project guide](atrium/README.md) · [Catalog inventory](atrium/docs/INVENTORY.md) · [Reading Hall](atrium/docs/HALL.md) · [Pull requests](https://github.com/jcalepos146/Atrium/pulls)
 
 ![Atrium's Grand Reading Hall, with shelves for the collections along a vaulted central aisle](atrium/dist/hall/qa/medium.jpg)
+
+## Software editions
+
+Atrium is a modular research software suite, not merely a website. GitHub Pages serves its public web edition; the personal desktop edition is a separate local installation with a launcher and private collections. The public [App library](https://jcalepos146.github.io/Atrium/#/apps) includes searchable application cards, saved and recent apps, project-specific record filters, and Wikimedia Commons artwork with individual credits. No desktop packages or personal data are installed by the web edition. See [desktop build and installation](atrium/desktop/README.md) for local software.
 
 ## Start a research session
 

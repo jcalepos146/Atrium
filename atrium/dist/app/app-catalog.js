@@ -1,0 +1,172 @@
+// App metadata and Wikimedia Commons attribution; no AI imagery.
+export const artwork = {
+  "bc": {
+    "file": "Casanatense_1120152.JPG",
+    "title": "Biblioteca Casanatense, Rome",
+    "author": "Lalupa",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Casanatense_1120152.JPG"
+  },
+  "denz": {
+    "file": "Council_of_Trent.JPG",
+    "title": "Council of Trent",
+    "author": "Unknown artist, late seventeenth century",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Council_of_Trent.JPG"
+  },
+  "fig": {
+    "file": "Antonello_da_Messina_-_St_Jerome_in_his_Study_-_WGA0759.jpg",
+    "title": "Saint Jerome in His Study",
+    "author": "Antonello da Messina",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Antonello_da_Messina_-_St_Jerome_in_his_Study_-_WGA0759.jpg"
+  },
+  "lect": {
+    "file": "F._1r._Sherbrooke_Missal.jpg",
+    "title": "Sherbrooke Missal, folio 1r",
+    "author": "National Library of Wales",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:F._1r._Sherbrooke_Missal.jpg"
+  },
+  "bossuet": {
+    "file": "Hyacinthe_Rigaud_-_Portrait_of_Jacques-Bénigne_Bossuet_-_WGA19491.jpg",
+    "title": "Portrait of Jacques-Bénigne Bossuet",
+    "author": "Hyacinthe Rigaud",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hyacinthe_Rigaud_-_Portrait_of_Jacques-B%C3%A9nigne_Bossuet_-_WGA19491.jpg"
+  },
+  "prdl": {
+    "file": "Printing_press_of_Joducus_Badius_with_three_workers_in_shop_LCCN91482936.jpg",
+    "title": "Printing press of Josse Badius, 1520",
+    "author": "Josse Badius / Library of Congress",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Printing_press_of_Joducus_Badius_with_three_workers_in_shop_LCCN91482936.jpg"
+  },
+  "quiz": {
+    "file": "Triumf.jpg",
+    "title": "Triumph of Saint Thomas Aquinas",
+    "author": "Filippino Lippi",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Triumf.jpg"
+  },
+  "solemnis": {
+    "file": "Elevation_of_the_Host_in_the_Solemn_High_Mass.jpg",
+    "title": "Elevation of the Host at Solemn High Mass",
+    "author": "Benedictus Society (FIUV Croatia), Servus Tuus",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Elevation_of_the_Host_in_the_Solemn_High_Mass.jpg"
+  }
+};
+export const apps = [
+  {
+    "id": "bc",
+    "name": "Bibliotheca",
+    "category": "Research",
+    "description": "The Catholic reading room, with authors, works, and verified editions.",
+    "hint": "Browse by subject, author, and publication date.",
+    "art": "bc",
+    "launch": "#/apps/bc"
+  },
+  {
+    "id": "denz",
+    "name": "Eodem Sensu",
+    "category": "Research",
+    "description": "Denzinger, councils, doctrinal cases, and source-linked references.",
+    "hint": "Find Denzinger numbers and compare hosted works.",
+    "art": "denz",
+    "launch": "#/apps/denz"
+  },
+  {
+    "id": "fig",
+    "name": "Scripture",
+    "category": "Research",
+    "description": "Biblical books, aliases, commentary, and doctrinal citations.",
+    "hint": "Search books and follow related sources.",
+    "art": "fig",
+    "launch": "#/apps/fig"
+  },
+  {
+    "id": "bossuet",
+    "name": "Bossuet",
+    "category": "Research",
+    "description": "The Rule of Faith and Grace, with its source divisions preserved.",
+    "hint": "Navigate the sections and open the verified edition.",
+    "art": "bossuet",
+    "launch": "#/apps/bossuet"
+  },
+  {
+    "id": "prdl",
+    "name": "PRDL",
+    "category": "Research",
+    "description": "Early modern theologians and historical bibliography.",
+    "hint": "Search authors, aliases, dates, and works.",
+    "art": "prdl",
+    "launch": "#/apps/prdl"
+  },
+  {
+    "id": "lect",
+    "name": "Lectionarium",
+    "category": "Liturgy",
+    "description": "Liturgical traditions, calendar days, and reference texts.",
+    "hint": "Filter traditions and calendar records.",
+    "art": "lect",
+    "launch": "#/apps/lect"
+  },
+  {
+    "id": "quiz",
+    "name": "Theology Quiz",
+    "category": "Learning",
+    "description": "Assess your theological profile and study the question bank.",
+    "hint": "Browse questions and launch the full assessment.",
+    "art": "quiz",
+    "launch": "#/assessment"
+  },
+  {
+    "id": "solemnis",
+    "name": "Solemnis",
+    "category": "Liturgy",
+    "description": "A guided 3D study of the Christmas High Mass.",
+    "hint": "Launch the chapel, study guide, and offline save controls.",
+    "art": "solemnis",
+    "launch": "solemnis/"
+  },
+  {
+    "id": "hall",
+    "name": "Grand Reading Hall",
+    "category": "Experiences",
+    "description": "Walk a virtual library built from Atrium catalog records.",
+    "hint": "Open the accessible 3D hall.",
+    "art": "bc",
+    "launch": "#/hall"
+  },
+  {
+    "id": "vault",
+    "name": "Local editions",
+    "category": "Library",
+    "description": "Find and download rights-cleared, checksum-verified texts.",
+    "hint": "Filter editions and compare or download individual texts.",
+    "art": "bc",
+    "launch": "#/apps/vault"
+  }
+];
+export function filterApps(query, category, saved, favoritesOnly=false) {
+  const terms=String(query||'').toLowerCase().trim().split(/\s+/).filter(Boolean);
+  return apps.filter(a=>(!category||a.category===category)&&(!favoritesOnly||saved.includes(a.id))&&terms.every(t=>[a.name,a.description,a.category,a.hint].join(' ').toLowerCase().includes(t)));
+}
+export function searchRecords(rows,query,group,year,sort='relevance') {
+  const terms=String(query||'').trim().split(/\s+/).filter(Boolean);
+  const matches=rows.filter(r=>(!group||r.group===group)&&(!year||(r.year&&Math.floor(r.year/100)*100===Number(year)))&&terms.every(t=>r.index.includes(t)));
+  const collator=new Intl.Collator('en',{numeric:true,sensitivity:'base'});
+  if(sort==='title')matches.sort((a,b)=>collator.compare(a.title,b.title));
+  if(sort==='oldest')matches.sort((a,b)=>(a.year||Infinity)-(b.year||Infinity)||collator.compare(a.title,b.title));
+  if(sort==='newest')matches.sort((a,b)=>(b.year||0)-(a.year||0)||collator.compare(a.title,b.title));
+  return matches;
+}
