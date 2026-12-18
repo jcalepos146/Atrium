@@ -29,6 +29,12 @@ Links marked local require the [Atrium server](#run-atrium).
 | [Theology Quiz](https://jcalepos146.github.io/Atrium/#/assessment) | A personal theology assessment |
 | [Post-Reformation Digital Library](https://www.prdl.org/) | An author index with links to further research |
 
+## Solemnis and Atrium Desktop
+
+[Open Solemnis](https://jcalepos146.github.io/Atrium/solemnis/) for a guided, 34-scene study of the third Mass on Christmas Day. Choose a pew, follow the chant, or save the chapel for offline playback. The browser app keeps personal missal files in the current tab.
+
+[Build the web archive or update a personal Windows kit](atrium/desktop/README.md). The public repository contains the desktop source. Private projects and personal indexes remain outside Pages.
+
 ## Run Atrium
 
 From the repository root with Python 3 installed, run the following command.

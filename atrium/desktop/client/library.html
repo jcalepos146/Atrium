@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Local catalog | Atrium</title>
+<style>
+body{margin:auto;max-width:54rem;background:#f7efdc;color:#291e18;font:19px/1.6 Georgia;padding:1.2rem}
+header{position:sticky;top:0;background:#f7efdc;padding:.7rem 0;border-bottom:2px solid #a9884b}
+a,button{color:#721b2e}input,button{padding:.55rem;background:#fffaf0;font:inherit;border:1px solid #936942;max-width:96%;cursor:pointer}
+section{padding:1rem 0;border-bottom:1px solid #c5aa79}h2{font-size:1.45rem;margin:0}p{margin:.4rem 0}article{white-space:pre-wrap;overflow-wrap:anywhere}small{display:block}
+</style>
+<header><a href="scientia.html">Scientia</a> · <a href="study.html">Scriptorium</a> · <a href="library.html">All works</a> · <a href="hall/dev.html?quality=retro">Reading Hall</a></header>
+<h1>Local catalog</h1>
+<div id="controls"><input type="search" aria-label="Find a work" placeholder="Title or author"> <label><input type="checkbox"> Readable here</label></div>
+<main></main>
+<script type="module">
+const $=s=>document.querySelector(s),q=new URLSearchParams(location.search);
+const {works}=await (await fetch('/data/catalog.json')).json();
+function add(tag,txt,parent=$('main')){
+ const el=document.createElement(tag);el.textContent=txt;parent.append(el);return el;
+}
+function render(){
+ $('main').replaceChildren();
+ const key=$('input').value.toLowerCase();
+ const hits=works.filter(w=>(w.title+' '+(w.author||'')).toLowerCase().includes(key)&&
+ (!$('input[type=checkbox]').checked||w.editions.some(e=>e.text))&&(!q.has('work')||q.get('work')===w.id));
+ add('p',hits.length+' results');
+ for(const w of hits){
+ const block=add('section','');add('h2',w.title,block);add('p',w.author||'',block);
+ for(const e of w.editions){
+ if(e.text)add('a','Read · '+e.label,block).href='?read='+encodeURIComponent(e.id);
+ else add('a',e.label+' · Import a copy',block).href='study.html?edition='+encodeURIComponent(e.id);
+ add('small',e.rights.statement,block);
+ }
+ }
+}
+async function read(id){
+ $('#controls').hidden=true;
+ const work=works.find(w=>w.editions.some(e=>e.id===id&&e.text));
+ if(!work)return add('p','This edition is unavailable in your current catalog.');
+ const e=work.editions.find(e=>e.id===id);
+ $('h1').textContent=work.title;add('p',e.label);add('small',e.rights.statement);
+ add('a','Study and annotate', $('main')).href='study.html?book='+encodeURIComponent(e.id);
+ const r=await fetch('/books/'+e.text.sha256);
+ if(!r.ok)return add('p','This text needs repair. Return to the library and sync.');
+ const paras=(await r.text()).split(/\r?\n\s*\r?\n/);
+ const pages=Math.ceil(paras.length/45),key='atrium.desktop:'+e.text.sha256;
+ let n=Math.max(0,Math.min(pages-1,Number(localStorage.getItem(key))||0));
+ const prev=add('button','Previous',$('header')),label=add('span','',$('header')),next=add('button','Next',$('header'));
+ const article=add('article','');
+ function show(){
+ article.textContent=paras.slice(45*n,45*n+45).join('\n\n');
+ label.textContent=' '+(n+1)+' / '+pages+' ';
+ prev.disabled=n===0;next.disabled=n+1===pages;
+ localStorage.setItem(key,n);scrollTo(0,0);
+ }
+ prev.onclick=()=>{n--;show()};next.onclick=()=>{n++;show()};show();
+}
+if(q.has('read'))await read(q.get('read'));
+else{$('#controls').oninput=render;render()}
+</script></html>

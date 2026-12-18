@@ -1,0 +1,58 @@
+{
+  "72": {
+    "name": "Puer natus est",
+    "duration": 80.44798185941043
+  },
+  "749": {
+    "name": "Credo III",
+    "duration": 222.59696145124715
+  },
+  "832": {
+    "name": "Ite VIII",
+    "duration": 29.24997732426304
+  },
+  "961": {
+    "name": "Gloria VIII",
+    "duration": 144.66598639455782
+  },
+  "1139": {
+    "name": "Viderunt omnes",
+    "duration": 30.08997732426304
+  },
+  "1163": {
+    "name": "Viderunt omnes",
+    "duration": 127.21496598639456
+  },
+  "1184": {
+    "name": "Kyrie VIII",
+    "duration": 120.01197278911565
+  },
+  "1384": {
+    "name": "Sanctus VIII",
+    "duration": 72.59396825396826
+  },
+  "1489": {
+    "name": "Dies sanctificatus",
+    "duration": 79.75496598639455
+  },
+  "1786": {
+    "name": "Tui sunt caeli",
+    "duration": 80.15396825396826
+  },
+  "2760": {
+    "name": "Agnus VIII",
+    "duration": 56.40299319727891
+  },
+  "bells": {
+    "name": "Sanctuary bells",
+    "duration": 6.0
+  },
+  "chime": {
+    "name": "Sanctuary bells",
+    "duration": 6.0
+  },
+  "organ": {
+    "name": "In luce \u00b7 original organ voluntary",
+    "duration": 36.0
+  }
+}

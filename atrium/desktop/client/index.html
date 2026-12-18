@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atrium Desktop</title>
+<link rel="stylesheet" href="covers.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 24% 40%,#631f32,transparent 60%),linear-gradient(120deg,#1b1724,#0d1423);min-height:100vh;color:#fff4da;font:18px Georgia}
+main{padding:4vh 5vw}header,footer,nav{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}header,footer{justify-content:space-between}
+header,footer,h2,nav{font:600 12px system-ui;letter-spacing:.16em;text-transform:uppercase;color:#e3c387}
+header{border-bottom:1px solid #eed39850;padding-bottom:18px}header strong{font:25px Georgia;letter-spacing:.24em}
+h1{font:normal clamp(2rem,4vw,4rem) Georgia;margin:4vh 0 2vh}h2{margin-top:4vh}
+a,button{color:inherit}button,nav a,footer a{cursor:pointer;text-decoration:none;font:inherit;background:#161521;border:1px solid #af915d;padding:12px 18px;border-radius:4px}
+.at-covers a{flex-grow:1}
+#caption{min-height:2.4em;margin:.5rem 0}footer{margin-top:5vh;border-top:1px solid #eed39850;padding:16px 0}button:focus-visible,a:focus-visible{outline:3px solid white}
+#reader:not([hidden]){display:flex;flex-direction:column;height:100dvh}nav{padding:9px 2vw}nav a{margin-left:auto}iframe{flex:1;width:100%;border:0;background:white}
+@media(max-width:600px){nav{gap:4px;font-size:10px}nav a,button{padding:9px}header strong{font-size:18px}}
+@media(min-width:800px){.at-covers a{height:clamp(230px,37vh,390px)}.at-covers a[data-chosen]{flex-basis:31vw}.at-covers a{--w:10vw}.at-covers b{font-size:clamp(1.1rem,1.5vw,1.85rem)}h1{font-size:2.8rem;margin:2vh 0 .7vh}footer,h2{margin-top:1.5vh}#caption{min-height:1.4em}#counts{display:inline-block;margin:0 1.2em 0 0}}
+.at-covers [data-id=study]{--cover:url(art.webp);--pos:94%}
+.at-covers b{overflow-wrap:anywhere}
+summary{cursor:pointer;color:#f5d8a6}details input,select{max-width:100%;padding:.6rem;margin:.4rem 0}details{padding-bottom:2rem}
+.at-covers [data-id= science]{--cover:url(quiz.webp);--pos:74%}
+.at-covers a:not([data-chosen]){min-width:154px}
+</style>
+<main>
+<header><strong>✠ ATRIUM</strong><span>Desktop 0.7 · Private library</span><button id="full">Full screen</button></header>
+<h1>My library</h1>
+<div class="at-covers">
+<a data-id="science" href="#scientia" title="Scientia · Trace doctrines across authors, centuries, and confessions."><small>✠ · VII</small><b>Scientia</b></a>
+<a data-id="study" href="#study" title="Scriptorium · Open Archivum to import PDFs, EPUBs, and scans."><small>✠ · VI</small><b>Scriptorium</b></a>
+<a data-id="denz" href="#denz" title="Eodem Sensu · Browse the Enchiridion, source editions, and doctrinal cases."><small>✠ · I</small><b>Denzinger</b></a>
+<a data-id="lect" href="#lect" title="Lectionarium · Enter the 3D chapel, follow the Mass, and hear the chants."><small>✠ · II</small><b>Lectionarium</b></a>
+<a data-id="quiz" href="#quiz" title="The Definitive Catholic Theology Quiz · Begin an assessment and review your results."><small>✠ · III</small><b>Theology Quiz</b></a>
+<a data-id="bc" href="#hall" title="Reading Hall · Walk through the library and open a book offline."><small>✠ · IV</small><b>Reading Hall</b></a>
+<a data-id="vault" href="#books" title="Local catalog · Browse your downloaded editions and resume reading."><small>✠ · V</small><b>Catalog</b></a>
+</div>
+<p id="caption"></p>
+<p><a href="#archivum">Archivum · Import books and scans</a></p><h2>Library updates</h2>
+<p id="counts"></p><label><input id="auto" type="checkbox"> Sync on startup</label>
+<footer><button id="sync">Sync from GitHub</button><button id="reset">Restore bundled catalog</button><a href="https://github.com/jcalepos146/Atrium" target="_blank" rel="noopener">Repository ↗</a></footer>
+<p id="status" role="status">Sync downloads public library data only. Your private apps and reading progress stay on this device.</p>
+<details id="manager"><summary>Manage applications</summary>
+<p>Install a trusted, built app ZIP from <a href="https://github.com/jcalepos146/Atrium/releases" target="_blank" rel="noopener">Atrium releases</a> when available. All apps share this library's local storage. Verify the checksum with the publisher.</p>
+<select id="project" aria-label="Application"><option value="denz">Denzinger</option><option value="lect">Lectionarium</option><option value="quiz">Theology Quiz</option></select>
+<input id="package" type="file" accept=".zip" aria-label="App ZIP">
+<input id="digest" placeholder="Published SHA-256" aria-label="Published SHA-256">
+<button id="install">Install update</button> <button id="restore">Restore bundled app</button>
+<p id="result" role="status" style="overflow-wrap:anywhere"></p></details></main>
+<script type="module" src="manager.js"></script>
+<section id="reader" hidden><nav><button id="back">‹ Library</button><span id="name"></span><a target="_blank" rel="noopener">Open separately ↗</a></nav><iframe title="Selected application" allowfullscreen></iframe></section>
+<script type="module">
+import {bindCovers} from './covers.js';
+const $=s=>document.querySelector(s),cards=[...document.querySelectorAll('.at-covers a')];
+bindCovers($('.at-covers'),$('#caption'));
+let last=cards[0];
+function show(){
+ const archive=location.hash==='#archivum';const item=cards.find(a=>a.hash===(archive?'#study':location.hash));
+ $('main').hidden=!!item;$('#reader').hidden=!item;
+ if(!item){$('iframe').src='about:blank';last.focus();return}
+ last=item;$('#name').textContent=item.querySelector('b').textContent;
+ $('iframe').src=$('nav a').href=archive?'/study.html?new':({lect:'/cantus/',science:'/scientia.html',study:'/study.html',bc:'/hall/dev.html?quality=retro',vault:'/library.html'})[item.dataset.id]||'/'+item.dataset.id+'/';
+ $('#back').focus();
+}
+$('#back').onclick=()=>location.hash='';
+$('#full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
+window.onhashchange=show;show();
+const post=path=>fetch('/'+path,{method:'POST',headers:{'X-Atrium':'desktop'}});
+setInterval(()=>post('alive').catch(()=>{}),30000);
+async function counts(){
+ const doc=await (await fetch('/data/catalog.json')).json();
+ const n=doc.works.flatMap(w=>w.editions).filter(e=>e.text).length;
+ $('#counts').textContent=doc.works.length+' works · '+n+' readable editions · Catalog dated '+doc.built;
+}
+counts();
+for(const id of ['sync','reset'])$('#'+id).onclick=async()=>{
+ if(id==='reset'&&!confirm('Return to the original offline catalog? Your saved reading positions will be kept.'))return;
+ $('#sync').disabled=$('#reset').disabled=true;
+ $('#status').textContent='Checking the catalog and verifying local files…';
+ try{const r=await post(id);$('#status').textContent=await r.text();if(r.ok)await counts()}
+ catch{$('#status').textContent='Connection lost. Reopen Atrium Desktop.'}
+ finally{$('#sync').disabled=$('#reset').disabled=false}
+};
+const auto=$('#auto');
+auto.checked=localStorage.getItem('atrium.desktop.auto')==='yes';
+auto.onchange=()=>localStorage.setItem('atrium.desktop.auto',auto.checked?'yes':'no');
+if(auto.checked)$('#sync').click();
+document.onkeydown=e=>{
+ if(e.target.closest('#manager')||$('main').hidden||!['ArrowLeft','ArrowRight'].includes(e.key))return;
+ e.preventDefault();cards[(cards.indexOf(last)+(e.key==='ArrowLeft'?cards.length-1:1))%cards.length].focus();
+};
+cards.forEach(item=>item.addEventListener('focus',()=>last=item));
+</script></html>

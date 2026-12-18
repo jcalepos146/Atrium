@@ -24,7 +24,7 @@ export async function library(id,page){
       `<a href="#/apps/${key}" data-id="${key}" title="${hint}"><small>✠ · ${['I','II','III','IV','V','VI','VII','VIII'][i]}</small><b>${name}</b></a>`);
     page('Apps',`<p class="eyebrow">Atrium · <a href="#/lounge">Lounge</a></p><h1>App library</h1>
       <div class="app-deck" style="display:block"><div class="at-covers">${cards.join('')}</div></div>
-      <p id="cover-description"></p>`);
+      <p id="cover-description"></p><p><a class="btn" href="./solemnis/">Solemnis · Enter the Christmas High Mass</a></p>`);
     bindCovers(document.querySelector('.at-covers'),document.querySelector('#cover-description'));
     return;
   }
@@ -59,7 +59,7 @@ export async function library(id,page){
   const groups=[...new Set(rows.map(r=>r.group))];
   page(name,`<section class="app-room" data-app="${id}"><p><a href="#/apps">App library</a> / <a href="#/lounge">Lounge</a></p>
     <h1>${name}</h1><p>${hint}</p>
-    <div class="acts">${id==='vault'?'<a class="btn" href="#/credits">Credits</a>':
+    <div class="acts">${id==='lect'?'<a class="btn" href="./solemnis/">Solemnis · 3D High Mass</a>':''}${id==='vault'?'<a class="btn" href="#/credits">Credits</a>':
       '<a class="btn" href="#/sources/'+id+'">Source explorer</a>'}
       <a class="btn" href="#/desk">Research desk</a></div>
     <p><input type="search" aria-label="Search ${name}" placeholder="Search ${name}">

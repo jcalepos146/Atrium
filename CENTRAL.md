@@ -47,6 +47,11 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-17, Codex | Solemnis and desktop
+
+- Apps and Lectionarium launch solemnis/. The chapel has opt-in offline storage and a local missal picker. Smoke test with atrium/tests/solemnis.cjs.
+- Desktop source is outside dist. The personal upgrade needs the existing private kit. Check Pages after merge.
+
 ### 2026-12-17, Codex | Pages checkout and app covers
 
 - Pages previously omitted accessions.py and build_search.py. Include the tools directory in both sparse checkouts. Check Publish Atrium after merge.
@@ -56,11 +61,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 - Standalone packaging applies the 445 decisions in atrium/dist/data/accessions.json and builds search from local files. Keep the baseline and accession decisions paired.
 - The blocked-origin test read 288 editions and checked 4,589 routes. App launchers live at #/apps. Private commentary and site-specific permissions remain outside the release.
-
-### 2026-12-17, Codex | Standalone Atrium delivery
-
-- Standalone Pages packages all 167 hosted editions from this checkout and verifies hashes. Source addresses remain provenance. See atrium/docs/SOURCES.md.
-- Browser independence test checked 4,589 routes and 167 files with outside requests blocked. Do not infer rights to publish other source texts.
 
 ## Open items
 

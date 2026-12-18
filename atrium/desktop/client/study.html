@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scriptorium | Atrium</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f1e5;color:#261e1a;font:18px/1.55 Georgia}
+header{background:#171d2c;color:#f7e2ac;display:flex;align-items:center;flex-wrap:wrap;gap:1rem;padding:1rem 5vw;border-bottom:3px solid #bb9448}
+header a{color:inherit}strong{letter-spacing:.17em;font-size:1.2rem;margin-right:auto}
+main{max-width:70rem;margin:auto;padding:1rem 4vw 6rem}h1,h2{line-height:1.18;font-weight:400;color:#702333}h1{font-size:clamp(2rem,4vw,3rem)}
+button,input,select,textarea{font:inherit;padding:.48rem .7rem;border:1px solid #ad9877;background:#fffcf6;color:inherit;max-width:100%;border-radius:4px}
+button{cursor:pointer;color:#702333}button:hover,.primary{background:#702333;color:white}button:disabled{opacity:.5}a{color:#702333}
+section,details{border-top:1px solid #c7af87;padding:1rem 0}summary{cursor:pointer;color:#702333}
+label,small,#status{display:block;font:15px/1.6 system-ui;color:#625440}label{margin:.65rem 0}label input,textarea{display:block;width:100%;font:17px/1.55 Georgia}textarea{resize:vertical}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}
+#status{background:#eadcc4;padding:.5rem 5vw;overflow-wrap:anywhere}#status:empty{display:none}article{max-width:43rem;margin:auto;overflow-wrap:anywhere}
+article p{white-space:pre-wrap}blockquote{border-left:3px solid #b28c44;padding-left:1rem;color:#643046;margin:1rem 0}
+.row{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}input[type=search]{flex:1;min-width:12rem}
+#tools{position:sticky;top:0;background:#f7f1e5;padding:.55rem 0;z-index:1}#tools select{max-width:48%}mark{background:#f7d787}
+@media(max-width:650px){.grid{display:block}header{gap:.6rem}strong{width:100%}body{font-size:16px}}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.split>div{max-height:42rem;overflow:auto}.split label{min-width:0}@media(max-width:700px){.split{display:block}}#importState{color:#732637;overflow-wrap:anywhere}</style>
+<header><a href="scientia.html">Scientia</a> · <strong>✠ SCRIPTORIUM</strong><a href="study.html">My sources</a><a href="study.html?new">Import</a><a href="library.html">Catalog</a></header>
+<div id="status" role="status"></div>
+<main></main>
+<template id="editor">
+<h1>Archivum</h1>
+<p>Use public domain, openly licensed, or authorized texts. Select books to review in sequence. Up to 48 MiB each. OCR runs on your device. Check the conversion against the original before saving.</p>
+<div id="acquire">
+<details><summary>Find an edition online</summary>
+<label>Search by title or PRDL author<input type="search" id="lookup"></label>
+<div id="providers"></div><small>Provider searches open online. Download an authorized edition, then select the local file below.</small></details>
+<details><summary>Queue public text addresses</summary>
+<label>One supported HTML or plain text URL per line. Review each before saving.<textarea id="urls" rows="4"></textarea></label>
+<button id="queue">Start review</button></details>
+<label>Source address<input id="URL" type="url" placeholder="https://www.gutenberg.org/ebooks/…"></label>
+<button id="fetch">Fetch public text</button>
+<details><summary>Supported sources</summary>Project Gutenberg, Vatican, New Advent, CCEL, Papal Encyclicals, DBU, Internet Archive plain text, Justus, Fordham Sourcebooks, English Wikisource, and Atrium Pages. For other sites, save a static HTML page or UTF-8 text file and import it here. Download scans first, then choose a local PDF or image.</details>
+<section><label>OCR for images and PDF pages with little text <select id="language"><option value="eng">English</option><option value="lat">Latin</option><option value="off">Text layer only</option></select></label>
+<label>Books and scans · PDF, EPUB, PNG, JPEG, HTML, or text<input id="file" type="file" multiple accept=".pdf,.epub,.png,.jpg,.jpeg,.html,.htm,.txt,.md"></label>
+<p id="importState" role="status"></p><button id="stopImport" hidden>Cancel conversion</button><button hidden id="skip">Skip to next</button></section>
+<label>Or paste a transcription<textarea id="paste" rows="3"></textarea></label><button id="convert">Convert pasted text</button>
+</div>
+<div class="grid"><label>Title<input id="Title"></label><label>Author<input id="Author"></label>
+<label>Year of work or edition<input id="Year" type="number" min="1" max="2200"></label><label>Confession or tradition<input id="Tradition" placeholder="Leave blank if uncertain"></label><label>Rights and source notices<input id="Rights" placeholder="Record permission or license evidence"></label><label>Topics<input id="Tags" placeholder="Grace, justification, Augustine"></label></div>
+<div id="comparison"><label>Editable reading copy<textarea id="Text" rows="20"></textarea></label></div>
+<button id="save" class="primary">Save to my library</button>
+</template>
+<script type="module" src="study.js"></script></html>
