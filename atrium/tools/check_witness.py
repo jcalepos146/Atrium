@@ -26,16 +26,21 @@ def score(a,b,idx):
  start=starts.most_common(1)[0][0]*300
  return lcs(a,b[max(0,start-550):start+int(len(a)*1.6)+800])
 
+def index_words(raw):
+    tokens = words(raw.decode())
+    index = {}
+    for j in range(len(tokens)-3):
+        key = tuple(tokens[j:j+4])
+        index[key] = None if key in index else j
+    return tokens, index
+
+
 def check(folder):
     dist = Path(__file__).resolve().parents[1] / 'dist'
     rows = json.loads((dist/'data/historical.json').read_text())
     for scan in sorted({r['scan'] for r in rows}):
         raw = (folder/(scan+'.txt')).read_bytes()
-        b = words(raw.decode())
-        idx = {}
-        for j in range(len(b)-3):
-            k = tuple(b[j:j+4])
-            idx[k] = None if k in idx else j
+        primary = index_words(raw)
         for r in rows:
             if r['scan'] != scan:
                 continue
@@ -48,7 +53,18 @@ def check(folder):
             start = 0
             window = 75 if scan == 'selectlibraryofn0004henr' else 150
             matched = total = 0
-            for end in r['paragraphEnds']:
+            sections = set()
+            if 'supplement' in r:
+                supplement = r['supplement']
+                extra = (dist.parent/'tools/witnesses/sardica.ocr').read_bytes()
+                if sha256(extra).hexdigest() != supplement['sha256']:
+                    raise ValueError('Unexpected supplementary OCR')
+                sections = set(supplement['sections'])
+                if not sections or not sections <= set(range(1, len(r['paragraphEnds'])+1)):
+                    raise ValueError('Invalid supplementary section')
+                secondary = index_words(extra)
+            for section, end in enumerate(r['paragraphEnds'], 1):
+                b, idx = secondary if section in sections else primary
                 a = words(' '.join(blocks[start:end]))
                 total += len(a)
                 matched += sum(score(a[i:i+window], b, idx) for i in range(0, len(a), window))

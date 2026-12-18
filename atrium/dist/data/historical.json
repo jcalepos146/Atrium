@@ -1216,5 +1216,105 @@
       "https://en.wikisource.org/w/index.php?oldid=11395812"
     ],
     "ocrSha256": "83969640bb82a0d5b1254fa634c776742ffa2b424d83d797756cac8ecb4c7edf"
+  },
+  {
+    "paragraphEnds": [
+      8,
+      13,
+      22,
+      27,
+      33,
+      43,
+      52,
+      58,
+      70,
+      77,
+      84,
+      90,
+      97,
+      106,
+      113,
+      119,
+      126,
+      135,
+      139,
+      144,
+      154,
+      157
+    ],
+    "work": "denz:doc/sardica-343",
+    "edition": {
+      "id": "denz:edition/sardica-343-ws-sevene",
+      "label": "Canons I to XX with Greek and Latin variants in English | H. R. Percival, NPNF II.14 (1900)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/Additional_Canons_3/The_Council_of_Sardica/Canons/Canon_I",
+      "sourceTitle": "H. R. Percival, NPNF II.14 (1900)",
+      "credit": "H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/sevenecumenicalc00perc",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/8bf13bf541491ef12b06bbcd4798bc0ad3700d6aea68b2f3ef67a2cedaebcfef.txt",
+        "sha256": "8bf13bf541491ef12b06bbcd4798bc0ad3700d6aea68b2f3ef67a2cedaebcfef",
+        "media": "text/plain"
+      }
+    },
+    "total": 6777,
+    "matched": 6721,
+    "scan": "sevenecumenicalc00perc",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=12656901",
+      "https://en.wikisource.org/w/index.php?oldid=12774314",
+      "https://en.wikisource.org/w/index.php?oldid=12657148",
+      "https://en.wikisource.org/w/index.php?oldid=11994578",
+      "https://en.wikisource.org/w/index.php?oldid=2273503",
+      "https://en.wikisource.org/w/index.php?oldid=2273504",
+      "https://en.wikisource.org/w/index.php?oldid=12657152",
+      "https://en.wikisource.org/w/index.php?oldid=11994576",
+      "https://en.wikisource.org/w/index.php?oldid=11994577",
+      "https://en.wikisource.org/w/index.php?oldid=12656952",
+      "https://en.wikisource.org/w/index.php?oldid=11994573",
+      "https://en.wikisource.org/w/index.php?oldid=11994572",
+      "https://en.wikisource.org/w/index.php?oldid=11994571",
+      "https://en.wikisource.org/w/index.php?oldid=12656960",
+      "https://en.wikisource.org/w/index.php?oldid=12657007",
+      "https://en.wikisource.org/w/index.php?oldid=12657194",
+      "https://en.wikisource.org/w/index.php?oldid=2273516",
+      "https://en.wikisource.org/w/index.php?oldid=11994568",
+      "https://en.wikisource.org/w/index.php?oldid=2273519",
+      "https://en.wikisource.org/w/index.php?oldid=2273514",
+      "https://en.wikisource.org/w/index.php?oldid=11994567",
+      "https://en.wikisource.org/w/index.php?oldid=12656964"
+    ],
+    "ocrSha256": "673f726c380c1ed3fb014cca1c3802f12f9dc87cf7bd790db5485964869f2d55",
+    "supplement": {
+      "sections": [
+        5,
+        8,
+        9
+      ],
+      "sha256": "d012087c52896893999146fc767864a2e7bb8b7a173c9ee11089a2dc793880f7",
+      "pages": [
+        {
+          "page": 419,
+          "url": "https://archive.org/download/sevenecumenicalc00perc/page/n460.jpg",
+          "sha256": "876f42798a4fcad6ac38d900970b6b003860df4ccec1a7fbda161b2c4f0daf0c"
+        },
+        {
+          "page": 423,
+          "url": "https://archive.org/download/sevenecumenicalc00perc/page/n464.jpg",
+          "sha256": "ae991d83239dd55f638af88a1b988c0e8a8f1ed4691c694bf83ed24da532b1b7"
+        },
+        {
+          "page": 424,
+          "url": "https://archive.org/download/sevenecumenicalc00perc/page/n465.jpg",
+          "sha256": "65f1dba51d29ee9ecebc29f605f035342283e5b621e65567acfe356f2bdac8b3"
+        }
+      ]
+    }
   }
 ]
