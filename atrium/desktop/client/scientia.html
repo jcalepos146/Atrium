@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scientia | Atrium</title>
+<link rel="stylesheet" href="scientia/style.css">
+<header><a href="scientia.html">✠ &nbsp; SCIENTIA</a><nav><a href="library.html">Catalog</a><a href="study.html">Scriptorium</a></nav></header>
+<main>
+<section id="browser">
+<div class="hero"><small>ATRIUM &nbsp; / &nbsp; DOCTRINE INDEX</small><h1 id="heading">Predestination</h1><p id="coverage" role="status">Opening the local index…</p></div>
+<div id="topics" aria-label="Doctrines"></div>
+<details><summary>How to interpret these results</summary>
+<p>A match identifies language in a passage. It can reflect a quotation, an objection, or a denial. It does not establish that the author held that view. Related phrases need review. Selected Bible verses are editorial reading suggestions. Language and spelling vary, so some relevant passages will be missed.</p>
+<p>Century uses a recorded work or edition date first, then the catalog’s author era or lifespan. A lifespan can span two centuries. Confession follows catalog tradition labels. Collection names identify sources when personal affiliation is unknown. Unrecorded fields remain unclassified.</p>
+<p>Includes readable catalog texts, Scriptorium copies, and bundled extracts from Denzinger, Lectionarium, and the quiz. The supplementary index reflects the shipped apps. Replacement ZIPs, sealed material, notes, image-only pages, and external links are outside the index. Identical catalog files share one result with alternate edition links. Other versions can overlap.</p>
+<p id="terms"></p></details>
+<div class="filters">
+<label>Author or issuer<select id="author"></select></label>
+<label>Century<select id="century"></select></label>
+<label>Confession or tradition<select id="tradition"></select></label>
+<label>Evidence<select id="level"><option value="">All matches</option><option value="1">Direct mentions</option><option value="2">Related phrases</option><option value="3">Selected Scripture</option></select></label>
+<label>Collection<select id="collection"></select></label>
+<label>Group by<select id="group"><option value="author">Author or issuer</option><option value="century">Century</option><option value="tradition">Confession or tradition</option></select></label>
+</div>
+<div class="line"><input id="query" type="search" aria-label="Filter results" placeholder="Filter excerpts, titles, or authors"><button id="clear">Clear filters</button><button id="export">Export results</button></div>
+<div class="line"><b id="total" aria-live="polite"></b><select id="jump" aria-label="Jump to group"></select></div>
+<div id="results"></div>
+<footer class="line"><button id="prev">Previous</button><span id="page"></span><button id="next">Next</button></footer>
+</section>
+<section id="context" hidden></section>
+</main>
+<script type="module" src="scientia/ui.mjs"></script></html>
