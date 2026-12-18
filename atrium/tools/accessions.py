@@ -28,7 +28,19 @@ def apply(out, doc):
             ed.update(text=dict(local=row['local'],sha256=row['sha256'],media='text/plain'),
                       rights=dict(hosting='hosted',basis=row['basis'],statement=row['statement'],
                                   decidedBy='atrium'))
+    works = {w['id']: w for w in doc['works']}
+    for row in json.loads((folder/'historical.json').read_text()):
+        ed = row['edition']
+        if (ed['id'] in editions or ed['rights']['basis'] != 'pd-date'
+                or ed['rights']['hosting'] != 'hosted' or not row['revisions']
+                or not row['scan'] or not row['ocrSha256']
+                or not 0 < row['total'] * 0.95 <= row['matched'] <= row['total']
+                or ed['text']['local'] != 'texts/'+ed['text']['sha256']+'.txt'):
+            raise ValueError('Invalid historical edition '+ed['id'])
+        works[row['work']]['editions'].append(ed)
+        editions[ed['id']] = ed
     status = json.loads((folder/'status.json').read_text())
+    status['metrics']['editions'] = len(editions)
     status['metrics']['hostedEditions'] = sum(e['rights']['hosting']=='hosted' for e in editions.values())
     status['rights'] = Counter(e['rights']['basis'] for e in editions.values())
     for name,value in [('catalog',doc),('status',status)]:
