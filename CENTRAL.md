@@ -49,7 +49,7 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 ### 2026-12-18, Codex | Implementation
 - Added community listings, opt-in repository metadata sync, desktop snapshot import, collected authors, launcher improvements, and a Commons candidate archive tool. No new text hosting decisions.
-- See atrium/docs/VERIFY.md for checks. Browser and Windows verification remain open. Review art candidates manually before publication.
+- See atrium/docs/VERIFY.md for checks. Packaged browser checks passed. Windows verification remains open. Review art candidates manually before publication.
 
 ### 2026-12-18, Codex | Web app library
 
