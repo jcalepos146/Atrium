@@ -53,13 +53,14 @@ class AssembleDist(unittest.TestCase):
         for f in ('atrium/tools/build_catalog.py', 'atrium/tests/test_catalog.py', 'atrium/README.md', A.ATRIUM_PAGE):
             self.assertFalse(A.is_public(Path(f), ROUTES), f)
         self.assertIn('atrium/index.html', A.REQUIRED_DIST_FILES)
-        # index.html files are build output and never tracked (validate.yml), Atrium's page included
-        self.assertFalse([p for p in paths if p.name == 'index.html'])
+        # Only the hand-written chapel entry point ships under its own directory.
+        self.assertEqual([p for p in paths if p.name == 'index.html'], [Path('atrium/dist/solemnis/index.html')])
+        self.assertFalse(A.is_public(Path('atrium/desktop/client/index.html'), ROUTES))
 
     def test_atrium_is_the_home_page(self):
         page = (ROOT / A.ATRIUM_PAGE).read_text(encoding='utf-8')
         home = A.atrium_home(page)
-        for f in ('/atrium/tokens.css', '/atrium/style.css', '/atrium/app.js'):
+        for f in ('/atrium/tokens.css', '/atrium/style.css', '/atrium/apps.css', '/atrium/community.css', '/atrium/app.js'):
             self.assertIn(f, home)
         self.assertIn('<link rel="canonical" href="https://bibliothecacatholica.com/">', home)
         self.assertIn("location.replace('/bibliotheca/'", home, 'old /#/... addresses go to the reading room')
