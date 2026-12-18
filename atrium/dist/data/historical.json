@@ -1,0 +1,1220 @@
+[
+  {
+    "paragraphEnds": [
+      5,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      55
+    ],
+    "work": "denz:doc/nicaea-i-325",
+    "edition": {
+      "id": "denz:edition/nicaea-i-325-ws-sevene",
+      "label": "Creed, canons and synodal letter | H. R. Percival, NPNF II.14 (1900)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/The_First_Ecumenical_Council/The_Nicene_Creed",
+      "sourceTitle": "H. R. Percival, NPNF II.14 (1900)",
+      "credit": "H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/sevenecumenicalc00perc",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/629964f23000e6880035c165fb92c6b42ab93bdf09f02fd3d7ef269ba5d23f5d.txt",
+        "sha256": "629964f23000e6880035c165fb92c6b42ab93bdf09f02fd3d7ef269ba5d23f5d",
+        "media": "text/plain"
+      }
+    },
+    "total": 3466,
+    "matched": 3443,
+    "scan": "sevenecumenicalc00perc",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=11386024",
+      "https://en.wikisource.org/w/index.php?oldid=11386032",
+      "https://en.wikisource.org/w/index.php?oldid=11386039",
+      "https://en.wikisource.org/w/index.php?oldid=2273550",
+      "https://en.wikisource.org/w/index.php?oldid=11386040",
+      "https://en.wikisource.org/w/index.php?oldid=11386043",
+      "https://en.wikisource.org/w/index.php?oldid=11386047",
+      "https://en.wikisource.org/w/index.php?oldid=11386050",
+      "https://en.wikisource.org/w/index.php?oldid=11386052",
+      "https://en.wikisource.org/w/index.php?oldid=11386067",
+      "https://en.wikisource.org/w/index.php?oldid=11386071",
+      "https://en.wikisource.org/w/index.php?oldid=11386073",
+      "https://en.wikisource.org/w/index.php?oldid=11386082",
+      "https://en.wikisource.org/w/index.php?oldid=2273561",
+      "https://en.wikisource.org/w/index.php?oldid=11386095",
+      "https://en.wikisource.org/w/index.php?oldid=2273564",
+      "https://en.wikisource.org/w/index.php?oldid=2273565",
+      "https://en.wikisource.org/w/index.php?oldid=2273566",
+      "https://en.wikisource.org/w/index.php?oldid=11386137",
+      "https://en.wikisource.org/w/index.php?oldid=11386140",
+      "https://en.wikisource.org/w/index.php?oldid=11386146",
+      "https://en.wikisource.org/w/index.php?oldid=11386563"
+    ],
+    "ocrSha256": "673f726c380c1ed3fb014cca1c3802f12f9dc87cf7bd790db5485964869f2d55"
+  },
+  {
+    "paragraphEnds": [
+      4,
+      8,
+      12,
+      14,
+      16,
+      18,
+      21,
+      24,
+      26
+    ],
+    "work": "denz:doc/constantinople-i-381",
+    "edition": {
+      "id": "denz:edition/constantinople-i-381-ws-sevene",
+      "label": "Creed, letter to Theodosius and canons | H. R. Percival, NPNF II.14 (1900)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/The_Second_Ecumenical_Council/The_Holy_Creed",
+      "sourceTitle": "H. R. Percival, NPNF II.14 (1900)",
+      "credit": "H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/sevenecumenicalc00perc",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/6c3ec255014fccdbc8e527a5d75e49b39b6a68d089461f42fdc7ead24bb6537a.txt",
+        "sha256": "6c3ec255014fccdbc8e527a5d75e49b39b6a68d089461f42fdc7ead24bb6537a",
+        "media": "text/plain"
+      }
+    },
+    "total": 1801,
+    "matched": 1745,
+    "scan": "sevenecumenicalc00perc",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=12655490",
+      "https://en.wikisource.org/w/index.php?oldid=12655943",
+      "https://en.wikisource.org/w/index.php?oldid=12774361",
+      "https://en.wikisource.org/w/index.php?oldid=12774363",
+      "https://en.wikisource.org/w/index.php?oldid=12655506",
+      "https://en.wikisource.org/w/index.php?oldid=12655485",
+      "https://en.wikisource.org/w/index.php?oldid=2273903",
+      "https://en.wikisource.org/w/index.php?oldid=12655514",
+      "https://en.wikisource.org/w/index.php?oldid=11994507"
+    ],
+    "ocrSha256": "673f726c380c1ed3fb014cca1c3802f12f9dc87cf7bd790db5485964869f2d55"
+  },
+  {
+    "paragraphEnds": [
+      8
+    ],
+    "work": "denz:doc/constantinople-382-synodal",
+    "edition": {
+      "id": "denz:edition/constantinople-382-synodal-ws-sevene",
+      "label": "Historical English text | H. R. Percival, NPNF II.14 (1900)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/The_Second_Ecumenical_Council/The_Synodical_Letter",
+      "sourceTitle": "H. R. Percival, NPNF II.14 (1900)",
+      "credit": "H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/sevenecumenicalc00perc",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/5223f4515aecebf858ca4b6cb1f098cc95a1bf73cb74c5377831b6f66f8940f9.txt",
+        "sha256": "5223f4515aecebf858ca4b6cb1f098cc95a1bf73cb74c5377831b6f66f8940f9",
+        "media": "text/plain"
+      }
+    },
+    "total": 1614,
+    "matched": 1538,
+    "scan": "sevenecumenicalc00perc",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=11994498"
+    ],
+    "ocrSha256": "673f726c380c1ed3fb014cca1c3802f12f9dc87cf7bd790db5485964869f2d55"
+  },
+  {
+    "paragraphEnds": [
+      12,
+      15,
+      17,
+      19,
+      21,
+      23,
+      25,
+      27,
+      29,
+      31,
+      33,
+      35,
+      37,
+      39,
+      41,
+      43,
+      45,
+      47,
+      49,
+      51,
+      53,
+      55,
+      57,
+      59,
+      61,
+      63,
+      65,
+      67,
+      69,
+      76,
+      83
+    ],
+    "work": "denz:doc/chalcedon-451",
+    "edition": {
+      "id": "denz:edition/chalcedon-451-ws-sevene",
+      "label": "Definition and canons | H. R. Percival, NPNF II.14 (1900)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/The_Fourth_Ecumenical_Council/The_Definition_of_Faith",
+      "sourceTitle": "H. R. Percival, NPNF II.14 (1900)",
+      "credit": "H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/sevenecumenicalc00perc",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/f500cfb9dec96542c1f5b34c666b967af2b504d09893a3134026480ab8f8e0e0.txt",
+        "sha256": "f500cfb9dec96542c1f5b34c666b967af2b504d09893a3134026480ab8f8e0e0",
+        "media": "text/plain"
+      }
+    },
+    "total": 4455,
+    "matched": 4418,
+    "scan": "sevenecumenicalc00perc",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=12656185",
+      "https://en.wikisource.org/w/index.php?oldid=2273592",
+      "https://en.wikisource.org/w/index.php?oldid=12774337",
+      "https://en.wikisource.org/w/index.php?oldid=2273595",
+      "https://en.wikisource.org/w/index.php?oldid=12774339",
+      "https://en.wikisource.org/w/index.php?oldid=11994527",
+      "https://en.wikisource.org/w/index.php?oldid=12655997",
+      "https://en.wikisource.org/w/index.php?oldid=12774342",
+      "https://en.wikisource.org/w/index.php?oldid=2273601",
+      "https://en.wikisource.org/w/index.php?oldid=2273597",
+      "https://en.wikisource.org/w/index.php?oldid=2273602",
+      "https://en.wikisource.org/w/index.php?oldid=2273604",
+      "https://en.wikisource.org/w/index.php?oldid=12656054",
+      "https://en.wikisource.org/w/index.php?oldid=2273606",
+      "https://en.wikisource.org/w/index.php?oldid=12774345",
+      "https://en.wikisource.org/w/index.php?oldid=2273609",
+      "https://en.wikisource.org/w/index.php?oldid=2273610",
+      "https://en.wikisource.org/w/index.php?oldid=12655985",
+      "https://en.wikisource.org/w/index.php?oldid=12655939",
+      "https://en.wikisource.org/w/index.php?oldid=12655965",
+      "https://en.wikisource.org/w/index.php?oldid=12655916",
+      "https://en.wikisource.org/w/index.php?oldid=12774346",
+      "https://en.wikisource.org/w/index.php?oldid=2273617",
+      "https://en.wikisource.org/w/index.php?oldid=12655968",
+      "https://en.wikisource.org/w/index.php?oldid=12656048",
+      "https://en.wikisource.org/w/index.php?oldid=12656231",
+      "https://en.wikisource.org/w/index.php?oldid=12774349",
+      "https://en.wikisource.org/w/index.php?oldid=2273622",
+      "https://en.wikisource.org/w/index.php?oldid=12774351",
+      "https://en.wikisource.org/w/index.php?oldid=12774354",
+      "https://en.wikisource.org/w/index.php?oldid=12656088"
+    ],
+    "ocrSha256": "673f726c380c1ed3fb014cca1c3802f12f9dc87cf7bd790db5485964869f2d55"
+  },
+  {
+    "paragraphEnds": [
+      21
+    ],
+    "work": "denz:doc/justinian-origen-543",
+    "edition": {
+      "id": "denz:edition/justinian-origen-543-ws-sevene",
+      "label": "Historical English text | H. R. Percival, NPNF II.14 (1900)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/The_Fifth_Ecumenical_Council/The_Anathematisms_of_the_Emperor_Justinian_Against_Origen",
+      "sourceTitle": "H. R. Percival, NPNF II.14 (1900)",
+      "credit": "H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/sevenecumenicalc00perc",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/8960cb74d5c09754405ad0eceaf3f7219b2bcb796ea19a7ef389bcf54c50f3e7.txt",
+        "sha256": "8960cb74d5c09754405ad0eceaf3f7219b2bcb796ea19a7ef389bcf54c50f3e7",
+        "media": "text/plain"
+      }
+    },
+    "total": 399,
+    "matched": 395,
+    "scan": "sevenecumenicalc00perc",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=11994536"
+    ],
+    "ocrSha256": "673f726c380c1ed3fb014cca1c3802f12f9dc87cf7bd790db5485964869f2d55"
+  },
+  {
+    "paragraphEnds": [
+      24,
+      54
+    ],
+    "work": "denz:doc/constantinople-ii-553",
+    "edition": {
+      "id": "denz:edition/constantinople-ii-553-ws-sevene",
+      "label": "Sentence and fourteen capitula | H. R. Percival, NPNF II.14 (1900)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/The_Fifth_Ecumenical_Council/The_Sentence_of_the_Synod",
+      "sourceTitle": "H. R. Percival, NPNF II.14 (1900)",
+      "credit": "H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/sevenecumenicalc00perc",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/7008ba322c71aa89f54d2b2deb0c8551420962bb9ade041b3de9bc56def77b60.txt",
+        "sha256": "7008ba322c71aa89f54d2b2deb0c8551420962bb9ade041b3de9bc56def77b60",
+        "media": "text/plain"
+      }
+    },
+    "total": 6679,
+    "matched": 6564,
+    "scan": "sevenecumenicalc00perc",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=11994532",
+      "https://en.wikisource.org/w/index.php?oldid=11994535"
+    ],
+    "ocrSha256": "673f726c380c1ed3fb014cca1c3802f12f9dc87cf7bd790db5485964869f2d55"
+  },
+  {
+    "paragraphEnds": [
+      19
+    ],
+    "work": "denz:doc/vigilius-decretal-553",
+    "edition": {
+      "id": "denz:edition/vigilius-decretal-553-ws-sevene",
+      "label": "Historical English text | H. R. Percival, NPNF II.14 (1900)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/The_Fifth_Ecumenical_Council/The_Decretal_Letter_of_Pope_Vigilius",
+      "sourceTitle": "H. R. Percival, NPNF II.14 (1900)",
+      "credit": "H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/sevenecumenicalc00perc",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/eec18ab2a3866bea766102496c95b24a4e961315be5d02815e7c2ce335f6729e.txt",
+        "sha256": "eec18ab2a3866bea766102496c95b24a4e961315be5d02815e7c2ce335f6729e",
+        "media": "text/plain"
+      }
+    },
+    "total": 1652,
+    "matched": 1634,
+    "scan": "sevenecumenicalc00perc",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=12774334"
+    ],
+    "ocrSha256": "673f726c380c1ed3fb014cca1c3802f12f9dc87cf7bd790db5485964869f2d55"
+  },
+  {
+    "paragraphEnds": [
+      26
+    ],
+    "work": "denz:doc/agatho-tome",
+    "edition": {
+      "id": "denz:edition/agatho-tome-ws-sevene",
+      "label": "Letter in the council acts (abridged) | H. R. Percival, NPNF II.14 (1900)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/The_Sixth_Ecumenical_Council/The_Letter_of_Pope_Agatho",
+      "sourceTitle": "H. R. Percival, NPNF II.14 (1900)",
+      "credit": "H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/sevenecumenicalc00perc",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/5580660c527a1f05f895b95dafd19da85578fa062aa286ba37b014596f77a0b3.txt",
+        "sha256": "5580660c527a1f05f895b95dafd19da85578fa062aa286ba37b014596f77a0b3",
+        "media": "text/plain"
+      }
+    },
+    "total": 8748,
+    "matched": 8322,
+    "scan": "sevenecumenicalc00perc",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=12774389"
+    ],
+    "ocrSha256": "673f726c380c1ed3fb014cca1c3802f12f9dc87cf7bd790db5485964869f2d55"
+  },
+  {
+    "paragraphEnds": [
+      10
+    ],
+    "work": "denz:doc/agatho-roman-synod",
+    "edition": {
+      "id": "denz:edition/agatho-roman-synod-ws-sevene",
+      "label": "Synodal letter (abridged) | H. R. Percival, NPNF II.14 (1900)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/The_Sixth_Ecumenical_Council/The_Letter_of_Agatho_and_of_the_Roman_Synod",
+      "sourceTitle": "H. R. Percival, NPNF II.14 (1900)",
+      "credit": "H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/sevenecumenicalc00perc",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/52cc0e9f82c9c38ba3e9dbf5ec34cc845c73ae848ea5a885ca06b2f957a8d085.txt",
+        "sha256": "52cc0e9f82c9c38ba3e9dbf5ec34cc845c73ae848ea5a885ca06b2f957a8d085",
+        "media": "text/plain"
+      }
+    },
+    "total": 1365,
+    "matched": 1352,
+    "scan": "sevenecumenicalc00perc",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=12656434"
+    ],
+    "ocrSha256": "673f726c380c1ed3fb014cca1c3802f12f9dc87cf7bd790db5485964869f2d55"
+  },
+  {
+    "paragraphEnds": [
+      4,
+      16
+    ],
+    "work": "denz:doc/constantinople-iii-681",
+    "edition": {
+      "id": "denz:edition/constantinople-iii-681-ws-sevene",
+      "label": "Sentence and definition | H. R. Percival, NPNF II.14 (1900)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/The_Sixth_Ecumenical_Council/The_Sentence_Against_the_Monothelites",
+      "sourceTitle": "H. R. Percival, NPNF II.14 (1900)",
+      "credit": "H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/sevenecumenicalc00perc",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/d51bedab7894af40403ea0c0a88fed731836d27433c490cd1302827ff892ffab.txt",
+        "sha256": "d51bedab7894af40403ea0c0a88fed731836d27433c490cd1302827ff892ffab",
+        "media": "text/plain"
+      }
+    },
+    "total": 2161,
+    "matched": 2141,
+    "scan": "sevenecumenicalc00perc",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=2273725",
+      "https://en.wikisource.org/w/index.php?oldid=2273718"
+    ],
+    "ocrSha256": "673f726c380c1ed3fb014cca1c3802f12f9dc87cf7bd790db5485964869f2d55"
+  },
+  {
+    "paragraphEnds": [
+      13,
+      17,
+      20,
+      23,
+      26,
+      29,
+      32,
+      35,
+      38,
+      41,
+      44,
+      47,
+      50,
+      53,
+      56,
+      59,
+      62,
+      65,
+      68,
+      71,
+      74,
+      77,
+      80
+    ],
+    "work": "denz:doc/nicaea-ii-787",
+    "edition": {
+      "id": "denz:edition/nicaea-ii-787-ws-sevene",
+      "label": "Decree and canons | H. R. Percival, NPNF II.14 (1900)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/The_Seventh_Ecumenical_Council/The_Decree_of_the_Synod",
+      "sourceTitle": "H. R. Percival, NPNF II.14 (1900)",
+      "credit": "H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/sevenecumenicalc00perc",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/b404638b7f824014baaa9b8abe7696245ba65b40ddef58e218d9de76f191f4c5.txt",
+        "sha256": "b404638b7f824014baaa9b8abe7696245ba65b40ddef58e218d9de76f191f4c5",
+        "media": "text/plain"
+      }
+    },
+    "total": 6464,
+    "matched": 6402,
+    "scan": "sevenecumenicalc00perc",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=12657280",
+      "https://en.wikisource.org/w/index.php?oldid=11994496",
+      "https://en.wikisource.org/w/index.php?oldid=2273667",
+      "https://en.wikisource.org/w/index.php?oldid=2273668",
+      "https://en.wikisource.org/w/index.php?oldid=12774369",
+      "https://en.wikisource.org/w/index.php?oldid=2273671",
+      "https://en.wikisource.org/w/index.php?oldid=2273672",
+      "https://en.wikisource.org/w/index.php?oldid=12657276",
+      "https://en.wikisource.org/w/index.php?oldid=2273674",
+      "https://en.wikisource.org/w/index.php?oldid=2273670",
+      "https://en.wikisource.org/w/index.php?oldid=2273675",
+      "https://en.wikisource.org/w/index.php?oldid=2273676",
+      "https://en.wikisource.org/w/index.php?oldid=2273677",
+      "https://en.wikisource.org/w/index.php?oldid=2273678",
+      "https://en.wikisource.org/w/index.php?oldid=12656690",
+      "https://en.wikisource.org/w/index.php?oldid=2273681",
+      "https://en.wikisource.org/w/index.php?oldid=2273682",
+      "https://en.wikisource.org/w/index.php?oldid=2273683",
+      "https://en.wikisource.org/w/index.php?oldid=11994493",
+      "https://en.wikisource.org/w/index.php?oldid=11994494",
+      "https://en.wikisource.org/w/index.php?oldid=12774371",
+      "https://en.wikisource.org/w/index.php?oldid=2273686",
+      "https://en.wikisource.org/w/index.php?oldid=2273687"
+    ],
+    "ocrSha256": "673f726c380c1ed3fb014cca1c3802f12f9dc87cf7bd790db5485964869f2d55"
+  },
+  {
+    "paragraphEnds": [
+      37,
+      40,
+      44,
+      49,
+      52,
+      55,
+      58,
+      61,
+      64
+    ],
+    "work": "denz:doc/african-code-scripture-grace",
+    "edition": {
+      "id": "denz:edition/african-code-scripture-grace-ws-sevene",
+      "label": "Canons XXIV and CIX to CXVI | H. R. Percival, NPNF II.14 (1900)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/Additional_Canons_3/The_Canons_of_Carthage/Canons/Canon_XXIV",
+      "sourceTitle": "H. R. Percival, NPNF II.14 (1900)",
+      "credit": "H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/sevenecumenicalc00perc",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/5472b3266ef57cd84329064b09e8102dd14a51bfd5526bd01168cc11a77a4cbb.txt",
+        "sha256": "5472b3266ef57cd84329064b09e8102dd14a51bfd5526bd01168cc11a77a4cbb",
+        "media": "text/plain"
+      }
+    },
+    "total": 1455,
+    "matched": 1435,
+    "scan": "sevenecumenicalc00perc",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=12657202",
+      "https://en.wikisource.org/w/index.php?oldid=2273342",
+      "https://en.wikisource.org/w/index.php?oldid=2273348",
+      "https://en.wikisource.org/w/index.php?oldid=12657315",
+      "https://en.wikisource.org/w/index.php?oldid=2273350",
+      "https://en.wikisource.org/w/index.php?oldid=2273351",
+      "https://en.wikisource.org/w/index.php?oldid=2273352",
+      "https://en.wikisource.org/w/index.php?oldid=2273354",
+      "https://en.wikisource.org/w/index.php?oldid=2273355"
+    ],
+    "ocrSha256": "673f726c380c1ed3fb014cca1c3802f12f9dc87cf7bd790db5485964869f2d55"
+  },
+  {
+    "paragraphEnds": [
+      7
+    ],
+    "work": "denz:doc/tome-of-leo",
+    "edition": {
+      "id": "denz:edition/tome-of-leo-ws-sevene",
+      "label": "Tome in the Chalcedon collection | H. R. Percival, NPNF II.14 (1900)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/The_Fourth_Ecumenical_Council/The_Tome_of_St._Leo",
+      "sourceTitle": "H. R. Percival, NPNF II.14 (1900)",
+      "credit": "H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/sevenecumenicalc00perc",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/b0917ba2c516269b195817cdf6b970b76dcf7676551cf93bbfba53bffe74292d.txt",
+        "sha256": "b0917ba2c516269b195817cdf6b970b76dcf7676551cf93bbfba53bffe74292d",
+        "media": "text/plain"
+      }
+    },
+    "total": 4039,
+    "matched": 3955,
+    "scan": "sevenecumenicalc00perc",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=12656013"
+    ],
+    "ocrSha256": "673f726c380c1ed3fb014cca1c3802f12f9dc87cf7bd790db5485964869f2d55"
+  },
+  {
+    "paragraphEnds": [
+      18,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      47,
+      59,
+      61,
+      63,
+      65,
+      67,
+      69,
+      71,
+      75,
+      78
+    ],
+    "work": "denz:doc/ephesus-431",
+    "edition": {
+      "id": "denz:edition/ephesus-431-ws-sevene",
+      "label": "Selections with Cyril’s letter, anathemas and canons | H. R. Percival, NPNF II.14 (1900)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/The_Third_Ecumenical_Council/The_Epistle_of_Cyril_to_Nestorius",
+      "sourceTitle": "H. R. Percival, NPNF II.14 (1900)",
+      "credit": "H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. H. R. Percival, NPNF II.14 (1900). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/sevenecumenicalc00perc",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/629b59d86c8359528d7e341dd6c40466ef9ff4f81dc02833951550d799baa8a7.txt",
+        "sha256": "629b59d86c8359528d7e341dd6c40466ef9ff4f81dc02833951550d799baa8a7",
+        "media": "text/plain"
+      }
+    },
+    "total": 6723,
+    "matched": 6605,
+    "scan": "sevenecumenicalc00perc",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=12656197",
+      "https://en.wikisource.org/w/index.php?oldid=12655842",
+      "https://en.wikisource.org/w/index.php?oldid=2273759",
+      "https://en.wikisource.org/w/index.php?oldid=2273760",
+      "https://en.wikisource.org/w/index.php?oldid=15999702",
+      "https://en.wikisource.org/w/index.php?oldid=2273763",
+      "https://en.wikisource.org/w/index.php?oldid=2273764",
+      "https://en.wikisource.org/w/index.php?oldid=12655501",
+      "https://en.wikisource.org/w/index.php?oldid=2273766",
+      "https://en.wikisource.org/w/index.php?oldid=12655481",
+      "https://en.wikisource.org/w/index.php?oldid=2273767",
+      "https://en.wikisource.org/w/index.php?oldid=2273768",
+      "https://en.wikisource.org/w/index.php?oldid=2273769",
+      "https://en.wikisource.org/w/index.php?oldid=12655885",
+      "https://en.wikisource.org/w/index.php?oldid=12655717",
+      "https://en.wikisource.org/w/index.php?oldid=2273728",
+      "https://en.wikisource.org/w/index.php?oldid=2273729",
+      "https://en.wikisource.org/w/index.php?oldid=12655881",
+      "https://en.wikisource.org/w/index.php?oldid=12656092",
+      "https://en.wikisource.org/w/index.php?oldid=2273732",
+      "https://en.wikisource.org/w/index.php?oldid=2273733",
+      "https://en.wikisource.org/w/index.php?oldid=2273734",
+      "https://en.wikisource.org/w/index.php?oldid=2273735"
+    ],
+    "ocrSha256": "673f726c380c1ed3fb014cca1c3802f12f9dc87cf7bd790db5485964869f2d55"
+  },
+  {
+    "paragraphEnds": [
+      16
+    ],
+    "work": "denz:doc/leo-to-theodore-452",
+    "edition": {
+      "id": "denz:edition/leo-to-theodore-452-ws-select",
+      "label": "Historical English text | C. L. Feltoe, NPNF II.12 (1895)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XII/Leo_the_Great/Letters/Letter_108",
+      "sourceTitle": "C. L. Feltoe, NPNF II.12 (1895)",
+      "credit": "C. L. Feltoe, NPNF II.12 (1895). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. C. L. Feltoe, NPNF II.12 (1895). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/selectlibraryofn12scha",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/10601d36bfcdff7028a7a2051d9a7b3f39083c769fbdf8e4bf5954628cf6f566.txt",
+        "sha256": "10601d36bfcdff7028a7a2051d9a7b3f39083c769fbdf8e4bf5954628cf6f566",
+        "media": "text/plain"
+      }
+    },
+    "total": 1009,
+    "matched": 981,
+    "scan": "selectlibraryofn12scha",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=12644286"
+    ],
+    "ocrSha256": "e1b539734c5d20e9083782ae6583e17f22eabe88920793236e4aa405dc897391"
+  },
+  {
+    "paragraphEnds": [
+      12
+    ],
+    "work": "denz:doc/chalcedon-to-leo-451",
+    "edition": {
+      "id": "denz:edition/chalcedon-to-leo-451-ws-select",
+      "label": "Historical English text | C. L. Feltoe, NPNF II.12 (1895)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XII/Leo_the_Great/Letters/Letter_98",
+      "sourceTitle": "C. L. Feltoe, NPNF II.12 (1895)",
+      "credit": "C. L. Feltoe, NPNF II.12 (1895). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. C. L. Feltoe, NPNF II.12 (1895). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/selectlibraryofn12scha",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/5f9ec45e4f8e71b93821f7c768d1c739c9ee766fa896ec31c32bd9ac3febcf3c.txt",
+        "sha256": "5f9ec45e4f8e71b93821f7c768d1c739c9ee766fa896ec31c32bd9ac3febcf3c",
+        "media": "text/plain"
+      }
+    },
+    "total": 1555,
+    "matched": 1543,
+    "scan": "selectlibraryofn12scha",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=12644275"
+    ],
+    "ocrSha256": "e1b539734c5d20e9083782ae6583e17f22eabe88920793236e4aa405dc897391"
+  },
+  {
+    "paragraphEnds": [
+      21
+    ],
+    "work": "denz:doc/tome-of-leo",
+    "edition": {
+      "id": "denz:edition/tome-of-leo-feltoe-ws-select",
+      "label": "Letter XXVIII to Flavian | C. L. Feltoe, NPNF II.12 (1895)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XII/Leo_the_Great/Letters/Letter_28",
+      "sourceTitle": "C. L. Feltoe, NPNF II.12 (1895)",
+      "credit": "C. L. Feltoe, NPNF II.12 (1895). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. C. L. Feltoe, NPNF II.12 (1895). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/selectlibraryofn12scha",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/086d0ad7543b9e010c1b13787795a4089e99bf245897727d578b1c79524d57f7.txt",
+        "sha256": "086d0ad7543b9e010c1b13787795a4089e99bf245897727d578b1c79524d57f7",
+        "media": "text/plain"
+      }
+    },
+    "total": 3935,
+    "matched": 3896,
+    "scan": "selectlibraryofn12scha",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=15017465"
+    ],
+    "ocrSha256": "e1b539734c5d20e9083782ae6583e17f22eabe88920793236e4aa405dc897391"
+  },
+  {
+    "paragraphEnds": [
+      12
+    ],
+    "work": "denz:doc/gregory-to-eulogius-600",
+    "edition": {
+      "id": "denz:edition/gregory-to-eulogius-600-ws-select",
+      "label": "Historical English text | J. Barmby, NPNF II.13 (1898)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIII/Gregory_the_Great/Book_X/Letter_11",
+      "sourceTitle": "J. Barmby, NPNF II.13 (1898)",
+      "credit": "J. Barmby, NPNF II.13 (1898). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. J. Barmby, NPNF II.13 (1898). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/selectlibraryofn13schaff",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/a6372f91116b4149e0bb5fae866ca200b5ed7ba728eaf329dde9dd47fb3cc657.txt",
+        "sha256": "a6372f91116b4149e0bb5fae866ca200b5ed7ba728eaf329dde9dd47fb3cc657",
+        "media": "text/plain"
+      }
+    },
+    "total": 1813,
+    "matched": 1787,
+    "scan": "selectlibraryofn13schaff",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=12686129"
+    ],
+    "ocrSha256": "92a62ddc3703b5ab56b1faea0f7859b514bd99e51f9ca69cbe3f435a83cf87be"
+  },
+  {
+    "paragraphEnds": [
+      6
+    ],
+    "work": "denz:doc/gregory-to-quiricus-601",
+    "edition": {
+      "id": "denz:edition/gregory-to-quiricus-601-ws-select",
+      "label": "Historical English text | J. Barmby, NPNF II.13 (1898)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIII/Gregory_the_Great/Book_XI/Letter_33",
+      "sourceTitle": "J. Barmby, NPNF II.13 (1898)",
+      "credit": "J. Barmby, NPNF II.13 (1898). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. J. Barmby, NPNF II.13 (1898). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/selectlibraryofn13schaff",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/2287093055226c60a3593231e5d5acab77a8384045c2c51d1ca75ccca6c95894.txt",
+        "sha256": "2287093055226c60a3593231e5d5acab77a8384045c2c51d1ca75ccca6c95894",
+        "media": "text/plain"
+      }
+    },
+    "total": 1361,
+    "matched": 1341,
+    "scan": "selectlibraryofn13schaff",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=12686200"
+    ],
+    "ocrSha256": "92a62ddc3703b5ab56b1faea0f7859b514bd99e51f9ca69cbe3f435a83cf87be"
+  },
+  {
+    "paragraphEnds": [
+      6
+    ],
+    "work": "denz:doc/cornelius-to-cyprian-251",
+    "edition": {
+      "id": "denz:edition/cornelius-to-cyprian-251-ws-anteni",
+      "label": "Historical English text | R. E. Wallis, ANF V (1886)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_V/Cyprian/The_Epistles_of_Cyprian/Part_45",
+      "sourceTitle": "R. E. Wallis, ANF V (1886)",
+      "credit": "R. E. Wallis, ANF V (1886). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. R. E. Wallis, ANF V (1886). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/antenicenefather05robeuoft",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/a23a26d81a995683629258588c10d3b7d44776fc0c2fb1f74e6ddb0565e77345.txt",
+        "sha256": "a23a26d81a995683629258588c10d3b7d44776fc0c2fb1f74e6ddb0565e77345",
+        "media": "text/plain"
+      }
+    },
+    "total": 967,
+    "matched": 960,
+    "scan": "antenicenefather05robeuoft",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=11395342"
+    ],
+    "ocrSha256": "d2ac38b6e78813a8714bb77a3f6f751d832789d00966d6ffbb0fd99f1ac03efa"
+  },
+  {
+    "paragraphEnds": [
+      15
+    ],
+    "work": "denz:doc/stephen-baptism-256",
+    "edition": {
+      "id": "denz:edition/stephen-baptism-256-ws-anteni",
+      "label": "Cyprian to Pompey, quoting Stephen | R. E. Wallis, ANF V (1886)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_V/Cyprian/The_Epistles_of_Cyprian/Part_73",
+      "sourceTitle": "R. E. Wallis, ANF V (1886)",
+      "credit": "R. E. Wallis, ANF V (1886). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. R. E. Wallis, ANF V (1886). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/antenicenefather05robeuoft",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/3d75ad05d66653bc6af77c92eb6b92271171c661707009306367943747ffff30.txt",
+        "sha256": "3d75ad05d66653bc6af77c92eb6b92271171c661707009306367943747ffff30",
+        "media": "text/plain"
+      }
+    },
+    "total": 3308,
+    "matched": 3287,
+    "scan": "antenicenefather05robeuoft",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=11395411"
+    ],
+    "ocrSha256": "d2ac38b6e78813a8714bb77a3f6f751d832789d00966d6ffbb0fd99f1ac03efa"
+  },
+  {
+    "paragraphEnds": [
+      28
+    ],
+    "work": "denz:doc/cornelius-to-fabius-251",
+    "edition": {
+      "id": "denz:edition/cornelius-to-fabius-251-ws-cu3192",
+      "label": "Extracts in Church History VI.43 | A. C. McGiffert, NPNF II.1 (1890)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_I/Church_History_of_Eusebius/Book_VI/Chapter_43",
+      "sourceTitle": "A. C. McGiffert, NPNF II.1 (1890)",
+      "credit": "A. C. McGiffert, NPNF II.1 (1890). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. A. C. McGiffert, NPNF II.1 (1890). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/cu31924031002102",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/51f81e335d1ec651885b31204b996882834274469f5ed21b609d628310393a60.txt",
+        "sha256": "51f81e335d1ec651885b31204b996882834274469f5ed21b609d628310393a60",
+        "media": "text/plain"
+      }
+    },
+    "total": 1562,
+    "matched": 1514,
+    "scan": "cu31924031002102",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=12689065"
+    ],
+    "ocrSha256": "9be94a4b615034c2d4106ed980f69679280d1aacb45f6a919648a8491637ec8e"
+  },
+  {
+    "paragraphEnds": [
+      2
+    ],
+    "work": "denz:doc/dionysius-sabellians-260",
+    "edition": {
+      "id": "denz:edition/dionysius-sabellians-260-ws-select",
+      "label": "Fragment quoted in De decretis 26 | Athanasius, NPNF II.4 (1892)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IV/Defence_of_the_Nicene_Definition/De_Decretis/Chapter_6",
+      "sourceTitle": "Athanasius, NPNF II.4 (1892)",
+      "credit": "Athanasius, NPNF II.4 (1892). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. Athanasius, NPNF II.4 (1892). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/selectlibraryofn0004henr",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/aca60075dc23f74306052f37ba56b88b21f63aff54a11feaa7075704b02025c8.txt",
+        "sha256": "aca60075dc23f74306052f37ba56b88b21f63aff54a11feaa7075704b02025c8",
+        "media": "text/plain"
+      }
+    },
+    "total": 759,
+    "matched": 730,
+    "scan": "selectlibraryofn0004henr",
+    "window": 75,
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=12720789"
+    ],
+    "ocrSha256": "a1cb9f4ba89ae512bd00b102814b3d7db02758592c910867e21fce8dc3046cea"
+  },
+  {
+    "paragraphEnds": [
+      27
+    ],
+    "work": "denz:doc/julius-to-eusebians-341",
+    "edition": {
+      "id": "denz:edition/julius-to-eusebians-341-ws-select",
+      "label": "Letter preserved in Apologia contra Arianos | Athanasius, NPNF II.4 (1892)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IV/Defence_Against_the_Arians/Apologia_Contra_Arianos/Part_I/Chapter_2",
+      "sourceTitle": "Athanasius, NPNF II.4 (1892)",
+      "credit": "Athanasius, NPNF II.4 (1892). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. Athanasius, NPNF II.4 (1892). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/selectlibraryofn0004henr",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/94315bcb42fb345ed43dd5a57ec24c4dd4a5eb4ba06a06e425b22ae572864abb.txt",
+        "sha256": "94315bcb42fb345ed43dd5a57ec24c4dd4a5eb4ba06a06e425b22ae572864abb",
+        "media": "text/plain"
+      }
+    },
+    "total": 6615,
+    "matched": 6389,
+    "scan": "selectlibraryofn0004henr",
+    "window": 75,
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=12720783"
+    ],
+    "ocrSha256": "a1cb9f4ba89ae512bd00b102814b3d7db02758592c910867e21fce8dc3046cea"
+  },
+  {
+    "paragraphEnds": [
+      121
+    ],
+    "work": "denz:doc/clement-corinthians",
+    "edition": {
+      "id": "denz:edition/clement-corinthians-ws-anteni",
+      "label": "First Clement (ANF text) | Roberts and Donaldson, eds., ANF I (1913 printing)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I/First_Epistle_to_the_Corinthians",
+      "sourceTitle": "Roberts and Donaldson, eds., ANF I (1913 printing)",
+      "credit": "Roberts and Donaldson, eds., ANF I (1913 printing). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. Roberts and Donaldson, eds., ANF I (1913 printing). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/antenicenefather01robe",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/5d9326adc557e4160e1b20df56091cd196b838e674ab94c622ffae52836b5fe8.txt",
+        "sha256": "5d9326adc557e4160e1b20df56091cd196b838e674ab94c622ffae52836b5fe8",
+        "media": "text/plain"
+      }
+    },
+    "total": 12926,
+    "matched": 12788,
+    "scan": "antenicenefather01robe",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=11395772"
+    ],
+    "ocrSha256": "83969640bb82a0d5b1254fa634c776742ffa2b424d83d797756cac8ecb4c7edf"
+  },
+  {
+    "paragraphEnds": [
+      149
+    ],
+    "work": "bc:work/justin-martyr-first-apology",
+    "edition": {
+      "id": "bc:edition/justin-martyr-first-apology-ws-anteni",
+      "label": "Historical English text | Roberts and Donaldson, eds., ANF I (1913 printing)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I/The_First_Apology",
+      "sourceTitle": "Roberts and Donaldson, eds., ANF I (1913 printing)",
+      "credit": "Roberts and Donaldson, eds., ANF I (1913 printing). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. Roberts and Donaldson, eds., ANF I (1913 printing). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/antenicenefather01robe",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/4ad14e758382fdec00fcc02ea3e0812b0f10c847268e0898710f03c361e22464.txt",
+        "sha256": "4ad14e758382fdec00fcc02ea3e0812b0f10c847268e0898710f03c361e22464",
+        "media": "text/plain"
+      }
+    },
+    "total": 21461,
+    "matched": 21188,
+    "scan": "antenicenefather01robe",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=11395871"
+    ],
+    "ocrSha256": "83969640bb82a0d5b1254fa634c776742ffa2b424d83d797756cac8ecb4c7edf"
+  },
+  {
+    "paragraphEnds": [
+      31
+    ],
+    "work": "bc:work/justin-martyr-second-apology",
+    "edition": {
+      "id": "bc:edition/justin-martyr-second-apology-ws-anteni",
+      "label": "Historical English text | Roberts and Donaldson, eds., ANF I (1913 printing)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I/The_Second_Apology",
+      "sourceTitle": "Roberts and Donaldson, eds., ANF I (1913 printing)",
+      "credit": "Roberts and Donaldson, eds., ANF I (1913 printing). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. Roberts and Donaldson, eds., ANF I (1913 printing). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/antenicenefather01robe",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/0c9e3c885f236f55ef3582a41b4d5ee2d84e7a820fbe38eae9b06e1652622598.txt",
+        "sha256": "0c9e3c885f236f55ef3582a41b4d5ee2d84e7a820fbe38eae9b06e1652622598",
+        "media": "text/plain"
+      }
+    },
+    "total": 4690,
+    "matched": 4598,
+    "scan": "antenicenefather01robe",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=11395874"
+    ],
+    "ocrSha256": "83969640bb82a0d5b1254fa634c776742ffa2b424d83d797756cac8ecb4c7edf"
+  },
+  {
+    "paragraphEnds": [
+      496
+    ],
+    "work": "bc:work/justin-martyr-dialogue-with-trypho",
+    "edition": {
+      "id": "bc:edition/justin-martyr-dialogue-with-trypho-ws-anteni",
+      "label": "Historical English text | Roberts and Donaldson, eds., ANF I (1913 printing)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I/Dialogue_with_Trypho",
+      "sourceTitle": "Roberts and Donaldson, eds., ANF I (1913 printing)",
+      "credit": "Roberts and Donaldson, eds., ANF I (1913 printing). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. Roberts and Donaldson, eds., ANF I (1913 printing). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/antenicenefather01robe",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/c54b2ae133a338a622bdad71f24dfee7e8a007aa69e04f1da7c2bdcd8d402b5a.txt",
+        "sha256": "c54b2ae133a338a622bdad71f24dfee7e8a007aa69e04f1da7c2bdcd8d402b5a",
+        "media": "text/plain"
+      }
+    },
+    "total": 69770,
+    "matched": 69207,
+    "scan": "antenicenefather01robe",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=11395884"
+    ],
+    "ocrSha256": "83969640bb82a0d5b1254fa634c776742ffa2b424d83d797756cac8ecb4c7edf"
+  },
+  {
+    "paragraphEnds": [
+      44
+    ],
+    "work": "bc:work/ignatius-of-antioch-epistle-to-the-ephesians",
+    "edition": {
+      "id": "bc:edition/ignatius-of-antioch-epistle-to-the-ephesians-ws-anteni",
+      "label": "Longer recension | Roberts and Donaldson, eds., ANF I (1913 printing)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I/Epistle_to_the_Ephesians:_Shorter_and_Longer_Versions",
+      "sourceTitle": "Roberts and Donaldson, eds., ANF I (1913 printing)",
+      "credit": "Roberts and Donaldson, eds., ANF I (1913 printing). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. Roberts and Donaldson, eds., ANF I (1913 printing). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/antenicenefather01robe",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/cb5d4d823cc28a99390ecaabaa755767f29dd51ebb19027b1e2655d45dbb3279.txt",
+        "sha256": "cb5d4d823cc28a99390ecaabaa755767f29dd51ebb19027b1e2655d45dbb3279",
+        "media": "text/plain"
+      }
+    },
+    "total": 4268,
+    "matched": 4212,
+    "scan": "antenicenefather01robe",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=11395799"
+    ],
+    "ocrSha256": "83969640bb82a0d5b1254fa634c776742ffa2b424d83d797756cac8ecb4c7edf"
+  },
+  {
+    "paragraphEnds": [
+      22
+    ],
+    "work": "bc:work/ignatius-of-antioch-epistle-to-the-romans",
+    "edition": {
+      "id": "bc:edition/ignatius-of-antioch-epistle-to-the-romans-ws-anteni",
+      "label": "Longer recension | Roberts and Donaldson, eds., ANF I (1913 printing)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I/Epistle_to_the_Romans:_Shorter_and_Longer_Versions",
+      "sourceTitle": "Roberts and Donaldson, eds., ANF I (1913 printing)",
+      "credit": "Roberts and Donaldson, eds., ANF I (1913 printing). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. Roberts and Donaldson, eds., ANF I (1913 printing). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/antenicenefather01robe",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/bac4083c60e9779a8b31d98c148746f4a7f7a1fa341ae3defe8f8786ff910088.txt",
+        "sha256": "bac4083c60e9779a8b31d98c148746f4a7f7a1fa341ae3defe8f8786ff910088",
+        "media": "text/plain"
+      }
+    },
+    "total": 1992,
+    "matched": 1966,
+    "scan": "antenicenefather01robe",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=11395812"
+    ],
+    "ocrSha256": "83969640bb82a0d5b1254fa634c776742ffa2b424d83d797756cac8ecb4c7edf"
+  }
+]

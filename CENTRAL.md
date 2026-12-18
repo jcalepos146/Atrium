@@ -48,16 +48,16 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
 ### 2026-12-18, Codex | Implementation
+- Added 30 alternate historical reading editions across 29 works to standalone staging. All source records and holds stay intact.
+- Check the printed witnesses with atrium/tools/check_witness.py. See atrium/docs/TEXT-PIPELINE.md for scope and limitations.
+
+### 2026-12-18, Codex | Implementation
 - Added verified acquisition, review queues, aligned translation drafts, and a separate compact web artifact. See atrium/docs/TEXT-PIPELINE.md.
 - Preserve the default plain text paths for Windows. No new editions, translation approvals, or rights decisions.
 
 ### 2026-12-18, Codex | Implementation
 - Staged quiz portraits as byte-verified JPEGs, reusing app icons. Defer the legacy address table until migration or an old link needs it. No changes to texts or source art.
 - Added browser checks for on-demand routing and local portrait decoding. PR #17 is live on Pages.
-
-### 2026-12-18, Codex | Implementation
-- Added community listings, opt-in repository metadata sync, desktop snapshot import, collected authors, launcher improvements, and a Commons candidate archive tool. No new text hosting decisions.
-- See atrium/docs/VERIFY.md for checks. Packaged browser checks passed. Windows verification remains open. Review art candidates manually before publication.
 
 ## Open items
 
