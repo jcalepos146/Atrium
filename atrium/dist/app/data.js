@@ -28,8 +28,8 @@ async function json(path) {
 }
 
 export async function load() {
-  const [cat, passages, legacy] = await Promise.all([json('data/catalog.json'), json('data/passages.json'), json('data/legacy.json')]);
-  D.cat = cat; D.passages = passages; D.legacy = legacy;
+  const [cat, passages] = await Promise.all([json('data/catalog.json'), json('data/passages.json')]);
+  D.cat = cat; D.passages = passages;
   for (const p of cat.persons) D.persons.set(p.id, p);
   for (const w of cat.works) {
     D.works.set(w.id, w);
@@ -40,7 +40,7 @@ export async function load() {
   }
   for (const p of passages) D.passageById.set(p[0], p);
   for (const t of cat.traditions) D.traditions.set(t.id, t);
-  migrate();
+  await migrate();
 }
 
 export async function loadStatus() {
@@ -98,10 +98,20 @@ export const mine = {
   saveDesk(d) { store.set('desk', d); },
 };
 
-function migrate() {
+let legacyRequest;
+export function loadLegacy() {
+  if (!legacyRequest) {
+    legacyRequest = json('data/legacy.json').then(data => { D.legacy = data; })
+      .catch(error => { legacyRequest = null; throw error; });
+  }
+  return legacyRequest;
+}
+
+async function migrate() {
   if (store.get('migrated', null)) return;
   const take = k => { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (_) { return null; } };
   const shelf = take('shelf') || [], recent = take('recent') || [];
+  if (shelf.length || recent.length) await loadLegacy();
   const map = old => D.legacy[old] || null;
   const b = new Set(mine.bookmarks());
   for (const o of shelf) { const n = map(o); if (n) b.add(n); }
