@@ -3,7 +3,7 @@ import {lounge,controls} from './app/lounge.js';
 const loungeControls=controls();
 let fromLounge=false;
 import {archived} from './app/data.js';
-import {scan, scanLinks} from './app/scans.js';
+import {scan, scanLinks, facsimileLinks} from './app/scans.js';
 // Atrium: the library app. Hash routes (see docs/CONTRACT.md):
 //   #/  #/mine  #/collections  #/collection/<code>  #/people  #/person/<id>  #/works  #/work/<id>
 //   #/read/<editionId>[/<section>]  #/desk  #/find/<q>  #/passage/<id>  #/tradition/<id>  #/app/<id>
@@ -28,7 +28,7 @@ const mark = id => `<button class="mark ${mine.bookmarks().includes(id) ? 'on' :
 const years = p => p.born || p.died ? `${p.born ?? '?'} to ${p.died ?? '?'}` : (p.dates || '');
 function workRow(w) {
   return `<li class="rec"><a href="#/work/${enc(w.id)}"><span class="t">${esc(w.title)}</span>
-    <span class="m">${esc(w.author || '')}${w.year ? ' · ' + w.year : ''} · ${esc(SOURCE[w.source] || w.source)}${w.hosted.length ? ' · <b class="gilt">Read here</b>' : ''}</span></a>${mark(w.id)}</li>`;
+    <span class="m">${esc(w.author || '')}${w.year ? ' · ' + w.year : ''} · ${esc(SOURCE[w.source] || w.source)}${w.hosted.length ? ' · <b class="gilt">Read here</b>' : w.facsimiles?.length ? ' · <b class="gilt">Read scan</b>' : ''}</span></a>${mark(w.id)}</li>`;
 }
 function personRow(p) {
   const n = worksOfPerson(p.id).length;
@@ -61,7 +61,7 @@ function navOn(name) { document.querySelectorAll('.nav a').forEach(a => a.toggle
 function viewHome() {
   navOn('discover');
   const prog = Object.entries(mine.progress()).sort((a, b) => b[1].at - a[1].at).slice(0, 4);
-  const readable = D.cat.works.filter(w => w.hosted.length);
+  const readable = D.cat.works.filter(w => w.hosted.length || w.facsimiles?.length);
   const pick = (code, n) => (D.byCollection.get(code) || []).slice(0, n);
   const recent = D.cat.works.filter(w => w.source === 'denz' && w.id.startsWith('denz:work/')).sort((a, b) => a.year - b.year).slice(0, 8);
   page('', `
@@ -150,7 +150,7 @@ function viewWorks() {
     const s = { q: els[0].value, src: els[1].value, kind: els[2].value, read: els[3].checked };
     store.set('workFilter', s);
     const words = fold(s.q).split(/\s+/).filter(Boolean);
-    const list = D.cat.works.filter(w => (!s.src || w.source === s.src) && (!s.kind || w.kind === s.kind) && (!s.read || w.hosted.length) && words.every(x => w._index.includes(x)));
+    const list = D.cat.works.filter(w => (!s.src || w.source === s.src) && (!s.kind || w.kind === s.kind) && (!s.read || w.hosted.length || w.facsimiles?.length) && words.every(x => w._index.includes(x)));
     document.getElementById('wl').innerHTML = more(list, workRow, 80);
     document.getElementById('wc').textContent = list.length + ' shown';
   };
@@ -187,6 +187,7 @@ function viewWork(id) {
       <dt>Original language</dt><dd>${not}</dd><dt>OCR quality</dt><dd>${not}</dd>
       ${w.fullTexts && w.fullTexts.length ? `<dt>Complete texts</dt><dd>${w.fullTexts.map(esc).join(', ')} in the Source Library</dd>` : ''}
     </dl>
+    ${facsimileLinks(w.facsimiles)}
     ${scanLinks(w.id)}
     <h2 class="rule">Editions and translations</h2>${w.editions.length ? `<ul class="editions">${w.editions.map(ed).join('')}</ul>` : '<p class="empty">No edition is recorded for this work yet.</p>'}
     ${entries.length ? `<h2 class="rule">Denzinger passages</h2><ul class="recs">${entries.map(p => `<li class="rec"><a href="#/passage/${enc(p[0])}"><span class="t">${esc(p[1])}</span><span class="m">${esc(p[0].split('/')[1])}</span></a></li>`).join('')}</ul>` : ''}

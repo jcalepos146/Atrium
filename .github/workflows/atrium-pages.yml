@@ -26,6 +26,13 @@ jobs:
           sparse-checkout-cone-mode: false
       - name: Stage only the public research library
         run: python3 atrium/tools/stage_public.py public
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: .scan-cache
+          key: verified-scans-v1-${{ hashFiles('atrium/tools/facsimiles.json') }}
+          restore-keys: verified-scans-v1-
+      - name: Attach verified historical scans
+        run: python3 atrium/tools/facsimiles.py public .scan-cache
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
         with:
           path: public

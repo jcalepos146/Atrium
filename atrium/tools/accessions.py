@@ -29,7 +29,11 @@ def apply(out, doc):
                       rights=dict(hosting='hosted',basis=row['basis'],statement=row['statement'],
                                   decidedBy='atrium'))
     works = {w['id']: w for w in doc['works']}
-    for row in json.loads((folder/'historical.json').read_text()):
+    readings = json.loads((folder/'readings.json').read_text())
+    for row in readings:
+        if not 0 < row['year'] <= 1930 or row['method'] not in ('gutenberg','collects','service','body'):
+            raise ValueError('Invalid source evidence')
+    for row in json.loads((folder/'historical.json').read_text()) + readings:
         ed = row['edition']
         if (ed['id'] in editions or ed['rights']['basis'] != 'pd-date'
                 or ed['rights']['hosting'] != 'hosted' or not row['revisions']

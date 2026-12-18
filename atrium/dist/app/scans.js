@@ -58,3 +58,16 @@ export function scan(id,page,notFound) {
     }
   };
 }
+
+export function facsimileLinks(files = []) {
+  const items = files.filter(v => /^[A-Za-z0-9_-]+$/.test(v.id));
+  if (!items.length) return '';
+  return `<h2 class="rule">Scanned editions</h2>
+    <p class="small">These PDFs open from Atrium. Search within the PDF where available. Its automatic text layer may contain errors.</p>
+    <ul class="editions">${items.map(v => `<li class="edition"><div>
+      <b>${esc(v.title)}</b>
+      <p>${esc(v.year)} · ${esc(v.pages)} pages · ${(v.size / 1e6).toFixed(1)} MB · US public domain by date</p>
+      <a href="https://archive.org/details/${v.id}" rel="noreferrer">Internet Archive record</a></div>
+      <a class="btn primary" href="facsimiles/${v.id}.pdf" target="_blank" rel="noopener" aria-label="Open ${esc(v.title)} PDF in a new tab">Open PDF</a>
+      <a class="btn" href="facsimiles/${v.id}.pdf" download aria-label="Download ${esc(v.title)} PDF">Download</a></li>`).join('')}</ul>`;
+}

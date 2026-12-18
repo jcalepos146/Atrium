@@ -1,0 +1,328 @@
+[
+  {
+    "id": "saintlywomen01dunbuoft",
+    "works": [
+      "bc:work/dictionary-saintly-women"
+    ],
+    "source": "https://archive.org/download/saintlywomen01dunbuoft/saintlywomen01dunbuoft.pdf",
+    "size": 70686508,
+    "year": 1904,
+    "title": "A Dictionary of Saintly Women, vol. I",
+    "sha256": "2e5134e9d04ea32e631a481978784d04e39fba1e2d656feec25d675bf1a9303f",
+    "pages": 496
+  },
+  {
+    "id": "saintlywomen02dunbuoft",
+    "works": [
+      "bc:work/dictionary-saintly-women"
+    ],
+    "source": "https://archive.org/download/saintlywomen02dunbuoft/saintlywomen02dunbuoft.pdf",
+    "size": 50004598,
+    "year": 1905,
+    "title": "A Dictionary of Saintly Women, vol. II",
+    "sha256": "671516710ad6570589451d054eb33832ce5bbe68053ad9ff6727a19faa183325",
+    "pages": 352
+  },
+  {
+    "id": "livesoffathersma01butl_0",
+    "works": [
+      "bc:work/butler-lives-scans"
+    ],
+    "source": "https://archive.org/download/livesoffathersma01butl_0/livesoffathersma01butl_0.pdf",
+    "size": 40589706,
+    "year": 1812,
+    "title": "Butler, Lives of the Saints, vol. I only",
+    "sha256": "71d358b9c459012ebf7f10b65578de85f7f43931217c6d64de54eb641ec383d8",
+    "pages": 492
+  },
+  {
+    "id": "seraphicvirginca00cathuoft",
+    "works": [
+      "bc:work/catherine-dialogue"
+    ],
+    "source": "https://archive.org/download/seraphicvirginca00cathuoft/seraphicvirginca00cathuoft_bw.pdf",
+    "size": 14655165,
+    "year": 1896,
+    "title": "Dialogue of Saint Catherine of Siena",
+    "sha256": "3981dec3ea3d6033894fbf9f8ff0a8352c6dcf36445a2d31a59c3f8879aab965",
+    "pages": 376
+  },
+  {
+    "id": "legendsmonastic00jame",
+    "works": [
+      "bc:work/legends-monastic-orders"
+    ],
+    "source": "https://archive.org/download/legendsmonastic00jame/legendsmonastic00jame.pdf",
+    "size": 50678966,
+    "year": 1863,
+    "title": "Legends of the Monastic Orders",
+    "sha256": "4491fae594f2c25c298f1d8d8cc6f1e6d7a968b0ef410c0552bd852f47ce2cf1",
+    "pages": 544
+  },
+  {
+    "id": "liturgiesandocca00elizuoft",
+    "works": [
+      "lect:book/bcp1559"
+    ],
+    "source": "https://archive.org/download/liturgiesandocca00elizuoft/liturgiesandocca00elizuoft.pdf",
+    "size": 56046655,
+    "year": 1847,
+    "title": "Liturgies and occasional forms under Elizabeth I, Parker Society printing",
+    "sha256": "2b00829b3daff2f7ce14741a4a7f49f2e86ce178efb3af47fd9eee3b8f90349a",
+    "pages": 744
+  },
+  {
+    "id": "meditationsforev00nepvuoft",
+    "works": [
+      "bc:work/nepveu-meditations"
+    ],
+    "source": "https://archive.org/download/meditationsforev00nepvuoft/meditationsforev00nepvuoft.pdf",
+    "size": 9705593,
+    "year": 1911,
+    "title": "Meditations for Every Day in the Month",
+    "sha256": "d3f725895fbe40a8af025e53edfcaa0ef1bf5fa3265073c2cfd3c422860c3d37",
+    "pages": 202
+  },
+  {
+    "id": "liturgyofreform00refo",
+    "works": [
+      "lect:book/rca1882-lessons"
+    ],
+    "source": "https://archive.org/download/liturgyofreform00refo/liturgyofreform00refo_bw.pdf",
+    "size": 4812638,
+    "year": 1882,
+    "title": "Order of Scripture Lessons in The Liturgy of the Reformed Church in America",
+    "sha256": "79b9f61e6e7ffe6e57d66673df7ad33643ea0914fb3bb7708b716f06a7c671f9",
+    "pages": 152
+  },
+  {
+    "id": "pictoriallives00unknuoft",
+    "works": [
+      "bc:work/pictorial-lives-saints"
+    ],
+    "source": "https://archive.org/download/pictoriallives00unknuoft/pictoriallives00unknuoft.pdf",
+    "size": 75254493,
+    "year": 1887,
+    "title": "Pictorial Lives of the Saints",
+    "sha256": "8bc307a4d71e91dc9631788e4a37e2db2da19848a6583dd30d13289415b542c7",
+    "pages": 550
+  },
+  {
+    "id": "bookofsaintsdict00stau",
+    "works": [
+      "bc:work/book-of-saints-ramsgate"
+    ],
+    "source": "https://archive.org/download/bookofsaintsdict00stau/bookofsaintsdict00stau_bw.pdf",
+    "size": 26382117,
+    "year": 1921,
+    "title": "The Book of Saints",
+    "sha256": "74dfd06fc366da9af8fec4854fb36b381f16b0072a95e9f1abfa72fbc5e1a3cf",
+    "pages": 314
+  },
+  {
+    "id": "thecrownofsorrow00gooduoft",
+    "works": [
+      "bc:work/crown-of-sorrow"
+    ],
+    "source": "https://archive.org/download/thecrownofsorrow00gooduoft/thecrownofsorrow00gooduoft.pdf",
+    "size": 8547626,
+    "year": 1918,
+    "title": "The Crown of Sorrow",
+    "sha256": "6c8f0315db5a55eb7cfd80f87ada521eca8da5b087d7e9cc496654476936d674",
+    "pages": 156
+  },
+  {
+    "id": "thedayhours00unknuoft",
+    "works": [
+      "lect:book/dayhours"
+    ],
+    "source": "https://archive.org/download/thedayhours00unknuoft/thedayhours00unknuoft_bw.pdf",
+    "size": 19285502,
+    "year": 1877,
+    "title": "The Day-Hours of the Church of England",
+    "sha256": "8b9a0c87bf77c831f321e15512e8bd5dd0e1114c01700e2e72cf7fa7a70123cd",
+    "pages": 348
+  },
+  {
+    "id": "thegoldenlegendvol1_202609",
+    "works": [
+      "bc:work/golden-legend"
+    ],
+    "source": "https://archive.org/download/thegoldenlegendvol1_202609/thegoldenlegendvol1.pdf",
+    "size": 7497868,
+    "year": 1900,
+    "title": "The Golden Legend, vol. 1",
+    "sha256": "08eaf5d72016facdf515368dfda70c3d90fe9c849d5173d921d758e3349c9323",
+    "pages": 324
+  },
+  {
+    "id": "TheGoldenLegendVol2",
+    "works": [
+      "bc:work/golden-legend"
+    ],
+    "source": "https://archive.org/download/TheGoldenLegendVol2/The_Golden_Legend_vol2.pdf",
+    "size": 6090566,
+    "year": 1900,
+    "title": "The Golden Legend, vol. 2",
+    "sha256": "ac61f468a1631531891fbae6709d39dbb3503043622c1bf5dbc0c370f29e9d0b",
+    "pages": 302
+  },
+  {
+    "id": "TheGoldenLegendV3",
+    "works": [
+      "bc:work/golden-legend"
+    ],
+    "source": "https://archive.org/download/TheGoldenLegendV3/TheGoldenLegendV3.pdf",
+    "size": 6586436,
+    "year": 1900,
+    "title": "The Golden Legend, vol. 3",
+    "sha256": "6176f0ac593abad452303a99dfce9f106e8d21a5aa012456e8de457086f64486",
+    "pages": 319
+  },
+  {
+    "id": "TheGoldenLegendVol4",
+    "works": [
+      "bc:work/golden-legend"
+    ],
+    "source": "https://archive.org/download/TheGoldenLegendVol4/The_Golden_Legend_vol4.pdf",
+    "size": 5320081,
+    "year": 1900,
+    "title": "The Golden Legend, vol. 4",
+    "sha256": "1338f924f05a524e679fa3eb5ce12331a0d532febbc449bdadf90e1022024085",
+    "pages": 294
+  },
+  {
+    "id": "goldenlegendorli05jaco",
+    "works": [
+      "bc:work/golden-legend"
+    ],
+    "source": "https://archive.org/download/goldenlegendorli05jaco/goldenlegendorli05jaco_bw.pdf",
+    "size": 7728703,
+    "year": 1900,
+    "title": "The Golden Legend, vol. 5",
+    "sha256": "a2bc186d75d3e55e856b2508f739cbe210b6f5ebdc8261c1822bc1b2f580458d",
+    "pages": 274
+  },
+  {
+    "id": "TheGoldenLegendV6",
+    "works": [
+      "bc:work/golden-legend"
+    ],
+    "source": "https://archive.org/download/TheGoldenLegendV6/TheGoldenLegendV6.pdf",
+    "size": 6718783,
+    "year": 1900,
+    "title": "The Golden Legend, vol. 6",
+    "sha256": "0421de72ffd219c77763c28e6009de7963f2a29dcc9acda3f0d386ed281f54c5",
+    "pages": 293
+  },
+  {
+    "id": "TheGoldenLegendVol7",
+    "works": [
+      "bc:work/golden-legend"
+    ],
+    "source": "https://archive.org/download/TheGoldenLegendVol7/The_Golden_Legend_vol7.pdf",
+    "size": 5875045,
+    "year": 1900,
+    "title": "The Golden Legend, vol. 7",
+    "sha256": "b1a871509f0fb38df8ebf06321ba724077405e6cb85786733b0a25f7dae10aea",
+    "pages": 314
+  },
+  {
+    "id": "theholyangels00okenuoft",
+    "works": [
+      "bc:work/holy-angels-okennedy"
+    ],
+    "source": "https://archive.org/download/theholyangels00okenuoft/theholyangels00okenuoft.pdf",
+    "size": 12772970,
+    "year": 1887,
+    "title": "The Holy Angels",
+    "sha256": "2f45c94f47c55c118093a5b9f5e99df3692616321a96c2fbb5faf52aa7763372",
+    "pages": 288
+  },
+  {
+    "id": "thelegendsofthesa00deleuoft",
+    "works": [
+      "bc:work/legends-of-the-saints-delehaye"
+    ],
+    "source": "https://archive.org/download/thelegendsofthesa00deleuoft/thelegendsofthesa00deleuoft.pdf",
+    "size": 17766978,
+    "year": 1907,
+    "title": "The Legends of the Saints",
+    "sha256": "f7626fdcd9f22ebb2ba679d535abd84fb5ec48bff1ed610604e68dae071abd4b",
+    "pages": 270
+  },
+  {
+    "id": "littleflowersofs00fioriala",
+    "works": [
+      "bc:work/little-flowers-francis"
+    ],
+    "source": "https://archive.org/download/littleflowersofs00fioriala/littleflowersofs00fioriala_bw.pdf",
+    "size": 5714081,
+    "year": 1887,
+    "title": "The Little Flowers of Saint Francis",
+    "sha256": "4ba290fa349939cb84f01b5b8893d5d66891354633a17119dc6bfe4ac748f436",
+    "pages": 262
+  },
+  {
+    "id": "themasss00yorkuoft",
+    "works": [
+      "bc:work/yorke-the-mass"
+    ],
+    "source": "https://archive.org/download/themasss00yorkuoft/themasss00yorkuoft.pdf",
+    "size": 15941368,
+    "year": 1921,
+    "title": "The Mass",
+    "sha256": "63e2336457f6ef7d95f50a13b9fdfee6069ec4026be10b470c396c7e39d2af76",
+    "pages": 300
+  },
+  {
+    "id": "newcatholicdicti0000cond",
+    "works": [
+      "bc:work/new-catholic-dictionary"
+    ],
+    "source": "https://archive.org/download/newcatholicdicti0000cond/newcatholicdicti0000cond.pdf",
+    "size": 119776852,
+    "year": 1929,
+    "title": "The New Catholic Dictionary",
+    "sha256": "ad67ca3dd8e3170d54e615b32ef276a1f386ad6f55dd6e98b90d4d7289ea683e",
+    "pages": 1130
+  },
+  {
+    "id": "romanmartyrology00cath",
+    "works": [
+      "bc:work/roman-martyrology"
+    ],
+    "source": "https://archive.org/download/romanmartyrology00cath/romanmartyrology00cath.pdf",
+    "size": 30247266,
+    "year": 1897,
+    "title": "The Roman Martyrology",
+    "sha256": "28735832f8f67e08348609ce9ef2b0719fb7236ebd3451d975799b3fa2e783fd",
+    "pages": 497
+  },
+  {
+    "id": "twoliturgiesad1500churuoft",
+    "works": [
+      "lect:book/bcp1549",
+      "lect:book/bcp1552"
+    ],
+    "source": "https://archive.org/download/twoliturgiesad1500churuoft/twoliturgiesad1500churuoft.pdf",
+    "size": 45511117,
+    "year": 1844,
+    "title": "The Two Liturgies of 1549 and 1552, Parker Society printing",
+    "sha256": "993689ef28b3c754e56ef79a8464f4f2754a6851b055721850394f2229a04f55",
+    "pages": 632
+  },
+  {
+    "id": "amernorfm00wesl",
+    "works": [
+      "lect:book/bcp1784",
+      "lect:book/bcp1784-psalter"
+    ],
+    "source": "https://archive.org/download/amernorfm00wesl/amernorfm00wesl.pdf",
+    "size": 42347336,
+    "year": 1784,
+    "title": "Wesley, Sunday Service and Select Psalms",
+    "sha256": "e5b070581f0d80d1f721cccea494398efd017fa56c04b54dcec6bba32d421341",
+    "pages": 468
+  }
+]
