@@ -51,15 +51,15 @@ const base=process.env.ATRIUM_URL||'http://127.0.0.1:8766/index.html';
     });
     assert(report.texts>=288);
     await p.goto(base+'#/apps');
-    await p.waitForSelector('.app-deck');
-    assert.equal(await p.locator('.app-deck a').count(),8);
+    await p.waitForSelector('.app-store');
+    assert.equal(await p.locator('.app-card').count(),10);
     for(const id of ['denz','lect','fig','bossuet','prdl','bc','quiz','vault']){
       await p.goto(base+'#/apps/'+id);
       await p.waitForSelector('[data-app="'+id+'"] .rec a');
       if(id==='lect')await p.waitForSelector('.app-room a[href*="lect%3Aday"]');
       if(id==='quiz')await p.waitForSelector('.app-room a[href*="quiz%3Aprompt"]');
       if(id==='denz'){
-        await p.fill('.app-room input','D 1');
+        await p.getByRole('searchbox',{name:'Search Eodem Sensu'}).fill('D 1');
         await p.waitForSelector('.app-room a[href*="entry%2F1"]');
       }
     }
@@ -75,7 +75,7 @@ const base=process.env.ATRIUM_URL||'http://127.0.0.1:8766/index.html';
       await p.waitForSelector('.badge');
       assert.match(await p.innerText('.badge'),/matches/i);
       await p.goto(base+'#/apps');
-      await p.waitForSelector('.app-deck');
+      await p.waitForSelector('.app-store');
     }
     if(process.env.PRIVATE_BUILD)assert(report.privateBuild&&report.records>=3872);
     else assert(!report.privateBuild);
