@@ -1,4 +1,6 @@
 const assert=require('node:assert/strict');
+const {createHash}=require('node:crypto');
+const {readFile}=require('node:fs/promises');
 const {chromium}=require(process.env.PW_MODULE||'playwright');
 (async()=>{
   const browser=await chromium.launch({executablePath:process.env.PW_CHROME||undefined});
@@ -32,11 +34,11 @@ const {chromium}=require(process.env.PW_MODULE||'playwright');
     if(process.env.APP_SCREENSHOT)await p.screenshot({path:process.env.APP_SCREENSHOT,fullPage:true});
     for(const id of ['bc','denz','fig','bossuet','prdl','lect','quiz','vault']){
       await p.goto(base+'#/apps/'+id);
-      await p.locator('.app-record').first().waitFor();
+      await p.locator('[data-app="'+id+'"] .app-record').first().waitFor();
       assert.equal(await p.locator('.app-room h1').count(),1);
     }
     await p.goto(base+'#/apps/quiz');
-    await p.locator('.app-record').first().waitFor();
+    await p.locator('[data-app=quiz] .app-record').first().waitFor();
     await p.locator('[data-group]').selectOption('Question');
     await p.locator('.app-record [data-keep]').first().click();
     await p.locator('[data-kept]').check();
@@ -45,14 +47,31 @@ const {chromium}=require(process.env.PW_MODULE||'playwright');
     await p.locator('.app-record').first().waitFor();
     assert.equal(await p.locator('.app-record').count(),1);
     await p.goto(base+'#/apps/prdl');
-    await p.locator('.app-record').first().waitFor();
+    await p.locator('[data-app=prdl] .app-record').first().waitFor();
     await p.locator('[data-group]').selectOption('Authors');
     assert(await p.locator('.app-record').count()>0);
     await p.goto(base+'#/apps/denz');
     await p.getByRole('searchbox',{name:'Search Eodem Sensu'}).fill('D 1');
     await p.locator('.app-room a[href*="entry%2F1"]').first().waitFor();
     await p.goto(base+'#/apps/vault');
-    await p.locator('[data-edition]').first().waitFor();
+    await p.locator('[data-app=vault] [data-edition]').first().waitFor();
+    const first=p.locator('[data-app=vault] [data-download]').first();
+    const editionId=await first.getAttribute('data-download');
+    const expected=await p.evaluate(async id=>{
+      const {D}=await import('./app/data.js');
+      const {textUrl}=await import('./app/reader.js');
+      const ed=D.cat.works.flatMap(w=>w.hosted).find(e=>e.id===id);
+      return {url:textUrl(ed),hash:ed.text.sha256};
+    },editionId);
+    const downloadPromise=p.waitForEvent('download');
+    await first.click();
+    const download=await downloadPromise;
+    assert.equal(createHash('sha256').update(await readFile(await download.path())).digest('hex'),expected.hash);
+    await p.waitForFunction(()=>document.querySelector('[data-message]').textContent.includes('Verified edition downloaded'));
+    await p.route(expected.url,route=>route.fulfill({status:200,contentType:'text/plain',body:'Checksum test fixture'}));
+    await first.click();
+    await p.waitForFunction(()=>document.querySelector('[data-message]').textContent.includes('Download refused: Checksum mismatch'));
+    await p.unroute(expected.url);
     await p.locator('[data-edition]').nth(0).check();
     await p.locator('[data-edition]').nth(1).check();
     assert(await p.locator('[data-compare]').isEnabled());
@@ -65,6 +84,6 @@ const {chromium}=require(process.env.PW_MODULE||'playwright');
       await p.locator('.app-detail .acts a').first().waitFor();
     }
     assert.deepEqual(errors,[]);
-    console.log('App library storefront, mobile, persisted apps and prompts, filters, comparison, and all product routes passed');
+    console.log('App library storefront, mobile, persisted apps and prompts, filters, verified downloads, checksum refusal, comparison, and all product routes passed');
   }finally{await browser.close();}
 })().catch(err=>{console.error(err);process.exitCode=1});

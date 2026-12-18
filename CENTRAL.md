@@ -50,7 +50,7 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 ### 2026-12-18, Codex | Web app library
 
 - Redesigned the public app library and improved record navigation, saving, comparison, and verified downloads. Commons artwork is packaged with per-image credits; desktop private projects stay outside Pages.
-- App unit tests pass; browser smoke test requires a working Chromium installation. Review and run full validation before merge.
+- Four app unit/integration tests pass; the Standalone library workflow now runs app unit and browser smoke tests, including verified download and checksum refusal. Local Chromium is unavailable; await CI and visual review before merge.
 
 ### 2026-12-17, Codex | Solemnis and desktop
 

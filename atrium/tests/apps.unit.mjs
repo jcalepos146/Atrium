@@ -32,3 +32,28 @@ test('record filters respect terms, group, century, and natural sorting',()=>{
   assert.equal(searchRecords(rows,'grace augustine','','').length,1);
   assert.equal(searchRecords(rows,'grace','Works','1600').length,0);
 });
+
+test('existing source layer loads the checked-in catalog and all application source groups',async()=>{
+  const {D,load}=await import('../dist/app/data.js');
+  const {sourceRows}=await import('../dist/app/sources.js');
+  const oldFetch=globalThis.fetch,oldStorage=globalThis.localStorage,oldDocument=globalThis.document;
+  globalThis.localStorage={getItem(){return null;},setItem(){}};
+  globalThis.document={querySelector(){return null;}};
+  globalThis.fetch=async url=>{
+    try{return new Response(await readFile(new URL(url)),{status:200});}
+    catch{return new Response('',{status:404});}
+  };
+  try{
+    await load();
+    const rows=await sourceRows();
+    assert(D.cat.works.length>500);
+    assert(D.cat.persons.length>500);
+    assert(rows.size>4000);
+    const groups=new Set([...rows.values()].map(r=>r.source));
+    for(const group of ['bc','denz','fig','lect','bossuet','prdl','quiz'])assert(groups.has(group),group);
+  }finally{
+    globalThis.fetch=oldFetch;
+    if(oldStorage===undefined)delete globalThis.localStorage;else globalThis.localStorage=oldStorage;
+    if(oldDocument===undefined)delete globalThis.document;else globalThis.document=oldDocument;
+  }
+});
