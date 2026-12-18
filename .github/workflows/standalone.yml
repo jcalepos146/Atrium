@@ -27,7 +27,9 @@ jobs:
         run: |
           node --test atrium/tests/*.unit.mjs
           python3 atrium/tests/commons_pack_test.py
+          python3 atrium/tests/text_pipeline_test.py
       - run: python3 atrium/tools/stage_public.py public
+      - run: python3 atrium/tools/compact_site.py public compact
       - name: Test packaged site against blocked origins
         run: |
           npm install --prefix "$RUNNER_TEMP/runner" --ignore-scripts --no-audit --no-fund playwright@1.62.1
@@ -45,6 +47,20 @@ jobs:
               node "atrium/tests/$suite.cjs"
             fi
           done
+          python3 -m http.server 8767 --bind 127.0.0.1 -d compact >/tmp/compact.log 2>&1 &
+          compact_server=$!
+          trap 'kill "$server" "$compact_server"' EXIT
+          export ATRIUM_URL=http://127.0.0.1:8767/index.html
+          curl -fsS --retry 5 --retry-connrefused "$ATRIUM_URL" >/dev/null
+          node atrium/tests/independent.cjs
+          node atrium/tests/apps.smoke.cjs
+          node atrium/tests/compact.cjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: Atrium-compact
+          path: compact/
+          retention-days: 14
+          if-no-files-found: error
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: Atrium-standalone

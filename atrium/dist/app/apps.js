@@ -1,6 +1,6 @@
 import {D,esc,enc,fold,store,here,mine} from './data.js';
 import {sourceRows} from './sources.js';
-import {textUrl} from './reader.js';
+import {downloadText} from './reader.js';
 import {apps,artwork,filterApps,searchRecords} from './app-catalog.js';
 
 import {mount} from '../community.mjs';
@@ -210,11 +210,7 @@ export async function library(id,page){
     const row=hosted.find(r=>r.edition.id===btn.dataset.download),message=root.querySelector('[data-message]');
     if(!row)return;btn.disabled=true;message.textContent='Verifying the edition before download…';
     try{
-      const url=textUrl(row.edition),response=await fetch(url);if(!response.ok)throw Error('Text unavailable');
-      const bytes=await response.arrayBuffer();const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),n=>n.toString(16).padStart(2,'0')).join('');
-      if(hash!==row.edition.text.sha256)throw Error('Checksum mismatch');
-      const blob=URL.createObjectURL(new Blob([bytes],{type:'text/plain;charset=utf-8'}));
-      const link=document.createElement('a');link.href=blob;link.download=new URL(url).pathname.split('/').pop();document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(blob),1000);
+      await downloadText(row.edition);
       message.textContent='Verified original file sent to your browser. '+(row.edition.rights.statement||'');
     }catch(err){message.textContent='Download refused: '+err.message;}
     finally{btn.disabled=false;}

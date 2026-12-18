@@ -18,18 +18,56 @@ export function textUrl(edition) {
   const path=edition.text?.local || edition.text?.path;
   if(edition.rights.hosting!=='hosted'||! /^(?:data\/)?texts\/[\w.-]+\.txt$/.test(path))
     throw Error('No packaged text for this edition');
+  if(edition.text.compression==='gzip'){
+    if(!/^[a-f0-9]{64}$/.test(edition.text.sha256))throw Error('Invalid text hash');
+    return here('books/'+edition.text.sha256+'.gz');
+  }
   return here(path);
+}
+
+export async function verifiedBytes(edition) {
+  const response=await fetch(textUrl(edition));
+  if(!response.ok)throw Error('Local text returned '+response.status);
+  if(!crypto.subtle)throw Error('Use HTTPS or localhost to verify the text');
+  let buf=await response.arrayBuffer();
+  if(edition.text.compression==='gzip'){
+    const limit=edition.text.originalBytes;
+    if(!Number.isSafeInteger(limit)||limit<=0||limit>32*1024*1024)throw Error('Invalid text size');
+    // A host may already have applied Content-Encoding: gzip.
+    if(new Uint8Array(buf)[0]===31){
+      if(!globalThis.DecompressionStream)throw Error('This compact edition requires a browser with gzip support');
+      const stream=new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'));
+      const raw=new Uint8Array(limit);
+      const reader=stream.getReader();
+      let offset=0;
+      for(;;){
+        const {value,done}=await reader.read();
+        if(done)break;
+        if(offset+value.length>limit){await reader.cancel();throw Error('Unexpected text size');}
+        raw.set(value,offset);offset+=value.length;
+      }
+      if(offset!==limit)throw Error('Incomplete text');
+      buf=raw.buffer;
+    }
+  }
+  if(await sha256(buf)!==edition.text.sha256)throw Error('Checksum mismatch for '+edition.id);
+  return buf;
+}
+
+export async function downloadText(edition){
+  const bytes=await verifiedBytes(edition);
+  const url=URL.createObjectURL(new Blob([bytes],{type:'text/plain;charset=utf-8'}));
+  const a=document.createElement('a');
+  a.href=url;
+  a.download=(edition.text.local||edition.text.path).split('/').pop();
+  document.body.append(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),3000);
 }
 
 export async function loadText(edition) {
   const url=textUrl(edition);
   if(cache.has(edition.id))return cache.get(edition.id);
-  const response=await fetch(url);
-  if(!response.ok)throw Error('Local text returned '+response.status);
-  if(!crypto.subtle)throw Error('Use HTTPS or localhost to verify the text');
-  const buf=await response.arrayBuffer();
-  const digest=await sha256(buf);
-  if(digest!==edition.text.sha256)throw Error('Checksum mismatch for '+edition.id);
+  const buf=await verifiedBytes(edition),digest=edition.text.sha256;
   const text=new TextDecoder('utf-8').decode(buf);
   const paras=paragraphs(text);
   const out={text,from:'Atrium library',url,digest,verified:true,paras,sections:split(paras,edition.text.heads)};
@@ -91,7 +129,7 @@ export function citation(work, edition, section, style) {
   const title = edition.sourceTitle || work.title;
   const accessed = new Date().toISOString().slice(0, 10);
   const loc = section ? section : '';
-  const url = edition.text ? textUrl(edition) : edition.source;
+  const url = edition.text?.compression ? here('#/read/'+enc(edition.id)) : edition.text ? textUrl(edition) : edition.source;
   const printing = edition.credit || edition.label;
   if (style === 'chicago') {
     return `${author ? author + '. ' : ''}${title}.${translator ? ' Translated by ' + translator.replace(/,\s*\d.*$/, '') + '.' : ''} ${printing}.${loc ? ' ' + loc + '.' : ''} ${url} (accessed ${accessed}).`;
