@@ -28,15 +28,13 @@ const base=process.env.ATRIUM_URL||'http://127.0.0.1:8766/index.html';
     await p.waitForSelector('.source-list');
     const report=await p.evaluate(async()=>{
       const {D,archived,here}=await import('./app/data.js');
-      const {textUrl}=await import('./app/reader.js');
+      const {verifiedBytes}=await import('./app/reader.js');
       const indexMeta=await (await fetch(here('data/search/meta.json'))).json();
       let texts=0;
       for(const work of D.cat.works)for(const ed of work.editions){
         if(ed.rights.hosting!=='hosted')continue;
         if(indexMeta.sha256[indexMeta.editions.indexOf(ed.id)]!==ed.text.sha256)throw Error('Missing index '+ed.id);
-        const res=await fetch(textUrl(ed));
-        if(!res.ok)throw Error(ed.id);
-        const hash=await crypto.subtle.digest('SHA-256',await res.arrayBuffer());
+        const hash=await crypto.subtle.digest('SHA-256',await verifiedBytes(ed));
         if(Array.from(new Uint8Array(hash),n=>n.toString(16).padStart(2,'0')).join('')!==ed.text.sha256)
           throw Error('Bad checksum '+ed.id);
         texts++;

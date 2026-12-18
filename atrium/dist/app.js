@@ -11,7 +11,7 @@ import {scan, scanLinks} from './app/scans.js';
 // Old prototype addresses (#w-confessions, #a-thomas-aquinas, #d-1839, #app0 …) are redirected through data/legacy.json.
 import { sources } from './app/sources.js';
 import { D, esc, enc, fold, here, load, loadLegacy, loadStatus, mine, personGroup, resolveLegacy, search, store, worksOfPerson } from './app/data.js';
-import { textUrl, citation, findEdition, notesBlocks, notesMarkdown, renderReader } from './app/reader.js';
+import { downloadText, citation, findEdition, notesBlocks, notesMarkdown, renderReader } from './app/reader.js';
 import { docx } from './app/docx.js';
 import { fullText, passages } from './app/search.js';
 
@@ -171,7 +171,7 @@ function viewWork(id) {
   const ed = e => `<li class="edition"><div><b>${esc(e.label)}</b>${e.language ? ' · ' + esc(e.language) : ''}${e.translator ? ' · translated by ' + esc(e.translator) : ''}${e.machine ? ' <span class="badge warn">machine translation</span>' : ''}
       <p class="small">${esc(BASIS[e.rights.basis] || e.rights.basis)}. ${esc(e.rights.statement)} <span class="small">(rights decided by ${esc(SOURCE[e.rights.decidedBy] || e.rights.decidedBy)})</span></p>
       ${e.credit ? `<p class="small">${esc(e.credit)}</p>` : ''}${e.text ? `<p class="small">File SHA-256 <code>${esc(e.text.sha256.slice(0, 16))}…</code></p>` : ''}</div>
-      <div class="acts">${e.text ? `<a class="btn primary" href="#/read/${enc(e.id)}">Read</a><a class="btn" href="${esc(textUrl(e))}" rel="noopener" download>Download text</a>` : ''}${e.source && !archived(e.source) ? `<a class="btn" href="${esc(e.source)}" rel="noopener">Source</a>` : ''}</div></li>`;
+      <div class="acts">${e.text ? `<a class="btn primary" href="#/read/${enc(e.id)}">Read</a><button class="btn" data-original="${esc(e.id)}">Download text</button><span role="status"></span>` : ''}${e.source && !archived(e.source) ? `<a class="btn" href="${esc(e.source)}" rel="noopener">Source</a>` : ''}</div></li>`;
   page(w.title, `<p class="eyebrow">${esc(KIND[w.kind] || w.kind)}${w.authority !== 'none' ? ' · ' + esc(w.authority) + ' text' : ''}</p>
     <h1 class="title">${esc(w.title)}</h1>
     <p class="byline">${people.length ? people.map(p => `<a href="#/person/${enc(p.id)}">${esc(p.name)}</a>`).join(', ') : esc(w.author || '')}${w.year ? ' · ' + w.year : ''} ${mark(w.id)}</p>
@@ -501,7 +501,17 @@ async function route() {
   main.focus({ preventScroll: true });
 }
 
-document.addEventListener('click', ev => {
+document.addEventListener('click', async ev => {
+  const original=ev.target.closest('[data-original]');
+  if(original){
+    original.disabled=true;
+    const status=original.nextElementSibling;
+    status.textContent='Verifying…';
+    try{await downloadText(findEdition(original.dataset.original).edition);status.textContent='Original verified.';}
+    catch(error){status.textContent='Download refused: '+error.message;}
+    finally{original.disabled=false;}
+    return;
+  }
   const b = ev.target.closest('[data-mark]');
   if (!b) return;
   const on = mine.toggleBookmark(b.dataset.mark);
