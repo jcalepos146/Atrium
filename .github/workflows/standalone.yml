@@ -28,6 +28,7 @@ jobs:
           node --test atrium/tests/*.unit.mjs
           python3 atrium/tests/commons_pack_test.py
           python3 atrium/tests/text_pipeline_test.py
+          python3 atrium/tests/facsimiles_test.py
       - run: python3 atrium/tools/stage_public.py public
       - run: python3 atrium/tools/compact_site.py public compact
       - name: Test packaged site against blocked origins
@@ -67,3 +68,5 @@ jobs:
           path: public/
           retention-days: 14
           if-no-files-found: error
+      - name: Check web facsimile staging and size after packaging the portable builds
+        run: python3 atrium/tools/facsimiles.py public .scan-cache

@@ -1,0 +1,386 @@
+[
+  {
+    "work": "bc:work/culture-and-the-coming-peril",
+    "edition": {
+      "id": "bc:edition/culture-and-the-coming-peril-print-1927",
+      "label": "University College London centenary address and responses (1927)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/w/index.php?oldid=14625062",
+      "sourceTitle": "University College London centenary address and responses",
+      "credit": "G. K. Chesterton. English Wikisource contributors. Main text with spacing normalized. CC BY-SA 4.0 for eligible contributions. https://creativecommons.org/licenses/by-sa/4.0/\nPrint witness https://commons.wikimedia.org/wiki/File:Culture_and_the_Coming_Peril_(1927).pdf",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain text published in 1927. G. K. Chesterton. English Wikisource contributors. Main text with spacing normalized. CC BY-SA 4.0 for eligible contributions. https://creativecommons.org/licenses/by-sa/4.0/\nPrint witness https://commons.wikimedia.org/wiki/File:Culture_and_the_Coming_Peril_(1927).pdf",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/6b9a03ab1c2bc8885e58e975718700039f72746e7a05fc6da3ceaf57b04f076e.txt",
+        "sha256": "6b9a03ab1c2bc8885e58e975718700039f72746e7a05fc6da3ceaf57b04f076e",
+        "media": "text/plain"
+      }
+    },
+    "scan": "Culture.ocr",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=14625062"
+    ],
+    "ocrSha256": "19050299aa37a2db0e537c497622f9d6561f4a7b34fc85e4286edd6ea5b3aa37",
+    "matched": 4388,
+    "total": 4400,
+    "method": "body",
+    "year": 1927
+  },
+  {
+    "work": "bc:work/how-to-help-annexation",
+    "edition": {
+      "id": "bc:edition/how-to-help-annexation-print-1918",
+      "label": "London, Hyman, Christy and Lilly (1918)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/w/index.php?oldid=16305520",
+      "sourceTitle": "London, Hyman, Christy and Lilly",
+      "credit": "G. K. Chesterton. English Wikisource contributors. Main text with spacing normalized. CC BY-SA 4.0 for eligible contributions. https://creativecommons.org/licenses/by-sa/4.0/\nPrint witness https://commons.wikimedia.org/wiki/File:Gilbert_Keith_Chesterton_-_How_to_Help_Annexation_(1918).djvu",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain text published in 1918. G. K. Chesterton. English Wikisource contributors. Main text with spacing normalized. CC BY-SA 4.0 for eligible contributions. https://creativecommons.org/licenses/by-sa/4.0/\nPrint witness https://commons.wikimedia.org/wiki/File:Gilbert_Keith_Chesterton_-_How_to_Help_Annexation_(1918).djvu",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/6c47a800c3698cb222ab6475b24493164d55d6bb3aa93669ff87c24e2995147d.txt",
+        "sha256": "6c47a800c3698cb222ab6475b24493164d55d6bb3aa93669ff87c24e2995147d",
+        "media": "text/plain"
+      }
+    },
+    "scan": "Gilbert.ocr",
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=16305520"
+    ],
+    "ocrSha256": "d28c097e4abaac3b8dbb0a75f940dfe8ad95fa0f53fb9fbcf9406e59fa9fcb21",
+    "matched": 4073,
+    "total": 4087,
+    "method": "body",
+    "year": 1918
+  },
+  {
+    "work": "lect:book/bcp1918",
+    "edition": {
+      "id": "lect:edition/bcp1918-print-1918",
+      "label": "Canadian Holy Communion (1918)",
+      "language": "English",
+      "translator": null,
+      "source": "https://github.com/jcalepos146/LECTIONARIUM/blob/da5dbc1660710efca9d235e45999ee4ec825fb03/data/bcp1918.json",
+      "sourceTitle": "Book of Common Prayer, Canada (1918)",
+      "credit": "Book of Common Prayer, Canada (1918). Communion order only. Society of Archbishop Justus via Lectionarium. Printed text comparison https://archive.org/details/bookofcommonpray0000vari_p2b8.",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain text published in 1918. Book of Common Prayer, Canada (1918). Communion order only. Society of Archbishop Justus via Lectionarium. Printed text comparison https://archive.org/details/bookofcommonpray0000vari_p2b8.",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/360cbc0c67eb3859001674d881c780eb15bde8bcb9ec3854d20c66dcf0b3e91b.txt",
+        "sha256": "360cbc0c67eb3859001674d881c780eb15bde8bcb9ec3854d20c66dcf0b3e91b",
+        "media": "text/plain"
+      }
+    },
+    "scan": "bookofcommonpray0000vari_p2b8",
+    "revisions": [
+      "https://github.com/jcalepos146/LECTIONARIUM/blob/da5dbc1660710efca9d235e45999ee4ec825fb03/data/bcp1918.json"
+    ],
+    "ocrSha256": "09b2c409f8a04744c2aca487a53307876d5c32bca6944665ff39b57dca4df18a",
+    "matched": 7468,
+    "total": 7845,
+    "method": "body",
+    "year": 1918
+  },
+  {
+    "work": "lect:book/bcp1928",
+    "edition": {
+      "id": "lect:edition/bcp1928-print-1928",
+      "label": "Holy Communion (1928)",
+      "language": "English",
+      "translator": null,
+      "source": "https://github.com/jcalepos146/LECTIONARIUM/blob/da5dbc1660710efca9d235e45999ee4ec825fb03/data/bcp1928.json",
+      "sourceTitle": "Book of Common Prayer, United States (1928)",
+      "credit": "Book of Common Prayer, United States (1928). Communion order only. Society of Archbishop Justus via Lectionarium. Printed text comparison https://archive.org/details/bookofcommonpray0000vari_y6i8. Later printing of the 1928 standard text. No later certification or supplements reproduced.",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain text published in 1928. Book of Common Prayer, United States (1928). Communion order only. Society of Archbishop Justus via Lectionarium. Printed text comparison https://archive.org/details/bookofcommonpray0000vari_y6i8. Later printing of the 1928 standard text. No later certification or supplements reproduced.",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/5eac6e0b29f5d51f3266e01ae71b81ef3e5e02fa3b1df35997853ec8faba709e.txt",
+        "sha256": "5eac6e0b29f5d51f3266e01ae71b81ef3e5e02fa3b1df35997853ec8faba709e",
+        "media": "text/plain"
+      }
+    },
+    "scan": "bookofcommonpray0000vari_y6i8",
+    "revisions": [
+      "https://github.com/jcalepos146/LECTIONARIUM/blob/da5dbc1660710efca9d235e45999ee4ec825fb03/data/bcp1928.json"
+    ],
+    "ocrSha256": "263b2efbce49682ca9868be3ecaf2b9a1b7bc98df3a9c4a3eb5b58abb049282f",
+    "matched": 4823,
+    "total": 4920,
+    "method": "body",
+    "year": 1928
+  },
+  {
+    "work": "lect:book/bcp1929",
+    "edition": {
+      "id": "lect:edition/bcp1929-print-1929",
+      "label": "Scottish Communion Office (1929)",
+      "language": "English",
+      "translator": null,
+      "source": "https://github.com/jcalepos146/LECTIONARIUM/blob/da5dbc1660710efca9d235e45999ee4ec825fb03/data/bcp1929.json",
+      "sourceTitle": "Book of Common Prayer, Scotland (1929)",
+      "credit": "Book of Common Prayer, Scotland (1929). Communion order only. Society of Archbishop Justus via Lectionarium. Printed text comparison https://archive.org/details/scottishbookofco0000unse_k7g6.",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain text published in 1929. Book of Common Prayer, Scotland (1929). Communion order only. Society of Archbishop Justus via Lectionarium. Printed text comparison https://archive.org/details/scottishbookofco0000unse_k7g6.",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/d157610f0432a2c711d37992b980b5b3632c6c335812e9c86a0c8586831abfe3.txt",
+        "sha256": "d157610f0432a2c711d37992b980b5b3632c6c335812e9c86a0c8586831abfe3",
+        "media": "text/plain"
+      }
+    },
+    "scan": "scottishbookofco0000unse_k7g6",
+    "revisions": [
+      "https://github.com/jcalepos146/LECTIONARIUM/blob/da5dbc1660710efca9d235e45999ee4ec825fb03/data/bcp1929.json"
+    ],
+    "ocrSha256": "7ecb53b9dd851415f2bad81c7cd01846c5183a13d87de78a1e271b6a220d03c3",
+    "matched": 8971,
+    "total": 9226,
+    "method": "body",
+    "year": 1929
+  },
+  {
+    "work": "lect:book/lutheran-csb",
+    "edition": {
+      "id": "lect:edition/csb-service-print-1919",
+      "label": "The Service, pp. 7 to 24",
+      "language": "English",
+      "translator": null,
+      "source": "https://github.com/jcalepos146/LECTIONARIUM/blob/da5dbc1660710efca9d235e45999ee4ec825fb03/tools/texts/csb-service.txt",
+      "sourceTitle": "Common Service Book, Philadelphia, 1919",
+      "credit": "United Lutheran Church in America, Common Service Book (1919). Lectionarium transcription checked against the 1917 and 1918 printings, with A Collection of Prayers as a proofreading copy. https://archive.org/details/commo00unit",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain text published in 1919. United Lutheran Church in America, Common Service Book (1919). Lectionarium transcription checked against the 1917 and 1918 printings, with A Collection of Prayers as a proofreading copy. https://archive.org/details/commo00unit",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/6dc08f3acc20763d47aabb83e2c23fd75939f677701281d1e457f4bba062bf47.txt",
+        "sha256": "6dc08f3acc20763d47aabb83e2c23fd75939f677701281d1e457f4bba062bf47",
+        "media": "text/plain"
+      }
+    },
+    "scan": "commo00unit",
+    "revisions": [
+      "https://github.com/jcalepos146/LECTIONARIUM/blob/da5dbc1660710efca9d235e45999ee4ec825fb03/tools/texts/csb-service.txt"
+    ],
+    "ocrSha256": "1819c5e98b50482b34c471ad74dec731be7178d0276a00e5581bacc972485d31",
+    "matched": 3273,
+    "total": 3427,
+    "method": "body",
+    "year": 1919
+  },
+  {
+    "work": "lect:book/lutheran-csb",
+    "edition": {
+      "id": "lect:edition/csb-propers-print-1919",
+      "label": "Introits, collects, epistles, graduals and gospels, pp. 37 to 188",
+      "language": "English",
+      "translator": null,
+      "source": "https://github.com/jcalepos146/LECTIONARIUM/blob/da5dbc1660710efca9d235e45999ee4ec825fb03/tools/texts/csb-propers.txt",
+      "sourceTitle": "Common Service Book, Philadelphia, 1919",
+      "credit": "United Lutheran Church in America, Common Service Book (1919). Lectionarium transcription checked against the 1917 and 1918 printings, with A Collection of Prayers as a proofreading copy. https://archive.org/details/commo00unit",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain text published in 1919. United Lutheran Church in America, Common Service Book (1919). Lectionarium transcription checked against the 1917 and 1918 printings, with A Collection of Prayers as a proofreading copy. https://archive.org/details/commo00unit",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/39b3adc8307bd7ebba6efeaf435f62ad922bf104e22faedf39a6d724a22773ec.txt",
+        "sha256": "39b3adc8307bd7ebba6efeaf435f62ad922bf104e22faedf39a6d724a22773ec",
+        "media": "text/plain"
+      }
+    },
+    "scan": "commo00unit",
+    "revisions": [
+      "https://github.com/jcalepos146/LECTIONARIUM/blob/da5dbc1660710efca9d235e45999ee4ec825fb03/tools/texts/csb-propers.txt"
+    ],
+    "ocrSha256": "1819c5e98b50482b34c471ad74dec731be7178d0276a00e5581bacc972485d31",
+    "matched": 41820,
+    "total": 42509,
+    "method": "body",
+    "year": 1919
+  },
+  {
+    "work": "lect:book/byz-liturgy",
+    "edition": {
+      "id": "lect:edition/hapgood-liturgies-print-1906",
+      "label": "Divine Liturgies, pp. 80 to 146 (selections)",
+      "language": "English",
+      "translator": null,
+      "source": "https://github.com/jcalepos146/LECTIONARIUM/blob/da5dbc1660710efca9d235e45999ee4ec825fb03/tools/texts/hapgood-liturgy.txt",
+      "sourceTitle": "Service Book, 1906",
+      "credit": "Isabel Florence Hapgood, Service Book (1906). Lectionarium transcription. The bishop’s column and some local petitions are omitted. Brackets indicate editorial cues. See the printed pages for variable texts. https://archive.org/details/cu31924029363128",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain text published in 1906. Isabel Florence Hapgood, Service Book (1906). Lectionarium transcription. The bishop’s column and some local petitions are omitted. Brackets indicate editorial cues. See the printed pages for variable texts. https://archive.org/details/cu31924029363128",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/159160fc312545e9a993c41be73ff295eed83add241e94a98578cb78d7c8c728.txt",
+        "sha256": "159160fc312545e9a993c41be73ff295eed83add241e94a98578cb78d7c8c728",
+        "media": "text/plain"
+      }
+    },
+    "scan": "cu31924029363128",
+    "revisions": [
+      "https://github.com/jcalepos146/LECTIONARIUM/blob/da5dbc1660710efca9d235e45999ee4ec825fb03/tools/texts/hapgood-liturgy.txt"
+    ],
+    "ocrSha256": "2b9e6ed4cb7d488c88fa5a17fb96479c3f3c0360fb81f78190654682f1d3f650",
+    "matched": 24802,
+    "total": 25537,
+    "method": "service",
+    "year": 1906
+  },
+  {
+    "work": "bc:work/baring-gould-lives-scans",
+    "edition": {
+      "id": "bc:edition/pg46947-print-1897",
+      "label": "January volume (1897)",
+      "language": "English",
+      "translator": null,
+      "source": "https://www.gutenberg.org/ebooks/46947",
+      "sourceTitle": "The Lives of the Saints, January",
+      "credit": "S. Baring-Gould, London, John C. Nimmo, 1897. Project Gutenberg #46947. Full credits and license included. Print witness https://archive.org/details/TheLivesOfTheSaintsV01",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain text published in 1897. S. Baring-Gould, London, John C. Nimmo, 1897. Project Gutenberg #46947. Full credits and license included. Print witness https://archive.org/details/TheLivesOfTheSaintsV01",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/2b536f5b99e5078766aad0ce7080e6eee1257e5e4bfdd56d80296feada8be26f.txt",
+        "sha256": "2b536f5b99e5078766aad0ce7080e6eee1257e5e4bfdd56d80296feada8be26f",
+        "media": "text/plain"
+      }
+    },
+    "scan": "TheLivesOfTheSaintsV01",
+    "revisions": [
+      "https://www.gutenberg.org/ebooks/46947"
+    ],
+    "ocrSha256": "4b84203441d59bb046ee36df8d8f6aeda7b4e91b8d65b64c81abc291d2b2d5b7",
+    "matched": 153863,
+    "total": 156849,
+    "method": "gutenberg",
+    "year": 1897
+  },
+  {
+    "work": "bc:work/baring-gould-lives-scans",
+    "edition": {
+      "id": "bc:edition/pg45604-print-1897",
+      "label": "February volume (1897)",
+      "language": "English",
+      "translator": null,
+      "source": "https://www.gutenberg.org/ebooks/45604",
+      "sourceTitle": "The Lives of the Saints, February",
+      "credit": "S. Baring-Gould, London, John C. Nimmo, 1897. Project Gutenberg #45604. Full credits and license included. Print witness https://archive.org/details/TheLivesOfTheSaintsV02",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain text published in 1897. S. Baring-Gould, London, John C. Nimmo, 1897. Project Gutenberg #45604. Full credits and license included. Print witness https://archive.org/details/TheLivesOfTheSaintsV02",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/c249b2c8bb1b62f0880a275e18db978e579a54becfef7dd6b675e539b80be38e.txt",
+        "sha256": "c249b2c8bb1b62f0880a275e18db978e579a54becfef7dd6b675e539b80be38e",
+        "media": "text/plain"
+      }
+    },
+    "scan": "TheLivesOfTheSaintsV02",
+    "revisions": [
+      "https://www.gutenberg.org/ebooks/45604"
+    ],
+    "ocrSha256": "a956063e2a9d25f120b46ed919e2065e99b0b3712f1db8469064988293b6bd5e",
+    "matched": 138414,
+    "total": 140308,
+    "method": "gutenberg",
+    "year": 1897
+  },
+  {
+    "work": "bc:work/baring-gould-lives-scans",
+    "edition": {
+      "id": "bc:edition/pg48395-print-1897",
+      "label": "March volume (1897)",
+      "language": "English",
+      "translator": null,
+      "source": "https://www.gutenberg.org/ebooks/48395",
+      "sourceTitle": "The Lives of the Saints, March",
+      "credit": "S. Baring-Gould, London, John C. Nimmo, 1897. Project Gutenberg #48395. Full credits and license included. Print witness https://archive.org/details/livesofsaints03bari",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain text published in 1897. S. Baring-Gould, London, John C. Nimmo, 1897. Project Gutenberg #48395. Full credits and license included. Print witness https://archive.org/details/livesofsaints03bari",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/74726e4461b64679287857627fc526ed5a9287d3e3f45042698266a9540612d6.txt",
+        "sha256": "74726e4461b64679287857627fc526ed5a9287d3e3f45042698266a9540612d6",
+        "media": "text/plain"
+      }
+    },
+    "scan": "livesofsaints03bari",
+    "revisions": [
+      "https://www.gutenberg.org/ebooks/48395"
+    ],
+    "ocrSha256": "b427277e1db211ca87df89af62ee1b18d4d0fa98a16b492fd976a843dcb3dbf8",
+    "matched": 160029,
+    "total": 162865,
+    "method": "gutenberg",
+    "year": 1897
+  },
+  {
+    "work": "lect:book/mercersburg",
+    "edition": {
+      "id": "lect:edition/mercersburg-collects-print-1869",
+      "label": "Collects for the church year (1869)",
+      "language": "English",
+      "translator": null,
+      "source": "https://github.com/jcalepos146/LECTIONARIUM/blob/da5dbc1660710efca9d235e45999ee4ec825fb03/data/mercersburg.json",
+      "sourceTitle": "An Order of Worship for the Reformed Church",
+      "credit": "Collects only. Lectionarium transcription compared with the 1867 and 1869 printings. https://archive.org/details/cu31924029475203",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain text published in 1869. Collects only. Lectionarium transcription compared with the 1867 and 1869 printings. https://archive.org/details/cu31924029475203",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/f4e8dd147d47f081916815a9107afe63f7ce1711c90a7d821ca5ed08593aad1b.txt",
+        "sha256": "f4e8dd147d47f081916815a9107afe63f7ce1711c90a7d821ca5ed08593aad1b",
+        "media": "text/plain"
+      }
+    },
+    "scan": "cu31924029475203",
+    "revisions": [
+      "https://github.com/jcalepos146/LECTIONARIUM/blob/da5dbc1660710efca9d235e45999ee4ec825fb03/data/mercersburg.json"
+    ],
+    "ocrSha256": "e1d52217a435f4b73f4360f6a8582dc11f0b2fae8b077bda0b3d1caf5822a0d9",
+    "matched": 6047,
+    "total": 6144,
+    "method": "collects",
+    "year": 1869
+  }
+]
