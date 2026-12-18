@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Atrium Desktop</title>
-<link rel="stylesheet" href="covers.css">
+<link rel="stylesheet" href="community.css">
 <style>
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 24% 40%,#631f32,transparent 60%),linear-gradient(120deg,#1b1724,#0d1423);min-height:100vh;color:#fff4da;font:18px Georgia}
 main{padding:4vh 5vw}header,footer,nav{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}header,footer{justify-content:space-between}
@@ -9,30 +9,38 @@ header,footer,h2,nav{font:600 12px system-ui;letter-spacing:.16em;text-transform
 header{border-bottom:1px solid #eed39850;padding-bottom:18px}header strong{font:25px Georgia;letter-spacing:.24em}
 h1{font:normal clamp(2rem,4vw,4rem) Georgia;margin:4vh 0 2vh}h2{margin-top:4vh}
 a,button{color:inherit}button,nav a,footer a{cursor:pointer;text-decoration:none;font:inherit;background:#161521;border:1px solid #af915d;padding:12px 18px;border-radius:4px}
-.at-covers a{flex-grow:1}
 #caption{min-height:2.4em;margin:.5rem 0}footer{margin-top:5vh;border-top:1px solid #eed39850;padding:16px 0}button:focus-visible,a:focus-visible{outline:3px solid white}
 #reader:not([hidden]){display:flex;flex-direction:column;height:100dvh}nav{padding:9px 2vw}nav a{margin-left:auto}iframe{flex:1;width:100%;border:0;background:white}
 @media(max-width:600px){nav{gap:4px;font-size:10px}nav a,button{padding:9px}header strong{font-size:18px}}
-@media(min-width:800px){.at-covers a{height:clamp(230px,37vh,390px)}.at-covers a[data-chosen]{flex-basis:31vw}.at-covers a{--w:10vw}.at-covers b{font-size:clamp(1.1rem,1.5vw,1.85rem)}h1{font-size:2.8rem;margin:2vh 0 .7vh}footer,h2{margin-top:1.5vh}#caption{min-height:1.4em}#counts{display:inline-block;margin:0 1.2em 0 0}}
-.at-covers [data-id=study]{--cover:url(art.webp);--pos:94%}
+@media(min-width:800px){h1{font-size:2.8rem;margin:2vh 0 .7vh}footer,h2{margin-top:1.5vh}#caption{min-height:1.4em}#counts{display:inline-block;margin:0 1.2em 0 0}}
 .at-covers b{overflow-wrap:anywhere}
 summary{cursor:pointer;color:#f5d8a6}details input,select{max-width:100%;padding:.6rem;margin:.4rem 0}details{padding-bottom:2rem}
-.at-covers [data-id= science]{--cover:url(quiz.webp);--pos:74%}
-.at-covers a:not([data-chosen]){min-width:154px}
+body{background:#171c29;color:#fff3dc}
+main{max-width:1250px;margin:auto}
+.at-covers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));gap:0 24px}
+.at-covers a[data-id]{display:flex;align-items:center;gap:18px;height:auto;min-width:0;padding:18px 0;border-top:1px solid #86704c;color:inherit;text-decoration:none}
+.at-covers a[hidden]{display:none}
+.at-covers img{width:75px;height:94px;object-fit:cover;object-position:center 30%;border-radius:48% 48% 2px 2px;border:3px double #d3b780}
+.at-covers a b{font:normal 1.35rem Georgia}
+.at-covers a:hover b{text-decoration:underline}
+#filter{padding:12px;margin-bottom:18px;width:min(100%,410px);font:inherit}
+#art-list{line-height:1.8}
 </style>
 <main>
 <header><strong>✠ ATRIUM</strong><span>Desktop 0.7 · Private library</span><button id="full">Full screen</button></header>
-<h1>My library</h1>
+<h1>My library</h1><input id="filter" type="search" aria-label="Find desktop apps" placeholder="Find desktop apps">
 <div class="at-covers">
-<a data-id="science" href="#scientia" title="Scientia · Trace doctrines across authors, centuries, and confessions."><small>✠ · VII</small><b>Scientia</b></a>
-<a data-id="study" href="#study" title="Scriptorium · Open Archivum to import PDFs, EPUBs, and scans."><small>✠ · VI</small><b>Scriptorium</b></a>
-<a data-id="denz" href="#denz" title="Eodem Sensu · Browse the Enchiridion, source editions, and doctrinal cases."><small>✠ · I</small><b>Denzinger</b></a>
-<a data-id="lect" href="#lect" title="Lectionarium · Enter the 3D chapel, follow the Mass, and hear the chants."><small>✠ · II</small><b>Lectionarium</b></a>
-<a data-id="quiz" href="#quiz" title="The Definitive Catholic Theology Quiz · Begin an assessment and review your results."><small>✠ · III</small><b>Theology Quiz</b></a>
-<a data-id="bc" href="#hall" title="Reading Hall · Walk through the library and open a book offline."><small>✠ · IV</small><b>Reading Hall</b></a>
-<a data-id="vault" href="#books" title="Local catalog · Browse your downloaded editions and resume reading."><small>✠ · V</small><b>Catalog</b></a>
+<a data-id="science" href="#scientia" title="Scientia · Trace doctrines across authors, centuries, and confessions."><img alt="" src="app-art/aug.jpg"><b>Scientia</b></a>
+<a data-id="study" href="#study" title="Scriptorium · Open Archivum to import PDFs, EPUBs, and scans."><img alt="" src="app-art/fig.webp"><b>Scriptorium</b></a>
+<a data-id="denz" href="#denz" title="Eodem Sensu · Browse the Enchiridion, source editions, and doctrinal cases."><img alt="" src="app-art/denz.webp"><b>Denzinger</b></a>
+<a data-id="lect" href="#lect" title="Lectionarium · Enter the 3D chapel, follow the Mass, and hear the chants."><img alt="" src="app-art/lect.webp"><b>Lectionarium</b></a>
+<a data-id="quiz" href="#quiz" title="The Definitive Catholic Theology Quiz · Begin an assessment and review your results."><img alt="" src="app-art/thom.jpg"><b>Theology Quiz</b></a>
+<a data-id="bc" href="#hall" title="Reading Hall · Walk through the library and open a book offline."><img alt="" src="app-art/ben.jpg"><b>Reading Hall</b></a>
+<a data-id="vault" href="#books" title="Local catalog · Browse your downloaded editions and resume reading."><img alt="" src="app-art/bern.jpg"><b>Catalog</b></a>
 </div>
 <p id="caption"></p>
+<details><summary>Community applications</summary><p>Import the JSON snapshot exported from the Atrium web edition. External links need an internet connection.</p><div class="community" id="partners"></div></details>
+<details><summary>Image credits</summary><div id="art-list"></div></details>
 <p><a href="#archivum">Archivum · Import books and scans</a></p><h2>Library updates</h2>
 <p id="counts"></p><label><input id="auto" type="checkbox"> Sync on startup</label>
 <footer><button id="sync">Sync from GitHub</button><button id="reset">Restore bundled catalog</button><a href="https://github.com/jcalepos146/Atrium" target="_blank" rel="noopener">Repository ↗</a></footer>
@@ -47,9 +55,21 @@ summary{cursor:pointer;color:#f5d8a6}details input,select{max-width:100%;padding
 <script type="module" src="manager.js"></script>
 <section id="reader" hidden><nav><button id="back">‹ Library</button><span id="name"></span><a target="_blank" rel="noopener">Open separately ↗</a></nav><iframe title="Selected application" allowfullscreen></iframe></section>
 <script type="module">
-import {bindCovers} from './covers.js';
+import {mount} from './community.mjs';
+import {artwork} from './app/app-catalog.js';
+mount(document.querySelector('#partners'),true);
+for(const id of ['aug','fig','denz','lect','thom','ben','bern','jes']){
+ const a=artwork[id],link=document.createElement('a');
+ link.href=a.source;link.target='_blank';link.rel='noreferrer';link.textContent=a.title+' · '+a.author+' · '+a.license;
+ document.querySelector('#art-list').append(link,document.createElement('br'));
+}
 const $=s=>document.querySelector(s),cards=[...document.querySelectorAll('.at-covers a')];
-bindCovers($('.at-covers'),$('#caption'));
+for(const a of cards)a.onfocus=a.onmouseenter=()=>$('#caption').textContent=a.title;
+$('#filter').oninput=()=>{
+ const term=$('#filter').value.trim().toLowerCase();
+ for(const a of cards)a.hidden=!(a.title+" "+a.textContent).toLowerCase().includes(term);
+ $('#caption').textContent=cards.filter(a=>!a.hidden).length+' applications';
+};
 let last=cards[0];
 function show(){
  const archive=location.hash==='#archivum';const item=cards.find(a=>a.hash===(archive?'#study':location.hash));
@@ -83,8 +103,8 @@ auto.checked=localStorage.getItem('atrium.desktop.auto')==='yes';
 auto.onchange=()=>localStorage.setItem('atrium.desktop.auto',auto.checked?'yes':'no');
 if(auto.checked)$('#sync').click();
 document.onkeydown=e=>{
- if(e.target.closest('#manager')||$('main').hidden||!['ArrowLeft','ArrowRight'].includes(e.key))return;
- e.preventDefault();cards[(cards.indexOf(last)+(e.key==='ArrowLeft'?cards.length-1:1))%cards.length].focus();
+ if(e.target.closest('input,select,details')||$('main').hidden||!['ArrowLeft','ArrowRight'].includes(e.key))return;
+ e.preventDefault();const visible=cards.filter(a=>!a.hidden);visible[(visible.indexOf(last)+(e.key==='ArrowLeft'?visible.length-1:1))%visible.length]?.focus();
 };
 cards.forEach(item=>item.addEventListener('focus',()=>last=item));
 </script></html>

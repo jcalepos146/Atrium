@@ -1,0 +1,11 @@
+[
+  {
+    "id": "bibliotheca-catholica",
+    "name": "Bibliotheca Catholica",
+    "creator": "Bibliotheca Catholica contributors",
+    "repo": "BibliothecaCatholica/bibliotheca-catholica",
+    "site": "https://bibliothecacatholica.com/",
+    "feed": "bibliotheca",
+    "icon": "aug"
+  }
+]

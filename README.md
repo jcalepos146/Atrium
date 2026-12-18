@@ -1,14 +1,33 @@
 # Atrium
 
-**Atrium is Catholic research software.** Search across books, councils, biblical commentary, and liturgical texts. Follow a passage back to its edition, compare it with another source, and keep your notes alongside the text.
+**Open-source Catholic research software for reading, prayer and study.** Browse ten built-in applications, follow a council citation to its source, compare editions and keep personal reading lists.
 
-[Open Atrium](https://jcalepos146.github.io/Atrium/) · [App library](https://jcalepos146.github.io/Atrium/#/apps) · [Lounge](https://jcalepos146.github.io/Atrium/#/lounge) · [Run locally](#run-atrium) · [Project guide](atrium/README.md) · [Catalog inventory](atrium/docs/INVENTORY.md) · [Reading Hall](atrium/docs/HALL.md) · [Pull requests](https://github.com/jcalepos146/Atrium/pulls)
+[Open the web edition](https://jcalepos146.github.io/Atrium/) · [App library](https://jcalepos146.github.io/Atrium/#/apps) · [Lounge](https://jcalepos146.github.io/Atrium/#/lounge) · [Run locally](#run-atrium) · [Submit an app](atrium/docs/CONTRIBUTING-APPS.md) · [Verify this update](atrium/docs/VERIFY.md)
+
+## Choose an edition
+
+| Edition | How to use it | Where data lives |
+| --- | --- | --- |
+| Web | Open GitHub Pages or serve the standalone build. Search applications, save favorites and export filtered records. | Approved editions ship with the site. Your notes, progress and optional external indexes stay in browser storage. |
+| [Personal Windows software](atrium/desktop/README.md) | Build the launcher with your personal kit. Find installed tools, import snapshots and manage trusted packages. | Your private collections and installed projects stay on your device. |
+
+## Community library
+
+Open **Applications → Community apps and repository sync**. Choose **Sync catalog** beside Bibliotheca Catholica. Search by author or title, open a result on the source site, or export the index to the desktop launcher. The saved index identifies the Git revision used. Synced works are separate from the bundled [catalog inventory](atrium/docs/INVENTORY.md). Sync downloads metadata only.
+
+Creators can [submit a listing by pull request](atrium/docs/CONTRIBUTING-APPS.md). Keep your app on your own site. Add a public JSON feed if you want Atrium users to search it locally. Donations are inactive.
+
+## Programming framework
+
+| Component | Responsibility |
+| --- | --- |
+| [Web shell](atrium/dist/app.js) and [app library](atrium/dist/app/apps.js) | Native JavaScript modules, hash routes, accessible HTML controls and CSS. No package install is needed to serve the app library. |
+| [Built-in catalog](atrium/dist/app/app-catalog.js) and [community module](atrium/dist/community.mjs) | Built-in navigation, historical art credits, directory validation, revision-pinned imports and snapshot exchange. |
+| [Desktop](atrium/desktop/) | Go local server, HTML launcher and Python packager. Existing trusted ZIP updates remain separate. |
+| [Tools](atrium/tools/) | Python stages approved books and collects [Commons art candidates](atrium/docs/CONTRIBUTING-APPS.md#prepare-a-commons-art-archive). Node can export a partner snapshot. |
+| [Reading Hall](atrium/docs/HALL.md) | Optional 3D browsing alongside the standard catalog and reader. |
 
 ![Atrium's Grand Reading Hall, with shelves for the collections along a vaulted central aisle](atrium/dist/hall/qa/medium.jpg)
-
-## Software editions
-
-Atrium is a modular research software suite, not merely a website. GitHub Pages serves its public web edition; the personal desktop edition is a separate local installation with a launcher and private collections. The public [App library](https://jcalepos146.github.io/Atrium/#/apps) includes searchable application cards, saved and recent apps, project-specific record filters, and Wikimedia Commons artwork with individual credits. No desktop packages or personal data are installed by the web edition. See [desktop build and installation](atrium/desktop/README.md) for local software.
 
 ## Start a research session
 
@@ -29,7 +48,7 @@ Links marked local require the [Atrium server](#run-atrium).
 | [Eodem Sensu](https://jcalepos146.github.io/Atrium/#/sources/denz) | Denzinger entries, councils, and doctrinal documents |
 | [Lectionarium](https://jcalepos146.github.io/Atrium/#/sources/lect) | Liturgical traditions, books, and prayers |
 | [The Figueiredo Bible](https://jcalepos146.github.io/Atrium/#/sources/fig) | Bible book index and citation links |
-| [The Rule of Faith and Grace](https://jcalepos146.github.io/Atrium/#/sources/bossuet) | Bossuet selections available in the Atrium reader |
+| [Bibliotheca Authorum](https://jcalepos146.github.io/Atrium/#/apps/authors) | Collected works by author, including [Bossuet](https://jcalepos146.github.io/Atrium/#/apps/bossuet) |
 | [Theology Quiz](https://jcalepos146.github.io/Atrium/#/assessment) | A personal theology assessment |
 | [Post-Reformation Digital Library](https://www.prdl.org/) | An author index with links to further research |
 

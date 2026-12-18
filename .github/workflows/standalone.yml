@@ -24,7 +24,9 @@ jobs:
             /LICENSING.md
           sparse-checkout-cone-mode: false
       - name: App library unit tests
-        run: node --test atrium/tests/apps.unit.mjs
+        run: |
+          node --test atrium/tests/*.unit.mjs
+          python3 atrium/tests/commons_pack_test.py
       - run: python3 atrium/tools/stage_public.py public
       - name: Test packaged site against blocked origins
         run: |

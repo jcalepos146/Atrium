@@ -1,5 +1,4 @@
-/* Dedicated app storefront. The original cover carousel remains available in
-   the desktop client and the lounge. All colors use the Atrium design tokens. */
+/* Dedicated app storefront, using the shared Atrium design tokens. */
 .app-store-head{display:flex;align-items:flex-start;justify-content:space-between;gap:var(--space-4)}
 .app-store-head .lede{margin-bottom:var(--space-4)}
 .app-feature{display:grid;grid-template-columns:1fr 1.25fr;min-height:300px;background:var(--midnight);color:var(--ivory);overflow:hidden;border-bottom:3px double var(--gold)}
@@ -49,3 +48,34 @@
 .app-room button[hidden]{display:none}
 @media(max-width:850px){.app-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.app-store-head{display:block}.app-store-head>.btn{margin-bottom:var(--space-4)}.app-grid{grid-template-columns:1fr}.app-feature,.app-detail{grid-template-columns:1fr}.app-feature>img{min-height:0;max-height:220px}.app-detail>img{max-height:200px}.app-record{flex-direction:column;align-items:stretch!important}.app-record-actions{padding:0 10px .5rem}.app-card-art{aspect-ratio:16/8}}
+
+/* Compact illuminated index */
+.app-store,.app-room{padding-block:var(--space-5);line-height:1.55}
+.app-store h1::first-letter,.app-room h1::first-letter{color:var(--accent);font-size:1.22em}
+.app-store .app-feature{min-height:0;grid-template-columns:1.1fr 1fr}
+.app-feature-copy{padding:24px 32px}
+.app-store .app-feature>img{min-height:0;max-height:260px}
+.app-store .app-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,385px),1fr));gap:0 28px}
+.app-store .app-card{display:grid;grid-template-columns:88px 1fr;column-gap:18px;border:0;border-top:1px solid var(--rule);padding:22px 0;align-content:start}
+.app-store .app-card-art,.app-room .app-detail>img{aspect-ratio:4/5;border:3px double var(--gold);border-radius:50% 50% 3px 3px / 40% 40% 3px 3px}
+.app-store .app-card-body{padding:0}
+.app-store .app-card-body p{margin-bottom:12px}
+.app-store .app-credit{grid-column:2;padding:8px 0 0;font-size:.83rem}
+.app-store .app-card h3{font-size:1.55rem;overflow-wrap:anywhere}
+.app-store .app-card h3 a:hover{text-decoration:underline}
+.app-room .app-detail{grid-template-columns:120px 1fr}
+.app-room .app-directory-tools label{max-width:100%;min-width:0}
+.app-room .app-directory-tools select{max-width:min(100%,20rem)}
+.app-store .community{padding:16px 0}
+.app-store summary,.app-room summary{cursor:pointer;color:var(--link)}
+.app-store .app-pin,.app-room .app-pin,.app-room .btn,.app-store .btn{min-height:44px}
+.app-room .app-record small{font-size:.91rem}
+@media(max-width:600px){
+ .app-store .app-feature{display:flex;flex-direction:column-reverse}
+ .app-store .app-feature>img{height:145px}
+ .app-store .app-card,.app-room .app-detail{grid-template-columns:64px minmax(0,1fr);gap:12px}
+ .app-room .app-detail .title{font-size:1.8rem;overflow-wrap:anywhere}
+ .app-feature-copy{padding:18px}.app-feature-copy h2{font-size:2.1rem}
+ .app-store .app-card-actions{flex-wrap:wrap}
+}
+.app-store .app-card-art{align-self:start;width:100%}

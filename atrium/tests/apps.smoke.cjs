@@ -32,7 +32,28 @@ const {chromium}=require(process.env.PW_MODULE||'playwright');
     assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
     await p.setViewportSize({width:1320,height:900});
     if(process.env.APP_SCREENSHOT)await p.screenshot({path:process.env.APP_SCREENSHOT,fullPage:true});
-    for(const id of ['bc','denz','fig','bossuet','prdl','lect','quiz','vault']){
+    await p.locator('.community summary').click();
+    const partner=p.locator('#partners');
+    const api='https://api.github.com/repos/BibliothecaCatholica/bibliotheca-catholica/commits/HEAD';
+    await p.route(api,r=>r.fulfill({json:{sha:'a'.repeat(40)}}));
+    await p.route('https://raw.githubusercontent.com/**/data/library.json',r=>r.fulfill({json:{works:[{id:'confessions',title:'Confessions',author:'Augustine'}]}}));
+    await partner.getByText('Sync catalog').click();
+    await partner.getByText('Confessions · Augustine').waitFor();
+    await p.route(api,r=>r.fulfill({status:503,body:''}));
+    await partner.getByText('Sync catalog').click();
+    await partner.getByText(/Previous index retained/).waitFor();
+    await partner.getByText('Confessions · Augustine').waitFor();
+    await partner.getByText('Remove local index').click();
+    await p.goto(base+'#/apps/bossuet');
+    await p.locator('[data-app=authors] .app-record').first().waitFor();
+    assert.equal(await p.locator('.app-room input[type=search]').inputValue(),'Bossuet');
+    const exported=p.waitForEvent('download');
+    await p.locator('[data-export]').click();
+    const works=JSON.parse(await readFile(await (await exported).path(),'utf8'));
+    assert(works.some(w=>w.url.includes('bossuet')));
+    await p.locator('[data-clear]').click();
+    assert.equal(await p.locator('[data-author]').inputValue(),'');
+    for(const id of ['bc','denz','fig','authors','prdl','lect','quiz','vault']){
       await p.goto(base+'#/apps/'+id);
       await p.locator('[data-app="'+id+'"] .app-record').first().waitFor();
       assert.equal(await p.locator('.app-room h1').count(),1);
@@ -67,7 +88,7 @@ const {chromium}=require(process.env.PW_MODULE||'playwright');
     await first.click();
     const download=await downloadPromise;
     assert.equal(createHash('sha256').update(await readFile(await download.path())).digest('hex'),expected.hash);
-    await p.waitForFunction(()=>document.querySelector('[data-message]').textContent.includes('Verified edition downloaded'));
+    await p.waitForFunction(()=>document.querySelector('[data-message]').textContent.includes('Verified original file'));
     await p.route(expected.url,route=>route.fulfill({status:200,contentType:'text/plain',body:'Checksum test fixture'}));
     await first.click();
     await p.waitForFunction(()=>document.querySelector('[data-message]').textContent.includes('Download refused: Checksum mismatch'));
@@ -81,7 +102,7 @@ const {chromium}=require(process.env.PW_MODULE||'playwright');
     assert(desk.left&&desk.right&&desk.left!==desk.right);
     for(const id of ['solemnis','hall']){
       await p.goto(base+'#/apps/'+id);
-      await p.locator('.app-detail .acts a').first().waitFor();
+      await p.locator('[data-app="'+id+'"] .app-detail .acts a').first().waitFor();
     }
     assert.deepEqual(errors,[]);
     console.log('App library storefront, mobile, persisted apps and prompts, filters, verified downloads, checksum refusal, comparison, and all product routes passed');

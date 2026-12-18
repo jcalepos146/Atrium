@@ -53,7 +53,7 @@ const base=process.env.ATRIUM_URL||'http://127.0.0.1:8766/index.html';
     await p.goto(base+'#/apps');
     await p.waitForSelector('.app-store');
     assert.equal(await p.locator('.app-card').count(),10);
-    for(const id of ['denz','lect','fig','bossuet','prdl','bc','quiz','vault']){
+    for(const id of ['denz','lect','fig','authors','prdl','bc','quiz','vault']){
       await p.goto(base+'#/apps/'+id);
       await p.waitForSelector('[data-app="'+id+'"] .rec a');
       if(id==='lect')await p.waitForSelector('.app-room a[href*="lect%3Aday"]');

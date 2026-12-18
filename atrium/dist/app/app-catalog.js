@@ -1,4 +1,4 @@
-// App metadata and Wikimedia Commons attribution; no AI imagery.
+// App catalog and Commons attribution.
 export const artwork = {
   "bc": {
     "file": "Casanatense_1120152.JPG",
@@ -63,6 +63,54 @@ export const artwork = {
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Elevation_of_the_Host_in_the_Solemn_High_Mass.jpg"
+  },
+  "aug": {
+    "file": "Saint_Augustine_by_Philippe_de_Champaigne.jpg",
+    "title": "Saint Augustine",
+    "author": "Philippe de Champaigne",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philippe_de_Champaigne.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "ben": {
+    "file": "Memling,_Trittico_di_Benedetto_Portinari,_San_Benedetto.jpg",
+    "title": "Saint Benedict",
+    "author": "Hans Memling",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Memling,_Trittico_di_Benedetto_Portinari,_San_Benedetto.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "bern": {
+    "file": "San_Bernardo,_de_Juan_Correa_de_Vivar_(Museo_del_Prado).jpg",
+    "title": "Saint Bernard",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:San_Bernardo,_de_Juan_Correa_de_Vivar_(Museo_del_Prado).jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "fran": {
+    "file": "StFrancis_part.jpg",
+    "title": "Saint Francis",
+    "author": "Parzi",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:StFrancis_part.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "thom": {
+    "file": "St-thomas-aquinasFXD.jpg",
+    "title": "Saint Thomas Aquinas",
+    "author": "Carlo Crivelli",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:St-thomas-aquinasFXD.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "jes": {
+    "file": "Ignatius_Loyola.jpg",
+    "title": "Saint Ignatius of Loyola",
+    "author": "Anonymous",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Ignatius_Loyola.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
   }
 };
 export const apps = [
@@ -72,7 +120,7 @@ export const apps = [
     "category": "Research",
     "description": "The Catholic reading room, with authors, works, and verified editions.",
     "hint": "Browse by subject, author, and publication date.",
-    "art": "bc",
+    "art": "aug",
     "launch": "#/apps/bc"
   },
   {
@@ -94,13 +142,13 @@ export const apps = [
     "launch": "#/apps/fig"
   },
   {
-    "id": "bossuet",
-    "name": "Bossuet",
+    "id": "authors",
+    "name": "Bibliotheca Authorum",
     "category": "Research",
-    "description": "The Rule of Faith and Grace, with its source divisions preserved.",
-    "hint": "Navigate the sections and open the verified edition.",
+    "description": "Collected works by author, including Bossuet and Augustine.",
+    "hint": "Choose an author or search across collections.",
     "art": "bossuet",
-    "launch": "#/apps/bossuet"
+    "launch": "#/apps/authors"
   },
   {
     "id": "prdl",
@@ -108,7 +156,7 @@ export const apps = [
     "category": "Research",
     "description": "Early modern theologians and historical bibliography.",
     "hint": "Search authors, aliases, dates, and works.",
-    "art": "prdl",
+    "art": "jes",
     "launch": "#/apps/prdl"
   },
   {
@@ -126,7 +174,7 @@ export const apps = [
     "category": "Learning",
     "description": "Assess your theological profile and study the question bank.",
     "hint": "Browse questions and launch the full assessment.",
-    "art": "quiz",
+    "art": "thom",
     "launch": "#/assessment"
   },
   {
@@ -135,7 +183,7 @@ export const apps = [
     "category": "Liturgy",
     "description": "A guided 3D study of the Christmas High Mass.",
     "hint": "Launch the chapel, study guide, and offline save controls.",
-    "art": "solemnis",
+    "art": "fran",
     "launch": "solemnis/"
   },
   {
@@ -144,7 +192,7 @@ export const apps = [
     "category": "Experiences",
     "description": "Walk a virtual library built from Atrium catalog records.",
     "hint": "Open the accessible 3D hall.",
-    "art": "bc",
+    "art": "ben",
     "launch": "#/hall"
   },
   {
@@ -153,7 +201,7 @@ export const apps = [
     "category": "Library",
     "description": "Find and download rights-cleared, checksum-verified texts.",
     "hint": "Filter editions and compare or download individual texts.",
-    "art": "bc",
+    "art": "bern",
     "launch": "#/apps/vault"
   }
 ];
