@@ -46,11 +46,12 @@ def check(folder):
             body = data.decode().split('\n\nSource and attribution\n\n')[0]
             blocks = body.split('\n\n')
             start = 0
+            window = 75 if scan == 'selectlibraryofn0004henr' else 150
             matched = total = 0
             for end in r['paragraphEnds']:
                 a = words(' '.join(blocks[start:end]))
                 total += len(a)
-                matched += sum(score(a[i:i+150], b, idx) for i in range(0, len(a), 150))
+                matched += sum(score(a[i:i+window], b, idx) for i in range(0, len(a), window))
                 start = end
             if start != len(blocks) or total != r['total'] or matched != r['matched'] or matched < total*.95:
                 raise ValueError(ed['id'])

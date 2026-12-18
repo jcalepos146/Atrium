@@ -953,6 +953,74 @@
   },
   {
     "paragraphEnds": [
+      2
+    ],
+    "work": "denz:doc/dionysius-sabellians-260",
+    "edition": {
+      "id": "denz:edition/dionysius-sabellians-260-ws-select",
+      "label": "Fragment quoted in De decretis 26 | Athanasius, NPNF II.4 (1892)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IV/Defence_of_the_Nicene_Definition/De_Decretis/Chapter_6",
+      "sourceTitle": "Athanasius, NPNF II.4 (1892)",
+      "credit": "Athanasius, NPNF II.4 (1892). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. Athanasius, NPNF II.4 (1892). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/selectlibraryofn0004henr",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/aca60075dc23f74306052f37ba56b88b21f63aff54a11feaa7075704b02025c8.txt",
+        "sha256": "aca60075dc23f74306052f37ba56b88b21f63aff54a11feaa7075704b02025c8",
+        "media": "text/plain"
+      }
+    },
+    "total": 759,
+    "matched": 730,
+    "scan": "selectlibraryofn0004henr",
+    "window": 75,
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=12720789"
+    ],
+    "ocrSha256": "a1cb9f4ba89ae512bd00b102814b3d7db02758592c910867e21fce8dc3046cea"
+  },
+  {
+    "paragraphEnds": [
+      27
+    ],
+    "work": "denz:doc/julius-to-eusebians-341",
+    "edition": {
+      "id": "denz:edition/julius-to-eusebians-341-ws-select",
+      "label": "Letter preserved in Apologia contra Arianos | Athanasius, NPNF II.4 (1892)",
+      "language": "English",
+      "translator": null,
+      "source": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IV/Defence_Against_the_Arians/Apologia_Contra_Arianos/Part_I/Chapter_2",
+      "sourceTitle": "Athanasius, NPNF II.4 (1892)",
+      "credit": "Athanasius, NPNF II.4 (1892). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights": {
+        "hosting": "hosted",
+        "basis": "pd-date",
+        "statement": "US public domain print issued before 1931. Athanasius, NPNF II.4 (1892). Transcription by English Wikisource contributors. Reading text with spacing normalized and notes omitted. Any protected transcription contributions under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ Witness https://archive.org/details/selectlibraryofn0004henr",
+        "decidedBy": "atrium"
+      },
+      "text": {
+        "local": "texts/94315bcb42fb345ed43dd5a57ec24c4dd4a5eb4ba06a06e425b22ae572864abb.txt",
+        "sha256": "94315bcb42fb345ed43dd5a57ec24c4dd4a5eb4ba06a06e425b22ae572864abb",
+        "media": "text/plain"
+      }
+    },
+    "total": 6615,
+    "matched": 6389,
+    "scan": "selectlibraryofn0004henr",
+    "window": 75,
+    "revisions": [
+      "https://en.wikisource.org/w/index.php?oldid=12720783"
+    ],
+    "ocrSha256": "a1cb9f4ba89ae512bd00b102814b3d7db02758592c910867e21fce8dc3046cea"
+  },
+  {
+    "paragraphEnds": [
       121
     ],
     "work": "denz:doc/clement-corinthians",
