@@ -1,0 +1,1696 @@
+{
+  "id": "ia-generallyspeakin00ches-r2-ocr2",
+  "kind": "ocr-transcription",
+  "title": "Generally Speaking",
+  "author": "G. K. Chesterton",
+  "rights": "Public domain in the USA. First published 1928 (London: Methuen); the scan is the 1929 American edition; the scanned printing is of 1929.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "generallyspeakin00ches",
+      "url": "https://archive.org/details/generallyspeakin00ches",
+      "year": 1929,
+      "publisher": "New York : Dodd, Mead & Co.",
+      "ocr": "generallyspeakin00ches_djvu.xml",
+      "ocrSha256": "6cdbd8ecbddf9d34f5fdcd57ad251e2e7e475435125f4ee2fb08146edb49b364",
+      "leaves": [
+        14,
+        304
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.3.4",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7616,
+          "tesseract": 165
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (165 of 7781 lines).",
+  "words": 67461,
+  "unknownWords": 101,
+  "readRate": 0.9985,
+  "flaggedBlocks": 63,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "Vkky"
+      ]
+    },
+    {
+      "block": 1,
+      "words": [
+        "Franchard"
+      ]
+    },
+    {
+      "block": 5,
+      "words": [
+        "Mennonites"
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "borderlines"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "Ditchbury,"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "shrinkage"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "samovar.",
+        "Harborough",
+        "Harborough"
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "Shadrek,",
+        "Abednego."
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "kerbstone,"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "Bluntzschli"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "necessitarian,"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "Concours",
+        "Hippiquej"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "Cathay"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "slick,",
+        "Canyon,"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Fairbanks"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Pittsburgh"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "Bllicher",
+        "Bismarckville,"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "electroplated"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "pillories.",
+        "pillories."
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "Chesapeake",
+        "Alabama",
+        "polychrome"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "muddiest"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "hypochondria"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "Dorinda",
+        "Norma",
+        "Hellways",
+        "Dorinda",
+        "Norma",
+        "Hellways",
+        "Norma"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "cloudiest"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "Dukka,"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "Puckle,",
+        "Puckle"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "Puckle"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "Nebraskan"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "noisier",
+        "playtime"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "jazzers",
+        "jazz"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "Opprenheim"
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "Encyclopsedists,"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "erexit"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "inoculation"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "Oldbuck",
+        "Aiken"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "archicalj"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "cliche",
+        "Pebbleswick"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "trainload"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "Tailfer"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "Tailfer"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "Tailfer",
+        "Tailfer",
+        "Tailfer",
+        "foilu,"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "Nickerson,"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "Nickerson"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "Nickerson",
+        "Tailfer"
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "headlights."
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "morphine...",
+        "caffeine,",
+        "theine.\""
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "hoy!\"",
+        "hoy!\""
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "jimcrack"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "Carlson"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "flowerlike",
+        "movie"
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "crestfallen"
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "decended",
+        "toxicologist"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "Carlson"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "virtuosity",
+        "drummer"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "Savannah,"
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "Taj",
+        "Mahal."
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "Woolworth"
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "Comtesse",
+        "Chambrun",
+        "Appletonj",
+        "Fitton,",
+        "Fitton"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "Chambrun"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "odi"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "Brattleborough,",
+        "Trilby."
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "buriable",
+        "buriabkj"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "slut,",
+        "slut."
+      ]
+    }
+  ],
+  "corrections": 290,
+  "correctionList": [
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "medizval",
+      "reading": "mediæval"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "medizvalist",
+      "reading": "mediævalist"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    }
+  ],
+  "text": "data/texts/ia-generallyspeakin00ches-r2-ocr2.txt",
+  "sha256": "c51ca58c3fcb3e30aec8ccfc402ea827d9bf90259d63efdb2dee143818cdbfc5",
+  "checked": "2026-12-17",
+  "readGate": {
+    "gate": 0.995,
+    "words": 67461,
+    "unknown": 101,
+    "readRate": 0.9985,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7616,
+      "tesseract": 165
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 7
+      },
+      "completeness": {
+        "ocr2Words": 67697,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "outputWords": 67461,
+        "ratio": 0.9965,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 67461,
+        "unread": 101,
+        "readRate": 0.9985
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 67460,
+        "unread": 101,
+        "readByList": 0,
+        "readRate": 0.9985
+      },
+      "pt": {
+        "name": "Portuguese",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "la-vulgate.txt"
+    ],
+    "leavesScored": [
+      14,
+      304
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-17"
+  },
+  "headingsRestored": {
+    "method": "title blocks read by Unlimited-OCR-2 inserted as their own paragraphs by docs/research/cm-rereads-2026-12/headings/restore_headings.py; no hand text",
+    "counts": {
+      "inserted": 42,
+      "present": 0,
+      "unanchored": 0
+    },
+    "report": "docs/research/cm-rereads-2026-12/headings/ia-generallyspeakin00ches-r2-ocr2.rep.json"
+  },
+  "headingPlacementNote": "December 17, 2026: the first chapter heading was moved to just after the START marker so it falls inside the text body; no words changed."
+}

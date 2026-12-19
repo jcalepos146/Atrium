@@ -1,0 +1,1725 @@
+{
+  "id": "ia-oftheloveofgod-nb",
+  "kind": "ocr-transcription",
+  "title": "Of the Love of God",
+  "author": "St. Francis de Sales, translated by H. L. Sidney Lear",
+  "rights": "Public domain in the USA. First published 1888; the scanned printing is of 1888.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "OfTheLoveOfGod",
+      "url": "https://archive.org/details/OfTheLoveOfGod",
+      "year": 1888,
+      "publisher": "London : Rivingtons",
+      "ocr": "OfTheLoveOfGod_djvu.xml",
+      "ocrSha256": "8127dc7080fe6df999755f5df3d9ac6795d0963a3dd4e89f4fbc45851469f82c",
+      "leaves": [
+        0,
+        448
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.3.4",
+        "langs": "eng",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 16720,
+          "tesseract": 290
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.3.4, eng) was run on the scan's page images and its reading taken for a line only where it read more words (290 of 17010 lines).",
+  "words": 140675,
+  "unknownWords": 370,
+  "readRate": 0.9974,
+  "flaggedBlocks": 224,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "digitized",
+        "ongoing"
+      ]
+    },
+    {
+      "block": 1,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "zs"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "ciati"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "Digitized",
+        "Grenada,",
+        "Richeome,",
+        "Bellarmino,"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "xai"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "extatic"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "tempta-"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "eupathies,"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "HoDe"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "velleities,”"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "velleities"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "diaper"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "shadiest"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "extasy,",
+        "extasy",
+        "extasy"
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "extasy"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "Amnon",
+        "Tamar"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "approachable"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "Bienveuillance",
+        "convoitise.”",
+        "Digitized"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "delection",
+        "Clodius"
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "Fs."
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "Manoah"
+      ]
+    },
+    {
+      "block": 239,
+      "words": [
+        "Dodecatheos,"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "plenished"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "iy"
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "Tharshish,"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "Grenada",
+        "Richeome,"
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "commingle"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "aspalathus"
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "deletum"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "probioeitce."
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "Gon"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "Apostres",
+        "engourdy",
+        "nuict"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "saida!",
+        "Nineve"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "*kv"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "kinnles"
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "entrevoir.”"
+      ]
+    },
+    {
+      "block": 360,
+      "words": [
+        "Libyan"
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "Brady”",
+        "longtemps",
+        "pourchassez,",
+        "Fuyant",
+        "pantois",
+        "lassez,",
+        "desirent,",
+        "pressez,"
+      ],
+      "n": 17
+    },
+    {
+      "block": 385,
+      "words": [
+        "reciprocate"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "Clitus,"
+      ]
+    },
+    {
+      "block": 400,
+      "words": [
+        "JLohe",
+        "mittglen"
+      ]
+    },
+    {
+      "block": 406,
+      "words": [
+        "Theriacum",
+        "Theriaca;",
+        "Theriaca",
+        "Andromachi,",
+        "Andromachus,"
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "Theriaca",
+        "Theriaca",
+        "Pharmacopoeia",
+        "Pharmacopoeia"
+      ]
+    },
+    {
+      "block": 415,
+      "words": [
+        "Pontilianus,"
+      ]
+    },
+    {
+      "block": 419,
+      "words": [
+        "\".uke"
+      ]
+    },
+    {
+      "block": 421,
+      "words": [
+        "&$arft?"
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "Ixxiv."
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "welldoing"
+      ]
+    },
+    {
+      "block": 441,
+      "words": [
+        "gtototfc",
+        "Eobe."
+      ]
+    },
+    {
+      "block": 466,
+      "words": [
+        "Pettfefcerance",
+        "rtte"
+      ]
+    },
+    {
+      "block": 473,
+      "words": [
+        "ance,"
+      ]
+    },
+    {
+      "block": 480,
+      "words": [
+        "Espoir",
+        "vueille",
+        "laisser",
+        "deschoir",
+        "vieillesse.",
+        "rendra",
+        "vigueur",
+        "defaudra,"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "(Bnitfte",
+        "elite"
+      ]
+    },
+    {
+      "block": 493,
+      "words": [
+        "Rebekah"
+      ]
+    },
+    {
+      "block": 505,
+      "words": [
+        "©atcWew",
+        "Hote"
+      ]
+    },
+    {
+      "block": 510,
+      "words": [
+        "heto",
+        "lambjie",
+        "dov."
+      ]
+    },
+    {
+      "block": 515,
+      "words": [
+        "Wfott",
+        "tofth"
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "Jabbok"
+      ]
+    },
+    {
+      "block": 524,
+      "words": [
+        "attainest"
+      ]
+    },
+    {
+      "block": 526,
+      "words": [
+        "tS3ie",
+        "TBIejMeii",
+        "foitj",
+        "tfaottjft."
+      ]
+    },
+    {
+      "block": 527,
+      "words": [
+        "Vinton."
+      ]
+    },
+    {
+      "block": 536,
+      "words": [
+        "tt",
+        "tf)",
+        "$ofp",
+        "Proceggioit."
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "<S5Iorp",
+        "foill",
+        "tettu",
+        "TBlestfeU",
+        "toitlj"
+      ]
+    },
+    {
+      "block": 545,
+      "words": [
+        "T5Ie**eo",
+        "toith"
+      ]
+    },
+    {
+      "block": 563,
+      "words": [
+        "oemulatio"
+      ]
+    },
+    {
+      "block": 565,
+      "words": [
+        "welldoing,"
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "ibt",
+        "gt",
+        "oto*"
+      ]
+    },
+    {
+      "block": 573,
+      "words": [
+        "exaggerator"
+      ]
+    },
+    {
+      "block": 578,
+      "words": [
+        "eer,"
+      ]
+    },
+    {
+      "block": 585,
+      "words": [
+        "prassius"
+      ]
+    },
+    {
+      "block": 596,
+      "words": [
+        "Hotoe",
+        "<25tft."
+      ]
+    },
+    {
+      "block": 602,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 607,
+      "words": [
+        "Jule"
+      ]
+    },
+    {
+      "block": 613,
+      "words": [
+        "repliest"
+      ]
+    },
+    {
+      "block": 618,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 623,
+      "words": [
+        "farseeing",
+        "singe"
+      ]
+    },
+    {
+      "block": 639,
+      "words": [
+        "Timnath",
+        "Lehi."
+      ]
+    },
+    {
+      "block": 668,
+      "words": [
+        "Auquel",
+        "laict",
+        "playe",
+        "salutaire",
+        "Jette"
+      ]
+    },
+    {
+      "block": 669,
+      "words": [
+        "Aproxis"
+      ]
+    },
+    {
+      "block": 672,
+      "words": [
+        "Sciticus,",
+        "immovability,"
+      ]
+    },
+    {
+      "block": 679,
+      "words": [
+        "gladdest"
+      ]
+    },
+    {
+      "block": 684,
+      "words": [
+        "\"laetus\""
+      ]
+    },
+    {
+      "block": 687,
+      "words": [
+        "broif"
+      ]
+    },
+    {
+      "block": 688,
+      "words": [
+        "extasy"
+      ]
+    },
+    {
+      "block": 709,
+      "words": [
+        "volant",
+        "Ravy",
+        "immola,",
+        "harpe"
+      ]
+    },
+    {
+      "block": 711,
+      "words": [
+        "cicale"
+      ]
+    },
+    {
+      "block": 712,
+      "words": [
+        "chirrup"
+      ]
+    },
+    {
+      "block": 717,
+      "words": [
+        "Sus",
+        "Cel6brons",
+        "Nostre",
+        "voGte",
+        "estoitee",
+        "Esteve",
+        "glorieux.\"]"
+      ]
+    },
+    {
+      "block": 719,
+      "words": [
+        "$eatoett."
+      ]
+    },
+    {
+      "block": 730,
+      "words": [
+        "Thewlis,",
+        "hymnbooks.]"
+      ]
+    },
+    {
+      "block": 737,
+      "words": [
+        "Bovercign"
+      ]
+    },
+    {
+      "block": 747,
+      "words": [
+        "anu"
+      ]
+    },
+    {
+      "block": 750,
+      "words": [
+        "spiest"
+      ]
+    },
+    {
+      "block": 751,
+      "words": [
+        "oraison"
+      ]
+    },
+    {
+      "block": 758,
+      "words": [
+        "Sychar;"
+      ]
+    },
+    {
+      "block": 760,
+      "words": [
+        "savourless."
+      ]
+    },
+    {
+      "block": 763,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 769,
+      "words": [
+        "cockchafer,"
+      ]
+    },
+    {
+      "block": 772,
+      "words": [
+        "pullus",
+        "hirundinis",
+        "clamabo,",
+        "meditaborunt"
+      ]
+    },
+    {
+      "block": 774,
+      "words": [
+        "Recogitabo"
+      ]
+    },
+    {
+      "block": 777,
+      "words": [
+        "diaper,",
+        "symmetric"
+      ]
+    },
+    {
+      "block": 779,
+      "words": [
+        "Guttus",
+        "potandum,",
+        "ruminandum"
+      ]
+    },
+    {
+      "block": 785,
+      "words": [
+        "beautifies"
+      ]
+    },
+    {
+      "block": 800,
+      "words": [
+        "orangeflowers"
+      ]
+    },
+    {
+      "block": 809,
+      "words": [
+        "brutalise"
+      ]
+    },
+    {
+      "block": 813,
+      "words": [
+        "pomorum",
+        "messui",
+        "comedi",
+        "favum",
+        "comedete",
+        "inebriamini"
+      ]
+    },
+    {
+      "block": 825,
+      "words": [
+        "Sulamite"
+      ]
+    },
+    {
+      "block": 831,
+      "words": [
+        "Benoni,"
+      ]
+    },
+    {
+      "block": 850,
+      "words": [
+        "extasy"
+      ]
+    },
+    {
+      "block": 860,
+      "words": [
+        "extasy",
+        "wellnigh"
+      ]
+    },
+    {
+      "block": 862,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 874,
+      "words": [
+        "wellnigh"
+      ]
+    },
+    {
+      "block": 875,
+      "words": [
+        "wellnigh"
+      ]
+    },
+    {
+      "block": 894,
+      "words": [
+        "Kotzka,"
+      ]
+    },
+    {
+      "block": 901,
+      "words": [
+        "trelliswork"
+      ]
+    },
+    {
+      "block": 919,
+      "words": [
+        "portabat,",
+        "regebat.”]"
+      ]
+    },
+    {
+      "block": 920,
+      "words": [
+        "upholden"
+      ]
+    },
+    {
+      "block": 922,
+      "words": [
+        "Sulamite:"
+      ]
+    },
+    {
+      "block": 923,
+      "words": [
+        "Gant.",
+        "Gant."
+      ]
+    },
+    {
+      "block": 931,
+      "words": [
+        "inherency"
+      ]
+    },
+    {
+      "block": 935,
+      "words": [
+        "extasy"
+      ]
+    },
+    {
+      "block": 938,
+      "words": [
+        "extatic"
+      ]
+    },
+    {
+      "block": 941,
+      "words": [
+        "extasy"
+      ]
+    },
+    {
+      "block": 944,
+      "words": [
+        "extasies:"
+      ]
+    },
+    {
+      "block": 945,
+      "words": [
+        "extasy."
+      ]
+    },
+    {
+      "block": 951,
+      "words": [
+        "rb"
+      ]
+    },
+    {
+      "block": 952,
+      "words": [
+        "extasy",
+        "extatic,",
+        "extatic"
+      ]
+    },
+    {
+      "block": 954,
+      "words": [
+        "extasy"
+      ]
+    },
+    {
+      "block": 955,
+      "words": [
+        "extasy",
+        "extasy,",
+        "extasy"
+      ]
+    },
+    {
+      "block": 957,
+      "words": [
+        "extasy,",
+        "extasy",
+        "extasy,",
+        "extasies.",
+        "extasy"
+      ]
+    },
+    {
+      "block": 959,
+      "words": [
+        "extasy",
+        "extasy",
+        "extatic,"
+      ]
+    },
+    {
+      "block": 962,
+      "words": [
+        "extasy"
+      ]
+    },
+    {
+      "block": 969,
+      "words": [
+        "extasies",
+        "extasy"
+      ]
+    },
+    {
+      "block": 972,
+      "words": [
+        "extasy"
+      ]
+    },
+    {
+      "block": 976,
+      "words": [
+        "extasy,"
+      ]
+    },
+    {
+      "block": 977,
+      "words": [
+        "Coi."
+      ]
+    },
+    {
+      "block": 980,
+      "words": [
+        "extasy"
+      ]
+    },
+    {
+      "block": 981,
+      "words": [
+        "tofce",
+        "lote."
+      ]
+    },
+    {
+      "block": 984,
+      "words": [
+        "Homobonus"
+      ]
+    },
+    {
+      "block": 986,
+      "words": [
+        "subitanea",
+        "improvisa"
+      ]
+    },
+    {
+      "block": 987,
+      "words": [
+        "vespertide"
+      ]
+    },
+    {
+      "block": 988,
+      "words": [
+        "praeoccupatus",
+        "refrigerio"
+      ]
+    },
+    {
+      "block": 990,
+      "words": [
+        "saintliest"
+      ]
+    },
+    {
+      "block": 994,
+      "words": [
+        "Kotzka,"
+      ]
+    },
+    {
+      "block": 1001,
+      "words": [
+        "Divet."
+      ]
+    },
+    {
+      "block": 1004,
+      "words": [
+        "Kedron,"
+      ]
+    },
+    {
+      "block": 1007,
+      "words": [
+        "Monfalcone,"
+      ]
+    },
+    {
+      "block": 1011,
+      "words": [
+        "lifegiving"
+      ]
+    },
+    {
+      "block": 1018,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 1033,
+      "words": [
+        "perfumery,"
+      ]
+    },
+    {
+      "block": 1035,
+      "words": [
+        "indoctrinates"
+      ]
+    },
+    {
+      "block": 1036,
+      "words": [
+        "&ubmi00ton"
+      ]
+    },
+    {
+      "block": 1046,
+      "words": [
+        "Carpus"
+      ]
+    },
+    {
+      "block": 1064,
+      "words": [
+        "sprig"
+      ]
+    },
+    {
+      "block": 1071,
+      "words": [
+        "Communments,"
+      ]
+    },
+    {
+      "block": 1099,
+      "words": [
+        "Menthon"
+      ]
+    },
+    {
+      "block": 1100,
+      "words": [
+        "Audactus,"
+      ]
+    },
+    {
+      "block": 1111,
+      "words": [
+        "hutfc",
+        "tfjat"
+      ]
+    },
+    {
+      "block": 1114,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 1122,
+      "words": [
+        "fltttll",
+        "toitfc",
+        "tfiat",
+        "tofoen",
+        "Droinarp"
+      ]
+    },
+    {
+      "block": 1123,
+      "words": [
+        "Mylassa"
+      ]
+    },
+    {
+      "block": 1126,
+      "words": [
+        "Sulamite,"
+      ]
+    },
+    {
+      "block": 1135,
+      "words": [
+        "recogntge",
+        "tlje"
+      ]
+    },
+    {
+      "block": 1137,
+      "words": [
+        "Girasole,",
+        "Ixxiii."
+      ]
+    },
+    {
+      "block": 1149,
+      "words": [
+        "dovelike"
+      ]
+    },
+    {
+      "block": 1152,
+      "words": [
+        "®»olT0",
+        "0ooB",
+        "JpIea0ate",
+        "arnto"
+      ]
+    },
+    {
+      "block": 1153,
+      "words": [
+        "Boeotia"
+      ]
+    },
+    {
+      "block": 1159,
+      "words": [
+        "escheweth"
+      ]
+    },
+    {
+      "block": 1162,
+      "words": [
+        "CKiU",
+        "tottfj"
+      ]
+    },
+    {
+      "block": 1168,
+      "words": [
+        "tltffic",
+        "OKiff",
+        "boitb"
+      ]
+    },
+    {
+      "block": 1172,
+      "words": [
+        "Thekla,"
+      ]
+    },
+    {
+      "block": 1174,
+      "words": [
+        "necessarius,",
+        "recuso"
+      ]
+    },
+    {
+      "block": 1176,
+      "words": [
+        "'ajtc"
+      ]
+    },
+    {
+      "block": 1182,
+      "words": [
+        "0ttm",
+        "^erttice."
+      ]
+    },
+    {
+      "block": 1189,
+      "words": [
+        "ridest",
+        "stayest"
+      ]
+    },
+    {
+      "block": 1219,
+      "words": [
+        "Qferge"
+      ]
+    },
+    {
+      "block": 1227,
+      "words": [
+        "wellnigh"
+      ]
+    },
+    {
+      "block": 1233,
+      "words": [
+        "consoiati."
+      ]
+    },
+    {
+      "block": 1234,
+      "words": [
+        "tripas,”",
+        "Mpassez”"
+      ]
+    },
+    {
+      "block": 1250,
+      "words": [
+        "uttfteu"
+      ]
+    },
+    {
+      "block": 1277,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 1313,
+      "words": [
+        "Sacre"
+      ]
+    },
+    {
+      "block": 1322,
+      "words": [
+        "Durgelberg."
+      ]
+    },
+    {
+      "block": 1324,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 1325,
+      "words": [
+        "extasy"
+      ]
+    },
+    {
+      "block": 1332,
+      "words": [
+        "Nephthalim,",
+        "Nineve."
+      ]
+    },
+    {
+      "block": 1341,
+      "words": [
+        "3fealou0"
+      ]
+    },
+    {
+      "block": 1343,
+      "words": [
+        "lifegiving"
+      ]
+    },
+    {
+      "block": 1354,
+      "words": [
+        "wellspring.*"
+      ]
+    },
+    {
+      "block": 1359,
+      "words": [
+        "Dinah;"
+      ]
+    },
+    {
+      "block": 1360,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 1368,
+      "words": [
+        "Carpus",
+        "Carpus,"
+      ]
+    },
+    {
+      "block": 1371,
+      "words": [
+        "Mattathias,",
+        "“volt"
+      ]
+    },
+    {
+      "block": 1372,
+      "words": [
+        "manige.]"
+      ]
+    },
+    {
+      "block": 1379,
+      "words": [
+        "unapt"
+      ]
+    },
+    {
+      "block": 1390,
+      "words": [
+        "extatic;"
+      ]
+    },
+    {
+      "block": 1404,
+      "words": [
+        "extasy"
+      ]
+    },
+    {
+      "block": 1424,
+      "words": [
+        "Dhevience."
+      ]
+    },
+    {
+      "block": 1425,
+      "words": [
+        "Bilhah,"
+      ]
+    },
+    {
+      "block": 1451,
+      "words": [
+        "ejcitft"
+      ]
+    },
+    {
+      "block": 1459,
+      "words": [
+        "Catilina"
+      ]
+    },
+    {
+      "block": 1460,
+      "words": [
+        "comprehenns"
+      ]
+    },
+    {
+      "block": 1472,
+      "words": [
+        "\"vaunteth"
+      ]
+    },
+    {
+      "block": 1493,
+      "words": [
+        "Genebrand,"
+      ]
+    },
+    {
+      "block": 1517,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 1530,
+      "words": [
+        "JFeat",
+        "ahtne",
+        "Hotoe,",
+        "embroidress,"
+      ]
+    },
+    {
+      "block": 1532,
+      "words": [
+        "Michmash,"
+      ]
+    },
+    {
+      "block": 1537,
+      "words": [
+        "Serbile,",
+        "Overcarap"
+      ]
+    },
+    {
+      "block": 1538,
+      "words": [
+        "Livius"
+      ]
+    },
+    {
+      "block": 1545,
+      "words": [
+        "Belshazzar,"
+      ]
+    },
+    {
+      "block": 1548,
+      "words": [
+        "yfcnce"
+      ]
+    },
+    {
+      "block": 1549,
+      "words": [
+        "whatnot"
+      ]
+    },
+    {
+      "block": 1567,
+      "words": [
+        "Aspalathus",
+        "earthliness,"
+      ]
+    },
+    {
+      "block": 1571,
+      "words": [
+        "anv"
+      ]
+    },
+    {
+      "block": 1596,
+      "words": [
+        "Crercise"
+      ]
+    },
+    {
+      "block": 1598,
+      "words": [
+        "Celuy",
+        "fuye",
+        "cour",
+        "quitte",
+        "devot:",
+        "sainctet^,"
+      ]
+    },
+    {
+      "block": 1602,
+      "words": [
+        "tt",
+        "ttys"
+      ]
+    },
+    {
+      "block": 1603,
+      "words": [
+        "lTU",
+        "lhe",
+        "hol",
+        "hol"
+      ]
+    },
+    {
+      "block": 1626,
+      "words": [
+        "welldoing",
+        "welldoing"
+      ]
+    },
+    {
+      "block": 1645,
+      "words": [
+        "Grenada,"
+      ]
+    },
+    {
+      "block": 1655,
+      "words": [
+        "extasy"
+      ]
+    },
+    {
+      "block": 1661,
+      "words": [
+        "Digitized"
+      ]
+    }
+  ],
+  "corrections": 28,
+  "correctionList": [
+    {
+      "ocr": "majr",
+      "reading": "mair"
+    },
+    {
+      "ocr": "GeUius",
+      "reading": "Gellius"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "habe",
+      "reading": "babe"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "deatli",
+      "reading": "death"
+    },
+    {
+      "ocr": "scomers",
+      "reading": "scorners"
+    },
+    {
+      "ocr": "God*s",
+      "reading": "Gods"
+    },
+    {
+      "ocr": "Eeclus",
+      "reading": "Ecclus"
+    },
+    {
+      "ocr": "We**en",
+      "reading": "Ween"
+    },
+    {
+      "ocr": "Chnst",
+      "reading": "Christ"
+    },
+    {
+      "ocr": "eart",
+      "reading": "cart"
+    },
+    {
+      "ocr": "aftections",
+      "reading": "affections"
+    },
+    {
+      "ocr": "contempiatives",
+      "reading": "contemplatives"
+    },
+    {
+      "ocr": "bibi",
+      "reading": "bibl"
+    },
+    {
+      "ocr": "Styiites",
+      "reading": "Stylites"
+    },
+    {
+      "ocr": "Cari",
+      "reading": "Can"
+    },
+    {
+      "ocr": "habe",
+      "reading": "babe"
+    },
+    {
+      "ocr": "Holofemes",
+      "reading": "Holofernes"
+    },
+    {
+      "ocr": "veiy",
+      "reading": "very"
+    },
+    {
+      "ocr": "pertormer",
+      "reading": "performer"
+    },
+    {
+      "ocr": "Holofemes",
+      "reading": "Holofernes"
+    },
+    {
+      "ocr": "xxil",
+      "reading": "xxii"
+    },
+    {
+      "ocr": "tumeth",
+      "reading": "turneth"
+    },
+    {
+      "ocr": "tumeth",
+      "reading": "turneth"
+    },
+    {
+      "ocr": "veut",
+      "reading": "vent"
+    }
+  ],
+  "text": "data/texts/ia-oftheloveofgod-nb.txt",
+  "sha256": "c42c4ddd1f549e974ee2809922eba58c15c5d2c60890f382de2d4ddecf7b6190",
+  "checked": "2026-12-19",
+  "readGate": {
+    "gate": 0.995,
+    "words": 140675,
+    "unknown": 370,
+    "readRate": 0.9974,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 16720,
+      "tesseract": 290
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 204
+      },
+      "completeness": {
+        "ocr2Words": 140866,
+        "shortLeaves": [],
+        "leavesLostText": [
+          1,
+          2,
+          9,
+          40,
+          116,
+          377,
+          447
+        ],
+        "outputWords": 140675,
+        "ratio": 0.9986,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 140674,
+        "unread": 370,
+        "readRate": 0.9974
+      },
+      "grc": {
+        "words": 1,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 140566,
+        "unread": 357,
+        "readByList": 0,
+        "readRate": 0.9975
+      },
+      "fr": {
+        "name": "French",
+        "words": 90,
+        "unread": 12,
+        "readByList": 0,
+        "readRate": 0.8667
+      },
+      "la": {
+        "name": "Latin",
+        "words": 20,
+        "unread": 1,
+        "readByList": 2,
+        "readRate": 0.95
+      }
+    },
+    "languageLists": [
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "la-vulgate.txt"
+    ],
+    "leavesScored": [
+      0,
+      448
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-19"
+  }
+}

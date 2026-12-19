@@ -1,0 +1,379 @@
+{
+  "id": "ebible-dra-matthew",
+  "kind": "public-domain-text",
+  "title": "The Gospel According to St. Matthew (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/MAT01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Good News According to\nMatthew\n\nMatthew 1\n\n1 The book of the generation of Jesus Christ, the son of David, the son of Abraham:\n\n2 Abraham begot Isaac. And Isaac begot Jacob. And Jacob begot Judas and his brethren.\n\n3 And Judas begot Phares and Zara of Thamar. And Phares begot Esron. And Esron begot Aram.\n\n4 And Aram begot Aminadab. And Aminadab begot Naasson. And Naasson begot Salmon.\n\n5 And Salmon begot Booz of Rahab. And Booz begot Obed of Ruth. And Obed begot Jesse.\n\n6 And Jesse begot David the king. And David the king begot Solomon, of her that had been the wife of Urias.\n\n7 And Solomon begot Roboam. And Roboam begot Abia. And Abia begot Asa.\n\n8 And Asa begot Josaphat. And Josaphat begot Joram. And Joram begot Ozias.\n\n9 And Ozias begot Joatham. And Joatham begot Achaz. And Achaz begot Ezechias.\n\n10 And Ezechias begot Manasses. And Manesses begot Amon. And Amon begot Josias.\n\n11 And Josias begot Jechonias and his brethren in the transmigration of Babylon.\n\n12 And after the transmigration of Babylon, Jechonias begot Salathiel. And Salathiel begot Zorobabel.\n\n13 And Zorobabel begot Abiud. And Abiud begot Eliacim. And Eliacim begot Azor.\n\n14 And Azor begot Sadoc. And Sadoc begot Achim. And Achim begot Eliud.\n\n15 And Eliud begot Eleazar. And Eleazar begot Mathan. And Mathan begot Jacob.\n\n16 And Jacob begot Joseph the husband of Mary, of whom was born Jesus, who is called Christ.\n\n17 So all the generations, from Abraham to David, are fourteen generations. And from David to ",
+  "sourceFileSha256": "bf9db04388d0de6b9345ff343b97c693f60b0250c5c9528aaf8ff4b0401c4b8e",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/MAT01.htm",
+      "sha256": "bb4f7562889adc1cad7dc8f710f88f3480ddac52091380f0d4b8a58940831389",
+      "file": "data/sources/html-pages/ebible-dra-matthew/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT02.htm",
+      "sha256": "092b4ba76f13514b0bf230551805787e001228beb84ecdf085d3479aa4b7426d",
+      "file": "data/sources/html-pages/ebible-dra-matthew/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT03.htm",
+      "sha256": "ba69131fbf5a53e5ee92e0e63a0e06e6d12eb44de1c516588aad8c839bc98160",
+      "file": "data/sources/html-pages/ebible-dra-matthew/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT04.htm",
+      "sha256": "faabfdba81b752ffbefe8dafa269182ed796a079bea1604d7e14a9094e152cbc",
+      "file": "data/sources/html-pages/ebible-dra-matthew/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT05.htm",
+      "sha256": "8d294ef18b6a3d2d98039c6f829e321b712c33a3dd87366004cedd8901b3268a",
+      "file": "data/sources/html-pages/ebible-dra-matthew/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT06.htm",
+      "sha256": "cd77867d9ceaa468ba10ced2a854fd767ed2e70fa78f6fcde1e5e7770d88df8e",
+      "file": "data/sources/html-pages/ebible-dra-matthew/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT07.htm",
+      "sha256": "0e0e01a5b246b321974d7af3dd9bfd8a2945927ff1f24e6593b636c4c2cfcca9",
+      "file": "data/sources/html-pages/ebible-dra-matthew/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT08.htm",
+      "sha256": "73aa5861a5fe7979cf47f12a51429893819590bd7aa407d09ae3af5bcfd935ef",
+      "file": "data/sources/html-pages/ebible-dra-matthew/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT09.htm",
+      "sha256": "ddab4dfb9aa0648d7a2ef338774287364bab84b34f6cffea92b72bd8a1ab340e",
+      "file": "data/sources/html-pages/ebible-dra-matthew/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT10.htm",
+      "sha256": "6224e86ae5277e1712d986cf7ca240e4c867418f456a15ce800f1c78695343d5",
+      "file": "data/sources/html-pages/ebible-dra-matthew/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT11.htm",
+      "sha256": "fde3ad5593923d9e9b6342dd8aa2fe46855334cf13c9d3817ba9b2ecadfeb13d",
+      "file": "data/sources/html-pages/ebible-dra-matthew/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT12.htm",
+      "sha256": "9847f238977a894725d76c9bdc3f4aeb8758580dbc63c49dde064d5b4eda3907",
+      "file": "data/sources/html-pages/ebible-dra-matthew/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT13.htm",
+      "sha256": "4fefcf2ce99c06367779ca985eef73e535f8d9e487c3c90a40d0e0d99814adf2",
+      "file": "data/sources/html-pages/ebible-dra-matthew/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT14.htm",
+      "sha256": "0958c420d40ecaf167d5c7d530900622cd4b8f5e0361fa223f952cb3a05062bb",
+      "file": "data/sources/html-pages/ebible-dra-matthew/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT15.htm",
+      "sha256": "ebbc5e9e80d27187e65b7f08da91c47ec256bf6429fbe27d6e8ae7790f7c23e3",
+      "file": "data/sources/html-pages/ebible-dra-matthew/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT16.htm",
+      "sha256": "57763fd29261339fefe762d26964d4b9a51714bb57a8659843c45b7bd2b78398",
+      "file": "data/sources/html-pages/ebible-dra-matthew/16.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT17.htm",
+      "sha256": "ed14bf17ac08293c973cf81c27eb82652b585d136ed00d774ada32598121ecd7",
+      "file": "data/sources/html-pages/ebible-dra-matthew/17.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT18.htm",
+      "sha256": "bac2536313cfd51d6fd3ce069ce2d112c5314d52426fb2b8bc308027a2ddb487",
+      "file": "data/sources/html-pages/ebible-dra-matthew/18.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT19.htm",
+      "sha256": "edb8ac49fc984bc386286bd9cf1d2b6f46232fb4ff446c1d486f44ff3d4da071",
+      "file": "data/sources/html-pages/ebible-dra-matthew/19.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT20.htm",
+      "sha256": "f7b48fbc1d4b7e47c00071efcb031b2ec59e500ef9db4223218ea6d72ec6da30",
+      "file": "data/sources/html-pages/ebible-dra-matthew/20.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT21.htm",
+      "sha256": "c05728531a27ff6ae7452c8f8ad63a7f216f6cb479a558e46cc237f837c4efa5",
+      "file": "data/sources/html-pages/ebible-dra-matthew/21.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT22.htm",
+      "sha256": "4b51e5b91af5bd4dcdeabf2c72ac406ff6e25328f1a67a20c5547e006120aae3",
+      "file": "data/sources/html-pages/ebible-dra-matthew/22.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT23.htm",
+      "sha256": "9328d8689887702db35e7917ca44e05240f7a33f634f79cc843d9c2eec092221",
+      "file": "data/sources/html-pages/ebible-dra-matthew/23.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT24.htm",
+      "sha256": "563fc9046f16a76bd1be156e3764269c9752dd1efbaa6728bf134bb746b0177f",
+      "file": "data/sources/html-pages/ebible-dra-matthew/24.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT25.htm",
+      "sha256": "43ac9ad9f2559bc89614541292f6b83f06d879c2031461f342342e9be0ee5e99",
+      "file": "data/sources/html-pages/ebible-dra-matthew/25.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT26.htm",
+      "sha256": "1e6073e8aa53d63b02c14d1a1367c2c3b783da8adb038b4b0f019f0240064195",
+      "file": "data/sources/html-pages/ebible-dra-matthew/26.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT27.htm",
+      "sha256": "2844c16f1df48f03f59900eefc62b842215e64de0dcdfeb9fd79586cf4199408",
+      "file": "data/sources/html-pages/ebible-dra-matthew/27.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAT28.htm",
+      "sha256": "6ed672f3847a95157099afad7c9d77607b761d48605fc8ce2a5603b5af337f5b",
+      "file": "data/sources/html-pages/ebible-dra-matthew/28.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 23339,
+    "unknown": 25,
+    "readRate": 0.9989,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Bethphage",
+    "Corozain",
+    "David’s",
+    "Decapolis",
+    "Gerasens",
+    "God’s",
+    "Haceldama",
+    "Herod’s",
+    "Magedan",
+    "Manesses",
+    "Peter’s",
+    "Sadduccees",
+    "Vah",
+    "besoughtest",
+    "carpenter’s",
+    "corbona",
+    "father’s",
+    "lamma",
+    "lord’s",
+    "man’s",
+    "mother’s",
+    "sabacthani",
+    "stonest",
+    "whale’s",
+    "wife’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "ACCOEDING TO ST. MATTHEW.",
+      "to": "ACCORDING TO ST. MARK.",
+      "words": 31795,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 24437,
+    "scanWords": 31795,
+    "matchedWords": 23287,
+    "agreement": 0.9529,
+    "sampleDifferences": [
+      {
+        "source": "news according to matthew matthew 1 1 the book of",
+        "scan": "our saviour to the j ostleship"
+      },
+      {
+        "source": "judas and his brethren 3 and judas",
+        "scan": "judas and his bretliren 3 and judas"
+      },
+      {
+        "source": "and zara of thamar and phares begot",
+        "scan": "and zara of tbamar and phares begot"
+      },
+      {
+        "source": "naasson begot salmon 5 and salmon begot",
+        "scan": "naasson begot salmon 6 and salmon begot"
+      },
+      {
+        "source": "begot booz of rahab and booz begot",
+        "scan": "begot booz of eahab and booz begot"
+      },
+      {
+        "source": "david the king begot solomon of her",
+        "scan": "david the king be ot solomon of her"
+      },
+      {
+        "source": "been the wife of urias 7 and",
+        "scan": "been the wife ot urias 7 and"
+      },
+      {
+        "source": "and asa begot josaphat and josaphat begot",
+        "scan": "and asa begot jos hat and josa phat"
+      },
+      {
+        "source": "begot josaphat and josaphat begot joram and",
+        "scan": "jos hat and josa phat begot joram and"
+      },
+      {
+        "source": "begot joatham and joatham begot achaz and",
+        "scan": "begot joatham and jo atham begot achaz and"
+      },
+      {
+        "source": "begot manasses and manesses begot amon and",
+        "scan": "begot manasses and manasses begot amon and"
+      },
+      {
+        "source": "and amon begot josias 11 and josias",
+        "scan": "and amon begot j osias 11 and josias"
+      },
+      {
+        "source": "the transmigration of babylon jechonias begot salathiel",
+        "scan": "the transmigration of baby lon jechonias begot salatmel"
+      },
+      {
+        "source": "babylon jechonias begot salathiel and salathiel begot",
+        "scan": "lon jechonias begot salatmel and sala thiel"
+      },
+      {
+        "source": "begot salathiel and salathiel begot zorobabel 13",
+        "scan": "begot salatmel and sala thiel begot zorobabel 13"
+      },
+      {
+        "source": "begot eleazar and eleazar begot mathan and",
+        "scan": "begot eleazar and elea zar begot mathan and"
+      },
+      {
+        "source": "the generations from abraham to david are",
+        "scan": "the generations from abraliam to david are"
+      },
+      {
+        "source": "the transmigration of babylon are fourteen generations",
+        "scan": "the transmigration of baby lon are fourteen generations"
+      },
+      {
+        "source": "of babylon to christ are fourteen generations",
+        "scan": "of babylon to chiist are fourteen generations"
+      },
+      {
+        "source": "before they came together she was found",
+        "scan": "before they came toge ther she was found"
+      },
+      {
+        "source": "his sleep saying joseph son of david",
+        "scan": "his sleep saying jos h son of david"
+      },
+      {
+        "source": "in her is of the holy ghost",
+        "scan": "in her is oi the holy ghost"
+      },
+      {
+        "source": "spoke by the prophet saying 23 behold",
+        "scan": "spoke by the pro phet saying 23 behold"
+      },
+      {
+        "source": "his name emmanuel which being interpreted is",
+        "scan": "his name emmanuel wlfich being interpre ted"
+      },
+      {
+        "source": "emmanuel which being interpreted is god with",
+        "scan": "emmanuel wlfich being interpre ted is god with"
+      },
+      {
+        "source": "and took unto him his wife 25",
+        "scan": "and took unto liim his wife 25"
+      },
+      {
+        "source": "brought forth her firstborn son and he",
+        "scan": "brought forth her first born son and he"
+      },
+      {
+        "source": "he called his name jesus matthew 2",
+        "scan": "he called his namd jesus chap ii"
+      },
+      {
+        "source": "hearing this was troubled and all jerusalem",
+        "scan": "hearing this was trou bled and all jerusalem"
+      },
+      {
+        "source": "the people he inquired of them where",
+        "scan": "the people he in quired of them where"
+      },
+      {
+        "source": "where christ should be born 5 but",
+        "scan": "where christ should born 5 but"
+      },
+      {
+        "source": "among the princes of juda for out",
+        "scan": "among the princes oj juda for out"
+      },
+      {
+        "source": "israel 7 then herod privately calling the",
+        "scan": "israel 7 then merod privately calling the"
+      },
+      {
+        "source": "said go and diligently inquire after the",
+        "scan": "said go and dihgently inquire after the"
+      },
+      {
+        "source": "also may come to adore him 9",
+        "scan": "also may come and adore him 9"
+      },
+      {
+        "source": "behold the star which they had seen",
+        "scan": "behold the star wliich they had seen"
+      },
+      {
+        "source": "exceeding great joy 11 and entering into the",
+        "scan": "exceeding great joy 1 1 ana entering mto the"
+      },
+      {
+        "source": "11 and entering into the house they",
+        "scan": "1 ana entering mto the house they"
+      },
+      {
+        "source": "treasures they offered him gifts gold frankincense",
+        "scan": "treasures they offered liim gifts gold frank"
+      },
+      {
+        "source": "him gifts gold frankincense and myrrh 12",
+        "scan": "liim gifts gold frank incense and myrrh 12"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "a4c4b8c4ab7b81e25e202cf7807d22fdfb4e10f4b8e5b55044702e00caf5633c",
+  "bytes": 126924,
+  "checked": "2026-12-19"
+}

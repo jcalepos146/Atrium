@@ -1,0 +1,245 @@
+{
+  "id": "ebible-dra-peter-1",
+  "kind": "public-domain-text",
+  "title": "The First Epistle of St. Peter (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/1PE01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "Peter’s First Letter\n\n1 Peter 1\n\n1 Peter, an apostle of Jesus Christ, to the strangers dispersed through Pontus, Galatia, Cappadocia, Asia, and Bithynia, elect,\n\n2 According to the foreknowledge of God the Father, unto the sanctification of the Spirit, unto obedience and sprinkling of the blood of Jesus Christ: Grace unto you and peace be multiplied.\n\n3 Blessed be the God and Father of our Lord Jesus Christ, who according to his great mercy hath regenerated us unto a lively hope, by the resurrection of Jesus Christ from the dead,\n\n4 Unto an inheritance incorruptible, and undefiled, and that can not fade, reserved in heaven for you,\n\n5 Who, by the power of God, are kept by faith unto salvation, ready to be revealed in the last time.\n\n6 Wherein you shall greatly rejoice, if now you must be for a little time made sorrowful in divers temptations:\n\n7 That the trial of your faith (much more precious than gold which is tried by the fire) may be found unto praise and glory and honour at the appearing of Jesus Christ:\n\n8 Whom having not seen, you love: in whom also now, though you see him not, you believe: and believing shall rejoice with joy unspeakable and glorified;\n\n9 Receiving the end of your faith, even the salvation of your souls.\n\n10 Of which salvation the prophets have inquired and diligently searched, who prophesied of the grace to come in you.\n\n11 Searching what or what manner of time the Spirit of Christ in them did signify: when it foretold those sufferings that are in Ch",
+  "sourceFileSha256": "4d60063e01f1c16ed5c8ac7ec3943ebbabfeb89e989fe4eed8b1be1f7c1aebac",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/1PE01.htm",
+      "sha256": "2c05e94a334649027931fb72df694f43392067c5047f31ba53debd985a85cb43",
+      "file": "data/sources/html-pages/ebible-dra-peter-1/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1PE02.htm",
+      "sha256": "ddcbb13dee97427cb30710a1cd19673f6654e9caed0a9d2a65a494aeb964b5c8",
+      "file": "data/sources/html-pages/ebible-dra-peter-1/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1PE03.htm",
+      "sha256": "593419412857cca65d2b65d660eedf7b40625f70f32ccc555cf2be63927077e4",
+      "file": "data/sources/html-pages/ebible-dra-peter-1/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1PE04.htm",
+      "sha256": "a57ecd197f09abaebe99d8c6a8ec1a1d14f3546f684a2cdff1ca8acf0b4d70b7",
+      "file": "data/sources/html-pages/ebible-dra-peter-1/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1PE05.htm",
+      "sha256": "6f5561871a9822a7d089a5dafaf549d57ca7cc23fd83889a255d3b1724185d8a",
+      "file": "data/sources/html-pages/ebible-dra-peter-1/05.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 2425,
+    "unknown": 6,
+    "readRate": 0.9975,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "God’s",
+    "Peter’s",
+    "administereth",
+    "lucre’s",
+    "men’s",
+    "one’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "riBST EPISTLE OE ST. PETER THE APOSTLE.",
+      "to": "SECOND EPISTLE OP ST. PETER THE APOSTLE.",
+      "words": 3295,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 2540,
+    "scanWords": 3295,
+    "matchedWords": 2438,
+    "agreement": 0.9598,
+    "sampleDifferences": [
+      {
+        "source": "peters first letter 1 peter 1 1",
+        "scan": "ribst epistle oe st peter the apostle"
+      },
+      {
+        "source": "of god the father unto the sanctification",
+        "scan": "of god the eather unto the sanctification"
+      },
+      {
+        "source": "sprinkling of the blood of jesus christ",
+        "scan": "sprinkling of the nlood of jesus christ"
+      },
+      {
+        "source": "us unto a lively hope by the",
+        "scan": "us unto a vely hope by the"
+      },
+      {
+        "source": "an inheritance incorruptible and undefiled and that",
+        "scan": "an inheritance incorruptible aiid undefiled and that"
+      },
+      {
+        "source": "undefiled and that can not fade reserved in",
+        "scan": "undefiled and that cannot fade reserved in"
+      },
+      {
+        "source": "by faith unto salvation ready to be",
+        "scan": "by faith unto s vation ready to be"
+      },
+      {
+        "source": "made sorrowful in divers temptations 7 that",
+        "scan": "made sorrowful in diveis temptations 7 that"
+      },
+      {
+        "source": "gold which is tried by the fire",
+        "scan": "gold which is tided by the fire"
+      },
+      {
+        "source": "christ 8 whom having not seen you",
+        "scan": "ii 8 whom h iving not seen yon"
+      },
+      {
+        "source": "having not seen you love in whom",
+        "scan": "iving not seen yon love in whom"
+      },
+      {
+        "source": "rejoice with joy unspeakable and glorified 9",
+        "scan": "rejoice with joy uqspeakable and glorified 9"
+      },
+      {
+        "source": "diligently searched who prophesied of the grace",
+        "scan": "diligently searched who pro phesied of the grace"
+      },
+      {
+        "source": "sent down from heaven on whom the",
+        "scan": "sent down from hea ven on whom the"
+      },
+      {
+        "source": "you in the revelation of jesus christ",
+        "scan": "you in the revela tion of jesus christ"
+      },
+      {
+        "source": "of persons judgeth according to every ones",
+        "scan": "of persons judgeth accord ing to every ones"
+      },
+      {
+        "source": "lamb unspotted and undefiled 20 foreknown indeed",
+        "scan": "lamb unspotted and midefiled 20 foreknown indeed"
+      },
+      {
+        "source": "indeed before the foundation of the world",
+        "scan": "indeed before the founda tion of the world"
+      },
+      {
+        "source": "love from a sincere heart love one",
+        "scan": "love from a sin cere heart love one"
+      },
+      {
+        "source": "who liveth and remaineth for ever 24",
+        "scan": "who liveth and reraaineth for ever 24"
+      },
+      {
+        "source": "ever 24 for all flesh is as grass",
+        "scan": "ever 24 for alljiesh is as grass"
+      },
+      {
+        "source": "flower thereof is fallen away 25 but the",
+        "scan": "flower thereof is fallm aioay 25 but the"
+      },
+      {
+        "source": "detractions 2 as newborn babes desire the",
+        "scan": "detractions 2 as new born babes desire the"
+      },
+      {
+        "source": "a living stone rejected indeed by men",
+        "scan": "a living stone rqected indeed by men"
+      },
+      {
+        "source": "offer up spiritual sacrifices acceptable to god",
+        "scan": "offer up spiritual sacidnces acceptable to god"
+      },
+      {
+        "source": "to god by jesus christ 6 wherefore",
+        "scan": "to god by j esus christ 6 wherefore"
+      },
+      {
+        "source": "him shall not be confounded 7 to",
+        "scan": "him shall not he confounded 7 to"
+      },
+      {
+        "source": "darkness into his marvellous light 10 who",
+        "scan": "darkness into his marvel lous light 10 who"
+      },
+      {
+        "source": "against you as evildoers they may by",
+        "scan": "against you as evil doers they may by"
+      },
+      {
+        "source": "therefore to every human creature for gods",
+        "scan": "therefore to every hu man creature for gods"
+      },
+      {
+        "source": "the punishment of evildoers and for the",
+        "scan": "the punishment of evil doers and for the"
+      },
+      {
+        "source": "men love the brotherhood fear god honour",
+        "scan": "men love the brother hood fear god honour"
+      },
+      {
+        "source": "also to the froward 19 for this",
+        "scan": "also to the fro ward 19 for this"
+      },
+      {
+        "source": "for this is thankworthy if for conscience",
+        "scan": "for this is thanks worthy if for con"
+      },
+      {
+        "source": "thankworthy if for conscience towards god a",
+        "scan": "worthy if for con science towards god a"
+      },
+      {
+        "source": "patiently this is thankworthy before god 21",
+        "scan": "patiently this is thanksworthy before god 21"
+      },
+      {
+        "source": "reviled did not revile when he suffered",
+        "scan": "reviled did not re vile when he suffered"
+      },
+      {
+        "source": "24 who his own self bore our sins",
+        "scan": "24 who his ownself bore our sins"
+      },
+      {
+        "source": "the shepherd and bishop of your souls",
+        "scan": "the shepherd and oishop of your souls"
+      },
+      {
+        "source": "not be the outward plaiting of the",
+        "scan": "not be the out ward plaiting of the"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "2ceae8509a2b15214bf88a1fe535a27fb9cec13744ba93615f58868bc443f84b",
+  "bytes": 14476,
+  "checked": "2026-12-19"
+}

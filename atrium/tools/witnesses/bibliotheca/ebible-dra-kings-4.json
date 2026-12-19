@@ -1,0 +1,408 @@
+{
+  "id": "ebible-dra-kings-4",
+  "kind": "public-domain-text",
+  "title": "The Fourth Book of Kings (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/2KI01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Second Book of Kings\n\n2 Kings 1\n\n1 And Moab rebelled against Israel, after the death of Achab.\n\n2 And Ochozias fell through the lattices of his upper chamber which he had in Samaria, and was sick: and he sent messengers, saying to them: Go, consult Beelzebub, the god of Accaron, whether I shall recover of this my illness.\n\n3 And an angel of the Lord spoke to Elias the Thesbite, saying: Arise, and go up to meet the messengers of the king of Samaria, and say to them: Is there not a God in Israel, that ye go to consult Beelzebub the god of Accaron?\n\n4 Wherefore thus saith the Lord: From the bed, on which thou art gone up, thou shalt not come down, but thou shalt surely die. And Elias went away.\n\n5 And the messengers turned back to Ochozias. And he said to them: Why are you come back?\n\n6 But they answered him: A man met us, and said to us: Go, and return to the king, that sent you, and you shall say to him: Thus saith the Lord: Is it because there was no God in Israel that thou sendest to Beelzebub the god of Accaron? Therefore thou shalt not come down from the bed, on which thou art gone up, but then shalt surely die.\n\n7 And he said to them: What manner of man was he who met you, and spoke these words?\n\n8 But they said: A hairy man with a girdle of leather about his loins. And he said: It is Elias the Thesbite.\n\n9 And he sent to him a captain of fifty, and the fifty men that were under him. And he went up to him, and as he was sitting on the top of a hill, said to him: Man o",
+  "sourceFileSha256": "e2a232fe3613ca90882a1a9f6db22d8785998dd666c80a2628895b86af6d9110",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/2KI01.htm",
+      "sha256": "be7c470661f1d81b50bc7a00ad4145163a0133099144a73b1eaf5c5ac0d7ee32",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2KI02.htm",
+      "sha256": "1cc67185a2da8122162972ef901ffea01a239d761ae31b915dcc881020260081",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2KI03.htm",
+      "sha256": "33778281a151db2161b66ee48cef9417d5595ab30b60addebc04cef2ce839177",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2KI04.htm",
+      "sha256": "d8552976cce9114c337971286dbd3b7b1f578ff6460d16b007c1802a900fb1cf",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2KI05.htm",
+      "sha256": "a0c8e3f6d80e99ce01f7c19a27e5103aa98ac74fb262ed004ec28e84e5db8416",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2KI06.htm",
+      "sha256": "3bd22b112d06adade67a64b84783c4932ff9061446a6708cf5adbfba5de6a828",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2KI07.htm",
+      "sha256": "8af0a396143bcb382c0116f355037af2ebb5c9389a25cbc7bf50a2ab12512a04",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2KI08.htm",
+      "sha256": "f025dd7ca2f3542f087e06638edf7b3092e1fab709e3c88cace37d1f48adabaf",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2KI09.htm",
+      "sha256": "727a150524c7accbed07a13d89232a23577880d7f09cc73a95438be72ae31e42",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2KI10.htm",
+      "sha256": "68d4c578e09713cd11da1c8985aabdfe930e39a7a9255bd4ed1b63323d2de958",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2KI11.htm",
+      "sha256": "a128bd4388a57f392f864b1d90531c38485b959efbdebf36435df00b39889961",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2KI12.htm",
+      "sha256": "061320d1b662c220b1f025bb095f66ac56c0198c2c076527ba9acbcf111ea1ea",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2KI13.htm",
+      "sha256": "c91a2757ce113027833ed445eb626cf5a792c98bcc98bc28a8a9e72be4df4865",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2KI14.htm",
+      "sha256": "6435362c4e11840150db7b2423664ae9cf9eab76b2c6d219caa336080d443b77",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2KI15.htm",
+      "sha256": "25cb78a4fadcec6de14a9777f12c281cfd9a0765769cf115e0d6fdb83e177989",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2KI16.htm",
+      "sha256": "645dce9c690a00fa31d5dd3d85c7f478b913aa04cf82a5ecf0012062546f22c6",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/16.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2KI17.htm",
+      "sha256": "f187d7f0545670ce6af85ddc17ca7ba0d8a1f0cff410e7a9da961974a7580bd9",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/17.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2KI18.htm",
+      "sha256": "2c0b03085399c6906d809ce5a4184d3424c8a68046c12572743bbb670f1fe528",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/18.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2KI19.htm",
+      "sha256": "8a342a3fc6899efecba769b5a2b14a9ac4e7f31f93d7698e1ba2577de8c3b442",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/19.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2KI20.htm",
+      "sha256": "6ccb2f7ca3ebd30e439262f5cfac039e9ac0c9049ad9236ead9c45d0a3fb7853",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/20.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2KI21.htm",
+      "sha256": "5de493b0e188bd2cfab8e188c29abe5ace6e9fe5a5b8b48a4ea88362c8e39e03",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/21.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2KI22.htm",
+      "sha256": "2bc75b5a2def743a95dfb9d57ad1d0d3b861434b663e5ab5e96723b63c6a40e3",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/22.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2KI23.htm",
+      "sha256": "cb32ea3fd3e5d26c1ef3a9d58423b8387a507917f265ab311349a98376f6db63",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/23.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2KI24.htm",
+      "sha256": "d6106ccd6bbfca89d2a3f38a1e4a5fd40dff0e6dacaed40b9f09309de436e34e",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/24.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2KI25.htm",
+      "sha256": "4c9662890c93b8a2d93086dc2fe4eda1470ef3f24478f507dcac072a45411f30",
+      "file": "data/sources/html-pages/ebible-dra-kings-4/25.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 23344,
+    "unknown": 69,
+    "readRate": 0.997,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Abana",
+    "Achab’s",
+    "Aion",
+    "Anamelech",
+    "Araas",
+    "Arie",
+    "Asima",
+    "Assia",
+    "Avah",
+    "Baalsalisa",
+    "Baal’s",
+    "Badacer",
+    "Berodach",
+    "Besecath",
+    "Cutha",
+    "Cuthites",
+    "Dothan",
+    "Hadaia",
+    "Hala",
+    "Haphsiba",
+    "Harus",
+    "Idida",
+    "Janoe",
+    "Jechelia",
+    "Jectehel",
+    "Jerusa",
+    "Jeteba",
+    "Joadan",
+    "Josaba",
+    "Josachar",
+    "Jozabad",
+    "Lord’s",
+    "Maachathi",
+    "Matthanias",
+    "Mesa",
+    "Messa",
+    "Messalemeth",
+    "Messulam",
+    "Musach",
+    "Naaman’s",
+    "Nathanmelech",
+    "Nebahaz",
+    "Nergel",
+    "Nohesta",
+    "Nohestan",
+    "Opher",
+    "Phadaia",
+    "Pharphar",
+    "Pharurim",
+    "Rabsaris",
+    "Rebla",
+    "Saraia",
+    "Sebia",
+    "Seira",
+    "Sella",
+    "Semaath",
+    "Seraias",
+    "Sochothbenoth",
+    "Thapsa",
+    "Tharthac",
+    "Thelassar",
+    "Theraca",
+    "Zebida",
+    "child’s",
+    "fuller’s",
+    "leaneth",
+    "man’s",
+    "pigeon’s",
+    "provokest"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "FOURTH BOOK OF KINGS.",
+      "to": "BOOK OF PARALIPOMENON.",
+      "words": 27736,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 24113,
+    "scanWords": 27736,
+    "matchedWords": 23373,
+    "agreement": 0.9693,
+    "sampleDifferences": [
+      {
+        "source": "the second book of kings",
+        "scan": "fourth book of kings"
+      },
+      {
+        "source": "and he sent messengers saying to them",
+        "scan": "and he sent messen gers saying to them"
+      },
+      {
+        "source": "a god in israel that ye go",
+        "scan": "a god in is rael that ye go"
+      },
+      {
+        "source": "art gone up thou shalt not come",
+        "scan": "art gone up tliou shalt not come"
+      },
+      {
+        "source": "die and elias went away 5 and",
+        "scan": "die and elias v ent away 5 and"
+      },
+      {
+        "source": "is it because there was no god",
+        "scan": "is it because tnere was no god"
+      },
+      {
+        "source": "gone up but then shalt surely die",
+        "scan": "gone up but thou shalt sure ly"
+      },
+      {
+        "source": "but then shalt surely die 7 and",
+        "scan": "but thou shalt sure ly die 7 and"
+      },
+      {
+        "source": "said to the captain of fifty if",
+        "scan": "said to the cap tain of fifty if"
+      },
+      {
+        "source": "to him another captain of fifty men",
+        "scan": "to him another cap tain of fifty men"
+      },
+      {
+        "source": "answering said if i be a man",
+        "scan": "answering said if 1 be a man"
+      },
+      {
+        "source": "sent messengers to consult beelzebub the god",
+        "scan": "sent messengers to con sult beelzebub the god"
+      },
+      {
+        "source": "of accaron as though there were not",
+        "scan": "of accaron as thpugh there were not"
+      },
+      {
+        "source": "and eliseus were going from galgal 2",
+        "scan": "and eliseus were go ing from galgal 2"
+      },
+      {
+        "source": "3 the sons of the prophets that",
+        "scan": "3 the sons or the prophets that"
+      },
+      {
+        "source": "and he answered i also know it",
+        "scan": "and he answered 1 also know it"
+      },
+      {
+        "source": "eliseus stay here because the lord hath",
+        "scan": "eliseus stay here be cause the lord hath"
+      },
+      {
+        "source": "thy soul liveth i will not leave",
+        "scan": "thy soul liveth 1 will not leave"
+      },
+      {
+        "source": "him stay here because the lord hath",
+        "scan": "him stay here be cause the lord hath"
+      },
+      {
+        "source": "thy soul liveth i will not leave",
+        "scan": "thy soul liveth 1 will not leave"
+      },
+      {
+        "source": "sons of the prophets followed them and",
+        "scan": "sons of the pro phets followed them and"
+      },
+      {
+        "source": "see me when i am taken from",
+        "scan": "see me when 1 am taken from"
+      },
+      {
+        "source": "the mantle of elias that fell from",
+        "scan": "the mantle of that fell from"
+      },
+      {
+        "source": "going back he stood upon the bank",
+        "scan": "going back he upon the bank"
+      },
+      {
+        "source": "the prophets at jericho who were over",
+        "scan": "the prophets at jeri cho who were over"
+      },
+      {
+        "source": "not send 17 but they pressed him",
+        "scan": "not send 17 dut they pressed him"
+      },
+      {
+        "source": "spring of the waters and cast the",
+        "scan": "spring of the wa ters and cast the"
+      },
+      {
+        "source": "he went to mount carmel and from",
+        "scan": "he went to moiint carmel and from"
+      },
+      {
+        "source": "he returned to samaria 2 kings 3 1",
+        "scan": "he returned to sa maria chap iii the kings of israel"
+      },
+      {
+        "source": "the sins of jeroboam the son of",
+        "scan": "the sins of je rob9am the son of"
+      },
+      {
+        "source": "did he depart from them 4 now",
+        "scan": "did he depart fiom them 4 now"
+      },
+      {
+        "source": "the king of israel a hundred thousand",
+        "scan": "the king of is rael a hundred thousand"
+      },
+      {
+        "source": "lambs and a hundred thousand rams with",
+        "scan": "lambs and a hun dred thousand rams with"
+      },
+      {
+        "source": "and he answered i will come up",
+        "scan": "and he answered 1 will come up"
+      },
+      {
+        "source": "9 so the king of israel and",
+        "scan": "9 so the kin of israel and"
+      },
+      {
+        "source": "went and they fetched a compass of",
+        "scan": "went and they fetcht a compass of"
+      },
+      {
+        "source": "answered here is eliseus the son of",
+        "scan": "answered here is eli seus the son of"
+      },
+      {
+        "source": "israel what have i to do with",
+        "scan": "israel what have 1 to do with"
+      },
+      {
+        "source": "go to the prophets of thy father",
+        "scan": "go to the pro phets of thy father"
+      },
+      {
+        "source": "i stand if i did not reverence",
+        "scan": "i stand if 1 did not reverence"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "1fbc19e7e3ef2bfb3babc19c374ede99ca7f64a43fcebdcd2ed4d2f6abd8d041",
+  "bytes": 123008,
+  "checked": "2026-12-19"
+}

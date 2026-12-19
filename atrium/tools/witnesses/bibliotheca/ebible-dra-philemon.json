@@ -1,0 +1,112 @@
+{
+  "id": "ebible-dra-philemon",
+  "kind": "public-domain-text",
+  "title": "The Epistle of St. Paul to Philemon (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/PHM01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "Paul’s Letter to Philemon\n\nPhilemon 1\n\n1 Paul, a prisoner of Christ Jesus, and Timothy, a brother: to Philemon, our beloved and fellow labourer;\n\n2 And to Appia, our dearest sister, and to Archippus, our fellow soldier, and to the church which is in thy house:\n\n3 Grace to you and peace from God our Father, and from the Lord Jesus Christ.\n\n4 I give thanks to my God, always making a remembrance of thee in my prayers.\n\n5 Hearing of thy charity and faith, which thou hast in the Lord Jesus, and towards all the saints:\n\n6 That the communication of thy faith may be made evident in the acknowledgment of every good work, that is in you in Christ Jesus.\n\n7 For I have had great joy and consolation in thy charity, because the bowels of the saints have been refreshed by thee, brother.\n\n8 Wherefore though I have much confidence in Christ Jesus, to command thee that which is to the purpose:\n\n9 For charity sake I rather beseech, whereas thou art such a one, as Paul an old man, and now a prisoner also of Jesus Christ.\n\n10 I beseech thee for my son, whom I have begotten in my bands, Onesimus,\n\n11 Who hath been heretofore unprofitable to thee, but now is profitable both to me and thee,\n\n12 Whom I have sent back to thee. And do thou receive him as my own bowels.\n\n13 Whom I would have retained with me, that in thy stead he might have ministered to me in the bands of the gospel:\n\n14 But without thy counsel I would do nothing: that thy good deed might not be as it were of necessity, but voluntary.\n",
+  "sourceFileSha256": "2b216fe5097d2fc3326872e1927e78d2bd8e8aa470302c421f8ab7943e2081dd",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/PHM01.htm",
+      "sha256": "2b216fe5097d2fc3326872e1927e78d2bd8e8aa470302c421f8ab7943e2081dd",
+      "file": "data/sources/html-pages/ebible-dra-philemon/01.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 461,
+    "unknown": 1,
+    "readRate": 0.9978,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Paul’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00soui",
+    "url": "https://archive.org/details/holybibletransla00soui",
+    "year": 1912,
+    "publisher": "Souix City, IA : M. Fitzgibbon",
+    "ocr": "holybibletransla00soui_djvu.txt",
+    "ocrSha256": "28359cc1503b0268edac86480f048d5cea7fec62732aed1b145a4e9cf64b26e2",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "EPISTLE OF ST. PAUL TO PHILEMON",
+      "to": "EPISTLE OF ST. PAUL TO THE HEBREWS",
+      "words": 632,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 487,
+    "scanWords": 632,
+    "matchedWords": 471,
+    "agreement": 0.9671,
+    "sampleDifferences": [
+      {
+        "source": "pauls letter to philemon philemon",
+        "scan": "epistle of st paul to philemon philemon"
+      },
+      {
+        "source": "evident in the acknowledgment of every good",
+        "scan": "evident in the acknowledg ment of every good"
+      },
+      {
+        "source": "great joy and consolation in thy charity",
+        "scan": "great joy and consola tion in thy charity"
+      },
+      {
+        "source": "i have much confidence in christ jesus",
+        "scan": "i have much confi dence in christ jesus"
+      },
+      {
+        "source": "thou art such a one as paul",
+        "scan": "thou art such an one as paul"
+      },
+      {
+        "source": "prisoner also of jesus christ 10 i",
+        "scan": "prisoner also of je sus christ 10 i"
+      },
+      {
+        "source": "hath been heretofore unprofitable to thee but",
+        "scan": "hath been heretofore unprofit able to thee but"
+      },
+      {
+        "source": "of necessity but voluntary 15 for perhaps",
+        "scan": "of necessity but volun tary 15 for perhaps"
+      },
+      {
+        "source": "thee that thou mightest receive him again",
+        "scan": "thee that thou might est receive him again"
+      },
+      {
+        "source": "in the lord 17 if therefore thou",
+        "scan": "in the lord 1 7 if therefore thou"
+      },
+      {
+        "source": "me also a lodging for i hope",
+        "scan": "me also a lodg ing for i hope"
+      },
+      {
+        "source": "i hope that through your prayers i",
+        "scan": "i hope that througli your prayers i"
+      },
+      {
+        "source": "thee epaphras my fellow prisoner in christ",
+        "scan": "thee epaphras my fel low prisoner in christ"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "0ddb6efc883d089906266a31236323231eab9afaee7c30a1c9ed1c0841fe8fb2",
+  "bytes": 3373,
+  "checked": "2026-12-19"
+}

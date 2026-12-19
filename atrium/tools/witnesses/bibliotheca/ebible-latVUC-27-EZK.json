@@ -1,0 +1,18 @@
+{
+  "id": "ebible-latVUC-27-EZK",
+  "kind": "public-domain-latin-source",
+  "title": "Ezechiel (Clementine Vulgate, eBible.org latVUC, file 27-EZKlatVUC.usfm)",
+  "source": "https://ebible.org/Scriptures/latVUC_usfm.zip",
+  "sourcePage": "https://ebible.org/latVUC",
+  "sourceName": "eBible.org",
+  "edition": "Clementine Vulgate of 1598, with the Glossa Ordinaria (Migne edition, 1880), as published by eBible.org (latVUC)",
+  "sourceNotice": "Public Domain. Language: Latine (Latin). Translation by: Jerome. HTML generated with Haiola by eBible.org 8 Dec 2026 from source files dated 12 Dec 2025.",
+  "rights": "Public domain in the USA (eBible.org lists it as Public Domain; the Clementine Vulgate is from 1592 to 1598 and the Migne printing from 1880). eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "retrieved": "2026-12-18",
+  "archiveSha256": "ae12bacfab45884bde5a5583a6da07d2403b85d5d5ae22277150e332003af907",
+  "sha256": "6ed161eca544574ae80c0d3ecbbc0c403537699158425be364389b01915d8e57",
+  "bytes": 184730,
+  "pinned": "ebible-latVUC-27-EZK.usfm.gz (deterministic gzip of the file as published)",
+  "archive": "latVUC_usfm.zip"
+}

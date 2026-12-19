@@ -1,0 +1,497 @@
+{
+  "id": "ebible-dra-ezechiel",
+  "kind": "public-domain-text",
+  "title": "The Prophecy of Ezechiel (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/EZK01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Book of\nEzekiel\n\nEzekiel 1\n\n1 Now it came to pass in the thirtieth year, in the fourth month, on the fifth day of the month, when I was in the midst of the captives by the river Chobar, the heavens were opened, and I saw the visions of God.\n\n2 On the fifth day of the month, the same was the fifth year of the captivity of king Joachin,\n\n3 The word of the Lord came to Ezechiel the priest the son of Bud in the land of the Chaldeans, by the river Chobar: and the hand of the Lord was there upon him.\n\n4 And I saw, and behold a whirlwind came out of the north: and a great cloud, and a fire infolding it, and brightness was about it: and out of the midst thereof, that is, out of the midst of the fire, as it were the resemblance of amber:\n\n5 And in the midst thereof the likeness of four living creatures: and this was their appearance: there was the likeness of a man in them.\n\n6 Every one had four faces, and every one four wings.\n\n7 Their feet were straight feet, and the sole of their foot was like the sole of a calf’s foot, and they sparkled like the appearance of glowing brass.\n\n8 And they had the hands of a man under their wings on their four sides: and they bad faces, and wings on the four sides,\n\n9 And the wings of one were joined to the wings of another. They turned not when they went: but every one went straight forward.\n\n10 And as for the likeness of their faces: there was the face of a man, and the face of a lion on the right side of all the four: and the face of an ox, on ",
+  "sourceFileSha256": "d36e1f9b1d158ad7963162eee9576d0231c508988909f58c7dd4a6f8a29e93ad",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/EZK01.htm",
+      "sha256": "841e0f87924c7e0602e86d0a0a93fb6512447701657caaf862ae06cc48f1b4ca",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK02.htm",
+      "sha256": "45090fd126c8e253625eb8b8d529388f08ed6bcb15ce27e317a298f241534e5e",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK03.htm",
+      "sha256": "75461aa8857b515f85af9ddd30a69415d5c7ea193cbd0fe5d7ca55222aabab43",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK04.htm",
+      "sha256": "a30393b8e65310220684d51004bb08500b109212422d2e33d100954310a42c47",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK05.htm",
+      "sha256": "833a73663c07aa09977c858373a83da6be7fd8c598790517d45993048529cbbb",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK06.htm",
+      "sha256": "942b92240d254d23da1d0f4d4b8e717161f2529023e7e85f2dae68e0c3bc7197",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK07.htm",
+      "sha256": "6811aa1000a6d90cf303d27b9e50fae670679babf74b56aaefc51369f0d7ccf6",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK08.htm",
+      "sha256": "60356c9e78cdb7436240789bad0e266e4164237de87eec5a3a91f498f0c829f1",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK09.htm",
+      "sha256": "498dca2b87641bfa62dfe29a3c069be4dc4c08c9f1f605866c49d0f39830506f",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK10.htm",
+      "sha256": "f354215eb13472901a90d0147e35a1eb02c3acdc6ca57f4bb4bc1ee9cb1ddf42",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK11.htm",
+      "sha256": "e90b56ee8a03373daa1a8195d4de7bf9289e4479c3dd635f0838cf9cb1bfdcd7",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK12.htm",
+      "sha256": "8c847cb2d3c363b82bd021edf96cccd10402b85b43a1b0eee5d7bdd3402a2d4a",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK13.htm",
+      "sha256": "07941808bf11eca8d6dca594ce394f58588b195defba5f7d60a217b1d36a1e3b",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK14.htm",
+      "sha256": "3bbe6e4e5b1c4013b6d13aaca72bcbfd6ea09c2ff80bb90b0fe62fee14eda7f0",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK15.htm",
+      "sha256": "4713e5984053a4a64ed3371d6e4a2d173324b428085001fa2b053debf3609e59",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK16.htm",
+      "sha256": "437d3454e68dd9c11ec03b30a03240b14c6a1d01e189eb019727f829d1f4f21d",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/16.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK17.htm",
+      "sha256": "975e87e38045b42fe218c9dc6d9f9a486c8b9505dbd2e26162682b9f3336a0ae",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/17.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK18.htm",
+      "sha256": "3342294bc7e679d6d704a6f6e9b2f74e60ed287fe35a3d738ec45bb2f4b982cf",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/18.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK19.htm",
+      "sha256": "386505212b4a0ce68848610e87fd59c11a796611010e53f7b84bff2e9aa80bc9",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/19.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK20.htm",
+      "sha256": "45cb410ec18504756c9eff4fa8e46638c5f5d7d06275e83881c6b9857732a914",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/20.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK21.htm",
+      "sha256": "5802a4bd5e166315b2bdc092a2c8720babef874715f379297ffe7581e31b3653",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/21.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK22.htm",
+      "sha256": "cd57cce3320075ffaa9c48c3092195d839b95333849238fe2a7324190d9f871b",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/22.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK23.htm",
+      "sha256": "0b16e32b9f14ba35171efe53c075d3daeef8f9a264c8a3d7743f8f8c76ea961a",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/23.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK24.htm",
+      "sha256": "b97da3614275394e97d9474d2f534f3a3e6ed276c40ff995ad172a3678357479",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/24.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK25.htm",
+      "sha256": "693fb9923143002375c56a3483f9ff3a55508589689eaf960fd38bd54165ae87",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/25.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK26.htm",
+      "sha256": "d5bab1e42e5cabc576abb54d8056fba5ae25deea37d8e17219c920fa4d5046cc",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/26.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK27.htm",
+      "sha256": "8b666507f0905720935ea83efe41688e43cb47443dffe7414c97984de71b8158",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/27.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK28.htm",
+      "sha256": "834666d45910339f8a7e4ac370204e67b4f097eef9003342f6f2174a18e93eac",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/28.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK29.htm",
+      "sha256": "db8eac823a4b0d64b2bdeed552b7f76efff6771f5984c2a257aa3f50a3d76dbd",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/29.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK30.htm",
+      "sha256": "9a8f7ebde449f8bf751b4bdb749febc162ad04df78842f55242dbf6fd6587e86",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/30.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK31.htm",
+      "sha256": "dc61df8df51130dac22f4f16b0a50a747c821ebe049d601edb544847e2e9f2cd",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/31.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK32.htm",
+      "sha256": "7c72fa1eb6d328e86dbf1a0da662185bf02311d2e9a6068109dc8caefd785156",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/32.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK33.htm",
+      "sha256": "a1f8e0a49bb1d4d496e2c6c4a28b237ef94f28a60b577a2b3dba71f8e682db3a",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/33.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK34.htm",
+      "sha256": "deb245193b30742a0d350436d07ce39d4fc354ff19554e9c28a15bffab37446e",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/34.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK35.htm",
+      "sha256": "ea4c160e670aed02405d219e5c6f108670f474e9a57e47a1e85667d0ff7fea15",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/35.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK36.htm",
+      "sha256": "30ab806e6f3b5c67c5881081d4949f77870cf9fc8e5711fdef73412c32a4b05d",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/36.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK37.htm",
+      "sha256": "e0a906be2660b2202ec1cec2da0ea3a3c14250c199dfbf29a89f9130b68a0cf2",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/37.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK38.htm",
+      "sha256": "0d747ba1121a31a495850a0262122c37e1e649f45363cd45bbd49baa11435f68",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/38.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK39.htm",
+      "sha256": "a4a73965b38d7f658446aad98aaf89c1d7395d0c00c33c990c3c66a9825282cd",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/39.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK40.htm",
+      "sha256": "d9cdc4b9928eb6638b4d143bb5c92acd0501887bad2f1c97c339abba6dd82650",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/40.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK41.htm",
+      "sha256": "104a47cb7bc86b2e4f5edbb7bb6dcda29ac637b8667e91cb5eb0f4e0fc712398",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/41.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK42.htm",
+      "sha256": "71de49f4ea871964d94adce32b178b8a3355546b66102b6012a037c41da474da",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/42.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK43.htm",
+      "sha256": "c8507fe6ac9e461ddb2578fa88a6b40b0a09ae392db47c06c8e9248a6d07eb4b",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/43.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK44.htm",
+      "sha256": "aaf4c2dd31ed49bd14ccdea1e975c654e24a563cf17a7a2d19972b48637849b9",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/44.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK45.htm",
+      "sha256": "8b26ae3ac5415cec206ec9587e0c5b9d346bfcd7b8fef340295a6aa05b349d70",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/45.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK46.htm",
+      "sha256": "aca77109830475c89f01a7dabc79bbd722d5793b25cf6c317f08bfe8e367fce6",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/46.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK47.htm",
+      "sha256": "0380b9f0150f4de799bdfd49c1133602b52f7105844a482c9f94535d4b9ffbec",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/47.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZK48.htm",
+      "sha256": "002ecb55fabfc8389d4f6922744b25a007231281f86606733c87bb529411e918",
+      "file": "data/sources/html-pages/ebible-dra-ezechiel/48.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 39862,
+    "unknown": 43,
+    "readRate": 0.9989,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Amona",
+    "Berotha",
+    "Bubastus",
+    "Chelmad",
+    "Chene",
+    "Chub",
+    "Deblatha",
+    "Engallim",
+    "Gebal",
+    "Lord’s",
+    "Mosel",
+    "Pygmeans",
+    "Reema",
+    "Saaphan",
+    "Tichon",
+    "advancedst",
+    "buriers",
+    "calf’s",
+    "children’s",
+    "chodchod",
+    "coveredst",
+    "enhanceth",
+    "father’s",
+    "forbeareth",
+    "handstaves",
+    "inquireth",
+    "king’s",
+    "mna",
+    "mother’s",
+    "mournest",
+    "neat’s",
+    "people’s",
+    "playedst",
+    "priest’s",
+    "prince’s",
+    "rosin",
+    "shaveth",
+    "sister’s",
+    "suffocatest",
+    "swaddled",
+    "weakenest",
+    "woman’s",
+    "women’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00soui",
+    "url": "https://archive.org/details/holybibletransla00soui",
+    "year": 1912,
+    "publisher": "Souix City, IA : M. Fitzgibbon",
+    "ocr": "holybibletransla00soui_djvu.txt",
+    "ocrSha256": "28359cc1503b0268edac86480f048d5cea7fec62732aed1b145a4e9cf64b26e2",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "PROPHECY OF EZECHIEL",
+      "to": "PROPHECY OF DANIEL",
+      "words": 46495,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 41182,
+    "scanWords": 46495,
+    "matchedWords": 40340,
+    "agreement": 0.9796,
+    "sampleDifferences": [
+      {
+        "source": "the book of ezekiel ezekiel",
+        "scan": "name signifies the strength of god was"
+      },
+      {
+        "source": "by the river chobar the heavens were",
+        "scan": "by the river cho bar the heavens were"
+      },
+      {
+        "source": "the son of bud in the land",
+        "scan": "the son of buzi in the land"
+      },
+      {
+        "source": "the resemblance of amber 5 and in",
+        "scan": "the resemblance of am ber 5 and in"
+      },
+      {
+        "source": "sparkled like the appearance of glowing brass",
+        "scan": "sparkled like the ap pearance of glowing brass"
+      },
+      {
+        "source": "sides and they bad faces and wings",
+        "scan": "sides and they had faces and wings"
+      },
+      {
+        "source": "and like the appearance of lamps this",
+        "scan": "and like the ap pearance of lamps this"
+      },
+      {
+        "source": "bright fire and lightning going forth from",
+        "scan": "bright fire and light ning going forth from"
+      },
+      {
+        "source": "15 now as i beheld the living",
+        "scan": "15 now as 1 beheld the living"
+      },
+      {
+        "source": "was like the appearance of the sea",
+        "scan": "was like the ap pearance of the sea"
+      },
+      {
+        "source": "the spirit went thither as the spirit",
+        "scan": "the spirit went thith er as the spirit"
+      },
+      {
+        "source": "likeness of the firmament as the appearance",
+        "scan": "likeness of the firma ment as the appearance"
+      },
+      {
+        "source": "appearance of crystal terrible to behold and",
+        "scan": "appearance of crystal terri ble to behold and"
+      },
+      {
+        "source": "appearance of the sapphire stone and upon",
+        "scan": "appearance of the sap phire stone and upon"
+      },
+      {
+        "source": "as of the appearance of a man",
+        "scan": "as of the appear ance of a man"
+      },
+      {
+        "source": "his loins and upward and from his",
+        "scan": "his loins and up ward and from his"
+      },
+      {
+        "source": "brightness round about ezekiel 2 1 this",
+        "scan": "brightness round about chapter 2 the prophet"
+      },
+      {
+        "source": "about ezekiel 2 1 this was the",
+        "scan": "about chapter 2 the prophet receives his commission this was the"
+      },
+      {
+        "source": "and of an obstinate heart and thou",
+        "scan": "and of an obsti nate heart and thou"
+      },
+      {
+        "source": "man fear not neither be thou afraid",
+        "scan": "man fear not nei ther be thou afraid"
+      },
+      {
+        "source": "among unbelievers and destroyers and thou dwellest",
+        "scan": "among unbelievers and destroy ers and thou dwellest"
+      },
+      {
+        "source": "will hear and forbear for they provoke",
+        "scan": "will hear and for bear for they provoke"
+      },
+      {
+        "source": "canticles and woe ezekiel 3 1 and",
+        "scan": "canticles and woe chapter 3 the prophet"
+      },
+      {
+        "source": "woe ezekiel 3 1 and he said",
+        "scan": "woe chapter 3 the prophet eats the book and receives further"
+      },
+      {
+        "source": "son of man thy belly shall eat",
+        "scan": "son of man th belly shall eat"
+      },
+      {
+        "source": "an unknown tongue but to the house",
+        "scan": "an unknown tongue hut to the house"
+      },
+      {
+        "source": "son of man receive in thy heart",
+        "scan": "son of man re ceive in thy heart"
+      },
+      {
+        "source": "commotion saying blessed be the glory of",
+        "scan": "commotion saying blessed he the glory of"
+      },
+      {
+        "source": "striking one against another and the noise",
+        "scan": "striking one against an other and the noise"
+      },
+      {
+        "source": "of the wheels following the living creatures",
+        "scan": "of the wheels follow ing the living creatures"
+      },
+      {
+        "source": "was with me strengthening me 15 and",
+        "scan": "was with me strength ening me 15 and"
+      },
+      {
+        "source": "if thou give warning to the wicked",
+        "scan": "if thou give w aining to the wick"
+      },
+      {
+        "source": "warning to the wicked and he be",
+        "scan": "aining to the wick ed and he be"
+      },
+      {
+        "source": "lay a stumblingblock before him he shall",
+        "scan": "lay a stumblingblock be fore him he shall"
+      },
+      {
+        "source": "river chobar and i fell upon my face",
+        "scan": "river chobar and upon my face"
+      },
+      {
+        "source": "a man that reproveth because they are",
+        "scan": "a man that reprov eth because they are"
+      },
+      {
+        "source": "to thee i will open thy mouth",
+        "scan": "to thee i v ili open thy mouth"
+      },
+      {
+        "source": "saith the lord god he that heareth",
+        "scan": "saith the lord go i he that heareth"
+      },
+      {
+        "source": "and he that forbeareth let him forbear",
+        "scan": "and he that for beareth let him forbear"
+      },
+      {
+        "source": "a provoking house ezekiel 4 1 and",
+        "scan": "a provoking house chapter 4 a prophetic"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "1d1b942f845578c90288e86e38921c19623da141c5c969aea7f1c48e25dd09a4",
+  "bytes": 211796,
+  "checked": "2026-12-19"
+}

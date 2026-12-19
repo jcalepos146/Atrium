@@ -1,0 +1,295 @@
+{
+  "id": "ebible-dra-zacharias",
+  "kind": "public-domain-text",
+  "title": "The Prophecy of Zacharias (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/ZEC01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Book of\nZechariah\n\nZechariah 1\n\n1 In the eighth month, in the second year of king Darius, the word of the Lord came to Zacharias the son of Barachias, the son of Addo, the prophet, saying:\n\n2 The Lord hath been exceeding angry with your fathers.\n\n3 And thou shalt say to them: Thus saith the Lord of hosts: Turn ye to me, saith the Lord of hosts: and I will turn to you, saith the Lord of hosts.\n\n4 Be not as your fathers, to whom the former prophets have cried, saying: Thus saith the Lord of hosts: Turn ye from your evil ways, and from your wicked thoughts: but they did not give ear, neither did they hearken to me, saith the Lord.\n\n5 Your fathers, where are they? and the prophets, shall they live always?\n\n6 But yet my words, and my ordinances, which I gave in charge to my servants the prophets, did they not take hold of your fathers, and they returned, and said: As the Lord of hosts thought to do to us according to our ways, and according to our devices, so he hath done to us.\n\n7 In the four and twentieth day of the eleventh month which is called Sabath, in the second year of Darius, the word of the Lord came to Zacharias the son of Barachias, the son of Addo, the prophet, saying:\n\n8 I saw by night, and behold a man riding upon a red horse, and he stood among the myrtle trees, that were in the bottom: and behind him were horses, red, speckled, and white.\n\n9 And I said: What are these, my Lord? and the angel that spoke in me, said to me: I will shew thee what these are:\n\n10 A",
+  "sourceFileSha256": "59217d8d945008e9eb661cfacca3052d01c37c1a806897b569c3cfa4ef5e3291",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/ZEC01.htm",
+      "sha256": "a905d026508a7e356faa3cf04e4300b264e7aae90645d59c0b0bc93986780648",
+      "file": "data/sources/html-pages/ebible-dra-zacharias/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ZEC02.htm",
+      "sha256": "2774b6a6a8c7a924f17695c511e8b7ed9b86c759f9ace9fd550e76e8cbf56aa8",
+      "file": "data/sources/html-pages/ebible-dra-zacharias/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ZEC03.htm",
+      "sha256": "442f6b8fef2c703910de9e9b993fd287fbecd02ad752e3cbca17b6abca70f39b",
+      "file": "data/sources/html-pages/ebible-dra-zacharias/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ZEC04.htm",
+      "sha256": "43fb35b0782af181cfe1e31c6a3f0fd1009840f3695f088bf2ca12eabe896725",
+      "file": "data/sources/html-pages/ebible-dra-zacharias/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ZEC05.htm",
+      "sha256": "fff5281b0caf33da5dbbbc4648054f3c44b198abccbdd7698c8f56ed9ae14740",
+      "file": "data/sources/html-pages/ebible-dra-zacharias/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ZEC06.htm",
+      "sha256": "beca78f048937e2a517641ef83fd2604e15f93726ba35e91a73501b1fbac3f30",
+      "file": "data/sources/html-pages/ebible-dra-zacharias/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ZEC07.htm",
+      "sha256": "f4f824cc93a1bef17c28d1ffd94042bcfb66c87af92fc6b44ca41713676fb5bd",
+      "file": "data/sources/html-pages/ebible-dra-zacharias/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ZEC08.htm",
+      "sha256": "04d3a2266f6b2f0101fe09cd36936cf73c9fda73fb8666c9d32232d206d67ae7",
+      "file": "data/sources/html-pages/ebible-dra-zacharias/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ZEC09.htm",
+      "sha256": "bca0d43f140559bc562d81c3d4f57587490200a9cd5b8ae8973dd12510191bfa",
+      "file": "data/sources/html-pages/ebible-dra-zacharias/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ZEC10.htm",
+      "sha256": "8d6de134dedc4db83789c7f72c40866abf9e41238571f53eac5c5fa2c38802de",
+      "file": "data/sources/html-pages/ebible-dra-zacharias/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ZEC11.htm",
+      "sha256": "3e2268f4395971138601a4a5583ca6ca85b229a4178e7713badf2e68845dbdce",
+      "file": "data/sources/html-pages/ebible-dra-zacharias/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ZEC12.htm",
+      "sha256": "182f0e2228035e8cde0b9514a4e6300d937dc6c89b19f9edeb1af60698368c1d",
+      "file": "data/sources/html-pages/ebible-dra-zacharias/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ZEC13.htm",
+      "sha256": "0d70e2862caa61e62e9810de68451711e36246e8057975ee038799da84aa33c4",
+      "file": "data/sources/html-pages/ebible-dra-zacharias/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ZEC14.htm",
+      "sha256": "0332dd37bc19dcb0ddf6a273f977ef81cf8e45f42a4e649a2a197931f22b4890",
+      "file": "data/sources/html-pages/ebible-dra-zacharias/14.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 6505,
+    "unknown": 11,
+    "readRate": 0.9983,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Adadremmon",
+    "Hadrach",
+    "Hananeel",
+    "Helem",
+    "Holdai",
+    "Lord’s",
+    "Mageddon",
+    "Rogommelech",
+    "Sabath",
+    "Sarasar",
+    "king’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "PEOPHECY OF ZACH ARIAS.",
+      "to": "PROPHECY OF MALACHIAS.",
+      "words": 9285,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 6730,
+    "scanWords": 9285,
+    "matchedWords": 6518,
+    "agreement": 0.9685,
+    "sampleDifferences": [
+      {
+        "source": "to whom the former prophets have cried",
+        "scan": "to whom the for mer prophets have cried"
+      },
+      {
+        "source": "from your evil ways and from your",
+        "scan": "from your evil yays and from your"
+      },
+      {
+        "source": "neither did they hearken to me saith",
+        "scan": "neither did they heark en to me saith"
+      },
+      {
+        "source": "hold of your fathers and they returned",
+        "scan": "hold of your fa thers and they returned"
+      },
+      {
+        "source": "do to us according to our ways",
+        "scan": "do to us accord ing to our ways"
+      },
+      {
+        "source": "according to our devices so he hath",
+        "scan": "according to our de vices so he hath"
+      },
+      {
+        "source": "i saw by night and behold a",
+        "scan": "i saw by uight and behold a"
+      },
+      {
+        "source": "and i said what are these my",
+        "scan": "and i said viiat are these my"
+      },
+      {
+        "source": "said to me i will shew thee",
+        "scan": "said to me 1 will shew thee"
+      },
+      {
+        "source": "lord of hosts i am zealous for jerusalem",
+        "scan": "lord of hosts lam zealous for jerusalem"
+      },
+      {
+        "source": "zeal 15 and i am angry with",
+        "scan": "zeal 15 and 1 am angry with"
+      },
+      {
+        "source": "that have scattered juda and israel and",
+        "scan": "that have scattered ju da and israel and"
+      },
+      {
+        "source": "the land of juda to scatter it",
+        "scan": "the land of j uda to scatter it"
+      },
+      {
+        "source": "zechariah 2 1 and i lifted up my",
+        "scan": "gentiles and 1 lifted up my"
+      },
+      {
+        "source": "said to him run speak to this",
+        "scan": "said to him hun speak to this"
+      },
+      {
+        "source": "speak to this young man saying jerusalem",
+        "scan": "speak to this oung man saying jerusalem"
+      },
+      {
+        "source": "jerusalem shall be inhabited without walls by",
+        "scan": "jerusalem shall be in abited without walls by"
+      },
+      {
+        "source": "reason of the multitude of men and",
+        "scan": "reason of the mul titude of men and"
+      },
+      {
+        "source": "flee thou that dwellest with the daughter",
+        "scan": "flee thou that dvvellest with the daughter"
+      },
+      {
+        "source": "sion for behold i come and i",
+        "scan": "sion for behold 1 come and i"
+      },
+      {
+        "source": "this a brand plucked out of the",
+        "scan": "this a brand pluckt out of the"
+      },
+      {
+        "source": "clothed with filthy garments and he stood",
+        "scan": "clothed with filthy gar ments and he stood"
+      },
+      {
+        "source": "him saying take away the filthy garments",
+        "scan": "him saying take awajr the filthy garments"
+      },
+      {
+        "source": "with change of garments 5 and he",
+        "scan": "with change of gar ments 5 and he"
+      },
+      {
+        "source": "his head and clothed him with garments",
+        "scan": "his head and clotlied him with garments"
+      },
+      {
+        "source": "wilt walk in my ways and beep",
+        "scan": "wilt walk in iny ways and keep"
+      },
+      {
+        "source": "my ways and beep my charge thou",
+        "scan": "iny ways and keep my charge thou"
+      },
+      {
+        "source": "and shalt keep my courts and i",
+        "scan": "chap v keep iny courts and 1"
+      },
+      {
+        "source": "my courts and i will give thee",
+        "scan": "iny courts and 1 will give thee"
+      },
+      {
+        "source": "with thee 8 hear o jesus thou",
+        "scan": "with thee 8 lleotj o jesus thou"
+      },
+      {
+        "source": "thou high priest then and thy friends",
+        "scan": "thou high priest thou and thy triends"
+      },
+      {
+        "source": "then and thy friends that dwell before",
+        "scan": "thou and thy triends that dwell before"
+      },
+      {
+        "source": "men for behold i will bring my",
+        "scan": "men for behold will bking my"
+      },
+      {
+        "source": "behold i will bring my servant the",
+        "scan": "for behold will bking my servant the"
+      },
+      {
+        "source": "my servant the orient 9 for behold",
+        "scan": "my servant the okient 9 for behold"
+      },
+      {
+        "source": "hosts every man shell call his friend",
+        "scan": "hosts every man shall call his friend"
+      },
+      {
+        "source": "and under the fig tree zechariah 4",
+        "scan": "and under the hg tree chap iv"
+      },
+      {
+        "source": "spoke in me answered and said to",
+        "scan": "spoke in me an swered and said to"
+      },
+      {
+        "source": "of zorobabel these are the seven eyes",
+        "scan": "of zorobabel these arc the seven eyes"
+      },
+      {
+        "source": "thereof 12 and i answered again and",
+        "scan": "thereof 12 and 1 answered again and"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "ee82839f0c7ecd9e906365e898471b72da7a9d516be581e460ceecfd0212d7f6",
+  "bytes": 34596,
+  "checked": "2026-12-18"
+}

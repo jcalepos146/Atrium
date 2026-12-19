@@ -1,0 +1,396 @@
+{
+  "id": "ebible-dra-acts",
+  "kind": "public-domain-text",
+  "title": "The Acts of the Apostles (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/ACT01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Acts of the Apostles\n\nActs 1\n\n1 The former treatise I made, O Theophilus, of all things which Jesus began to do and to teach,\n\n2 Until the day on which, giving commandments by the Holy Ghost to the apostles whom he had chosen, he was taken up.\n\n3 To whom also he shewed himself alive after his passion, by many proofs, for forty days appearing to them, and speaking of the kingdom of God.\n\n4 And eating together with them, he commanded them, that they should not depart from Jerusalem, but should wait for the promise of the Father, which you have heard (saith he) by my mouth.\n\n5 For John indeed baptized with water, but you shall be baptized with the Holy Ghost, not many days hence.\n\n6 They therefore who were come together, asked him, saying: Lord, wilt thou at this time restore again the kingdom to Israel?\n\n7 But he said to them: It is not for you to know the times or moments, which the Father hath put in his own power:\n\n8 But you shall receive the power of the Holy Ghost coming upon you, and you shall be witnesses unto me in Jerusalem, and in all Judea, and Samaria, and even to the uttermost part of the earth.\n\n9 And when he had said these things, while they looked on, he was raised up: and a cloud received him out of their sight.\n\n10 And while they were beholding him going up to heaven, behold two men stood by them in white garments.\n\n11 Who also said: Ye men of Galilee, why stand you looking up to heaven? This Jesus who is taken up from you into heaven, shall so come, as yo",
+  "sourceFileSha256": "20a24abc804be3c174b499e14e42684fbccc48d4dfc078897b02e5c02eff6077",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/ACT01.htm",
+      "sha256": "f5f02190d64a9d6f02f0093684c46b5117dd2ab245743b11a22afe3944a19783",
+      "file": "data/sources/html-pages/ebible-dra-acts/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT02.htm",
+      "sha256": "3f9a81985eeaeb8f8bd00212d04639c91deb2e66ea54650b84ee4c2eead959c9",
+      "file": "data/sources/html-pages/ebible-dra-acts/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT03.htm",
+      "sha256": "5c839e4c0d97b7cf7ce38db032f9c848a0866e3d04472434dd9eba48daf5d9ee",
+      "file": "data/sources/html-pages/ebible-dra-acts/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT04.htm",
+      "sha256": "98fc58b10f92c2471dd43e16ff67c6b32fefd4d32eaaf0e76c9fcce25468e3a9",
+      "file": "data/sources/html-pages/ebible-dra-acts/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT05.htm",
+      "sha256": "4795421d78095a775d9daddace8951c0bcbcae77fb0a4582dbcbeda681a9a773",
+      "file": "data/sources/html-pages/ebible-dra-acts/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT06.htm",
+      "sha256": "1592cd3942bc3464547d717e7eda64c7735615f8a87cc33319890ed5ffcad2af",
+      "file": "data/sources/html-pages/ebible-dra-acts/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT07.htm",
+      "sha256": "a28b9aed468ebe2d04fcfaf89e699cf1f6c2d0e228326c8faaee19cbd5c54aa2",
+      "file": "data/sources/html-pages/ebible-dra-acts/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT08.htm",
+      "sha256": "8ac3ee01f89e24298be43bcd68830948ae21edbbca41992c9d7e90bffe4b7491",
+      "file": "data/sources/html-pages/ebible-dra-acts/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT09.htm",
+      "sha256": "282ed30057e8b4b7f201028b8db4b019e889869eff2ab1ed3e0916c310414fc7",
+      "file": "data/sources/html-pages/ebible-dra-acts/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT10.htm",
+      "sha256": "e0e3bba49f9566747116dd6c0d3ad3e70e4ecb8e7a89e7111f10a9b74bde6be8",
+      "file": "data/sources/html-pages/ebible-dra-acts/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT11.htm",
+      "sha256": "a391b63bdf4279ebab10b0201052675547a969d843ec9dc19eef5e6659cae595",
+      "file": "data/sources/html-pages/ebible-dra-acts/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT12.htm",
+      "sha256": "65a05f636b8b86cc5d8010d24d6e76afdecf18a53027a90945e5fdf06771da3c",
+      "file": "data/sources/html-pages/ebible-dra-acts/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT13.htm",
+      "sha256": "dac287aafb21119747f3e893843290eea4d8455362c19577e635fbe0795fbc6b",
+      "file": "data/sources/html-pages/ebible-dra-acts/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT14.htm",
+      "sha256": "e03876bc153626fea84e904d71d51c5fab07942b055161082f7f99851a581155",
+      "file": "data/sources/html-pages/ebible-dra-acts/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT15.htm",
+      "sha256": "a08b7159b2f9e76843f95734629a34e221769ab073ace05154f92f798034cc7f",
+      "file": "data/sources/html-pages/ebible-dra-acts/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT16.htm",
+      "sha256": "ea5d0028bb03ad3ceec12f281da43184356e61725f05d09cd0e740d18929a848",
+      "file": "data/sources/html-pages/ebible-dra-acts/16.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT17.htm",
+      "sha256": "225abfae7455bbefe25cd5e227802b8c97ae53eb84e16405383f9c0be3dc80b4",
+      "file": "data/sources/html-pages/ebible-dra-acts/17.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT18.htm",
+      "sha256": "a48c5f9f5c82eced4d69c3633db0242c785c44df8dc0480316fb8f249e0f72b8",
+      "file": "data/sources/html-pages/ebible-dra-acts/18.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT19.htm",
+      "sha256": "9bac5394e1ae1a6912b307fb16a0adbbe61b25ee59f33797ab7ef37276b5120c",
+      "file": "data/sources/html-pages/ebible-dra-acts/19.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT20.htm",
+      "sha256": "74ddebe6e29465f625c265ea3ac24465ed383ec9f6ffb292451d1d9c4428539f",
+      "file": "data/sources/html-pages/ebible-dra-acts/20.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT21.htm",
+      "sha256": "f6e511258a4acdb25c38c10470b5d9d92cb41dead5209fb68df49030521c68ea",
+      "file": "data/sources/html-pages/ebible-dra-acts/21.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT22.htm",
+      "sha256": "b04724eb5902a3932e612d54b5ad8871d9707a3a0aca434c20a57d8745e3dd45",
+      "file": "data/sources/html-pages/ebible-dra-acts/22.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT23.htm",
+      "sha256": "3dcf280b4150913ed0dfb30d229bede91f577983d1a204feaef2e616ae3baa30",
+      "file": "data/sources/html-pages/ebible-dra-acts/23.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT24.htm",
+      "sha256": "40dbb7407603f1c7802d1f963cd3391d8d3fc02588a9d898a6f03c4b94c93a11",
+      "file": "data/sources/html-pages/ebible-dra-acts/24.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT25.htm",
+      "sha256": "8064d0d5733b3676b6b77ccb6d842509bcfd5aa327782ad9699b150c5ce054bf",
+      "file": "data/sources/html-pages/ebible-dra-acts/25.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT26.htm",
+      "sha256": "34cb62d0d25b21c4413c92f30e9d742545b49bae0bda5f233c70fe07fc4add91",
+      "file": "data/sources/html-pages/ebible-dra-acts/26.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT27.htm",
+      "sha256": "71a2ae22cc75c04dfc3cf8df6ce6e38d09f9ccf28b6b6535b3df783bf853373a",
+      "file": "data/sources/html-pages/ebible-dra-acts/27.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ACT28.htm",
+      "sha256": "9f03b294b376eb26b2b8d362b28fc843c7e2f744342ab02813acceb7849cbd15",
+      "file": "data/sources/html-pages/ebible-dra-acts/28.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 24048,
+    "unknown": 42,
+    "readRate": 0.9983,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Adria",
+    "Amphipolis",
+    "Antipatris",
+    "Asson",
+    "Attalia",
+    "Bythynia",
+    "Caesar’s",
+    "Cauda",
+    "Cenchrae",
+    "Euroaquilo",
+    "Herod’s",
+    "Jason’s",
+    "John’s",
+    "Jupiter’s",
+    "Lycaonian",
+    "Manahen",
+    "Mnason",
+    "Niger",
+    "Peter’s",
+    "Pharao’s",
+    "Portius",
+    "Prochorus",
+    "Rempham",
+    "Salamina",
+    "Salmone",
+    "Sceva",
+    "Simon’s",
+    "Sopater",
+    "Sosthenes",
+    "Stait",
+    "Stephen’s",
+    "Thalassa",
+    "Theodas",
+    "companied",
+    "father’s",
+    "health’s",
+    "king’s",
+    "men’s",
+    "name’s",
+    "sister’s",
+    "tentmakers",
+    "undergirding"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "ACTS OF THE APOSTLES.",
+      "to": "EPISTLE OF ST. PAUL THE APOSTLE TO THE ROMANS.",
+      "words": 27817,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 25080,
+    "scanWords": 27817,
+    "matchedWords": 24139,
+    "agreement": 0.9625,
+    "sampleDifferences": [
+      {
+        "source": "the acts of the",
+        "scan": "acts of the"
+      },
+      {
+        "source": "on which giving commandments by the holy",
+        "scan": "on which giving com mandments by the holy"
+      },
+      {
+        "source": "they should not depart from jerusalem but",
+        "scan": "they should not de part from jeruvialem but"
+      },
+      {
+        "source": "not depart from jerusalem but should wait",
+        "scan": "de part from jeruvialem but shoidd wait"
+      },
+      {
+        "source": "from jerusalem but should wait for the",
+        "scan": "from jeruvialem but shoidd wait for the"
+      },
+      {
+        "source": "days hence 6 they therefore who were",
+        "scan": "days hence 6 the therefore who were"
+      },
+      {
+        "source": "witnesses unto me in jerusalem and in",
+        "scan": "witnesses unto me m jerusalem and in"
+      },
+      {
+        "source": "even to the uttermost part of the",
+        "scan": "even to the utter most part of the"
+      },
+      {
+        "source": "iniquity and being hanged burst asunder in",
+        "scan": "iniquity and being hange burst asunder in"
+      },
+      {
+        "source": "midst and all his bowels gushed out 19",
+        "scan": "midst and all lu s l owels gushed out 19"
+      },
+      {
+        "source": "to all the inhabitants of jerusalem so",
+        "scan": "to all the in habitants of jerusalem so"
+      },
+      {
+        "source": "and let there be none to dwell",
+        "scan": "and let there he none to dwell"
+      },
+      {
+        "source": "therein and his bishopric let another take",
+        "scan": "therein and his bishoprick let another take"
+      },
+      {
+        "source": "barsabas who was surnamed justus and matthias",
+        "scan": "barsabas who was siu named justus and matthias"
+      },
+      {
+        "source": "judas hath by transgression fallen that he",
+        "scan": "judas hath by trans gression fallen that he"
+      },
+      {
+        "source": "accomplished they were all together in one",
+        "scan": "accomplished they were au together in one"
+      },
+      {
+        "source": "they were sitting 3 and there appeared",
+        "scan": "they were sitting o and there appeared"
+      },
+      {
+        "source": "together and were confounded in mind because",
+        "scan": "together and were con founded in mind because"
+      },
+      {
+        "source": "all amazed and wondered saying behold are",
+        "scan": "all amazed and wonder ed saying behold are"
+      },
+      {
+        "source": "10 phrygia and pamphylia egypt and the",
+        "scan": "10 phrygia and pamphilia egypt and the"
+      },
+      {
+        "source": "the parts of libya about cyrene and",
+        "scan": "the parts of ly bia about cyrene and"
+      },
+      {
+        "source": "and strangers of rome 11 jews also",
+        "scan": "and strangers of borne 11 j ews"
+      },
+      {
+        "source": "of rome 11 jews also and proselytes",
+        "scan": "of borne 11 j ews also and proselytes"
+      },
+      {
+        "source": "and arabians we have heard them speak",
+        "scan": "and arabians we nave heard them speak"
+      },
+      {
+        "source": "astonished and wondered saying one to another",
+        "scan": "astonished and wondered saymg one to another"
+      },
+      {
+        "source": "that dwell in jerusalem be this known",
+        "scan": "that dwell in je rusmem be this known"
+      },
+      {
+        "source": "not drunk as you suppose seeing it is",
+        "scan": "not drunk as yo sup pose seeing it is"
+      },
+      {
+        "source": "is but the third hour of the",
+        "scan": "is but the timd hour of the"
+      },
+      {
+        "source": "prophet joel 17 and it shall come",
+        "scan": "prophet joel 17 a ia it shall come"
+      },
+      {
+        "source": "in the last days saith the lord i",
+        "scan": "in the last daps sail h the lord i"
+      },
+      {
+        "source": "the lord i will pour out of",
+        "scan": "the lord i ivill pour out of"
+      },
+      {
+        "source": "pour out of my spirit upon all flesh",
+        "scan": "pour out of mp opirit upon all flesh"
+      },
+      {
+        "source": "all flesh and your sons and your",
+        "scan": "all flesh and pour sons and pour"
+      },
+      {
+        "source": "your sons and your daughters shall prophesy",
+        "scan": "pour sons and pour daughters shall prophesy"
+      },
+      {
+        "source": "see visions and your old men shall",
+        "scan": "see visions and pour old men shall"
+      },
+      {
+        "source": "dream dreams 18 and upon my servants",
+        "scan": "dream dreams 18 jlnd upon my servants"
+      },
+      {
+        "source": "servants indeed and upon my handmaids will",
+        "scan": "servants indeed and up on my handmaids will"
+      },
+      {
+        "source": "handmaids will i pour out in those",
+        "scan": "handmaids will i pov r out in those"
+      },
+      {
+        "source": "and the moon into blood before the",
+        "scan": "and the moon mto blood before the"
+      },
+      {
+        "source": "before the great and manifest day of",
+        "scan": "before the great aaia manifest day of"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "e3c744d453a1f5e913b911c5d591262362a357cdcd0c5a58817c3cc75951c889",
+  "bytes": 133541,
+  "checked": "2026-12-19"
+}

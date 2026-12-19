@@ -1,0 +1,38 @@
+{
+  "id": "pg-17611-r2",
+  "kind": "public-domain-text",
+  "title": "Summa Theologica, Part I (Prima Pars) From the Complete American Edition",
+  "author": "Thomas Aquinas",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/summatheologi01thom",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-17611-r2",
+  "derivedFrom": {
+    "edition": "pg-17611",
+    "text": "data/texts/pg-17611.txt",
+    "sha256": "c9443221a31768991db4bbe37e6ed035b278143a6728af64dc8ba0cf8e79154d",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "c9443221a31768991db4bbe37e6ed035b278143a6728af64dc8ba0cf8e79154d",
+  "iaWitness": {
+    "identifier": "summatheologi01thom",
+    "url": "https://archive.org/details/summatheologi01thom",
+    "year": 1922,
+    "publisher": "London: R. & T. Washbourne; Burns Oates & Washbourne, 1922",
+    "ocrSha256": "96551f554e164c5d0666993b17b75c347805db2091a86782f78d56da42216812",
+    "titlePageLeaf": "n8",
+    "printingNote": "London: R. & T. Washbourne; Burns Oates & Washbourne, 1922. Part I, five volumes: volume 1 is R. & T. Washbourne 1911, volumes 2 to 5 are Burns Oates & Washbourne 1921 and 1922."
+  },
+  "collation": {
+    "agreement": 0.9465,
+    "agreementHyphensJoined": 0.953,
+    "sourceWords": 502413,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-17611.json"
+  },
+  "sourceNotice": "Produced by Sandra K. Perry, with corrections and\nsupplementation by David McClamrock\n\n\n\n\n\n\nST. THOMAS AQUINAS\n\nSUMMA THEOLOGICA\n\nPART I (\"Prima Pars\")\n\nTranslated by\nFathers of the English Dominican Province\n\nBENZIGER BROTHERS\nNEW YORK\n_______________________\n\nDEDICATION\n\nTo the Blessed Virgin\nMary Immaculate\nSeat of Wisdom\n_______________________\n\nNOTE TO THIS ELECTRONIC EDITION\n\nThe text of this electronic edition was originally produced by Sandra\nK. Perry, Perrysburg, Ohio, and made available through the Christian\nClassics Ethereal Library <http://www.ccel.org>. I have eliminated\nunnecessary formatting in the text, corrected some errors in\ntranscription, and added the dedication, tables of contents,\nPrologue, and the numbers of the questions and articles, as they\nappeared in the printed translation published by Benziger Brothers.\nEach article is now designated by part, question number, and article\nnumber in brackets, like this:\n\n> SECOND ARTICLE [I, Q. 49, Art. 2]\n\n> Whether the Supreme Good, God, Is the Cause of Evil?\n\nIn a few places, where obvious errors appeared in the Benziger\nBrothers edition, I have corrected them by reference to a Latin text\nof the _Summa._ These corrections are indicated by English text in\nbrackets. For example, in Part I, Question 45, Article 2, the first\nsentence in the Benziger Brothers edition begins: \"Not only is it\nimpossible that anything should be created by God....\" By reference\nto the Latin, \"non solum _non_ est impossibile a Deo aliqui",
+  "removedFromBody": [],
+  "sha256": "0ab70a9734009793ac3b0ebfcb484d5200a01a3d81f970d8e0ea3006806f65f9",
+  "bytes": 2838573,
+  "checked": "2026-12-17"
+}

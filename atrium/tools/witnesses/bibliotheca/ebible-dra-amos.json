@@ -1,0 +1,269 @@
+{
+  "id": "ebible-dra-amos",
+  "kind": "public-domain-text",
+  "title": "The Prophecy of Amos (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/AMO01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Book of\nAmos\n\nAmos 1\n\n1 The words of Amos, who was among herdsmen of Thecua: which he saw concerning Israel in the days of Ozias king of Juda, and in the days of Jeroboam the son of Joas king of Israel two years before the earthquake.\n\n2 And he said: The Lord will roar from Sion, and utter his voice from Jerusalem: and the beautiful places of the shepherds have mourned, and the top of Carmel is withered.\n\n3 Thus saith the Lord: For three crimes of Damascus, and for four I will not convert it: because they have thrashed Galaad with iron wains.\n\n4 And I will send a fire into the house of Azael, and it shall devour the houses of Benadad.\n\n5 And I will break the bar of Damascus: and I will cut off the inhabitants from the plain of the idol, and him that holdeth the sceptre from the house of pleasure: and the people of Syria shall be carried away to Cyrene, saith the Lord.\n\n6 Thus saith the Lord: For three crimes of Gaza, and for four I will not convert it: because they have carried away a perfect captivity to shut them up in Edom.\n\n7 And I will send a fire on the wall of Gaza, and it shall devour the houses thereof.\n\n8 And I will cut off the inhabitant from Azotus, and him that holdeth the sceptre from Ascalon: and I will turn my hand against Accaron, and the rest of the Philistines shall perish, saith the Lord God.\n\n9 Thus saith the Lord: For three crimes of Tyre, and for four I will not convert it: because they have shut up an entire captivity in Edom, and have not remember",
+  "sourceFileSha256": "1d8517deaedd80f618a74b1cdfc2d2f6245e570cc2e2f862a166941a463cfc69",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/AMO01.htm",
+      "sha256": "853c77f890511d28f58dcdf845c82f5fd8b2f8700c931444689a97aba7012cb8",
+      "file": "data/sources/html-pages/ebible-dra-amos/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/AMO02.htm",
+      "sha256": "88f294eec5fa9ebe2a07591c0e4091471174a5a77db9b8d5f08858652b1b4ec9",
+      "file": "data/sources/html-pages/ebible-dra-amos/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/AMO03.htm",
+      "sha256": "1369d484e126d3f1c5d945045a2a8768db7efe47cf64210782ad6df8f25690f7",
+      "file": "data/sources/html-pages/ebible-dra-amos/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/AMO04.htm",
+      "sha256": "50874fe6297f06859eba4d6936faba1acf913025cdb49be656fb1dbc7635c3f4",
+      "file": "data/sources/html-pages/ebible-dra-amos/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/AMO05.htm",
+      "sha256": "84f2b486fc2763b489ec833c8f128c94ff58590434188ca7b903f1008cd70339",
+      "file": "data/sources/html-pages/ebible-dra-amos/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/AMO06.htm",
+      "sha256": "c140984d4bfa91052a130c3ba01226db46671634c01663e7ce008827373b5e4c",
+      "file": "data/sources/html-pages/ebible-dra-amos/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/AMO07.htm",
+      "sha256": "b5befecea2252c704b97bb1683de622e3a000fa4d674ba310828b269d531ce33",
+      "file": "data/sources/html-pages/ebible-dra-amos/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/AMO08.htm",
+      "sha256": "ec93698e136a6498212489db3b0051ad65b865a2802ae7fabab363de78f3f22b",
+      "file": "data/sources/html-pages/ebible-dra-amos/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/AMO09.htm",
+      "sha256": "eec9756cb5fccc7547492be7cc02cf0e7ff783be50f0701f8b35a70e019a5610",
+      "file": "data/sources/html-pages/ebible-dra-amos/09.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 4245,
+    "unknown": 10,
+    "readRate": 0.9976,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Azael",
+    "Benadad",
+    "Bosra",
+    "Carioth",
+    "Chalane",
+    "Melchom",
+    "Rabba",
+    "man’s",
+    "screaketh",
+    "withholden"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "PROPHECY OF AMOS.",
+      "to": "PROPHECY OF ABDIAS.",
+      "words": 5376,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 4401,
+    "scanWords": 5376,
+    "matchedWords": 4239,
+    "agreement": 0.9632,
+    "sampleDifferences": [
+      {
+        "source": "the book of amos amos",
+        "scan": "prophecy of amos mos"
+      },
+      {
+        "source": "houses of benadad 5 and i will",
+        "scan": "houses of benadad 6 and i will"
+      },
+      {
+        "source": "carried away to cyrene saith the lord",
+        "scan": "carried away to gy rene saith the lord"
+      },
+      {
+        "source": "edom 7 and i will send a",
+        "scan": "edom 7 and 1 will send a"
+      },
+      {
+        "source": "thereof 8 and i will cut off",
+        "scan": "thereof 8 and 1 will cut off"
+      },
+      {
+        "source": "i will turn my hand against accaron",
+        "scan": "i will turn ray hand h a"
+      },
+      {
+        "source": "rest of the philistines shall perish saith",
+        "scan": "rest of the philis tines shall perish saith"
+      },
+      {
+        "source": "not remembered the covenant of brethren 10",
+        "scan": "not remembered the co venant of brethren 10"
+      },
+      {
+        "source": "brethren 10 and i will send a",
+        "scan": "brethren 10 and 1 will send a"
+      },
+      {
+        "source": "the houses thereof 11 thus saith the",
+        "scan": "the houses thereof 1 1 thus saith the"
+      },
+      {
+        "source": "sword and hath cast off all pity and",
+        "scan": "sword and hath castoff all pity and"
+      },
+      {
+        "source": "the end 12 i will send a",
+        "scan": "the end 12 1 will send a"
+      },
+      {
+        "source": "the houses of bosra 13 thus saith",
+        "scan": "the houses of bosia 13 thus saith"
+      },
+      {
+        "source": "because he hath ripped up the women",
+        "scan": "because he hath ript up the women"
+      },
+      {
+        "source": "of galaad to enlarge his border 14",
+        "scan": "of galaad to en large his border 14"
+      },
+      {
+        "source": "devour the houses thereof with shouting in",
+        "scan": "devour the houses there of with shouting in"
+      },
+      {
+        "source": "and i will seed a fire into",
+        "scan": "and i will send a fire into"
+      },
+      {
+        "source": "the sound of the trumpet 3 and",
+        "scan": "the sound of tho trumpet 3 and"
+      },
+      {
+        "source": "trumpet 3 and i will cut off",
+        "scan": "trumpet 3 and 1 will cut off"
+      },
+      {
+        "source": "midst thereof and will slay all his",
+        "scan": "midst thereof and wdll slay all his"
+      },
+      {
+        "source": "princes with him saith the lord 4",
+        "scan": "princes with him saitn the lord 4"
+      },
+      {
+        "source": "for four i will not convert him",
+        "scan": "for four i wilt not convert him"
+      },
+      {
+        "source": "walked 5 and i will send a",
+        "scan": "walked 5 and 1 will send a"
+      },
+      {
+        "source": "young woman to profane my holy name",
+        "scan": "young woman to pro fane my holy name"
+      },
+      {
+        "source": "and drank the wine of the condemned",
+        "scan": "and drank the yine of the condemned"
+      },
+      {
+        "source": "strong as an oak and i destroyed",
+        "scan": "strong as an oali and i destroyed"
+      },
+      {
+        "source": "that you might possess the land of",
+        "scan": "that you might pos sess the land of"
+      },
+      {
+        "source": "amorrhite 11 and i raised up of",
+        "scan": "amorrhite 11 and 1 raised up of"
+      },
+      {
+        "source": "your sons for prophets and of your",
+        "scan": "your sons for pro phets and of your"
+      },
+      {
+        "source": "wine to the nazarites and command the",
+        "scan": "wine to the na zarites and command the"
+      },
+      {
+        "source": "not 13 behold i will screak under",
+        "scan": "not 13 behold 1 will screak under"
+      },
+      {
+        "source": "you only have i known of all",
+        "scan": "you only have 1 known of all"
+      },
+      {
+        "source": "of all the families of the earth",
+        "scan": "of all the fami lies of the earth"
+      },
+      {
+        "source": "his servants the prophets 8 the lion",
+        "scan": "his servants the pro phets 8 the lion"
+      },
+      {
+        "source": "upon the mountains of samaria and behold",
+        "scan": "upon the mountains ot samaria and behold"
+      },
+      {
+        "source": "them that suffer oppression in the inner",
+        "scan": "them that suffer oppres sion in the inner"
+      },
+      {
+        "source": "lord storing up iniquity and robberies in",
+        "scan": "lord storing up ini quity and robberies in"
+      },
+      {
+        "source": "in the couch of damascus 13 hear",
+        "scan": "in the couch ot damascus 13 hear"
+      },
+      {
+        "source": "the day when i shall begin to",
+        "scan": "the day when 1 shall begin to"
+      },
+      {
+        "source": "houses shall be destroyed saith the lord",
+        "scan": "houses shall be de stroyed saith the lord"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "8d661ec8df7847b8838f94cf3382e99cfd504468a31e4ec39da55af78b26e487",
+  "bytes": 23026,
+  "checked": "2026-12-18"
+}

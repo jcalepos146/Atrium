@@ -1,0 +1,180 @@
+{
+  "id": "ebible-dra-titus",
+  "kind": "public-domain-text",
+  "title": "The Epistle of St. Paul to Titus (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/TIT01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "Paul’s Letter to Titus\n\nTitus 1\n\n1 Paul, a servant of God, and an apostle of Jesus Christ, according to the faith of the elect of God and the acknowledging of the truth, which is according to godliness:\n\n2 Unto the hope of life everlasting, which God, who lieth not, hath promised before the times of the world:\n\n3 But hath in due times manifested his word in preaching, which is committed to me according to the commandment of God our Saviour:\n\n4 To Titus my beloved son, according to the common faith, grace and peace from God the Father, and from Christ Jesus our Saviour.\n\n5 For this cause I left thee in Crete, that thou shouldest set in order the things that are wanting, and shouldest ordain priests in every city, as I also appointed thee:\n\n6 If any be without crime, the husband of one wife, having faithful children, not accused of riot, or unruly.\n\n7 For a bishop must be without crime, as the steward of God: not proud, not subject to anger, not given to wine, no striker, not greedy of filthy lucre:\n\n8 But given to hospitality, gentle, sober, just, holy, continent:\n\n9 Embracing that faithful word which is according to doctrine, that he may be able to exhort in sound doctrine, and to convince the gainsayers.\n\n10 For there are also many disobedient, vain talkers, and seducers: especially they who are of the circumcision:\n\n11 Who must be reproved, who subvert whole houses, teaching things which they ought not, for filthy lucre’s sake.\n\n12 One of them a prophet of their own, said, ",
+  "sourceFileSha256": "36866d87846b696680cfb2b2c90938e3d36fd9c67057227f3af976c0d81be0a3",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/TIT01.htm",
+      "sha256": "2a161001c6d07ca755f3dfecd0fa37bee803d0b96098f83d8840a7ef7de60ea1",
+      "file": "data/sources/html-pages/ebible-dra-titus/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/TIT02.htm",
+      "sha256": "85e153e7d1c6a6677673085f37d010b3593cf63e21ad1624b1bbde4fdf2a5a03",
+      "file": "data/sources/html-pages/ebible-dra-titus/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/TIT03.htm",
+      "sha256": "be339d985d5988f3d4b7f9debe0bcaddb7a0ebd4ad2f7b0868a1cf6a7a566d46",
+      "file": "data/sources/html-pages/ebible-dra-titus/03.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 918,
+    "unknown": 3,
+    "readRate": 0.9967,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Cretians",
+    "Paul’s",
+    "lucre’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "EPISTLE OE ST. PAUL TO TITUS.",
+      "to": "EPISTLE OF ST. PAUL TO PHILEMON.",
+      "words": 1240,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 967,
+    "scanWords": 1240,
+    "matchedWords": 926,
+    "agreement": 0.9576,
+    "sampleDifferences": [
+      {
+        "source": "pauls letter to titus titus",
+        "scan": "epistle oe st paul to titus st"
+      },
+      {
+        "source": "christ jesus our saviour 5 for this",
+        "scan": "christ jesus our sa viour 5 for this"
+      },
+      {
+        "source": "for this cause i left thee in",
+        "scan": "for this cause 1 left thee in"
+      },
+      {
+        "source": "crete that thou shouldest set in order the",
+        "scan": "crete that thou shouldestset in order the"
+      },
+      {
+        "source": "for there are also many disobedient vain",
+        "scan": "for there are many disooedient vain"
+      },
+      {
+        "source": "are also many disobedient vain talkers and",
+        "scan": "there are many disooedient vain talkers and"
+      },
+      {
+        "source": "seducers especially they who are of the circumcision",
+        "scan": "seducers especially they of the circumcision"
+      },
+      {
+        "source": "12 one of them a prophet of",
+        "scan": "12 one of tnem said a prophet of"
+      },
+      {
+        "source": "of their own said the cretians are",
+        "scan": "of their own the cretians are"
+      },
+      {
+        "source": "always liars evil beasts slothful bellies 13",
+        "scan": "always liars evil bea slothful bellies 13"
+      },
+      {
+        "source": "is true wherefore rebuke them sharply that",
+        "scan": "is true wherefore re buke them sharply that"
+      },
+      {
+        "source": "deny him being abominable and incredulous and",
+        "scan": "deny him being abomi nable and incredulous and"
+      },
+      {
+        "source": "given to much wine teaching well 4",
+        "scan": "given to much win teaching well 4"
+      },
+      {
+        "source": "the house gentle obedient to their husbands",
+        "scan": "the house gentle obe ment to their husbands"
+      },
+      {
+        "source": "god be not blasphemed 6 young men",
+        "scan": "god be not blas phemed 6 young men"
+      },
+      {
+        "source": "sound word that can not be blamed that",
+        "scan": "sound word that cannot be blamed that"
+      },
+      {
+        "source": "but in all things shewing good fidelity that",
+        "scan": "but in all thing s snew ing good fidelity that"
+      },
+      {
+        "source": "our saviour in all things 11 for",
+        "scan": "our saviour in au things n 1"
+      },
+      {
+        "source": "all things 11 for the grace of",
+        "scan": "chap i 11 eor the grace of"
+      },
+      {
+        "source": "us that denying ungodliness and worldly desires",
+        "scan": "us that denying ungodli ness and worldly desires"
+      },
+      {
+        "source": "blessed hope and coming of the glory",
+        "scan": "blessed hope and com ing of the glory"
+      },
+      {
+        "source": "and exhort and rebuke with all authority",
+        "scan": "and exhort and re buke with all authority"
+      },
+      {
+        "source": "and envy hateful and hating one another",
+        "scan": "and envy hateful hating one another"
+      },
+      {
+        "source": "poured forth upon us abundantly through jesus",
+        "scan": "poured forth upon ua abundantly through jesus"
+      },
+      {
+        "source": "hope of life everlasting 8 it is",
+        "scan": "hope of life ever lasting 8 it is"
+      },
+      {
+        "source": "foolish questions and genealogies and contentions and",
+        "scan": "foolish questions and gene alogies and contentions and"
+      },
+      {
+        "source": "send to thee artemas or tychicus make",
+        "scan": "send to thee artemus or tychicus make"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "70d91789e9b3a0a0db3f65fd1e600195dc7fbc2a06197b96412222ca68a454ad",
+  "bytes": 6165,
+  "checked": "2026-12-19"
+}

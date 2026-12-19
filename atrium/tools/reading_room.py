@@ -30,6 +30,12 @@ def install(root, out):
                 s=re.sub(r'<link\b[^>]*(?:fonts\.googleapis\.com|fonts\.gstatic\.com)[^>]*>','',s)
                 # Fragment-only navigation should stay in the reading room's shell.
                 s=s.replace('href="/"','href="'+prefix+'"')
+            if str(rel)=='index.html':
+                # The legacy renderer and current native corpus are separate. Link the latter explicitly.
+                native=prefix.removesuffix('bibliotheca/')+'#/apps/bc'
+                banner='<p style="padding:0.8rem;text-align:center"><a href="'+native+'">Browse the refreshed Bibliotheca corpus in Atrium</a></p>'
+                s,n=re.subn(r'(<body(?:\s[^>]*)?>)',lambda m:m.group(1)+banner,s,count=1)
+                if n!=1:raise ValueError('Missing reading-room body')
             if rel.name=='app.js' and len(rel.parts)==1:
                 s=s.replace("var p=u.pathname.replace(",f"var p=(u.pathname.startsWith('{prefix}')?u.pathname.slice({len(prefix)}):u.pathname).replace(")
                 s=s.replace("location.pathname!=='/'",f"location.pathname!=='{prefix}'")

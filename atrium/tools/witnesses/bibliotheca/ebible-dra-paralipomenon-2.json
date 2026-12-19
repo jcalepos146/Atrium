@@ -1,0 +1,468 @@
+{
+  "id": "ebible-dra-paralipomenon-2",
+  "kind": "public-domain-text",
+  "title": "The Second Book of Paralipomenon (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/2CH01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Second Book of Chronicles\n\n2 Chronicles 1\n\n1 And Solomon the son of David was strengthened in his kingdom, and the Lord his God was with him, and magnified him to a high degree.\n\n2 And Solomon gave orders to all Israel, to the captains of thousands, and of hundreds, and to the rulers, and to the judges of all Israel, and the heads of the families:\n\n3 And he went with all the multitude to the high place of Gabaon, where was the tabernacle of the covenant of the Lord, which Moses the servant of God made, in the wilderness.\n\n4 For David had brought the ark of God from Cariathiarim to the place, which he had prepared for it, and where he had pitched a tabernacle for it, that is, in Jerusalem.\n\n5 And the altar of brass, which Beseleel the son of Uri the son of Hur had made, was there before the tabernacle of the Lord: and Solomon and all the assembly sought it:\n\n6 And Solomon went up thither to the brazen altar, before the tabernacle of the covenant of the Lord, and offered up on it a thousand victims.\n\n7 And behold that night God appeared to him, saying: Ask what thou wilt that I should give thee.\n\n8 And Solomon said to God: Thou hast shewn great kindness to my father David: and hast made me king in his stead.\n\n9 Now therefore, O Lord God, let thy word be fulfilled, which thou hast promised to David my father: for thou hast made me king over thy great people, which is as innumerable as the dust of the earth.\n\n10 Give me wisdom and knowledge that I may come in and go out befor",
+  "sourceFileSha256": "cf16570bbe565bdb7752207e0044d12e8112d2786c66bde1283dd306c253ffb4",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/2CH01.htm",
+      "sha256": "ed12bd1e29d66ab1e061c54c1dc04fee8a2a4aba02757f6ad9cbcd161b8a95d4",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH02.htm",
+      "sha256": "85888840744fb27506c5c675cf58b3cef2dd7810f7c70018967a006fdb41abbd",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH03.htm",
+      "sha256": "dd29cfb6b798a116bff629bba16761ac2c85a4666bae495c2564f7dcd31e1107",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH04.htm",
+      "sha256": "4bfc1dce74b5790adda97731d1a59347c4cfd084fa3931c6f94661df06eae899",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH05.htm",
+      "sha256": "8792b674abdb1b539f74c7fb8fc2e2582487ae4666266bab2054fd680ab797ce",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH06.htm",
+      "sha256": "2890a6dd297ecd0d786fa04b131d978b9ef0fea7d26b8ac6e99aa9c2f462e6d1",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH07.htm",
+      "sha256": "c7494a295a4a589702f20d4ddbcd8d100fa49ed40e099588174e152b8c4cf88a",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH08.htm",
+      "sha256": "5a8cb14ff54fa119c775f0e59ff0941e334adba5c81f73aea677e13aa2499d2e",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH09.htm",
+      "sha256": "072a410ed5da2291b35b266c367e106c41024c1bafb42996a4a45d5ce69955b0",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH10.htm",
+      "sha256": "0df561d6081c1fcf574ef4cb44bffde446fd42f0ead953b9b085000e50b19318",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH11.htm",
+      "sha256": "72833f99ed43ed951dc1dceeb519274837943b0f8dc4ff37dfd1ae0dbcf7ae03",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH12.htm",
+      "sha256": "98e420c7b99b9517fca8792d0bdad920ed0633c74876e87151fd3bdd844c522f",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH13.htm",
+      "sha256": "431ecc36ded181c0190903c4153b6abbec5485f225bba2da06e912709e3f9f4c",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH14.htm",
+      "sha256": "9c57310678f028ed3ce03f65a199f78702bcc7c48cb0f80b0d8c12ea2d7bc933",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH15.htm",
+      "sha256": "7ccd12cb00ca1be8acb439d2774c2ba9bf7c0fe5d9268fedc881c628a230211f",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH16.htm",
+      "sha256": "83f98110face95fa0268f00dda017f9910c1dbf56d3f2aeb578003a80803c0bb",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/16.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH17.htm",
+      "sha256": "a567a9ce7a787001a541244cd0e8a8bd245158015c9494dbe8e2072cd73683ce",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/17.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH18.htm",
+      "sha256": "61e48f6b1b3da2828aedfd16eb2de5e0961bb9d45aeae306bde5dfb3b8d04f18",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/18.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH19.htm",
+      "sha256": "4deeffcb923252041cc34bfa71d38fe0a40c91100434be0adbfb4a7284ad3ef6",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/19.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH20.htm",
+      "sha256": "f96567e9233af6f2862279c7985bdb0fd3a51be7d8358b6aa1aa9aab4f71e36e",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/20.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH21.htm",
+      "sha256": "707940e1fd20cebd5997e0318781409a562f266170eacd965d1461c7ab1f094e",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/21.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH22.htm",
+      "sha256": "6bbd1e7cd6f7746bc0bdc2854c6df79675d1edc8dbf2d23abab666f7ca403855",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/22.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH23.htm",
+      "sha256": "21c0578fb31372f131823595386aff6450bbcd23742d3c88c418bdedeec36e18",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/23.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH24.htm",
+      "sha256": "c4ca18b349d8095aa6cf79ca70b2f62b8a6ddf6294a2b0e9e139b21d1a7bd0c1",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/24.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH25.htm",
+      "sha256": "924e4f6ac6beec242ffeb62ea25e6ab36327e3f6142ec70bb5c33bca1791a2d5",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/25.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH26.htm",
+      "sha256": "62e7a57479ee1e2129470f35fa2fe5563557cf4a91e7664a1e42c04b8831a3db",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/26.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH27.htm",
+      "sha256": "41224d6c71d0c4d665e9e7f805ff55d8b74f1f3bc03ebbc10a0ed26ed834c8d1",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/27.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH28.htm",
+      "sha256": "a554180f4fa6c15537ca0007dc396940137109f9de9192e5b7d60324c5ab72c9",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/28.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH29.htm",
+      "sha256": "39a909b13ab7679232f83ad505ebd8eada901fdb4b3fe64bb1bf8bd27f9f1698",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/29.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH30.htm",
+      "sha256": "917d42a7aa4415cf6d4be199600019e41709f6c5332fc906d59c0053a14fa8d6",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/30.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH31.htm",
+      "sha256": "9a91710cf83b4c8989837e93ec49dad0f9d427df78ef7b426495f46ebb3a386b",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/31.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH32.htm",
+      "sha256": "f392018309bb22c0dcbc73de026665a5b58a6ba86c5eb150a1db8181ceacea38",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/32.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH33.htm",
+      "sha256": "303c43b41930b36dcfac58d655ed291a89addb9a2c4ed3d2cbb6727fb2cf4906",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/33.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH34.htm",
+      "sha256": "e6aedb2dc431b77f6a13f33fdd111792390d10f597671e0e01f093ee116581c4",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/34.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH35.htm",
+      "sha256": "c4a030e3283a595a38374e5dd74fef84ea69a0e93481837fc10962dec345727c",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/35.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CH36.htm",
+      "sha256": "da988feb13b4dff663e8d5597ced2deadf3f802ed8f497b4cde4a7f2eeb8fd46",
+      "file": "data/sources/html-pages/ebible-dra-paralipomenon-2/36.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 25961,
+    "unknown": 74,
+    "readRate": 0.9971,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Abdi",
+    "Abelmaim",
+    "Abihail",
+    "Adaias",
+    "Adali",
+    "Amasai",
+    "Asaa",
+    "Asasonthamar",
+    "Azaria",
+    "Balaath",
+    "Benhail",
+    "Bethsur",
+    "Dodau",
+    "Eliakim",
+    "Eliel",
+    "Elisaphat",
+    "Eselias",
+    "Ezricam",
+    "Gaderoth",
+    "Gamzo",
+    "God’s",
+    "Gurbaal",
+    "Hasabias",
+    "Hasra",
+    "Henanias",
+    "Hozai",
+    "Israeli",
+    "Jabnia",
+    "Jahath",
+    "Jahaziel",
+    "Jalaleel",
+    "Jemna",
+    "Jeruel",
+    "Jesana",
+    "Jesmachias",
+    "Jesue",
+    "Joha",
+    "Lord’s",
+    "Mahalath",
+    "Michaia",
+    "Moria",
+    "Mosollam",
+    "Mosollamoth",
+    "Nahath",
+    "Olda",
+    "Salomith",
+    "Samri",
+    "Saredatha",
+    "Sechenias",
+    "Selahi",
+    "Semarith",
+    "Semeron",
+    "Semiramoth",
+    "Semmaath",
+    "Sephata",
+    "Sochot",
+    "Somorias",
+    "Suba",
+    "Thamnan",
+    "Thecuath",
+    "Thecue",
+    "Thelgathphalnasar",
+    "Thobadonias",
+    "Troglodites",
+    "Zabad",
+    "Zemma",
+    "Ziza",
+    "Zoom",
+    "ambushment",
+    "ambushments",
+    "boobs",
+    "mother’s",
+    "people’s",
+    "stonecutters"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "THE SECOND BOOK OF PARALIPOMENON.",
+      "to": "THE FIEST BOOK OF ESDRAS.",
+      "words": 28861,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 26855,
+    "scanWords": 28861,
+    "matchedWords": 25955,
+    "agreement": 0.9665,
+    "sampleDifferences": [
+      {
+        "source": "thousands and of hundreds and to the",
+        "scan": "thousands and of hun dreds and to the"
+      },
+      {
+        "source": "where was the tabernacle of the covenant",
+        "scan": "where was the ta bernacle of the covenant"
+      },
+      {
+        "source": "made in the wilderness 4 for david",
+        "scan": "made in the wil derness 4 for david"
+      },
+      {
+        "source": "the tabernacle of the covenant of the",
+        "scan": "the tabernacle of tlie covenant of the"
+      },
+      {
+        "source": "thee 8 and solomon said to god",
+        "scan": "thee 8 and solornon said to god"
+      },
+      {
+        "source": "me king over thy great people which",
+        "scan": "me king over tny great people which"
+      },
+      {
+        "source": "which is as innumerable as the dust",
+        "scan": "which is as in numerable as the dust"
+      },
+      {
+        "source": "be able to judge my people over",
+        "scan": "be able to iudge my peo ple"
+      },
+      {
+        "source": "to judge my people over which i",
+        "scan": "to iudge my peo ple over which 1"
+      },
+      {
+        "source": "people over which i have made thee",
+        "scan": "ple over which 1 have made thee"
+      },
+      {
+        "source": "to thee and i will give thee",
+        "scan": "to thee and 1 will give thee"
+      },
+      {
+        "source": "from the high place of gabaon to",
+        "scan": "from the high lace of gabaon to"
+      },
+      {
+        "source": "jerusalem before the tabernacle of the covenant",
+        "scan": "jerusalem before the ta ernacle of the covenant"
+      },
+      {
+        "source": "the king in jerusalem 15 and the",
+        "scan": "the king in jerusa lem 15 and the"
+      },
+      {
+        "source": "in great multitude 16 and there were",
+        "scan": "in great multitude ig and there were"
+      },
+      {
+        "source": "by the kings merchants who went and",
+        "scan": "by the kings mer chants who went and"
+      },
+      {
+        "source": "horses for six hundred pieces of silver",
+        "scan": "horses for six hun dred pieces of silver"
+      },
+      {
+        "source": "horse for a hundred and fifty in",
+        "scan": "horse for a hun dred and fifty in"
+      },
+      {
+        "source": "mountains and three thousand six hundred to",
+        "scan": "mountains and three thou sand six hundred to"
+      },
+      {
+        "source": "4 so do with me that i",
+        "scan": "4 so do witn me that i"
+      },
+      {
+        "source": "and for the holocausts morning and evening",
+        "scan": "and for the holo causts morning and evening"
+      },
+      {
+        "source": "moons and the solemnities of the lord",
+        "scan": "moons and the so lemnities of the lord"
+      },
+      {
+        "source": "me therefore a skillful man that knoweth",
+        "scan": "me therefore a sldlful man that knoweth"
+      },
+      {
+        "source": "have with me in judea and jerusalem whom",
+        "scan": "have with me m j u dea and jerusalem whom"
+      },
+      {
+        "source": "from libanus for i know that thy",
+        "scan": "from libanus for 1 know that thy"
+      },
+      {
+        "source": "thy servants are skillful in cutting timber",
+        "scan": "thy servants are skilful in cutting timber"
+      },
+      {
+        "source": "the house which i desire to build",
+        "scan": "the house which 1 desire to build"
+      },
+      {
+        "source": "glorious 10 and i will give thy",
+        "scan": "glorious 10 and 1 will give thy"
+      },
+      {
+        "source": "thy servants the workmen that are to",
+        "scan": "thy servants the work men that are to"
+      },
+      {
+        "source": "and twenty thousand measures of oil 11",
+        "scan": "and twenty thousand mea sures of oil 11"
+      },
+      {
+        "source": "son endued with understanding and prudence to",
+        "scan": "son endued with under standing and prudence to"
+      },
+      {
+        "source": "wise and most skillful man 14 the",
+        "scan": "wise and most skilful man 14 the"
+      },
+      {
+        "source": "wine which thou my lord hast promised",
+        "scan": "wine which thou mj lord hast promised"
+      },
+      {
+        "source": "numbered all the proselytes in the land",
+        "scan": "numbered all the prose lytes in the land"
+      },
+      {
+        "source": "israel after the numbering which david his",
+        "scan": "israel after the number ing which david his"
+      },
+      {
+        "source": "of the people 2 chronicles 3 1 and solomon began",
+        "scan": "of the people chap iii the plan and ornaments of"
+      },
+      {
+        "source": "jerusalem in mount moria which had been",
+        "scan": "jerusalem in mount mo ria which had been"
+      },
+      {
+        "source": "to david his father in the place",
+        "scan": "to david his fa ther in the place"
+      },
+      {
+        "source": "prepared in the thrashingfloor of ornan the",
+        "scan": "prepared in the thrashing floor of oman the"
+      },
+      {
+        "source": "the thrashingfloor of ornan the jebusite 2",
+        "scan": "thrashing floor of oman the jebu site"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "144085acaf0ef745a06631134d6d80dbbbd6528203bc09003b3fa73657b0415f",
+  "bytes": 141158,
+  "checked": "2026-12-19"
+}

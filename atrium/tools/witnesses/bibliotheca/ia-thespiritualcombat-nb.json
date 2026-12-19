@@ -1,0 +1,1403 @@
+{
+  "id": "ia-thespiritualcombat-nb",
+  "kind": "ocr-transcription",
+  "title": "The Spiritual Combat",
+  "author": "Lorenzo Scupoli",
+  "rights": "Public domain in the USA. First published 1875; the scanned printing is of 1875.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "TheSpiritualCombat",
+      "url": "https://archive.org/details/TheSpiritualCombat",
+      "year": 1875,
+      "publisher": "London, Rivingtons",
+      "ocr": "TheSpiritualCombat_djvu.xml",
+      "ocrSha256": "206a17d619ede4c29c68e08b786dc87a276a803c787927f9fc06d231c70613ac",
+      "leaves": [
+        0,
+        334
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.3.4",
+        "langs": "eng",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 9340,
+          "tesseract": 186
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.3.4, eng) was run on the scan's page images and its reading taken for a line only where it read more words (186 of 9526 lines).",
+  "words": 68099,
+  "unknownWords": 130,
+  "readRate": 0.9981,
+  "flaggedBlocks": 92,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "digitized",
+        "ongoing"
+      ]
+    },
+    {
+      "block": 1,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "Scup"
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "OfTrustinGod......"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "oppor-"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "tunity"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "i6r"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "Digmigt"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "aitO",
+        "tTrugt"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "Winrances"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "tTljtng;",
+        "iufjirt)",
+        "tfjc",
+        "Clrru",
+        "cm",
+        "uUgment."
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "tfje",
+        "(Srjcemgfe"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "wap"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "Provi-"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "©itoiimp."
+      ]
+    },
+    {
+      "block": 394,
+      "words": [
+        "Provi-,"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "CQljat",
+        "toljett",
+        "CCTounnen."
+      ]
+    },
+    {
+      "block": 421,
+      "words": [
+        "Discry,"
+      ]
+    },
+    {
+      "block": 422,
+      "words": [
+        "Cras,"
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 442,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 468,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 475,
+      "words": [
+        "fervency,"
+      ]
+    },
+    {
+      "block": 501,
+      "words": [
+        "ances:"
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "(Utrtuc."
+      ]
+    },
+    {
+      "block": 567,
+      "words": [
+        "8tJfcancrment."
+      ]
+    },
+    {
+      "block": 580,
+      "words": [
+        "piefu"
+      ]
+    },
+    {
+      "block": 591,
+      "words": [
+        "gence"
+      ]
+    },
+    {
+      "block": 605,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 630,
+      "words": [
+        "CCIljat",
+        "tapct."
+      ]
+    },
+    {
+      "block": 641,
+      "words": [
+        "ctJ"
+      ]
+    },
+    {
+      "block": 670,
+      "words": [
+        "SDf",
+        "2Itay",
+        "SpeUttHtmg",
+        "meano"
+      ]
+    },
+    {
+      "block": 695,
+      "words": [
+        "joyof",
+        "theMost",
+        "ofthe"
+      ]
+    },
+    {
+      "block": 711,
+      "words": [
+        "tfje",
+        "teritjeD"
+      ]
+    },
+    {
+      "block": 727,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 755,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 768,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 779,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 785,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 788,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 794,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 803,
+      "words": [
+        "Mf"
+      ]
+    },
+    {
+      "block": 812,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 815,
+      "words": [
+        "Dypness."
+      ]
+    },
+    {
+      "block": 817,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 828,
+      "words": [
+        "infusest"
+      ]
+    },
+    {
+      "block": 862,
+      "words": [
+        "gerous"
+      ]
+    },
+    {
+      "block": 872,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 874,
+      "words": [
+        "Digitized",
+        "fidence"
+      ]
+    },
+    {
+      "block": 878,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 879,
+      "words": [
+        "ances"
+      ]
+    },
+    {
+      "block": 886,
+      "words": [
+        "=fc",
+        "Digitized"
+      ]
+    },
+    {
+      "block": 890,
+      "words": [
+        "Christi'an"
+      ]
+    },
+    {
+      "block": 891,
+      "words": [
+        "excit-,",
+        "SEfjree",
+        "HTfri",
+        "toljicfj",
+        "neetrfu!",
+        "tfje"
+      ]
+    },
+    {
+      "block": 901,
+      "words": [
+        "gressed,"
+      ]
+    },
+    {
+      "block": 902,
+      "words": [
+        "cept"
+      ]
+    },
+    {
+      "block": 905,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 912,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 958,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 964,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 970,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 974,
+      "words": [
+        "SDf"
+      ]
+    },
+    {
+      "block": 977,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 984,
+      "words": [
+        "incomprehensibly"
+      ]
+    },
+    {
+      "block": 985,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 993,
+      "words": [
+        "CQfjat",
+        "noep",
+        "eberp",
+        "IDap"
+      ]
+    },
+    {
+      "block": 997,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 1007,
+      "words": [
+        "medi-"
+      ]
+    },
+    {
+      "block": 1039,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 1053,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 1063,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 1069,
+      "words": [
+        "tinually?"
+      ]
+    },
+    {
+      "block": 1073,
+      "words": [
+        "Clirtues,",
+        "anu",
+        "rb",
+        "Cfjrtgrtan"
+      ]
+    },
+    {
+      "block": 1101,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 1116,
+      "words": [
+        "Digitized",
+        "tjjig",
+        "TSuiluinj",
+        "3!ntoam",
+        "gratm*"
+      ]
+    },
+    {
+      "block": 1118,
+      "words": [
+        "Congolations,"
+      ]
+    },
+    {
+      "block": 1119,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 1152,
+      "words": [
+        "selbes"
+      ]
+    },
+    {
+      "block": 1153,
+      "words": [
+        "Digitized",
+        "plicity,"
+      ]
+    },
+    {
+      "block": 1155,
+      "words": [
+        "preception,"
+      ]
+    },
+    {
+      "block": 1159,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 1169,
+      "words": [
+        "Scul,",
+        "Cahnncjagf,",
+        "atiD",
+        "advertency;"
+      ]
+    },
+    {
+      "block": 1185,
+      "words": [
+        "ByJohnKeBLE."
+      ]
+    },
+    {
+      "block": 1193,
+      "words": [
+        "Digitized"
+      ]
+    }
+  ],
+  "corrections": 175,
+  "correctionList": [
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "dence",
+      "reading": "deuce"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Fiesh",
+      "reading": "Flesh"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "dise",
+      "reading": "disc"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "dence",
+      "reading": "deuce"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "habe",
+      "reading": "babe"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Wjth",
+      "reading": "With"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Cail",
+      "reading": "Call"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "uuto",
+      "reading": "unto"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "contraiy",
+      "reading": "contrary"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Cbat",
+      "reading": "Chat"
+    }
+  ],
+  "text": "data/texts/ia-thespiritualcombat-nb.txt",
+  "sha256": "2a466bebec83f7f44be88e6cfa35ec81a7d999b03177eb2d3923167678c6c784",
+  "checked": "2026-12-19",
+  "readGate": {
+    "gate": 0.995,
+    "words": 68099,
+    "unknown": 130,
+    "readRate": 0.9981,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 9340,
+      "tesseract": 186
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 213
+      },
+      "completeness": {
+        "ocr2Words": 68710,
+        "shortLeaves": [
+          127
+        ],
+        "leavesLostText": [
+          1,
+          5,
+          6,
+          12,
+          127,
+          287,
+          327
+        ],
+        "outputWords": 68099,
+        "ratio": 0.9911,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 68099,
+        "unread": 130,
+        "readRate": 0.9981
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 68099,
+        "unread": 130,
+        "readByList": 0,
+        "readRate": 0.9981
+      }
+    },
+    "languageLists": [
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "la-vulgate.txt"
+    ],
+    "leavesScored": [
+      0,
+      334
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-19"
+  }
+}

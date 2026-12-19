@@ -1,0 +1,337 @@
+{
+  "id": "ebible-dra-judith",
+  "kind": "public-domain-text",
+  "title": "The Book of Judith (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/JDT01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "JUDITH\n\nJudith 1\n\n1 Now Arphaxad king of the Medes had brought many nations under his dominions, and he built a very strong city, which he called Ecbatana,\n\n2 Of stones squared and hewed: he made the walls thereof seventy cubits broad, and thirty cubits high, and the towers thereof he made a hundred cubits high. But on the square of them, each side was extended the space of twenty feet.\n\n3 And he made the gates thereof according to the height of the towers:\n\n4 And he gloried as a mighty one in the force of his army and in the glory of his chariots.\n\n5 Now in the twelfth year of his reign, Nabuchodonosor king of the Assyrians, who reigned in Ninive the great city, fought against Arphaxad and overcame him,\n\n6 In the great plain which is called Ragua, about the Euphrates, and the Tigris, and the Jadason, in the plain of Erioch the king of the Elicians.\n\n7 Then was the kingdom of Nabuchodonosor exalted, and his heart was elevated: and he sent to all that dwelt in Cilicia and Damascus, and Libanus,\n\n8 And to the nations that are in Carmelus, and Cedar, and to the inhabitants of Galilee in the great plain of Asdrelon,\n\n9 And to all that were in Samaria, and beyond the river Jordan even to Jerusalem, and all the land of Jesse till you come to the borders of Ethiopia.\n\n10 To all these Nabuchodonosor king of the Assyrians, sent messengers:\n\n11 But they all with one mind refused, and sent them back empty, and rejected them without honour.\n\n12 Then king Nabuchodonosor being angry agains",
+  "sourceFileSha256": "527c0f60c6b7f71ec062ab4b6f03aa9935e2513697c9bf5f27ccce77e6d1498e",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/JDT01.htm",
+      "sha256": "faf7c4e271ce8d8c79a002f9f3ebf91575c5beb3e2cbbc7f3e30adb7890da66e",
+      "file": "data/sources/html-pages/ebible-dra-judith/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDT02.htm",
+      "sha256": "2c937b75c9f0101a88492c75558122ae297f92717f143bf8a37246df7572ef3d",
+      "file": "data/sources/html-pages/ebible-dra-judith/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDT03.htm",
+      "sha256": "d8aed674b2402fb2461474e3a06f5c780f291f6a1a74a5f096dfcdf243e7b2a2",
+      "file": "data/sources/html-pages/ebible-dra-judith/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDT04.htm",
+      "sha256": "26884389368a5f01a27460d6848506cc1e7a185d3997888a7bd78aa0c5ed1b4b",
+      "file": "data/sources/html-pages/ebible-dra-judith/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDT05.htm",
+      "sha256": "c70afb101fb72e1393cd120eabe8c5ec51b49b98e82006b3d204525892393097",
+      "file": "data/sources/html-pages/ebible-dra-judith/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDT06.htm",
+      "sha256": "579676b08a0e77051d122d425d4a7d186faeae2a36281eeddd68b3cc2bc85156",
+      "file": "data/sources/html-pages/ebible-dra-judith/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDT07.htm",
+      "sha256": "ec99f36bc5d53cb75d97b2711717f9b3ed9eb01b1b75a2fe3e38f38120ed0ff0",
+      "file": "data/sources/html-pages/ebible-dra-judith/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDT08.htm",
+      "sha256": "ae3cd341070ef86e2adda30974fdc3b55b88da1c21011a15b1707fa57a52dbf9",
+      "file": "data/sources/html-pages/ebible-dra-judith/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDT09.htm",
+      "sha256": "b19ff9f233167c47db1a4c141ee1f1d2c4ce4f4bdd1b7c5e9c537a9fdf84ab74",
+      "file": "data/sources/html-pages/ebible-dra-judith/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDT10.htm",
+      "sha256": "fadd3f881003a01ceb89bf7cf853b61e60cf6794ad665d3d59e780e8f0554498",
+      "file": "data/sources/html-pages/ebible-dra-judith/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDT11.htm",
+      "sha256": "06e39959f914cc4bdb1ccc2aa17e9d1a498f11a6d6c99429ce730dc1d819dd04",
+      "file": "data/sources/html-pages/ebible-dra-judith/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDT12.htm",
+      "sha256": "251bc40dac4b6d7d70eaf7fde0ea9f23cc075547624c86063de3c68062381399",
+      "file": "data/sources/html-pages/ebible-dra-judith/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDT13.htm",
+      "sha256": "01b9a114e66998f66bdaef98bc476c3f061ef6be94c4af292950f8061eb50359",
+      "file": "data/sources/html-pages/ebible-dra-judith/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDT14.htm",
+      "sha256": "4ce64b368a3b2bcbe7e075399bc5838b7b01abdb1097684dbab9518512ffb5dd",
+      "file": "data/sources/html-pages/ebible-dra-judith/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDT15.htm",
+      "sha256": "d2b38407451d985f773b5d4c346f42b2a71254c416a2d4b007fc83d5570a425a",
+      "file": "data/sources/html-pages/ebible-dra-judith/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDT16.htm",
+      "sha256": "70ade35ca53a1a5341db3e582b7c8fd7c322774be1e38efb1e6c4d2c564f5ebf",
+      "file": "data/sources/html-pages/ebible-dra-judith/16.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 9444,
+    "unknown": 43,
+    "readRate": 0.9954,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Achitob",
+    "Amman",
+    "Amorrhites",
+    "Asdrelon",
+    "Behlma",
+    "Carmelus",
+    "Cellon",
+    "Chabri",
+    "Chanaanites",
+    "Chelmon",
+    "Elai",
+    "Elicians",
+    "Erioch",
+    "Gabaa",
+    "Gothoniel",
+    "Hesebon",
+    "Hethites",
+    "Hevites",
+    "Idox",
+    "Jadason",
+    "Jamnor",
+    "Mambre",
+    "Melehias",
+    "Melothus",
+    "Micha",
+    "Nathanias",
+    "Pherezites",
+    "Ragua",
+    "Raphaim",
+    "Salathiel",
+    "Tharsis",
+    "bed’s",
+    "besetteth",
+    "bragged",
+    "cheep",
+    "earlets",
+    "faceth",
+    "husband’s",
+    "king’s",
+    "lookedst",
+    "men’s",
+    "revengeth",
+    "tumbrels"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "BOOK OF JUDITH.",
+      "to": "BOOK OF ESTHER.",
+      "words": 10764,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 9805,
+    "scanWords": 10764,
+    "matchedWords": 9498,
+    "agreement": 0.9687,
+    "sampleDifferences": [
+      {
+        "source": "nations under his dominions and he built",
+        "scan": "nations under his domi nions and he built"
+      },
+      {
+        "source": "the gates thereof according to the height",
+        "scan": "the gates thereof accord ing to the height"
+      },
+      {
+        "source": "which is called ragua about the euphrates",
+        "scan": "which is called bagua about the euphrates"
+      },
+      {
+        "source": "the kingdom of nabuchodonosor exalted and his",
+        "scan": "the kingdom of nabuchodo nosor exalted and his"
+      },
+      {
+        "source": "in samaria and beyond the river jordan",
+        "scan": "in samaria and be yond the river jordan"
+      },
+      {
+        "source": "all those countries judith 2 1 in the thirteenth",
+        "scan": "waste the countries of the west in the thirteenth"
+      },
+      {
+        "source": "thoughts were to bring all the earth",
+        "scan": "thoughts were to biing all the earth"
+      },
+      {
+        "source": "the king called holofernes the general of",
+        "scan": "the king called holofer nes the general of"
+      },
+      {
+        "source": "and against them especially that despised my",
+        "scan": "and against them es pecially that despised my"
+      },
+      {
+        "source": "thou shalt bring under my yoke 7 then",
+        "scan": "thou shalt bring un der mv yoke 7 then"
+      },
+      {
+        "source": "all his warlike preparations to go before",
+        "scan": "all his warlike prepara tions to go before"
+      },
+      {
+        "source": "a multitude of innumerable camels with all",
+        "scan": "a multitude of innu merable camels with all"
+      },
+      {
+        "source": "and horsemen and archers who covered the",
+        "scan": "and horsemen and arch ers who covered the"
+      },
+      {
+        "source": "pillaged all the children of tharsis and",
+        "scan": "pillaged all the chil dren of tharsis and"
+      },
+      {
+        "source": "of all their riches and all that",
+        "scan": "of all their rich es and all that"
+      },
+      {
+        "source": "them fell upon alit the inhabitants of",
+        "scan": "them fell upon all the inhabitants of"
+      },
+      {
+        "source": "provinces of syria mesopotamia and syria sobal",
+        "scan": "provinces of syria mesopota mia and syria sobal"
+      },
+      {
+        "source": "cilicia sent their ambassadors who coming to",
+        "scan": "cilicia sent their embassadors who coming to"
+      },
+      {
+        "source": "who coming to holofernes said 2 let",
+        "scan": "who coming to ho lofernes said 2 let"
+      },
+      {
+        "source": "live and serve nabuchodonosor the great king",
+        "scan": "live and serve nabu chodonosor the great king"
+      },
+      {
+        "source": "and flocks of cheep and goats and",
+        "scan": "and flocks of sheep and goats and"
+      },
+      {
+        "source": "to thy law 5 both we and",
+        "scan": "to thy law 6 both we and"
+      },
+      {
+        "source": "children are thy servants 6 come to",
+        "scan": "children are thy ser vants 6 come to"
+      },
+      {
+        "source": "and all the inhabitants of the land",
+        "scan": "and all the in habitants of the land"
+      },
+      {
+        "source": "cities he took auxiliaries valiant men and",
+        "scan": "cities he took auxili aries valiant men and"
+      },
+      {
+        "source": "of all the cities both princes and",
+        "scan": "of all the ci ties both princes and"
+      },
+      {
+        "source": "and dances and tumbrels and flutes 11",
+        "scan": "and dances and timbrels and flutes 11"
+      },
+      {
+        "source": "the king had commanded him to destroy",
+        "scan": "the king had com manded him to destroy"
+      },
+      {
+        "source": "could be brought under him by the",
+        "scan": "could be brought un der him by the"
+      },
+      {
+        "source": "apamea and all mesopotamia he came to",
+        "scan": "apamea and all meso potamia he came to"
+      },
+      {
+        "source": "the same to jerusalem and to the",
+        "scan": "the same to jerusa lem and to the"
+      },
+      {
+        "source": "together corn for provision for war 5",
+        "scan": "together corn for provi sion for war 5"
+      },
+      {
+        "source": "cried to the lord with great earnestness",
+        "scan": "cried to the liord with great earnestness"
+      },
+      {
+        "source": "priests put on haircloths and they caused",
+        "scan": "priests put on hair cloths and they caused"
+      },
+      {
+        "source": "children to lie prostrate before the temple",
+        "scan": "children to lie pros trate before the temple"
+      },
+      {
+        "source": "the altar of the lord they covered",
+        "scan": "the altar of tiie lord they covered"
+      },
+      {
+        "source": "they covered with haircloth 9 and they",
+        "scan": "they covered with hair cloth 9 and they"
+      },
+      {
+        "source": "reproach to the gentiles 10 then eliachim",
+        "scan": "reproach to the gen tiles 10 then eliachim"
+      },
+      {
+        "source": "lord will hear your prayers if you",
+        "scan": "12 l hear youi prayers if you"
+      },
+      {
+        "source": "you continue with perseverance in fastings and",
+        "scan": "you continue with per severance in fastings and"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "e2b46068deea9ab8eea8a971e0928082e879508c14d6710727ba21a7d3be19f7",
+  "bytes": 52313,
+  "checked": "2026-12-18"
+}

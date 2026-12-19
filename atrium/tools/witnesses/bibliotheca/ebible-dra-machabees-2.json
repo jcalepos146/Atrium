@@ -1,0 +1,338 @@
+{
+  "id": "ebible-dra-machabees-2",
+  "kind": "public-domain-text",
+  "title": "The Second Book of Machabees (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/2MA01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "THE SECOND BOOK OF THE\nMACCABEES\n\n2 Maccabees 1\n\n1 To the brethren the Jews that are throughout Egypt, the brethren, the Jews that are in Jerusalem, and in the land of Judea, send health, and good peace.\n\n2 May God be gracious to you, and remember his covenant that he made with Abraham, and Isaac, and Jacob, his faithful servants:\n\n3 And give you all a heart to worship him, and to do his will with a great heart, and a willing mind.\n\n4 May he open your heart in his law, and in his commandments, and send you peace.\n\n5 May he hear your prayers, and be reconciled unto you, and never forsake you in the evil time.\n\n6 And now here we are praying for you.\n\n7 When Demetrius reigned, in the year one hundred and sixty-nine, we Jews wrote to you, in the trouble, and violence, that came upon us in those years, after Jason withdrew himself from the holy land, and from the kingdom.\n\n8 They burnt the gate, and shed innocent blood: then we prayed to the Lord, and were heard, and we offered sacrifices, and fine flour, and lighted the lamps, and set forth the leaves.\n\n9 And now celebrate ye the days of Scenopegia in the month of Casleu.\n\n10 In the year Bone hundred and eighty-eight, the people that is at Jerusalem, and in Judea, and the senate, and Judas, to Aristobolus, the preceptor of king Ptolemee, who is of the stock of the anointed priests, and to the Jews that are in Egypt, health and welfare.\n\n11 Having been delivered by God out of great dangers, we give him great thanks, forasmuch as w",
+  "sourceFileSha256": "e2df7c94fe5cac794aa95deea6decc08e27fbc4e02c01cdb46c54333d43b1d31",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/2MA01.htm",
+      "sha256": "295f8055bf9d8ae9bcfd53fb7edd02e3744a5ac00dc65fdb767f4eebf8d988b4",
+      "file": "data/sources/html-pages/ebible-dra-machabees-2/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2MA02.htm",
+      "sha256": "1cf50974aae77e6d95a913ff5cf1207e95a4c1efe92e4dcbd707d06a1741af11",
+      "file": "data/sources/html-pages/ebible-dra-machabees-2/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2MA03.htm",
+      "sha256": "c21151dcecead9115179b6017ce30af877ce5317e9a27c5a06e5fd003bfe2326",
+      "file": "data/sources/html-pages/ebible-dra-machabees-2/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2MA04.htm",
+      "sha256": "7c72c2bf9c27589ecd997379df716771b3409073218fd9d144edbc7594d77c92",
+      "file": "data/sources/html-pages/ebible-dra-machabees-2/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2MA05.htm",
+      "sha256": "718cd955895c9365b780f3dc906455686a0f869ec16299d346e03bd6705e1f48",
+      "file": "data/sources/html-pages/ebible-dra-machabees-2/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2MA06.htm",
+      "sha256": "072c6a69ed9513ca76a689fb886ed644db59a31eb7c7c86555f73651241a982e",
+      "file": "data/sources/html-pages/ebible-dra-machabees-2/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2MA07.htm",
+      "sha256": "ce3bf249785e23e1718c85c2327551033c40c4500a1c1c01c877c86d19041c7e",
+      "file": "data/sources/html-pages/ebible-dra-machabees-2/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2MA08.htm",
+      "sha256": "461cbad0d0ac602d09ccc3105c194478d43aeccc04a912690a6b983fb150b624",
+      "file": "data/sources/html-pages/ebible-dra-machabees-2/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2MA09.htm",
+      "sha256": "0fa96a4a9557383e28c276a760c90b5ed65870eab3f97dd63a3d22db3fc93175",
+      "file": "data/sources/html-pages/ebible-dra-machabees-2/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2MA10.htm",
+      "sha256": "aab4b993b03326cea37602b4f39562afc30ae9eb6a588e86c7e2e3bce1073f94",
+      "file": "data/sources/html-pages/ebible-dra-machabees-2/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2MA11.htm",
+      "sha256": "1e3618698d0942028422d04a271a3ec00252fb753bd271a08aa44e8a4d707076",
+      "file": "data/sources/html-pages/ebible-dra-machabees-2/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2MA12.htm",
+      "sha256": "f499f0802ae076588756378d756de6af4ddbab6f168d2c503bcb0d3fd9e19daa",
+      "file": "data/sources/html-pages/ebible-dra-machabees-2/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2MA13.htm",
+      "sha256": "485c92337360587a03fbc1dc1a791b0a44c2b74f6f6fea51f2e58f12048112c7",
+      "file": "data/sources/html-pages/ebible-dra-machabees-2/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2MA14.htm",
+      "sha256": "4b9eeba6c830b3412fd4eebfa85261b55769ad0e7d8987c402d15b3d9b9a17bd",
+      "file": "data/sources/html-pages/ebible-dra-machabees-2/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2MA15.htm",
+      "sha256": "08b5c7f34010be6268686ec2c9681fca7b1fb695b09260a02860159fb827dc49",
+      "file": "data/sources/html-pages/ebible-dra-machabees-2/15.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 16190,
+    "unknown": 49,
+    "readRate": 0.997,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Abesalom",
+    "Antiochis",
+    "Apollophanes",
+    "Aretas",
+    "Aristobolus",
+    "Bacenor’s",
+    "Callisthenes",
+    "Casphin",
+    "Cerrenians",
+    "Characa",
+    "Demophon",
+    "Dessau",
+    "Esdrin",
+    "Genneus",
+    "Hircanus",
+    "Hospitalis",
+    "Jamnites",
+    "Jerusatem",
+    "Joppites",
+    "Jucias",
+    "Lacedemon",
+    "Lyslas",
+    "Mallos",
+    "Mardochias",
+    "Memmius",
+    "Mnestheus",
+    "Nephi",
+    "Nephthar",
+    "Nicenor",
+    "Peaven",
+    "Philarches",
+    "Ptolemeans",
+    "Rhodocus",
+    "Scythopolitans",
+    "Simon’s",
+    "Tharseas",
+    "Tharsus",
+    "Theodotius",
+    "Timetheus",
+    "Tubianites",
+    "Zacheus",
+    "discus",
+    "donaries",
+    "grevious",
+    "habitants",
+    "one’s",
+    "people’s",
+    "place’s",
+    "woman’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "THE SECOND BOOK OF MACHABEES.",
+      "to": "OJHE END OF THE OLD TESTAMENT.",
+      "words": 19155,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 16778,
+    "scanWords": 19155,
+    "matchedWords": 16214,
+    "agreement": 0.9664,
+    "sampleDifferences": [
+      {
+        "source": "the brethren the jews that are throughout",
+        "scan": "the brethren the j ews that are through"
+      },
+      {
+        "source": "jews that are throughout egypt the brethren",
+        "scan": "ews that are through jl out egypt the brethren"
+      },
+      {
+        "source": "to you and remember his covenant that",
+        "scan": "to you and re member his covenant that"
+      },
+      {
+        "source": "send you peace 5 may he hear",
+        "scan": "send you peace 6 may he hear"
+      },
+      {
+        "source": "prayers and be reconciled unto you and",
+        "scan": "prayers and be re conciled unto you and"
+      },
+      {
+        "source": "here we are praying for you 7",
+        "scan": "here we are piaying for you 7"
+      },
+      {
+        "source": "set forth the leaves 9 and now",
+        "scan": "forth i the loaves 9 and now"
+      },
+      {
+        "source": "the days of scenopegia in the month",
+        "scan": "the days of sce nopegia in the month"
+      },
+      {
+        "source": "the month of casleu 10 in the",
+        "scan": "the month of gasleu 10 in the"
+      },
+      {
+        "source": "in the year bone hundred and eighty",
+        "scan": "in the year one hundred and eighty"
+      },
+      {
+        "source": "and judas to aristobolus the preceptor of",
+        "scan": "and judas to aristo bolus the preceptor of"
+      },
+      {
+        "source": "leader himself was in persia and with",
+        "scan": "leader himself was ia persia and with"
+      },
+      {
+        "source": "great sums of money under the title",
+        "scan": "great sums of mo ney under the title"
+      },
+      {
+        "source": "a small company had entered into the compass",
+        "scan": "a small company bad en tered into the compass"
+      },
+      {
+        "source": "when antiochus was came in and opening",
+        "scan": "when antiochus was come in and opening"
+      },
+      {
+        "source": "heads they threw them forth 17 blessed",
+        "scan": "heads they threw tliem forth 17 blessed"
+      },
+      {
+        "source": "the day of scenopegia and the day",
+        "scan": "the day of sceno pegia and the day"
+      },
+      {
+        "source": "fathers were led in persia the priests that",
+        "scan": "fathers were led into per sia the priests that"
+      },
+      {
+        "source": "pleased god that nehemias should be sent",
+        "scan": "pleased god that jnehemias should be sent"
+      },
+      {
+        "source": "they found no fire but thick water",
+        "scan": "they found no tire but tliick water"
+      },
+      {
+        "source": "no fire but thick water 21 then",
+        "scan": "no tire but tliick water 21 then"
+      },
+      {
+        "source": "a great fire kindled so that all",
+        "scan": "a great fire kin dled so that all"
+      },
+      {
+        "source": "was consuming jonathan beginning and the rest",
+        "scan": "was consuming jonathan be ginning and the rest"
+      },
+      {
+        "source": "this manner o lord god creator of",
+        "scan": "this manner o lobd god creator of"
+      },
+      {
+        "source": "strong just and merciful who alone art",
+        "scan": "strong just and merci ful who alone art"
+      },
+      {
+        "source": "alone art the goad king 25 who",
+        "scan": "alone art the good king 25 who"
+      },
+      {
+        "source": "and eternal who deliverest israel from all",
+        "scan": "and eternal who deliver est israel from all"
+      },
+      {
+        "source": "hymns till the sacrifice was consumed 31",
+        "scan": "hymns till the sa crifice was consumed 31"
+      },
+      {
+        "source": "sacrifice was consumed nehemias commanded the water",
+        "scan": "sacrifice was consumed in ehemias commanded the water"
+      },
+      {
+        "source": "was kindled a dame from them but",
+        "scan": "was kindled a flame from them but"
+      },
+      {
+        "source": "called this place nephthar which is interpreted",
+        "scan": "called this place neph thar which is interpreted"
+      },
+      {
+        "source": "prophet that he commanded them that went",
+        "scan": "prophet that he command ed them that went"
+      },
+      {
+        "source": "to take the fire as it hath",
+        "scan": "to take the tire as it hath"
+      },
+      {
+        "source": "they could not and it 7 and",
+        "scan": "they could not find it 7 and"
+      },
+      {
+        "source": "place shall be unknown till god gather",
+        "scan": "place shall be un known till god gather"
+      },
+      {
+        "source": "gather together the congregation of the people",
+        "scan": "gather together the congre gation of the people"
+      },
+      {
+        "source": "and of the finishing of the temple",
+        "scan": "and of the finish ing of the temple"
+      },
+      {
+        "source": "from heaven and consumed the holocaust so",
+        "scan": "from heaven and con sumed the holocaust so"
+      },
+      {
+        "source": "so solomon also prayed and fire came",
+        "scan": "so solomon also pray ed and fire came"
+      },
+      {
+        "source": "from heaven and consumed the holocaust 11",
+        "scan": "from heaven and con sumed the holocaust 11"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "81f7fd9cb1f8f27563fec495be898675e1263028bbbe4cce03f93c7cca69de50",
+  "bytes": 92208,
+  "checked": "2026-12-19"
+}

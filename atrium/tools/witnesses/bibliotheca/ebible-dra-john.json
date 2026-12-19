@@ -1,0 +1,339 @@
+{
+  "id": "ebible-dra-john",
+  "kind": "public-domain-text",
+  "title": "The Gospel According to St. John (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/JHN01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Good News According to\nJohn\n\nJohn 1\n\n1 In the beginning was the Word, and the Word was with God, and the Word was God.\n\n2 The same was in the beginning with God.\n\n3 All things were made by him: and without him was made nothing that was made.\n\n4 In him was life, and the life was the light of men.\n\n5 And the light shineth in darkness, and the darkness did not comprehend it.\n\n6 There was a man sent from God, whose name was John.\n\n7 This man came for a witness, to give testimony of the light, that all men might believe through him.\n\n8 He was not the light, but was to give testimony of the light.\n\n9 That was the true light, which enlighteneth every man that cometh into this world.\n\n10 He was in the world, and the world was made by him, and the world knew him not.\n\n11 He came unto his own, and his own received him not.\n\n12 But as many as received him, he gave them power to be made the sons of God, to them that believe in his name.\n\n13 Who are born, not of blood, nor of the will of the flesh, nor of the will of man, but of God.\n\n14 And the Word was made flesh, and dwelt among us, (and we saw his glory, the glory as it were of the only begotten of the Father,) full of grace and truth.\n\n15 John beareth witness of him, and crieth out, saying: This was he of whom I spoke: He that shall come after me, is preferred before me: because he was before me.\n\n16 And of his fulness we all have received, and grace for grace.\n\n17 For the law was given by Moses; grace and truth came by Jesus Chr",
+  "sourceFileSha256": "11f26a43010475473cb62f58dd15dd22948c00ebba43ad9c3dbe19f45e5e793b",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/JHN01.htm",
+      "sha256": "bc3e468269667d82867be729f23148de64bdb2c210813f34a99d327a60395bcf",
+      "file": "data/sources/html-pages/ebible-dra-john/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JHN02.htm",
+      "sha256": "bd55d11158c5ce7a838114f1673a58cd3690827bdfb1c138aa1afdc1dd36c816",
+      "file": "data/sources/html-pages/ebible-dra-john/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JHN03.htm",
+      "sha256": "4e996e1bb499385e5867f75332ec5c560e593004946759d44847660b171ab4a8",
+      "file": "data/sources/html-pages/ebible-dra-john/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JHN04.htm",
+      "sha256": "77e08c50809f1a13318c601e94296bef989d7a370e3a90e0bcecedca7947677a",
+      "file": "data/sources/html-pages/ebible-dra-john/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JHN05.htm",
+      "sha256": "605b0f01bc87bc819ebbb79358ad4b21dd593289d747f46b2e1e358a6807c4b1",
+      "file": "data/sources/html-pages/ebible-dra-john/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JHN06.htm",
+      "sha256": "eb0b91a13aef1799a466fb6eb7c315b9e31c8b1c9c8e1ab6b82dde5756e89cac",
+      "file": "data/sources/html-pages/ebible-dra-john/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JHN07.htm",
+      "sha256": "283ff7838a8ce7b2e6c7892e3264d90db0c4669948bf46ca1c9dd6381ad341d1",
+      "file": "data/sources/html-pages/ebible-dra-john/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JHN08.htm",
+      "sha256": "a60de24eab9160dcf47b4d2f3f97276699bedb9fc5af3177b584b6e955aa7a9e",
+      "file": "data/sources/html-pages/ebible-dra-john/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JHN09.htm",
+      "sha256": "7b548abcd2b6834a9d3ca3010f41c7229babfab6c9d30d033978c4d73e7f5a5b",
+      "file": "data/sources/html-pages/ebible-dra-john/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JHN10.htm",
+      "sha256": "e888b0362bcaeea8318be032263cf98eb67bc4ea09718d96892c9f2c5e0543c8",
+      "file": "data/sources/html-pages/ebible-dra-john/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JHN11.htm",
+      "sha256": "4511ef76fb427fccb2fb7f970b70bef07826010d6c640de1c8b3715d19199eb0",
+      "file": "data/sources/html-pages/ebible-dra-john/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JHN12.htm",
+      "sha256": "af7fc1402ee66b6c33afff7d5d92496fb6ed24abbf9a26077788d509f3c22b01",
+      "file": "data/sources/html-pages/ebible-dra-john/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JHN13.htm",
+      "sha256": "3ce031009f564df6dd144ed15f7cd701405137054acbf79fbfa9e2c396909f5c",
+      "file": "data/sources/html-pages/ebible-dra-john/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JHN14.htm",
+      "sha256": "49474920e98671c21115b66259d709ad0cc1ff8e1a52c76d1274072e4e470a30",
+      "file": "data/sources/html-pages/ebible-dra-john/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JHN15.htm",
+      "sha256": "f1d0c79a20c054f2dd204c8390bb6edd237a0317647ee42b418751da4f3e369f",
+      "file": "data/sources/html-pages/ebible-dra-john/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JHN16.htm",
+      "sha256": "2791d392be43dec06cf5af52cb665678e539c643b920c7757899f0e71407e6fe",
+      "file": "data/sources/html-pages/ebible-dra-john/16.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JHN17.htm",
+      "sha256": "5f7fe3abb2454ff3674d39cb65c5e9e53a26cd952af998f8e8910787ea50b3c6",
+      "file": "data/sources/html-pages/ebible-dra-john/17.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JHN18.htm",
+      "sha256": "1d36fe31d938b09dd3a9b4af6d17f065b07be875e6ab46c98cf2dbcf6629e05c",
+      "file": "data/sources/html-pages/ebible-dra-john/18.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JHN19.htm",
+      "sha256": "ddd79a72172be994bc73440691e8aa232ab2790770ac8fd57ef08f9f234b528f",
+      "file": "data/sources/html-pages/ebible-dra-john/19.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JHN20.htm",
+      "sha256": "d0f62c333b83bd8cba05f4c38901974a59430a2234ddc5ce39c865f82d3d091c",
+      "file": "data/sources/html-pages/ebible-dra-john/20.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JHN21.htm",
+      "sha256": "1906c906b0585f4cca17eafb08d1cce6c8c19546a923581993ec6bee5b8c6b4d",
+      "file": "data/sources/html-pages/ebible-dra-john/21.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 19191,
+    "unknown": 20,
+    "readRate": 0.999,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Caesar’s",
+    "Ennon",
+    "Gabbatha",
+    "Jacob’s",
+    "John’s",
+    "Lithostrotos",
+    "Probatica",
+    "Sichar",
+    "Solomon’s",
+    "another’s",
+    "ass’s",
+    "blasphemest",
+    "bridegroom’s",
+    "climbeth",
+    "governor’s",
+    "man’s",
+    "name’s",
+    "seduceth",
+    "stinketh",
+    "waterpot"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "ACCOEDING TO ST. JOHN.",
+      "to": "ACTS OF THE APOSTLES.",
+      "words": 23458,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 20092,
+    "scanWords": 23458,
+    "matchedWords": 19142,
+    "agreement": 0.9527,
+    "sampleDifferences": [
+      {
+        "source": "by him and without him was made",
+        "scan": "by him and with out him was made"
+      },
+      {
+        "source": "that all men might believe through him",
+        "scan": "that all men nught believe through him"
+      },
+      {
+        "source": "true light which enlighteneth every man that",
+        "scan": "true light which enlight eneth every man that"
+      },
+      {
+        "source": "11 he came unto his own and",
+        "scan": "11 he came mito his own and"
+      },
+      {
+        "source": "and the word was made flesh and",
+        "scan": "and the word made flesh and"
+      },
+      {
+        "source": "dwelt among us and we saw his",
+        "scan": "dwelt among us ta we sawtug ry"
+      },
+      {
+        "source": "us and we saw his glory the glory as",
+        "scan": "us ta we sawtug ry the flory as"
+      },
+      {
+        "source": "his glory the glory as it were",
+        "scan": "sawtug ry the flory as it were"
+      },
+      {
+        "source": "the only begotten of the father full",
+        "scan": "the only begotten oi the ather full"
+      },
+      {
+        "source": "begotten of the father full of grace",
+        "scan": "begotten oi the ather full of grace"
+      },
+      {
+        "source": "grace and truth 15 john beareth witness",
+        "scan": "grace and truth 16 john beareth witness"
+      },
+      {
+        "source": "his fulness we all have received and",
+        "scan": "his fulness we au have received and"
+      },
+      {
+        "source": "him who art thou that we may",
+        "scan": "him who art tnou that we may"
+      },
+      {
+        "source": "sayest thou of thyself 23 he said",
+        "scan": "sayest thou of thy self 23 he said"
+      },
+      {
+        "source": "of one crying out in the wilderness",
+        "scan": "of one crying in the wilderness"
+      },
+      {
+        "source": "them saying i baptize with water but",
+        "scan": "them saying i bap tize with water but"
+      },
+      {
+        "source": "hath stood one in the midst of",
+        "scan": "hath stood one m the midst of"
+      },
+      {
+        "source": "where john was baptizing 29 the next",
+        "scan": "where john was baptiz ing 29 the next"
+      },
+      {
+        "source": "behold him who taketh away the sin",
+        "scan": "behold him who toketh away the sin"
+      },
+      {
+        "source": "the world 30 this is he of",
+        "scan": "the world 30 tills is he of"
+      },
+      {
+        "source": "israel therefore am i come baptizing with",
+        "scan": "israel therefore am 1 come baptizing with"
+      },
+      {
+        "source": "with water 32 and john gave testimony",
+        "scan": "with water 32 amd john gave testimony"
+      },
+      {
+        "source": "shalt see the spirit descending and remaining upon",
+        "scan": "shalt see the spuit descend ing and remaining upon"
+      },
+      {
+        "source": "baptizeth with the holy ghost 34 and",
+        "scan": "baptizeth with the how ghost 34 and"
+      },
+      {
+        "source": "is the son of god 35 the",
+        "scan": "is the son or god 35 the"
+      },
+      {
+        "source": "two disciples heard him speak and they",
+        "scan": "two disciples heard hun speak and they"
+      },
+      {
+        "source": "what seek you who said to him",
+        "scan": "what seek you vno said to him"
+      },
+      {
+        "source": "said to him rabbi which is to",
+        "scan": "said to him kabbi which is to"
+      },
+      {
+        "source": "interpreted master where dwellest thou 39 he",
+        "scan": "interpreted master where dwell est thou 39 he"
+      },
+      {
+        "source": "abode and they stayed with him that",
+        "scan": "abode and they staid with him that"
+      },
+      {
+        "source": "he would go forth into galilee and",
+        "scan": "he would go foith into galilee and"
+      },
+      {
+        "source": "philip was of bethsaida the city of",
+        "scan": "philip was of jbethsaida the city of"
+      },
+      {
+        "source": "to him we have found him of",
+        "scan": "to him we nave found him of"
+      },
+      {
+        "source": "prophets did write jesus the son of",
+        "scan": "prophets did write je sus the son of"
+      },
+      {
+        "source": "any thing of good come from nazareth",
+        "scan": "any thing of ood come from nazareth"
+      },
+      {
+        "source": "behold an israelite indeed in whom there",
+        "scan": "behold an israelite in deed in whom there"
+      },
+      {
+        "source": "saith to him whence knowest thou me jesus answered and",
+        "scan": "saith to him w hence know estthoume jesus answeied and"
+      },
+      {
+        "source": "thou me jesus answered and said to",
+        "scan": "know estthoume jesus answeied and said to"
+      },
+      {
+        "source": "the fig tree i saw thee 49",
+        "scan": "the fig tree 1 saw thee 49"
+      },
+      {
+        "source": "king of israel 50 jesus answered and",
+        "scan": "king of israel co jesus answered and"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "1d93407d4548fd1a6907ab577e9845c6f88747c5c622d3fd463da5182c8611bc",
+  "bytes": 102378,
+  "checked": "2026-12-19"
+}

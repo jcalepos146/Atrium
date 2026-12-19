@@ -1,0 +1,302 @@
+{
+  "id": "ebible-dra-corinthians-1",
+  "kind": "public-domain-text",
+  "title": "The First Epistle of St. Paul to the Corinthians (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/1CO01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "Paul’s First Letter to the Corinthians\n\n1 Corinthians 1\n\n1 Paul, called to be an apostle of Jesus Christ by the will of God, and Sosthenes a brother,\n\n2 To the church of God that is at Corinth, to them that are sanctified in Christ Jesus, called to be saints, with all that invoke the name of our Lord Jesus Christ, in every place of theirs and ours.\n\n3 Grace to you, and peace from God our Father, and from the Lord Jesus Christ.\n\n4 I give thanks to my God always for you, for the grace of God that is given you in Christ Jesus,\n\n5 That in all things you are made rich in him, in all utterance, and in all knowledge;\n\n6 As the testimony of Christ was confirmed in you,\n\n7 So that nothing is wanting to you in any grace, waiting for the manifestation of our Lord Jesus Christ.\n\n8 Who also will confirm you unto the end without crime, in the day of the coming of our Lord Jesus Christ.\n\n9 God is faithful: by whom you are called unto the fellowship of his Son Jesus Christ our Lord.\n\n10 Now I beseech you, brethren, by the name of our Lord Jesus Christ, that you all speak the same thing, and that there be no schisms among you; but that you be perfect in the same mind, and in the same judgment.\n\n11 For it hath been signified unto me, my brethren, of you, by them that are of the house of Chloe, that there are contentions among you.\n\n12 Now this I say, that every one of you saith: I indeed am of Paul; and I am of Apollo; and I am of Cephas; and I of Christ.\n\n13 Is Christ divided? Was Paul then c",
+  "sourceFileSha256": "ba9bbf1700dac5760637ed8a7d18953abaedb682f67e29ea0fec67b5ca139c71",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/1CO01.htm",
+      "sha256": "6dee6df29cbc47052aa167aee096c08e54f94a5071fe5b28544248320eda14ff",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-1/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1CO02.htm",
+      "sha256": "aa3c1341a4ad1a029d749a15e6e2366d08fae2efcfc17281512df5fdc50f8ee9",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-1/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1CO03.htm",
+      "sha256": "9c05a8ed1f56eaf06822fa33f786ab1b7ac13edd829288c8512d9652b067da72",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-1/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1CO04.htm",
+      "sha256": "2632302125e1690b4a55b6364112a9ed4b5536a2bddff009acbb0abed15341eb",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-1/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1CO05.htm",
+      "sha256": "071eb72beefbaa222354e097a81e1030cd019f0087160852cdb22023ffbe0fc9",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-1/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1CO06.htm",
+      "sha256": "a0e98fdc13a20442b160682555635145815fbb043a3cb6b75ef61ad64878e412",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-1/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1CO07.htm",
+      "sha256": "85c522bfb0e2cfcc260d2d3551824fa8d57b04f236ba12b1278cfad83b8b199c",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-1/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1CO08.htm",
+      "sha256": "4b78e82a30a0ad9ab9e2749f4b8f52bd02ea9f6bd0cbf2a1f098918484586853",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-1/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1CO09.htm",
+      "sha256": "8739fc1f7b6850919669dce09b37f7c718d2aa9b0fc49b0875377ab0f774ae3f",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-1/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1CO10.htm",
+      "sha256": "043170639466c1f956516e349a59e5a6900748117d5ad5d35fa87ceec513207a",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-1/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1CO11.htm",
+      "sha256": "d5b433deb1ed1ceef985d320b40cc67d0a64e7619c3e5ae9ca322ac89d70fcaa",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-1/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1CO12.htm",
+      "sha256": "f6b77d6e9cd46a7a403819d5a9d4ab75f777130a1c84ab5266b5c3927eb9c2ed",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-1/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1CO13.htm",
+      "sha256": "5d3b19dac9c726444c7d0e151611f2103830d30b4f67b3a4dd2fae57bcb69210",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-1/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1CO14.htm",
+      "sha256": "dcfcd8d9fd72d8bc5574512922335efeccd3bde52658998a5203569b8582940d",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-1/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1CO15.htm",
+      "sha256": "3fb7012213e75703e21dd4bf37cfb89f5c73ab2d68e0692a816f3e3eda933131",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-1/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1CO16.htm",
+      "sha256": "35dcc00496cc5b9f94beb43cb2ae0fa894074575c00d19ef4d30c5a454d02cdb",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-1/16.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 9453,
+    "unknown": 8,
+    "readRate": 0.9992,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Paul’s",
+    "another’s",
+    "father’s",
+    "gospel’s",
+    "idol’s",
+    "maranatha",
+    "other’s",
+    "thrasheth"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "PIEST EPISTLE OP ST. PAUL TO THE CORINTHIANS.",
+      "to": "SECOND EPISTLE OE ST. PAUL TO THE CORINTHIANS.",
+      "words": 12815,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 9922,
+    "scanWords": 12815,
+    "matchedWords": 9486,
+    "agreement": 0.9561,
+    "sampleDifferences": [
+      {
+        "source": "pauls first letter to the corinthians",
+        "scan": "piest epistle op st paul to the corinthians"
+      },
+      {
+        "source": "of god and sosthenes a brother 2",
+        "scan": "of god and sosthe ues a brother 2"
+      },
+      {
+        "source": "sanctified in christ jesus called to be",
+        "scan": "sanctified in christ j esus called to be"
+      },
+      {
+        "source": "5 that in all things you are",
+        "scan": "5 that in ail things you are"
+      },
+      {
+        "source": "of christ was confirmed in you 7",
+        "scan": "of christ was con firmed in you 7"
+      },
+      {
+        "source": "you in any grace waiting for the",
+        "scan": "you in any erace waiting for the"
+      },
+      {
+        "source": "manifestation of our lord jesus christ 8",
+        "scan": "manifestation of our ord jesus christ 8"
+      },
+      {
+        "source": "the coming of our lord jesus christ",
+        "scan": "the coming of oiu lord jesus christ"
+      },
+      {
+        "source": "brethren by the name of our lord",
+        "scan": "brethren by the namp of our lord"
+      },
+      {
+        "source": "the house of chloe that there are",
+        "scan": "the house of chioe that there are"
+      },
+      {
+        "source": "of you saith i indeed am of",
+        "scan": "of you saith 1 indeed am of"
+      },
+      {
+        "source": "of paul and i am of apollo",
+        "scan": "of paul and 1 am of apollo"
+      },
+      {
+        "source": "of apollo and i am of cephas and",
+        "scan": "of apollo and 1 of cephar and"
+      },
+      {
+        "source": "i am of cephas and i of",
+        "scan": "and 1 of cephar and i of"
+      },
+      {
+        "source": "you baptized in the name of paul",
+        "scan": "you baptized in th name of paul"
+      },
+      {
+        "source": "of paul 14 i give god thanks",
+        "scan": "of paul 14 1 give god thanks"
+      },
+      {
+        "source": "i baptized also the household of stephanus",
+        "scan": "i baptized also tlie household of stephanus"
+      },
+      {
+        "source": "know not whether i baptized any other",
+        "scan": "know not whether 1 baptized any other"
+      },
+      {
+        "source": "other 17 for christ sent me not",
+        "scan": "other 17 for cnrist sent me n"
+      },
+      {
+        "source": "christ sent me not to baptize but",
+        "scan": "cnrist sent me n t to baptize but"
+      },
+      {
+        "source": "cross to them indeed that perish is",
+        "scan": "cross to them in deed that perish is"
+      },
+      {
+        "source": "disputer of this world hath not god",
+        "scan": "disputer of this ivorld hath not god"
+      },
+      {
+        "source": "pleased god by the foolishness of our",
+        "scan": "pleased god by tne foolishness of our"
+      },
+      {
+        "source": "foolishness of our preaching to save them",
+        "scan": "foolishness of our preach ing to save them"
+      },
+      {
+        "source": "jews indeed a stumblingblock and unto the",
+        "scan": "jews indeed a stumbling block and unto the"
+      },
+      {
+        "source": "and things that are not that he",
+        "scan": "and things that aie not that he"
+      },
+      {
+        "source": "written he that glorieth may glory in",
+        "scan": "written he that ylorieth may glory in"
+      },
+      {
+        "source": "came to you came not in loftiness",
+        "scan": "came to you ata jcame not in loftiness"
+      },
+      {
+        "source": "myself to know anything among you but",
+        "scan": "myself to know any thing among you but"
+      },
+      {
+        "source": "words of human wisdom but in shewing",
+        "scan": "words of human wis dom but in shewing"
+      },
+      {
+        "source": "revealed them by this spirit for the",
+        "scan": "revealed them by his spirit f or"
+      },
+      {
+        "source": "by this spirit for the spirit searcheth",
+        "scan": "by his spirit f or the spirit searcheth"
+      },
+      {
+        "source": "also that are of god no man",
+        "scan": "also that are god no man"
+      },
+      {
+        "source": "may know the things that are given",
+        "scan": "may know the tilings that are given"
+      },
+      {
+        "source": "things that are of the spirit of god",
+        "scan": "things that are oi tne spirit of god"
+      },
+      {
+        "source": "because it is spiritually examined 15 but",
+        "scan": "because it is spintually examined 15 but"
+      },
+      {
+        "source": "15 but the spiritual man judgeth all things",
+        "scan": "15 but the spuitualman judgeth all things"
+      },
+      {
+        "source": "things and he himself is judged of",
+        "scan": "things and he himseli is judged of"
+      },
+      {
+        "source": "the lord that we may instruct him but",
+        "scan": "the lord that he m instruct him but"
+      },
+      {
+        "source": "yet but neither indeed are you now",
+        "scan": "yet but neither in deed are you now"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "49d2d034ef7b314c110b607f21752b10a05b7a8a8b8ff3a6ab5ef8ad7dda8f94",
+  "bytes": 51503,
+  "checked": "2026-12-19"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "pg-19950-r2",
+  "kind": "public-domain-text",
+  "title": "Summa Theologica, Part III (Tertia Pars) From the Complete American Edition",
+  "author": "Thomas Aquinas",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/summatheologicao0015taqu",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-19950-r2",
+  "derivedFrom": {
+    "edition": "pg-19950",
+    "text": "data/texts/pg-19950.txt",
+    "sha256": "4adb238f7c98be1c4c7d71275d29d479d923d2c447d16a692365c79ada81cdb5",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "4adb238f7c98be1c4c7d71275d29d479d923d2c447d16a692365c79ada81cdb5",
+  "iaWitness": {
+    "identifier": "summatheologicao0015taqu",
+    "url": "https://archive.org/details/summatheologicao0015taqu",
+    "year": 1914,
+    "publisher": "London: R. & T. Washbourne; Burns Oates & Washbourne, 1914 to 1923",
+    "ocrSha256": "76a5b586ac2baa430ce61899ae822b312044448828d776a9cbb0680a556e5125",
+    "titlePageLeaf": "n8",
+    "printingNote": "London: R. & T. Washbourne; Burns Oates & Washbourne, 1914 to 1923. Part III, four volumes: volumes 16 to 18 are dated 1914 to 1923; volume 15 prints no year."
+  },
+  "collation": {
+    "agreement": 0.9611,
+    "agreementHyphensJoined": 0.967,
+    "sourceWords": 481734,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-19950.json"
+  },
+  "sourceNotice": "Produced by Sandra K. Perry, with corrections and\nsupplementation by David McClamrock\n\n\n\n\n\n\nSUMMA THEOLOGICA\n\nTHIRD PART\n[\"III,\" \"Tertia Pars\"]\n\nTranslated by\nFathers of the English Dominican Province\n\nBENZIGER BROTHERS\nNEW YORK\n________________________\n\nDEDICATION\n\nTo the Blessed Virgin\nMary Immaculate\nSeat of Wisdom\n________________________\n\nNOTE TO THIS ELECTRONIC EDITION\n\nThe text of this electronic edition was originally produced by Sandra\nK. Perry, Perrysburg, Ohio, and made available through the Christian\nClassics Ethereal Library <http://www.ccel.org>. I have eliminated\nunnecessary formatting in the text, corrected some errors in\ntranscription, and added the dedication, tables of contents,\nPrologue, and the numbers of the questions and articles, as they\nappeared in the printed translation published by Benziger Brothers.\nEach article is now designated by part, question number, and article\nnumber in brackets, like this:\n\n> SECOND ARTICLE [I, Q. 49, Art. 2]\n\n> Whether the Supreme Good, God, Is the Cause of Evil?\n\nIn a few places, where obvious errors appeared in the Benziger\nBrothers edition, I have corrected them by reference to a Latin text\nof the _Summa._ These corrections are indicated by English text in\nbrackets. For example, in Part I, Question 45, Article 2, the first\nsentence in the Benziger Brothers edition begins: \"Not only is it\nimpossible that anything should be created by God....\" By reference\nto the Latin, \"non solum _non_ est impossibile a Deo aliquid crea",
+  "removedFromBody": [],
+  "sha256": "0ce6d6285bac461f4999dab30bfc40e51cb343b58019c91a61fe43932817288b",
+  "bytes": 2687166,
+  "checked": "2026-12-17"
+}

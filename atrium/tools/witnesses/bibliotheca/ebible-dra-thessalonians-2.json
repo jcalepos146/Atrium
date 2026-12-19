@@ -1,0 +1,219 @@
+{
+  "id": "ebible-dra-thessalonians-2",
+  "kind": "public-domain-text",
+  "title": "The Second Epistle of St. Paul to the Thessalonians (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/2TH01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "Paul’s Second Letter to the Thessalonians\n\n2 Thessalonians 1\n\n1 Paul, and Sylvanus, and Timothy, to the church of the Thessalonians in God our Father, and the Lord Jesus Christ.\n\n2 Grace unto you, and peace from God our Father, and from the Lord Jesus Christ.\n\n3 We are bound to give thanks always to God for you, brethren, as it is fitting, because your faith groweth exceedingly, and the charity of every one of you towards each other, aboundeth:\n\n4 So that we ourselves also glory in you in the churches of God, for your patience and faith, and in all your persecutions and tribulations, which you endure,\n\n5 For an example of the just judgment of God, that you may be counted worthy of the kingdom of God, for which also you suffer.\n\n6 Seeing it is a just thing with God to repay tribulation to them that trouble you:\n\n7 And to you who are troubled, rest with us when the Lord Jesus shall be revealed from heaven, with the angels of his power:\n\n8 In a flame of fire, giving vengeance to them who know not God, and who obey not the gospel of our Lord Jesus Christ.\n\n9 Who shall suffer eternal punishment in destruction, from the face of the Lord, and from the glory of his power:\n\n10 When he shall come to be glorified in his saints, and to be made wonderful in all them who have believed; because our testimony was believed upon you in that day.\n\n11 Wherefore also we pray always for you; that our God would make you worthy of his vocation, and fulfill all the good pleasure of his goodness and t",
+  "sourceFileSha256": "dca591fe4aa009a240718d4d1d47d7f48e25d946517f49e566f2f70615fd5c3d",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/2TH01.htm",
+      "sha256": "223bc767e75d61cf50f0505b68540fe3360683c152a3a3064a8c0dceae37518b",
+      "file": "data/sources/html-pages/ebible-dra-thessalonians-2/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2TH02.htm",
+      "sha256": "d4a4aeb646b841af9c6d01c512ebcb60148019054bea5a07bf457c40fdeec88d",
+      "file": "data/sources/html-pages/ebible-dra-thessalonians-2/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2TH03.htm",
+      "sha256": "d1f9b1431487f956b53407838ceae04ce20c0eb85a861bf4b8470b93173b4dc6",
+      "file": "data/sources/html-pages/ebible-dra-thessalonians-2/03.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 1034,
+    "unknown": 2,
+    "readRate": 0.9981,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Paul’s",
+    "man’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "SECOND EPISTLE OF ST. PAUL TO THE THESSALONIANS.",
+      "to": "FIRST EPISTLE OF ST. PAUL TO TIMOTHY.",
+      "words": 1516,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 1086,
+    "scanWords": 1516,
+    "matchedWords": 1034,
+    "agreement": 0.9521,
+    "sampleDifferences": [
+      {
+        "source": "pauls second letter to",
+        "scan": "second epistle of"
+      },
+      {
+        "source": "pauls second letter to the thessalonians",
+        "scan": "second epistle of st paul to the thessalonians"
+      },
+      {
+        "source": "your faith groweth exceedingly and the charity",
+        "scan": "your faith groweth exceeduigly and the charity"
+      },
+      {
+        "source": "your persecutions and tribulations which you endure",
+        "scan": "your persecutions and tribu lations which you endure"
+      },
+      {
+        "source": "with god to repay tribulation to them",
+        "scan": "with god to re pay tribulation to them"
+      },
+      {
+        "source": "flame of fire giving vengeance to them",
+        "scan": "flame of fire yielding vengeance to them"
+      },
+      {
+        "source": "believed because our testimony was believed upon",
+        "scan": "believed because our testi mony was beheved upon"
+      },
+      {
+        "source": "our testimony was believed upon you in",
+        "scan": "testi mony was beheved upon you in"
+      },
+      {
+        "source": "for you that our god would make",
+        "scan": "for you that qur god would make"
+      },
+      {
+        "source": "his vocation and fulfill all the good",
+        "scan": "his vocation and fulfil all the good"
+      },
+      {
+        "source": "you in him according to the grace",
+        "scan": "you in him ac cording to the grace"
+      },
+      {
+        "source": "our god and of the lord jesus",
+        "scan": "our god and or the lord jesus"
+      },
+      {
+        "source": "moved from your sense nor be terrified",
+        "scan": "moved from your mind nor be frighted"
+      },
+      {
+        "source": "sense nor be terrified neither by spirit",
+        "scan": "mind nor be frighted neither by spirit"
+      },
+      {
+        "source": "man deceive you by any means for",
+        "scan": "man deceive you bj any means for"
+      },
+      {
+        "source": "he were god 5 remember you not that",
+        "scan": "he were god 6 ilemember you not that"
+      },
+      {
+        "source": "now holdeth do hold until he be",
+        "scan": "now holdeth do hdld until he be"
+      },
+      {
+        "source": "one shall be revealed whom the lord",
+        "scan": "one shall be re vealed whom the lord"
+      },
+      {
+        "source": "according to the working of satan in",
+        "scan": "according to the work ing of satan in"
+      },
+      {
+        "source": "the truth that they might be saved",
+        "scan": "the truth that thev might be saved"
+      },
+      {
+        "source": "send them the operation of error to",
+        "scan": "send them the opera tion of error to"
+      },
+      {
+        "source": "lying 11 that all may be judged",
+        "scan": "lying 11 that ail may be judged"
+      },
+      {
+        "source": "hath chosen you firstfruits unto salvation in sanctification",
+        "scan": "hath chosen you first fruits un to salvation in sanctification"
+      },
+      {
+        "source": "gospel unto the purchasing of the glory",
+        "scan": "gospel unto the pmchasing of the glory"
+      },
+      {
+        "source": "the glory of our lord jesus christ",
+        "scan": "the glory of om lord jesus christ"
+      },
+      {
+        "source": "given us everlasting consolation and good hope",
+        "scan": "given us everlasting ciusolation and good hope"
+      },
+      {
+        "source": "in grace 16 exhort your hearts and",
+        "scan": "in grace 16 exliort your hearts and"
+      },
+      {
+        "source": "and confirm you in every good work",
+        "scan": "and confirm you m every good work"
+      },
+      {
+        "source": "of god may run and may be",
+        "scan": "of god may rim and may be"
+      },
+      {
+        "source": "be delivered from importunate and evil men",
+        "scan": "be delivered from im portunate and evil men"
+      },
+      {
+        "source": "things which we command you both do",
+        "scan": "things which we com mand you both do"
+      },
+      {
+        "source": "hearts in the charity of god and",
+        "scan": "hearts in the chainty of god and"
+      },
+      {
+        "source": "withdraw yourselves from every brother walking disorderly",
+        "scan": "withdraw yourselves from eveiw brother walking disorderly"
+      },
+      {
+        "source": "ourselves a pattern unto you to imitate",
+        "scan": "ourselves a pattern imto you to imitate"
+      },
+      {
+        "source": "by the lord jesus christ that working",
+        "scan": "by the lord j esus christ that working"
+      },
+      {
+        "source": "peace himself give you everlasting peace in",
+        "scan": "peace himself give iou everlasting peace in"
+      },
+      {
+        "source": "every place the lord be with you",
+        "scan": "every place the iord be with you"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "1171e69e4699e730b2fa05bbc71bacd8dec4cc83141972fb7008fb2c912a8b64",
+  "bytes": 6543,
+  "checked": "2026-12-19"
+}

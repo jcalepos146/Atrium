@@ -1,0 +1,40 @@
+{
+  "id": "pg-63084-r2",
+  "kind": "public-domain-text",
+  "title": "St. Francis of Assisi",
+  "author": "G. K. Chesterton",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/stfrancisofassis0000unse_w2w1",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-63084-r2",
+  "derivedFrom": {
+    "edition": "pg-63084",
+    "text": "data/texts/pg-63084.txt",
+    "sha256": "aa52d050e45fd4fc5423b1282f84d9fc6337b687b86dce0bae85d6349d2dcfeb",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "aa52d050e45fd4fc5423b1282f84d9fc6337b687b86dce0bae85d6349d2dcfeb",
+  "iaWitness": {
+    "identifier": "stfrancisofassis0000unse_w2w1",
+    "url": "https://archive.org/details/stfrancisofassis0000unse_w2w1",
+    "year": 1923,
+    "publisher": "London; Toronto: Hodder and Stoughton Ltd., 1923",
+    "ocrSha256": "57d3c596ade575f6e0dfc47616056779c82c7c105786fd990c399911f69cfe9a",
+    "titlePageLeaf": "n6",
+    "printingNote": "London; Toronto: Hodder and Stoughton Ltd., People's Library edition, undated on the page; catalogued 1923 (archive.org date 1923, LCCN 24001666). The work was first published in 1923."
+  },
+  "collation": {
+    "agreement": 0.9847,
+    "agreementHyphensJoined": 0.9894,
+    "sourceWords": 44389,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-63084.json"
+  },
+  "sourceNotice": "Transcriber's Note:\n\nObvious printer errors have been corrected. Hyphenation has been\nrationalised.\n\nSmall capitals have been replaced by full capitals. Italics are\nindicated by _underscores_.\n\nA list of other books from the same publisher, and a preface to them,\nhave been moved to the end of the book.\n\n\n\n\n ST. FRANCIS OF\n ASSISI\n\n BY\n G. K. CHESTERTON\n\n [Illustration: H&S]\n\n HODDER AND STOUGHTON LTD.\n LONDON\n TORONTO\n\n\n\n\n _Contents_\n\n                                                                    PAGE\n CHAPTER I\n THE PROBLEM OF ST. FRANCIS                                            7\n\n CHAPTER II\n THE WORLD ST. FRANCIS FOUND                                          18\n\n CHAPTER III\n FRANCIS THE FIGHTER                                                  40\n\n CHAPTER IV\n FRANCIS THE BUILDER                                                  58\n\n CHAPTER V\n LE JONGLEUR DE DIEU                                                  74\n\n CHAPTER VI\n THE LITTLE POOR MAN                                                  94\n\n CHAPTER VII\n THE THREE ORDERS                                                    113\n\n CHAPTER VIII\n THE MIRROR OF CHRIST                                                133\n\n CHAPTER IX\n MIRACLES AND DEATH                                                  153\n\n CHAPTER X\n THE TESTAMENT OF ST. FRANCIS                                        172\n\n\n\n\n _Chapter I_\n _The Problem of St. Francis_\n\n\nA sketch of St. Francis of Assisi in modern English may be written in\none of th",
+  "removedFromBody": [
+    "End of Project Gutenberg's St. Francis of Assisi, by G. K. Chesterton"
+  ],
+  "sha256": "7e760c87ecb30d00a2ff76a7667d61621204254d7421891927d8c40cb5411d09",
+  "bytes": 246745,
+  "checked": "2026-12-17"
+}

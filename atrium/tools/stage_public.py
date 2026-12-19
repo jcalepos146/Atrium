@@ -27,6 +27,8 @@ def stage(root, out):
     doc = json.loads((out/"data/catalog.json").read_text())
     from accessions import apply
     apply(out, doc)
+    from bibliotheca_sync import apply as apply_bibliotheca
+    apply_bibliotheca(root, out, doc)
     checked = {}
     for w in doc["works"]:
         for ed in w["editions"]:

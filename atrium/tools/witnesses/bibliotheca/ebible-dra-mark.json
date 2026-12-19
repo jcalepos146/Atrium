@@ -1,0 +1,318 @@
+{
+  "id": "ebible-dra-mark",
+  "kind": "public-domain-text",
+  "title": "The Gospel According to St. Mark (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/MRK01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Good News According to\nMark\n\nMark 1\n\n1 The beginning of the gospel of Jesus Christ, the Son of God.\n\n2 As it is written in Isaias the prophet: Behold I send my angel before thy face, who shall prepare the way before thee.\n\n3 A voice of one crying in the desert: Prepare ye the way of the Lord, make straight his paths.\n\n4 John was in the desert baptizing, and preaching the baptism of penance, unto remission of sins.\n\n5 And there went out to him all the country of Judea, and all they of Jerusalem, and were baptized by him in the river of Jordan, confessing their sins.\n\n6 And John was clothed with camel’s hair, and a leathern girdle about his loins; and he ate locusts and wild honey.\n\n7 And he preached, saying: There cometh after me one mightier than I, the latchet of whose shoes I am not worthy to stoop down and loose.\n\n8 I have baptized you with water; but he shall baptize you with the Holy Ghost.\n\n9 And it came to pass, in those days, Jesus came from Nazareth of Galilee, and was baptized by John in the Jordan.\n\n10 And forthwith coming up out of he water, he saw the heavens opened, and the Spirit as a dove descending, and remaining on him.\n\n11 And there came a voice from heaven: Thou art my beloved Son; in thee I am well pleased.\n\n12 And immediately the Spirit drove him out into the desert.\n\n13 And he was in the desert forty days and forty nights, and was tempted by Satan; and he was with beasts, and the angels ministered to him.\n\n14 And after that John was delivered up, Je",
+  "sourceFileSha256": "5cdb78c50dfb95aadcb1db53d2ad677b276839ec847d2e8be702de518835a15b",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/MRK01.htm",
+      "sha256": "ec265849cfa129caaac76d0c62cfbf13c0d561d36d65c4e408d9bd17cf24a5b3",
+      "file": "data/sources/html-pages/ebible-dra-mark/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MRK02.htm",
+      "sha256": "aee3a0057eee0b200e599eaada93600a9a665f8ddefaf53609a97ec8e5fccbfe",
+      "file": "data/sources/html-pages/ebible-dra-mark/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MRK03.htm",
+      "sha256": "72b834d27a181c4e4e38bf333284c332b1f2fe98d30e5a853d435fea09e6e7b9",
+      "file": "data/sources/html-pages/ebible-dra-mark/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MRK04.htm",
+      "sha256": "7920ab9a66e59be22578eb3df82558157232539fcbf41e1d13bd82b7461a50ab",
+      "file": "data/sources/html-pages/ebible-dra-mark/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MRK05.htm",
+      "sha256": "f95efc44e34ea6ddd6e0e9ec60ca1bd08809b96230001ebd328a10f484f42e13",
+      "file": "data/sources/html-pages/ebible-dra-mark/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MRK06.htm",
+      "sha256": "d16ea37c51a18e23624031a6c305c182f22e0355a02e54244d373924106e099f",
+      "file": "data/sources/html-pages/ebible-dra-mark/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MRK07.htm",
+      "sha256": "fbfd0f895389494fb8a909143ba3736abba8c440b1d487a092b743046728bf75",
+      "file": "data/sources/html-pages/ebible-dra-mark/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MRK08.htm",
+      "sha256": "1d8c070fb102e159b1444683b803230988709505cd1d102287a5a1811574f388",
+      "file": "data/sources/html-pages/ebible-dra-mark/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MRK09.htm",
+      "sha256": "52c2bc15fef9b1ce97c6726d26c7074ae6ac84ac01d81a09736ea9da8ceba940",
+      "file": "data/sources/html-pages/ebible-dra-mark/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MRK10.htm",
+      "sha256": "83dba85d526ebdc5df9a7048aeb84a90f7761be93978cc9d4c932ed076854041",
+      "file": "data/sources/html-pages/ebible-dra-mark/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MRK11.htm",
+      "sha256": "695faa3c9dbb5dd8bca3acce3a5664396b1bc6b20abdbf3a67d146479da9a6d3",
+      "file": "data/sources/html-pages/ebible-dra-mark/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MRK12.htm",
+      "sha256": "7753329b736504dba7c9993d166a0a77b676dc48a49c180dbca3aa25953eb8f4",
+      "file": "data/sources/html-pages/ebible-dra-mark/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MRK13.htm",
+      "sha256": "2ccc9e4689c00fe975a4309d547969a8f7e497a467d8239d627786c5378e353c",
+      "file": "data/sources/html-pages/ebible-dra-mark/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MRK14.htm",
+      "sha256": "71118a640a0f6cfcbe45333f2e35b3ccbcfab268c4d4b9e046779310ed29e880",
+      "file": "data/sources/html-pages/ebible-dra-mark/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MRK15.htm",
+      "sha256": "339ad4d4513d4b524475202240c1514cc26edc13771bad04b62fc7b2b12e951d",
+      "file": "data/sources/html-pages/ebible-dra-mark/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MRK16.htm",
+      "sha256": "71edf8fe9a32858ea85bdcef49b15fb9830b180078cff1d5378ee3e77eed29de",
+      "file": "data/sources/html-pages/ebible-dra-mark/16.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 14914,
+    "unknown": 24,
+    "readRate": 0.9984,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Bartimeus",
+    "Corban",
+    "Dalmanutha",
+    "Genezareth",
+    "God’s",
+    "Simon’s",
+    "Syrophenician",
+    "Talitha",
+    "Timeus",
+    "brother’s",
+    "camel’s",
+    "cumi",
+    "dasheth",
+    "foameth",
+    "gnasheth",
+    "man’s",
+    "name’s",
+    "pineth",
+    "savorest",
+    "seweth",
+    "synagogue’s",
+    "wife’s",
+    "wiliness",
+    "winefat"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "ACCORDING TO ST. MARK.",
+      "to": "ACCORDING TO ST. LUKE.",
+      "words": 17848,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 15607,
+    "scanWords": 17848,
+    "matchedWords": 14961,
+    "agreement": 0.9586,
+    "sampleDifferences": [
+      {
+        "source": "the good news according to mark",
+        "scan": "according to st"
+      },
+      {
+        "source": "according to mark mark 1 1 the beginning of",
+        "scan": "to st mark sr slarti the disciple and"
+      },
+      {
+        "source": "shall prepare the way before thee 3",
+        "scan": "shall prepare the icay before thee 3"
+      },
+      {
+        "source": "of penance unto remission of sins 5",
+        "scan": "of penance unto re mission of sins 5"
+      },
+      {
+        "source": "of judea and all they of jerusalem and",
+        "scan": "of judea and ml thev of jerusalem and"
+      },
+      {
+        "source": "baptized by him in the river of",
+        "scan": "baptized by him m the river of"
+      },
+      {
+        "source": "the river of jordan confessing their sins",
+        "scan": "the river of jor dan confessing their sins"
+      },
+      {
+        "source": "his loins and he ate locusts and wild",
+        "scan": "his loins and be eat locusts and wild"
+      },
+      {
+        "source": "and he preached saying there cometh after",
+        "scan": "and he preached sajing there cometh after"
+      },
+      {
+        "source": "of whose shoes i am not worthy",
+        "scan": "27 whose shoes 1 am not worthy"
+      },
+      {
+        "source": "and loose 8 i have baptized you",
+        "scan": "and loose 8 1 have baptized you"
+      },
+      {
+        "source": "up out of he water he saw",
+        "scan": "up out of the water he saw"
+      },
+      {
+        "source": "i am well pleased 12 and immediately",
+        "scan": "i am well pl03 s6d 12 and immediately"
+      },
+      {
+        "source": "12 and immediately the spirit drove him",
+        "scan": "12 and immediately tlie spirit drove him"
+      },
+      {
+        "source": "and the angels ministered to him 14",
+        "scan": "and the angels minister ed to him 14"
+      },
+      {
+        "source": "galilee preaching the gospel of the kingdom",
+        "scan": "galilee preaching the gos pel of the kingdom"
+      },
+      {
+        "source": "and saying the time is accomplished and",
+        "scan": "and saying the vime is accomplished and"
+      },
+      {
+        "source": "thence a little farther he saw james",
+        "scan": "thence a little far ther he saw james"
+      },
+      {
+        "source": "and john his brother who also were",
+        "scan": "and john his brothei who also were"
+      },
+      {
+        "source": "ship 20 and forthwith he called them",
+        "scan": "ship 20 and forthwitli he called them"
+      },
+      {
+        "source": "of god 25 and jesus threatened him",
+        "scan": "of god 25 arid jesus threatened him"
+      },
+      {
+        "source": "questioned among themselves saying what thing is",
+        "scan": "questioned among themselves say ing what thing is"
+      },
+      {
+        "source": "the fame of him was spread forthwith",
+        "scan": "the fame of hun was spread forth"
+      },
+      {
+        "source": "him was spread forthwith into all the",
+        "scan": "hun was spread forth with into all the"
+      },
+      {
+        "source": "out of the synagogue they came into",
+        "scan": "out of the sy nagogue they came into"
+      },
+      {
+        "source": "came into the house of simon and",
+        "scan": "came into the bouse of simon ana"
+      },
+      {
+        "source": "house of simon and andrew with james",
+        "scan": "bouse of simon ana andrew with james"
+      },
+      {
+        "source": "door 34 and he healed many that",
+        "scan": "door 34 and lie healed many that"
+      },
+      {
+        "source": "because they knew him 35 and rising",
+        "scan": "because they knew liim 35 and rising"
+      },
+      {
+        "source": "and rising very early going out he",
+        "scan": "and rising very eaily going out he"
+      },
+      {
+        "source": "that were with him followed after him",
+        "scan": "that were with liim followed after him"
+      },
+      {
+        "source": "and cities that i may preach there",
+        "scan": "and cities that 1 may preach there"
+      },
+      {
+        "source": "this purpose am i come 39 and",
+        "scan": "this purpose am 1 come 39 and"
+      },
+      {
+        "source": "preaching in their synagogues and in all",
+        "scan": "preaching in their syna gogues and in all"
+      },
+      {
+        "source": "leper to him beseeching him and kneeling",
+        "scan": "leper to him be seoching him and kneeling"
+      },
+      {
+        "source": "me clean 41 and jesus having compassion on",
+        "scan": "me clean 41 4 nd j esus having compassion on"
+      },
+      {
+        "source": "charged him and forthwith sent him away",
+        "scan": "charged him and forth with sent him away"
+      },
+      {
+        "source": "thy cleansing the things that moses commanded",
+        "scan": "thy cleansing the thuigs that moses commanded"
+      },
+      {
+        "source": "of the scribes sitting there and thinking",
+        "scan": "of the scribes sit ting there and thinking"
+      },
+      {
+        "source": "speak thus he blasphemeth who can forgive",
+        "scan": "speak thus he blas phemeth who can forgive"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "1afb332d1e1938291e717d6fc03c2093a1d761e0be75d0c80bd651ed6204e069",
+  "bytes": 80982,
+  "checked": "2026-12-19"
+}

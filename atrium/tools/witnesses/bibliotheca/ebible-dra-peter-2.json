@@ -1,0 +1,232 @@
+{
+  "id": "ebible-dra-peter-2",
+  "kind": "public-domain-text",
+  "title": "The Second Epistle of St. Peter (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/2PE01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "Peter’s Second Letter\n\n2 Peter 1\n\n1 Simon Peter, servant and apostle of Jesus Christ, to them that have obtained equal faith with us in the justice of our God and Saviour Jesus Christ.\n\n2 Grace to you and peace be accomplished in the knowledge of God and of Christ Jesus our Lord:\n\n3 As all things of his divine power which appertain to life and godliness, are given us, through the knowledge of him who hath called us by his own proper glory and virtue.\n\n4 By whom he hath given us most great and precious promises: that by these you may be made partakers of the divine nature: flying the corruption of that concupiscence which is in the world.\n\n5 And you, employing all care, minister in your faith, virtue; and in virtue, knowledge;\n\n6 And in knowledge, abstinence; and in abstinence, patience; and in patience, godliness;\n\n7 And in godliness, love of brotherhood; and in love of brotherhood, charity.\n\n8 For if these things be with you and abound, they will make you to be neither empty nor unfruitful in the knowledge of our Lord Jesus Christ.\n\n9 For he that hath not these things with him, is blind, and groping, having forgotten that he was purged from his old sins.\n\n10 Wherefore, brethren, labour the more, that by good works you may make sure your calling and election. For doing these things, you shall not sin at any time.\n\n11 For so an entrance shall be ministered to you abundantly into the everlasting kingdom of our Lord and Saviour Jesus Christ.\n\n12 For which cause I will begin to p",
+  "sourceFileSha256": "c9abbe0f720d26440b16b7014bc3bd1bea36bd5fb5f63548f980980d374a68e9",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/2PE01.htm",
+      "sha256": "dcfdc4d6dcfb2ccb13c28af3a331a013020fb320732199a6d76fc8333cde20c0",
+      "file": "data/sources/html-pages/ebible-dra-peter-2/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2PE02.htm",
+      "sha256": "a5f074ae8c255f5b3d30a094d814407d60f37e449647d448fb8f5b78e7f9fee0",
+      "file": "data/sources/html-pages/ebible-dra-peter-2/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2PE03.htm",
+      "sha256": "5d9a30225c17bb9151df0fd3480605c053e5d238352ac175be7903566279810e",
+      "file": "data/sources/html-pages/ebible-dra-peter-2/03.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 1535,
+    "unknown": 3,
+    "readRate": 0.998,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Peter’s",
+    "lingereth",
+    "man’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00soui",
+    "url": "https://archive.org/details/holybibletransla00soui",
+    "year": 1912,
+    "publisher": "Souix City, IA : M. Fitzgibbon",
+    "ocr": "holybibletransla00soui_djvu.txt",
+    "ocrSha256": "28359cc1503b0268edac86480f048d5cea7fec62732aed1b145a4e9cf64b26e2",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "SECOND EPISTLE OF ST. PETER",
+      "to": "FIRST EPISTLE OF ST. JOHN",
+      "words": 2122,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 1602,
+    "scanWords": 2122,
+    "matchedWords": 1547,
+    "agreement": 0.9657,
+    "sampleDifferences": [
+      {
+        "source": "peters second letter 2",
+        "scan": "second epistle of"
+      },
+      {
+        "source": "peters second letter 2 peter 1 1",
+        "scan": "second epistle of st peter the apostle"
+      },
+      {
+        "source": "them that have obtained equal faith with",
+        "scan": "them that have ob tained equal faith with"
+      },
+      {
+        "source": "and peace be accomplished in the knowledge",
+        "scan": "and peace be accom plished in the knowledge"
+      },
+      {
+        "source": "corruption of that concupiscence which is in",
+        "scan": "corruption of that con cupiscence which is in"
+      },
+      {
+        "source": "and in virtue knowledge 6 and in",
+        "scan": "and in virtue know ledge 6 and in"
+      },
+      {
+        "source": "you to be neither empty nor unfruitful",
+        "scan": "you to be nei ther empty nor unfruitful"
+      },
+      {
+        "source": "unfruitful in the knowledge of our lord",
+        "scan": "unfruitful in the know ledge of our lord"
+      },
+      {
+        "source": "and groping having forgotten that he was",
+        "scan": "and groping having for gotten that he was"
+      },
+      {
+        "source": "purged from his old sins 10 wherefore",
+        "scan": "purged from his oid sins 10 wherefore"
+      },
+      {
+        "source": "entrance shall be ministered to you abundantly",
+        "scan": "entrance shall be minis tered to you abundantly"
+      },
+      {
+        "source": "abundantly into the everlasting kingdom of our",
+        "scan": "abundantly into the ever lasting kingdom of our"
+      },
+      {
+        "source": "our lord and saviour jesus christ 12",
+        "scan": "our lord and sav iour jesus christ 12"
+      },
+      {
+        "source": "the present truth 13 but i think",
+        "scan": "the present truth 1 3 but i think"
+      },
+      {
+        "source": "you up by putting you in remembrance",
+        "scan": "you up by put ting you in remembrance"
+      },
+      {
+        "source": "is at hand according as our lord",
+        "scan": "is at hand accord ing as our lord"
+      },
+      {
+        "source": "endeavour that you frequently have after my",
+        "scan": "endeavour that you fre quently have after my"
+      },
+      {
+        "source": "after my decease whereby you may keep",
+        "scan": "after my decease where by you may keep"
+      },
+      {
+        "source": "not by following artificial fables made known",
+        "scan": "not by following arti ficial fables made known"
+      },
+      {
+        "source": "the more firm prophetical word whereunto you",
+        "scan": "the more firm prophet ical word whereunto you"
+      },
+      {
+        "source": "do well to attend as to a",
+        "scan": "do well to at tend as to a"
+      },
+      {
+        "source": "a light that shineth in a dark",
+        "scan": "a light that shine th in a dark"
+      },
+      {
+        "source": "who bought them bringing upon themselves swift",
+        "scan": "who bought them bring ing upon themselves swift"
+      },
+      {
+        "source": "shall follow their riotousnesses through whom the",
+        "scan": "shall follow their riotous nesses through whom the"
+      },
+      {
+        "source": "torments to be reserved unto judgment 5",
+        "scan": "torments to be lesei ved unto judg ment"
+      },
+      {
+        "source": "be reserved unto judgment 5 and spared",
+        "scan": "lesei ved unto judg ment 5 and spared"
+      },
+      {
+        "source": "cities of the sodomites and of the",
+        "scan": "cities of the sod omites and of the"
+      },
+      {
+        "source": "them to be overthrown making them an",
+        "scan": "them to be over thrown making them an"
+      },
+      {
+        "source": "government audacious self willed they fear not",
+        "scan": "government audacious self will ed they fear not"
+      },
+      {
+        "source": "bring in sects blaspheming 11 whereas angels",
+        "scan": "bring in sects blas pheming 11 whereas angels"
+      },
+      {
+        "source": "reward of their injustice counting for a",
+        "scan": "reward of their injus tice counting for a"
+      },
+      {
+        "source": "15 leaving the right way they have",
+        "scan": "15 leaving the fight way they have"
+      },
+      {
+        "source": "of balaam of bosor who loved the",
+        "scan": "of balaam of 6osor who loved the"
+      },
+      {
+        "source": "proud words of vanity they allure by",
+        "scan": "proud words of van ity they allure by"
+      },
+      {
+        "source": "jesus christ they be again entangled in",
+        "scan": "jesus christ they he again entangled in"
+      },
+      {
+        "source": "true proverb has happened to them the",
+        "scan": "true proverb has hap pened to them the"
+      },
+      {
+        "source": "in the mire 2 peter 3 1 behold",
+        "scan": "in the mire chapter 3 against scoffers"
+      },
+      {
+        "source": "time that the fathers slept all things",
+        "scan": "time that the fa thers slept all things"
+      },
+      {
+        "source": "that then was being overflowed with water",
+        "scan": "that then was be ing overflowed with water"
+      },
+      {
+        "source": "perdition of the ungodly men 8 but",
+        "scan": "perdition of the un godly men 8 but"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "972dd8253766abffd0438dacf38d376fe2a43fe0a5fa4991a8c3a603585b8daa",
+  "bytes": 9685,
+  "checked": "2026-12-19"
+}

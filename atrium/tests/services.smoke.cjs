@@ -33,6 +33,12 @@ const base=process.env.ATRIUM_URL||'http://127.0.0.1:8766/index.html';
   await open('bibliotheca/');
   await p.waitForFunction(()=>document.body.innerText.length>300);
   assert.match(await p.title(),/Bibliotheca/i);
+  await p.getByRole('link',{name:'Browse the refreshed Bibliotheca corpus in Atrium'}).waitFor();
+  for(const id of ['bc:edition/ebible-dra-matthew','bc:edition/ebible-dra-matthew-la','bc:edition/ia-oftheloveofgod-nb']){
+   await p.goto(base+'#/read/'+encodeURIComponent(id));
+   await p.waitForSelector('.text p');
+   assert.match(await p.innerText('.badge'),/matches/i);
+  }
   await p.goto(new URL('bibliotheca/#/work/confessions',base).href);
   await p.waitForFunction(()=>document.querySelector('#main')?.innerText.includes('Confessions'));
   await p.goto(base+'#/apps/disputatio');await p.locator('#sa-question').fill('Test local draft');

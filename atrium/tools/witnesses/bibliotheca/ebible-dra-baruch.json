@@ -1,0 +1,254 @@
+{
+  "id": "ebible-dra-baruch",
+  "kind": "public-domain-text",
+  "title": "The Prophecy of Baruch (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/BAR01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "BARUCH\n\nBaruch 1\n\n1 And these are the words of the book, which Baruch the son of Nerias, the son of Maasias, the son of Sedecias, the son of Sedei, the son of Helcias, wrote in Babylonia.\n\n2 In the fifth year, in the seventh day of the month, at the time that the Chaldeans took Jerusalem, and burnt it with fire.\n\n3 And Baruch read the words of this book in the hearing of Jechonias the son of Joakim king of Juda, and in the hearing of all the people that came to hear the book.\n\n4 And in the hearing of the nobles, the sons of the kings, and in the hearing of the ancients, and in the hearing of the people, from the least even to the greatest of them that dwelt in Babylonia, by the river Sedi.\n\n5 And when they heard it they wept, and fasted, and prayed before the Lord.\n\n6 And they made a collection of money, according to every man’s power.\n\n7 And they sent it to Jerusulem to Joakim the priest, the son of Helcias, the son of Salom, and to the priests, and to all the people, that were found with him in Jerusalem:\n\n8 At the time when he received the vessels of the temple of the Lord, which had been taken away out of the temple, to return them into the land of Juda the tenth day of the month Sivan, the silver vessels, which Sedecias the son of Josias king of Juda had made,\n\n9 After that Nabuchodonosor the king of Babylon had carried away Jechonias, and the princes, and all the powerful men, and the people of the land from Jerusalem, and brought them bound to Babylon.\n\n10 And they sai",
+  "sourceFileSha256": "ac18242ef40e3556dc8cf858bd6d0fc509eba15e0f93ade52eea156911e64275",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/BAR01.htm",
+      "sha256": "bd52bb95481a04d3486166c71608a30c8bcfe24b11a69a7199b0c7113430d1d7",
+      "file": "data/sources/html-pages/ebible-dra-baruch/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/BAR02.htm",
+      "sha256": "a677e05331a3c4606886bbab8dd72fd34487d49d4653a64e07a15a5a0e5b3d3f",
+      "file": "data/sources/html-pages/ebible-dra-baruch/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/BAR03.htm",
+      "sha256": "12ab830770716f715d5497dcac89cf75e60c04f718f59e6bee6eb82723b82cc4",
+      "file": "data/sources/html-pages/ebible-dra-baruch/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/BAR04.htm",
+      "sha256": "9e73e20b3e40ca4a95b6b8673508c3fb64f939b09f8ad45d15e4dc73c796ef52",
+      "file": "data/sources/html-pages/ebible-dra-baruch/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/BAR05.htm",
+      "sha256": "58038353a98ff4dcf3d306735c220efe2d7f208482c2b5e25d2f7545353b158f",
+      "file": "data/sources/html-pages/ebible-dra-baruch/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/BAR06.htm",
+      "sha256": "34954b5e97ebb45a1afe4e7fc241d5a6203a09f1aa20659d939430701a40a782",
+      "file": "data/sources/html-pages/ebible-dra-baruch/06.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 5242,
+    "unknown": 10,
+    "readRate": 0.9981,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "God’s",
+    "Jerusulem",
+    "Merrha",
+    "Salom",
+    "Sedei",
+    "Sedi",
+    "Sivan",
+    "cheerfu",
+    "man’s",
+    "motheaten"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "PROPHECY OF BARUCH.",
+      "to": "PEOPHECY OT EZECHIEL.",
+      "words": 5996,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 5461,
+    "scanWords": 5996,
+    "matchedWords": 5304,
+    "agreement": 0.9713,
+    "sampleDifferences": [
+      {
+        "source": "the hearing of jechonias the son of",
+        "scan": "the hearing of jechqnias the son of"
+      },
+      {
+        "source": "the son of joakim king of juda",
+        "scan": "the son of joa kim king of j"
+      },
+      {
+        "source": "joakim king of juda and in the",
+        "scan": "kim king of j uda and in the"
+      },
+      {
+        "source": "hear the book 4 and in the hearing of the",
+        "scan": "hear the book hearing of the"
+      },
+      {
+        "source": "sent it to jerusulem to joakim the",
+        "scan": "sent it to jerusalem to joakim the"
+      },
+      {
+        "source": "the son of salom and to the",
+        "scan": "the son of balom and to the"
+      },
+      {
+        "source": "to all the people that were found",
+        "scan": "to all the peo ple that were found"
+      },
+      {
+        "source": "it holocausts and frankincense and make meat",
+        "scan": "it holocausts and frank incense and make meat"
+      },
+      {
+        "source": "meat offerings and offerings for sin at",
+        "scan": "meat offerings and offer ings for sin at"
+      },
+      {
+        "source": "the life of nabuchodonosor the king of",
+        "scan": "the life of nabucho dqnosor the king qf"
+      },
+      {
+        "source": "nabuchodonosor the king of babylon and for",
+        "scan": "dqnosor the king qf babylon and for"
+      },
+      {
+        "source": "the life of balthasar his son that",
+        "scan": "the life of jsalthassar his son that"
+      },
+      {
+        "source": "the shadow of nabuchodonosor the king of",
+        "scan": "the shadow of jnabuchodonosor the king of"
+      },
+      {
+        "source": "the shadow of balthasar his son and",
+        "scan": "the shadow of balthassar his son and"
+      },
+      {
+        "source": "we have not harkened to the voice",
+        "scan": "we have not hearkened to tl voice"
+      },
+      {
+        "source": "not harkened to the voice of the",
+        "scan": "not hearkened to tl voice of the"
+      },
+      {
+        "source": "in his commandments which he hath given",
+        "scan": "in his commandments whieh he hath given"
+      },
+      {
+        "source": "he brought our fathers out of the",
+        "scan": "he brought our fa thers out of the"
+      },
+      {
+        "source": "us a land flowing with milk and",
+        "scan": "us a land tiowing with milk and"
+      },
+      {
+        "source": "of his own wicked heart to serve strange",
+        "scan": "of his own wickedheart to serve strange"
+      },
+      {
+        "source": "to pass in jerusalem according to the",
+        "scan": "to pass in jerusa lem according to the"
+      },
+      {
+        "source": "things that are written in the law",
+        "scan": "things that are writ ten in the law"
+      },
+      {
+        "source": "a reproach and desolation among all the",
+        "scan": "a reproach and deso lation among all the"
+      },
+      {
+        "source": "not hearkened to his voice to walk in",
+        "scan": "not hearkened to hisvoice to walk in"
+      },
+      {
+        "source": "we have done wickedly we have acted",
+        "scan": "we have done wicked ly we have acted"
+      },
+      {
+        "source": "from us for we are left a",
+        "scan": "from us for wo are left a"
+      },
+      {
+        "source": "few among the nations where thou hast",
+        "scan": "few among the nation where thou hast"
+      },
+      {
+        "source": "prayers and our petitions and deliver us",
+        "scan": "prayers and our pe titions and deliver us"
+      },
+      {
+        "source": "and feeble and the eyes that fail",
+        "scan": "and feeble and thfe eyes that fail"
+      },
+      {
+        "source": "justices of our fathers that we pour",
+        "scan": "justices of our fa thers that we pour"
+      },
+      {
+        "source": "jerusalem 23 and i will take away",
+        "scan": "jerusalem 23 and 1 will take away"
+      },
+      {
+        "source": "words which thou spokest by the hands of",
+        "scan": "words which thou spokestby the hands of"
+      },
+      {
+        "source": "grievous pains by famine and by the",
+        "scan": "grievous pains by fa mine and by the"
+      },
+      {
+        "source": "the temple in which thy name was",
+        "scan": "the temple in wdiich thy name was"
+      },
+      {
+        "source": "the house of israel and the house",
+        "scan": "the house of is rael and the house"
+      },
+      {
+        "source": "law before the children of israel 29",
+        "scan": "law before the ohildren of israel 29"
+      },
+      {
+        "source": "that the people will not hear me",
+        "scan": "that the people w ill not hear me"
+      },
+      {
+        "source": "name 33 and they shall turn away",
+        "scan": "name 33 and th shall turn away"
+      },
+      {
+        "source": "themselves from their stiff neck and from",
+        "scan": "themselves from their stiii neck and from"
+      },
+      {
+        "source": "the land which i promised with an",
+        "scan": "the land which 1 promised with an"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "08b485477cba317612833734e45520ffc3b9af41d8e457009e7a578bbdcc1f7c",
+  "bytes": 28904,
+  "checked": "2026-12-18"
+}

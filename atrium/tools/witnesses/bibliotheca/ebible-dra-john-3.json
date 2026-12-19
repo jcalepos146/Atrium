@@ -1,0 +1,110 @@
+{
+  "id": "ebible-dra-john-3",
+  "kind": "public-domain-text",
+  "title": "The Third Epistle of St. John (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/3JN01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "John’s Third Letter\n\n3 John 1\n\n1 The ancient to the dearly beloved Gaius, whom I love in truth.\n\n2 Dearly beloved, concerning all things I make it my prayer that thou mayest proceed prosperously, and fare well as thy soul doth prosperously.\n\n3 I was exceedingly glad when the brethren came and gave testimony to the truth in thee, even as thou walkest in the truth.\n\n4 I have no greater grace than this, to hear that my children walk in truth.\n\n5 Dearly beloved, thou dost faithfully whatever thou dost for the brethren, and that for strangers,\n\n6 Who have given testimony to thy charity in the sight of the church: whom thou shalt do well to bring forward on their way in a manner worthy of God.\n\n7 Because, for his name they went out, taking nothing of the Gentiles.\n\n8 We therefore ought to receive such, that we may be fellow helpers of the truth.\n\n9 I had written perhaps to the church: but Diotrephes, who loveth to have the pre-eminence among them, doth not receive us.\n\n10 For this cause, if I come, I will advertise his works which he doth, with malicious words prating against us. And as if these things were not enough for him, neither doth he himself receive the brethren, and them that do receive them he forbiddeth, and casteth out of the church.\n\n11 Dearly beloved, follow not that which is evil, but that which is good. He that doth good, is of God: he that doth evil, hath not seen God.\n\n12 To Demetrius testimony is given by all, and by the truth itself, yea and we also give testim",
+  "sourceFileSha256": "db9ab75ed6f269dbcab3765ce5cac893832eae94a492e43262e8f0090c37d605",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/3JN01.htm",
+      "sha256": "db9ab75ed6f269dbcab3765ce5cac893832eae94a492e43262e8f0090c37d605",
+      "file": "data/sources/html-pages/ebible-dra-john-3/01.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 322,
+    "unknown": 1,
+    "readRate": 0.9969,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Diotrephes",
+    "John’s"
+  ],
+  "readGateConfirmedNames": {
+    "rule": "proper names the read gate does not know, printed in the dated scan's OCR of this book (owner decision, December 19, 2026)",
+    "rateBeforeConfirmation": 0.9938,
+    "unknownBeforeConfirmation": 2,
+    "confirmedOccurrences": 1,
+    "confirmedNames": [
+      "Diotrephes"
+    ]
+  },
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "THIRD EPISTLE OF ST. JOHN THE APOSTLE.",
+      "to": "CATHOLIC EPISTLE OF ST. JUDE THE APOSTLE.",
+      "words": 457,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 338,
+    "scanWords": 457,
+    "matchedWords": 324,
+    "agreement": 0.9586,
+    "sampleDifferences": [
+      {
+        "source": "johns third letter 3",
+        "scan": "third epistle of"
+      },
+      {
+        "source": "johns third letter 3 john 1 1",
+        "scan": "third epistle of st john the apostle"
+      },
+      {
+        "source": "doth prosperously 3 i was exceedingly glad",
+        "scan": "doth prosperously 3 1 was exceedingly glad"
+      },
+      {
+        "source": "exceedingly glad when the brethren came and gave",
+        "scan": "exceedingly glad when thebrethren came and gave"
+      },
+      {
+        "source": "than this to hear that my children",
+        "scan": "than this to heat that my children"
+      },
+      {
+        "source": "walk in truth 5 dearly beloved thou",
+        "scan": "walk in truth 6 dearly beloved thou"
+      },
+      {
+        "source": "receive such that we may be fellow",
+        "scan": "receive such that w e may be fellow"
+      },
+      {
+        "source": "the truth 9 i had written perhaps",
+        "scan": "the truth 9 1 had written perhaps"
+      },
+      {
+        "source": "knowest that our testimony is true 13",
+        "scan": "knowest that our testi mony is true 13"
+      },
+      {
+        "source": "thee 14 but i hope speedily to",
+        "scan": "thee 14 but 1 hope speedily to"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "c35b58ab0dd6baf7cac96e6013ffff8e8e1f0a0041d9de99fe4a319097e16098",
+  "bytes": 2607,
+  "checked": "2026-12-19"
+}

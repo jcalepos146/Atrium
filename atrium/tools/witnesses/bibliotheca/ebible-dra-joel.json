@@ -1,0 +1,231 @@
+{
+  "id": "ebible-dra-joel",
+  "kind": "public-domain-text",
+  "title": "The Prophecy of Joel (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/JOL01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Book of\nJoel\n\nJoel 1\n\n1 The word of the Lord that came to Joel the son of Phatuel.\n\n2 Hear this, ye old men, and give ear, all ye inhabitants of the land: did this ever happen in your days, or in the days of your fathers?\n\n3 Tell ye of this to your children, and let your children tell their children, and their children to another generation.\n\n4 That which the palmerworm hath left, the locust hath eaten: and that which the locust hath left, the bruchus hath eaten: and that which the bruchus hath left, the mildew hath destroyed.\n\n5 Awake, ye that are drunk, and weep, and mourn all ye that take delight in drinking sweet wine: for it is cut off from your mouth.\n\n6 For a nation is come up upon my land, strong and without number: his teeth are like the teeth of a lion: and his cheek teeth as of a lion’s whelp.\n\n7 He hath laid my vineyard waste, and hath pilled off the bark of my fig tree: he hath stripped it bare, and cast it away; the branches thereof are made white.\n\n8 Lament like a virgin girded with sackcloth for the husband of her youth.\n\n9 Sacrifice and libation is cut off from the house of the Lord: the priests, the Lord’s ministers, have mourned:\n\n10 The country is destroyed, the ground hath mourned: for the corn is wasted, the wine is confounded, the oil hath languished.\n\n11 The husbandmen are ashamed, the vinedressers have howled for the wheat, and for the barley, because the harvest of the field is perished.\n\n12 The vineyard is confounded, and the fig tree hath langu",
+  "sourceFileSha256": "3075988758922463b8f9c80afc02f586a5b13eaf79fb2b25263a311ccab4c1ac",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/JOL01.htm",
+      "sha256": "c9047c0e5a584113786cc6ef829fccad4c74792bd4ab3bcdd1e6c6c945ead15a",
+      "file": "data/sources/html-pages/ebible-dra-joel/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOL02.htm",
+      "sha256": "315d8fa9109b36c4fd10ab59a35d31875befdd5a6288c4ddade08247e3489170",
+      "file": "data/sources/html-pages/ebible-dra-joel/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOL03.htm",
+      "sha256": "853a14be1b1b00d958b5d86d6fc2c299b3a2d79378a89244b505eab43f8ba2a9",
+      "file": "data/sources/html-pages/ebible-dra-joel/03.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 2073,
+    "unknown": 2,
+    "readRate": 0.999,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Phatuel",
+    "lion’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "PROPHECY OF JOEL.",
+      "to": "PROPHECY OF AMOS.",
+      "words": 2645,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 2149,
+    "scanWords": 2645,
+    "matchedWords": 2070,
+    "agreement": 0.9632,
+    "sampleDifferences": [
+      {
+        "source": "the book of joel joel",
+        "scan": "prophecy of joel joel"
+      },
+      {
+        "source": "that came to joel the son of",
+        "scan": "that came to joei jl the son of"
+      },
+      {
+        "source": "that which the palmerworm hath left the",
+        "scan": "that which the palmer worm hath left the"
+      },
+      {
+        "source": "mildew hath destroyed 5 awake ye that",
+        "scan": "mildew hath destroyed o awake ye that"
+      },
+      {
+        "source": "take delight in drinking sweet wine for",
+        "scan": "take delight in drink ing sweet wine for"
+      },
+      {
+        "source": "and hath pilled off the bark of",
+        "scan": "and hath pilled oft the bark of"
+      },
+      {
+        "source": "virgin girded with sackcloth for the husband",
+        "scan": "virgin girded with sack cloth for the husband"
+      },
+      {
+        "source": "are ashamed the vinedressers have howled for",
+        "scan": "are ashamed the vine dressers have howled for"
+      },
+      {
+        "source": "ancients all the inhabitants of the land",
+        "scan": "ancients all the inhabi tants of the land"
+      },
+      {
+        "source": "are destroyed the storehouses are broken down",
+        "scan": "are destroyed the store houses are broken down"
+      },
+      {
+        "source": "there is no pasture for them yea",
+        "scan": "there is no pas ture for them yea"
+      },
+      {
+        "source": "the flame hath burnt all the trees",
+        "scan": "the flame hath bmmt all the trees"
+      },
+      {
+        "source": "of generation and generation 3 before the",
+        "scan": "of generation and gene ration 3 before the"
+      },
+      {
+        "source": "before it and behind it a desolate",
+        "scan": "before it and be hind it a desolate"
+      },
+      {
+        "source": "is as the appearance of horses and",
+        "scan": "is as the ap earance of horses and"
+      },
+      {
+        "source": "shall run like horsemen 5 they shall",
+        "scan": "shall run like orsemen 5 they shall"
+      },
+      {
+        "source": "the earth hath trembled the heavens are",
+        "scan": "the earth hath trem bled the heavens are"
+      },
+      {
+        "source": "the stars have withdrawn their shining 11",
+        "scan": "the stars have with drawn their shining 11"
+      },
+      {
+        "source": "the lord be converted to me with",
+        "scan": "the lord be con verted to me with"
+      },
+      {
+        "source": "in mourning 13 and rend your hearts",
+        "scan": "in mourning 13 aud rend your hearts"
+      },
+      {
+        "source": "blessing behind him sacrifice and libation to",
+        "scan": "blessing behind him sa crifice and libation to"
+      },
+      {
+        "source": "the ancients gather together the little ones",
+        "scan": "the ancients gather toge ther the little ones"
+      },
+      {
+        "source": "of her bride chamber 17 between the",
+        "scan": "of her bride cham ber 17 between the"
+      },
+      {
+        "source": "reproach that the heathen should rule over",
+        "scan": "reproach that the heathens should rule over"
+      },
+      {
+        "source": "make you a reproach among the nations",
+        "scan": "make you a re proach among the nations"
+      },
+      {
+        "source": "with his face towards the east sea",
+        "scan": "with his face to wards the east sea"
+      },
+      {
+        "source": "his hinder part towards the utmost sea",
+        "scan": "his hinder part to wards the utmost sea"
+      },
+      {
+        "source": "his stench shall ascend and his rottenness",
+        "scan": "his stench shall as cend and his rottenness"
+      },
+      {
+        "source": "sion rejoice and be joyful in the lord your god",
+        "scan": "sion rejoice and bejojjfulinthe lord your god"
+      },
+      {
+        "source": "mildew and the palmerworm have eaten my",
+        "scan": "mildew and the palmer worm have eaten my"
+      },
+      {
+        "source": "great host which i sent upon you",
+        "scan": "great host which 1 sent upon you"
+      },
+      {
+        "source": "shall not be confounded for ever 27 and",
+        "scan": "shall not be con founded tor ever 27 and"
+      },
+      {
+        "source": "of israel and i am the lord",
+        "scan": "of israel and 1 am the lord"
+      },
+      {
+        "source": "besides and my people shall not be",
+        "scan": "besides and my peo ple shall not be"
+      },
+      {
+        "source": "my servants and handmaids in those days",
+        "scan": "my servants and hand maids in those days"
+      },
+      {
+        "source": "in those days i will pour forth",
+        "scan": "in those days 1 will pour forth"
+      },
+      {
+        "source": "pour forth my spirit 30 and i",
+        "scan": "pour forth my spi rit 30 and i"
+      },
+      {
+        "source": "heaven and in earth blood and fire",
+        "scan": "heaven and in eaith blood and fire"
+      },
+      {
+        "source": "bring back the captivity of juda and",
+        "scan": "bring back the cap tivity of juda and"
+      },
+      {
+        "source": "the valley of josaphat and i will",
+        "scan": "the valley of jo saphat and 1 will"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "4665391f8f7fd386543ad37881d74fbd557773c4d35bd759a1c4ec996ae39a42",
+  "bytes": 12055,
+  "checked": "2026-12-18"
+}

@@ -1,0 +1,241 @@
+{
+  "id": "ebible-dra-philippians",
+  "kind": "public-domain-text",
+  "title": "The Epistle of St. Paul to the Philippians (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/PHP01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "Paul’s Letter to the Philippians\n\nPhilippians 1\n\n1 Paul and Timothy, the servants of Jesus Christ; to all the saints in Christ Jesus, who are at Philippi, with the bishops and deacons.\n\n2 Grace be unto you, and peace from God our Father, and from the Lord Jesus Christ.\n\n3 I give thanks to my God in every remembrance of you,\n\n4 Always in all my prayers making supplication for you all, with joy;\n\n5 For your communication in the gospel of Christ from the first day until now.\n\n6 Being confident of this very thing, that he, who hath begun a good work in you, will perfect it unto the day of Christ Jesus.\n\n7 As it is meet for me to think this for you all, for that I have you in my heart; and that in my bands, and in the defence and confirmation of the gospel, you all are partakers of my joy.\n\n8 For God is my witness, how I long after you all in the bowels of Jesus Christ.\n\n9 And this I pray, that your charity may more and more abound in knowledge, and in all understanding:\n\n10 That you may approve the better things, that you may be sincere and without offence unto the day of Christ,\n\n11 Filled with the fruit of justice, through Jesus Christ, unto the glory and praise of God.\n\n12 Now, brethren, I desire you should know, that the things which have happened to me, have fallen out rather to the furtherance of the gospel:\n\n13 So that my bands are made manifest in Christ, in all the court, and in all other places;\n\n14 And many of the brethren in the Lord, growing confident by my bands, ar",
+  "sourceFileSha256": "9b40b76aeb1b511a96dfeb691c608490e498e0d20fa04a713d63b51228d361f7",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/PHP01.htm",
+      "sha256": "68d48ac1a4f516c46828df2c8064a5f5b1b1ac72d5c8513461d54395b2f891cc",
+      "file": "data/sources/html-pages/ebible-dra-philippians/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PHP02.htm",
+      "sha256": "86c26b2d7e0b9b3c5a54ac60db937a9c53f50c70a0a55f3e148e61c00bbaf95a",
+      "file": "data/sources/html-pages/ebible-dra-philippians/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PHP03.htm",
+      "sha256": "a0c0edba7d245a0769ab73662163833b6292c446ea36d305c9fa80c97f725367",
+      "file": "data/sources/html-pages/ebible-dra-philippians/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PHP04.htm",
+      "sha256": "5c8eba19cf62a57f1532f7d74ac60c1cb6dda2f239c86631a9ea9546d35f7cd1",
+      "file": "data/sources/html-pages/ebible-dra-philippians/04.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 2206,
+    "unknown": 7,
+    "readRate": 0.9968,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Caesar’s",
+    "Christ’s",
+    "Evodia",
+    "Paul’s",
+    "Syntyche",
+    "concision",
+    "men’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "EPISTLE OF ST. PAUL TO THE PHILIPPIANS.",
+      "to": "EPISTLE OF ST. PAUL TO THE COLOSSIANS.",
+      "words": 2903,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 2314,
+    "scanWords": 2903,
+    "matchedWords": 2207,
+    "agreement": 0.9538,
+    "sampleDifferences": [
+      {
+        "source": "pauls letter to the philippians",
+        "scan": "epistle of st paul to the philippians"
+      },
+      {
+        "source": "god in every remembrance of you 4",
+        "scan": "god in every remem brance of you 4"
+      },
+      {
+        "source": "my prayers making supplication for you all",
+        "scan": "my prayers making suppli cation for you all"
+      },
+      {
+        "source": "you all with joy 5 for your",
+        "scan": "you all with jojr 5 for your"
+      },
+      {
+        "source": "the gospel of christ from the first",
+        "scan": "the gospel of ohrist from the first"
+      },
+      {
+        "source": "the defence and confirmation of the gospel",
+        "scan": "the defence and con firmation of the gospel"
+      },
+      {
+        "source": "sincere and without offence unto the day",
+        "scan": "sincere and without oftence unto the day"
+      },
+      {
+        "source": "rather to the furtherance of the gospel",
+        "scan": "rather to the further ance of the gospel"
+      },
+      {
+        "source": "so that my bands are made manifest",
+        "scan": "so that my bonds are made manifest"
+      },
+      {
+        "source": "in christ in all the court and",
+        "scan": "in christ in au the court and"
+      },
+      {
+        "source": "of god without fear 15 some indeed even",
+        "scan": "of god without feai lo some indeed even"
+      },
+      {
+        "source": "rejoice yea and will rejoice 19 for",
+        "scan": "rejoice yea and wil rejoice 19 for"
+      },
+      {
+        "source": "shall be confounded but with all confidence",
+        "scan": "shall be confounded out with all confidence"
+      },
+      {
+        "source": "in my body wither it be by",
+        "scan": "in my body whe ther it be by"
+      },
+      {
+        "source": "you 25 and having this confidence i",
+        "scan": "you 25 and haying this confidence i"
+      },
+      {
+        "source": "i know that i shall abide and",
+        "scan": "i know that 1 shall abide and"
+      },
+      {
+        "source": "christ that whether i come and see",
+        "scan": "christ that whether 1 come and see"
+      },
+      {
+        "source": "you stand fast in one spirit with",
+        "scan": "you stand fast m one spirit with"
+      },
+      {
+        "source": "if any society of the spirit if",
+        "scan": "if any society pf the spirit if"
+      },
+      {
+        "source": "any bowels of commiseration 2 fulfill ye",
+        "scan": "any bowels of com miseration 2 fulfil ye"
+      },
+      {
+        "source": "of commiseration 2 fulfill ye my joy",
+        "scan": "com miseration 2 fulfil ye nly joy"
+      },
+      {
+        "source": "2 fulfill ye my joy that you",
+        "scan": "2 fulfil ye nly joy that you"
+      },
+      {
+        "source": "joy that you may be of one",
+        "scan": "joy that you be of one"
+      },
+      {
+        "source": "of one accord agreeing in sentiment 3",
+        "scan": "of one accord agreefiig in sentiment 3"
+      },
+      {
+        "source": "are other mens 5 for let this",
+        "scan": "are other mens 6 for let this"
+      },
+      {
+        "source": "was also in christ jesus 6 who",
+        "scan": "was also in cubist jesus f 6"
+      },
+      {
+        "source": "being in the form of god thought it",
+        "scan": "being in the fornupf god thought it"
+      },
+      {
+        "source": "to be equal with god 7 but",
+        "scan": "to be equal mth god 7 but"
+      },
+      {
+        "source": "emptied himself taking the form of a",
+        "scan": "emptied himself taking tha form nf v"
+      },
+      {
+        "source": "taking the form of a servant being",
+        "scan": "taking tha form nf v a servant being"
+      },
+      {
+        "source": "humbled himself becoming obedient unto death even",
+        "scan": "humbled himself becoming obedi ent unto death even"
+      },
+      {
+        "source": "my presence only but much more now",
+        "scan": "my presence only much more nov"
+      },
+      {
+        "source": "but much more now in my absence",
+        "scan": "only much more nov in my absence"
+      },
+      {
+        "source": "all things without murmurings and hesitations 15",
+        "scan": "all things without mur murings and hesitations 15"
+      },
+      {
+        "source": "of christ because i have not run",
+        "scan": "of christ because 1 have not run"
+      },
+      {
+        "source": "not run in vain nor laboured in",
+        "scan": "not run in vaiiiy nor laboured in"
+      },
+      {
+        "source": "yea and if i be made a",
+        "scan": "yea and if 1 be made a"
+      },
+      {
+        "source": "of your faith i rejoice and congratulate",
+        "scan": "of your faith 1 rejoice and congratulate"
+      },
+      {
+        "source": "and for the selfsame thing do you",
+        "scan": "and for the self same thing do you"
+      },
+      {
+        "source": "i know the things concerning you 20",
+        "scan": "i know the tilings concerning you 20"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "1dea86cf8be5a45114be3f6a22bdc76dbc7ace163480153f877a505d276ec45a",
+  "bytes": 12914,
+  "checked": "2026-12-19"
+}

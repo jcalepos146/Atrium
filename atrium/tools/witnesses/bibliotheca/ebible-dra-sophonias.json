@@ -1,0 +1,233 @@
+{
+  "id": "ebible-dra-sophonias",
+  "kind": "public-domain-text",
+  "title": "The Prophecy of Sophonias (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/ZEP01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Book of\nZephaniah\n\nZephaniah 1\n\n1 The word of the Lord that came to Sophonias the son of Chusi, the son of Godolias, the son of Amarias, the son of Ezechias, in the days of Josias the son of Amon king of Juda.\n\n2 Gathering, I will gather together all things from off the face of the land, saith the Lord:\n\n3 I will gather man, and beast, I will gather the birds of the air, and the fishes of the sea: and the ungodly shall meet with ruin: and I will destroy men from off the face of the land, saith the Lord.\n\n4 And I will stretch out my hand upon Juda, and upon all the inhabitants of Jerusalem: and I will destroy out of this place the remnant of Baal, and the names of the wardens of the temples with the priests:\n\n5 And them that worship the host of heaven upon the tops of houses, and them that adore, and swear by the Lord, and swear by Melchom.\n\n6 And them that turn away from following after the Lord, and that have not sought the Lord, nor searched after him.\n\n7 Be silent before the face of the Lord God: for the day of the Lord is near, for the Lord hath prepared a victim, he hath sanctified his guests.\n\n8 And it shall come to pass in the day of the victim of the Lord, that I will visit upon the princes, and upon the king’s sons, and upon all such as are clothed with strange apparel.\n\n9 And I will visit in that day upon every one that entereth arrogantly over the threshold: them that fill the house of the Lord their God with iniquity and deceit.\n\n10 And there shall be in that ",
+  "sourceFileSha256": "46a0d5dbad0861cf789c3de69d2ee70c627000479d809240d3dbdd8f310ff4ad",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/ZEP01.htm",
+      "sha256": "b2ac7d10e3f1e23fbe20af7fbbc5a95796a225a39c4cbb37b5242886134598e7",
+      "file": "data/sources/html-pages/ebible-dra-sophonias/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ZEP02.htm",
+      "sha256": "90b518afa4484c8127ca4f33a3337d2d78795704360918c3a27ced119ccb72f6",
+      "file": "data/sources/html-pages/ebible-dra-sophonias/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ZEP03.htm",
+      "sha256": "0efd4b4aa42f7eb39853850da8cb3594032d3c040587e039ae54eb6acb882146",
+      "file": "data/sources/html-pages/ebible-dra-sophonias/03.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 1691,
+    "unknown": 4,
+    "readRate": 0.9976,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Amarias",
+    "Chusi",
+    "halteth",
+    "king’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "PROPHECY OF SOPHONIAS.",
+      "to": "PROPHECY OF AGGEUS.",
+      "words": 2145,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 1747,
+    "scanWords": 2145,
+    "matchedWords": 1687,
+    "agreement": 0.9657,
+    "sampleDifferences": [
+      {
+        "source": "the book of zephaniah zephaniah",
+        "scan": "jerom sigmjies the watchman of th lord"
+      },
+      {
+        "source": "word of the lord that came to",
+        "scan": "word of the i ord that came to"
+      },
+      {
+        "source": "that came to sophonias the son of",
+        "scan": "that came to so phonias the son of"
+      },
+      {
+        "source": "the son of godolias the son of",
+        "scan": "the son of go dolias the son of"
+      },
+      {
+        "source": "the son of ezechias in the days",
+        "scan": "the son of eze chias in the days"
+      },
+      {
+        "source": "all things from off the face of",
+        "scan": "all things from on the face of"
+      },
+      {
+        "source": "beast i will gather the birds of",
+        "scan": "beast i will ga ther the birds of"
+      },
+      {
+        "source": "air and the fishes of the sea",
+        "scan": "air and the fashes of the sea"
+      },
+      {
+        "source": "the inhabitants of jerusalem and i will",
+        "scan": "the inhabitants of jeru salem and i will"
+      },
+      {
+        "source": "face of the lord god for the",
+        "scan": "face of the lofd god for the"
+      },
+      {
+        "source": "victim he hath sanctified his guests 8",
+        "scan": "victim he hath oancti tied his guests 8"
+      },
+      {
+        "source": "with strange apparel 9 and i will",
+        "scan": "with strange apparel y and i will"
+      },
+      {
+        "source": "arrogantly over the threshold them that fill",
+        "scan": "arrogantly over the thresh old them that fall"
+      },
+      {
+        "source": "threshold them that fill the house of",
+        "scan": "old them that fall the house of"
+      },
+      {
+        "source": "cry from the fish gate and a",
+        "scan": "cry from the fash gate and a"
+      },
+      {
+        "source": "chanaan is hush all are cut off",
+        "scan": "chanaan is hush ail are cut off"
+      },
+      {
+        "source": "at that time that i will search jerusalem",
+        "scan": "at that time shat 1 will search jerusalem"
+      },
+      {
+        "source": "clouds and whirlwinds 16 a day of",
+        "scan": "clouds and whirlwinds lb a oay of"
+      },
+      {
+        "source": "whirlwinds 16 a day of the trumpet",
+        "scan": "whirlwinds lb a oay of the trumpet"
+      },
+      {
+        "source": "against the high bulwarks 17 and i",
+        "scan": "against the high bul warks 17 and i"
+      },
+      {
+        "source": "because they have sinned against the lord",
+        "scan": "because they have sin ned against the lord"
+      },
+      {
+        "source": "yourselves together be gathered together o nation",
+        "scan": "yourselves together be ga thered together o nation"
+      },
+      {
+        "source": "not worthy to be loved 2 before",
+        "scan": "not worthy to he loved 2 before"
+      },
+      {
+        "source": "away before the fierce anger of the",
+        "scan": "away before the faerce anger of the"
+      },
+      {
+        "source": "all ye meek of the earth you",
+        "scan": "all ye meek ot the earth you"
+      },
+      {
+        "source": "seek the meek if by any means",
+        "scan": "seek the meek it by any means"
+      },
+      {
+        "source": "of the lords indignation 4 for gaza",
+        "scan": "of the lords in dignation 4 for gaza"
+      },
+      {
+        "source": "be destroyed and ascalon shall be a",
+        "scan": "be destroyed and asca lon shall be a"
+      },
+      {
+        "source": "out azotus at noonday and accaron shall",
+        "scan": "out azotus at noon day and accaron shall"
+      },
+      {
+        "source": "rooted up 5 woe to you that",
+        "scan": "chap iii 5 wo to you that"
+      },
+      {
+        "source": "to you that inhabit the sea coast",
+        "scan": "to you that iuhabit the sea coast"
+      },
+      {
+        "source": "because the lord their god will visit",
+        "scan": "because the lord tlieir god will visit"
+      },
+      {
+        "source": "themselves upon their borders 9 therefore as",
+        "scan": "themselves upon their bor ders 9 therefore as"
+      },
+      {
+        "source": "9 therefore as i live saith the",
+        "scan": "9 therefore as 1 live saith the"
+      },
+      {
+        "source": "of ammon as gomorrha the dryness of",
+        "scan": "of ammon as go morrha the dryness of"
+      },
+      {
+        "source": "10 this shall befall them for their",
+        "scan": "10 this shall befal them for their"
+      },
+      {
+        "source": "in her heart i am and there",
+        "scan": "in her heart 1 am and there"
+      },
+      {
+        "source": "there is none that passeth by their cities",
+        "scan": "there is none thatpasseth by their cities"
+      },
+      {
+        "source": "rose early and corrupted all their thoughts",
+        "scan": "rose early and corrupt ed all their thoughts"
+      },
+      {
+        "source": "indignation all my fierce anger for with the",
+        "scan": "indignation all my tierce an ger for with the"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "7410a75261e1121b83c8edacf639ee95cece0cc9fa70ea824068a02dde8512f9",
+  "bytes": 9819,
+  "checked": "2026-12-18"
+}

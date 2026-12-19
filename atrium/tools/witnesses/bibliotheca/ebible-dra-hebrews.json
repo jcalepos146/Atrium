@@ -1,0 +1,286 @@
+{
+  "id": "ebible-dra-hebrews",
+  "kind": "public-domain-text",
+  "title": "The Epistle of St. Paul to the Hebrews (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/HEB01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Letter to the Hebrews\n\nHebrews 1\n\n1 God, who, at sundry times and in divers manners, spoke in times past to the fathers by the prophets, last of all,\n\n2 In these days hath spoken to us by his Son, whom he hath appointed heir of all things, by whom also he made the world.\n\n3 Who being the brightness of his glory, and the figure of his substance, and upholding all things by the word of his power, making purgation of sins, sitteth on the right hand of the majesty on high.\n\n4 Being made so much better than the angels, as he hath inherited a more excellent name than they.\n\n5 For to which of the angels hath he said at any time, Thou art my Son, today have I begotten thee? And again, I will be to him a Father, and he shall be to me a Son?\n\n6 And again, when he bringeth in the first begotten into the world, he saith: And let all the angels of God adore him.\n\n7 And to the angels indeed he saith: He that maketh his angels spirits, and his ministers a flame of fire.\n\n8 But to the Son: Thy throne, O God, is for ever and ever: a sceptre of justice is the sceptre of thy kingdom.\n\n9 Thou hast loved justice, and hated iniquity: therefore God, thy God, hath anointed thee with the oil of gladness above thy fellows.\n\n10 And: Thou in the beginning, O Lord, didst found the earth: and the works of thy hands are the heavens.\n\n11 They shall perish, but thou shalt continue: and they shall all grow old as a garment.\n\n12 And as a vesture shalt thou change them, and they shall be changed: but thou a",
+  "sourceFileSha256": "b1d21d7f7734e792871c4ad6a9a46e6afbebd8a7b46de3d926942fc5c2682632",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/HEB01.htm",
+      "sha256": "329c3e1dd5d369f773c10083b5f558923a0682c1460e30bab9665fefed68dbdb",
+      "file": "data/sources/html-pages/ebible-dra-hebrews/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HEB02.htm",
+      "sha256": "91de2864fb244e7628f5139e306030a313669e96aa51c1940e2c80c811dc4086",
+      "file": "data/sources/html-pages/ebible-dra-hebrews/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HEB03.htm",
+      "sha256": "ddfd484af9a2d6c619a52bb09dcbe508f9b5c9bcae7b3fe9ec5fd289110c2e5e",
+      "file": "data/sources/html-pages/ebible-dra-hebrews/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HEB04.htm",
+      "sha256": "995c148e5e9508917d114eed752d04145f00fe89259f6266a1ca77bca132d55a",
+      "file": "data/sources/html-pages/ebible-dra-hebrews/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HEB05.htm",
+      "sha256": "bf911d8f382d0498f107b83510a9f1730de3d09831d4a6287e4068aef6874503",
+      "file": "data/sources/html-pages/ebible-dra-hebrews/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HEB06.htm",
+      "sha256": "14ddb9bb3b068399105ab31907f759ee9235f55a055a727d41b680b1e20e063d",
+      "file": "data/sources/html-pages/ebible-dra-hebrews/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HEB07.htm",
+      "sha256": "f114d189fbb0fe9d46986c4009b5f20c922abf1c962cc98a66cc315da7c781d9",
+      "file": "data/sources/html-pages/ebible-dra-hebrews/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HEB08.htm",
+      "sha256": "5af68e41baeb5cfc8484a68e039dde7fe52eed70b8dcd950951660e53f9c7656",
+      "file": "data/sources/html-pages/ebible-dra-hebrews/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HEB09.htm",
+      "sha256": "edd0c597f11d3723a868cd0cd095ee40e0867c308b385805dc538cafed2c0eab",
+      "file": "data/sources/html-pages/ebible-dra-hebrews/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HEB10.htm",
+      "sha256": "52d0138c86f4846714f346a14ddc00e32bd1095a664e346f5017886856b213ff",
+      "file": "data/sources/html-pages/ebible-dra-hebrews/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HEB11.htm",
+      "sha256": "af16cbb9195b6654cc33996f92de96e63d5d96b132da4c138c456a3950cc5c6d",
+      "file": "data/sources/html-pages/ebible-dra-hebrews/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HEB12.htm",
+      "sha256": "561cae635b30d7a254b2a87f5655875679c84ddf3aa8640251dc5827804ad59a",
+      "file": "data/sources/html-pages/ebible-dra-hebrews/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HEB13.htm",
+      "sha256": "59c01d1a5d6cdc1006df85e23cf62bdc32e734fea099d7d58b2484080605e908",
+      "file": "data/sources/html-pages/ebible-dra-hebrews/13.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 6792,
+    "unknown": 7,
+    "readRate": 0.999,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "God’s",
+    "Jephthe",
+    "Pharao’s",
+    "gazingstock",
+    "king’s",
+    "limiteth",
+    "thithes"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "EPISTLE OE ST. PAUL TO THE HEBREWS.",
+      "to": "CATHOLIC EPISTLE OF ST. JAMES THE APOSTLE.",
+      "words": 9300,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 7108,
+    "scanWords": 9300,
+    "matchedWords": 6814,
+    "agreement": 0.9586,
+    "sampleDifferences": [
+      {
+        "source": "the letter to the hebrews",
+        "scan": "epistle oe st paul to the hebrews"
+      },
+      {
+        "source": "past to the fathers by the prophets",
+        "scan": "past to the fa thers by the prophets"
+      },
+      {
+        "source": "his substance and upholding all things by",
+        "scan": "his substance and uphold ing all things by"
+      },
+      {
+        "source": "better than the angels as he hath",
+        "scan": "better than the an gels as he hath"
+      },
+      {
+        "source": "art my son today have i begotten",
+        "scan": "art my son to day have i begotten"
+      },
+      {
+        "source": "again i will be to him a",
+        "scan": "again i will he to him a"
+      },
+      {
+        "source": "spirits and his ministers a flame of fire 8",
+        "scan": "spirits and his mi nisters aflame of fire 8"
+      },
+      {
+        "source": "justice and hated iniquity therefore god thy",
+        "scan": "justice and hated ini quity therefore goa thy"
+      },
+      {
+        "source": "hated iniquity therefore god thy god hath",
+        "scan": "ini quity therefore goa thy god hath"
+      },
+      {
+        "source": "but thou shalt continue and they shall",
+        "scan": "but thou shalt con tinue and they shall"
+      },
+      {
+        "source": "old as a garment 12 and as",
+        "scan": "old as a gar ment 12 and as"
+      },
+      {
+        "source": "thou art the selfsame and thy years",
+        "scan": "thou art the self same and thy years"
+      },
+      {
+        "source": "hand until i make thy enemies thy",
+        "scan": "hand until i mahe thy enemies thy"
+      },
+      {
+        "source": "which we have heard lest perhaps we",
+        "scan": "which we have heara lest perhaps we"
+      },
+      {
+        "source": "spoken by angels became steadfast and every",
+        "scan": "spoken by angels be came steadfast and every"
+      },
+      {
+        "source": "divers miracles and distributions of the holy",
+        "scan": "divers miracles and ms tributions of the holy"
+      },
+      {
+        "source": "place hath testified saying what is man",
+        "scan": "place hath testified baying what is man"
+      },
+      {
+        "source": "crowned him with glory and honour and",
+        "scan": "crowned him with gloiy and honour and"
+      },
+      {
+        "source": "who was made a little lower than the",
+        "scan": "who was made alittle lower than the"
+      },
+      {
+        "source": "all of one for which cause he",
+        "scan": "all of one f or which cause he"
+      },
+      {
+        "source": "to call them brethren saying 12 i",
+        "scan": "to call them breth ren saying 12 2"
+      },
+      {
+        "source": "brethren saying 12 i will declare thy",
+        "scan": "ren saying 12 2 will declare thy"
+      },
+      {
+        "source": "name to my brethren in the midst",
+        "scan": "name to my breth ren in the midst"
+      },
+      {
+        "source": "the church will i praise thee 13",
+        "scan": "the church will 1 praise thee 13"
+      },
+      {
+        "source": "13 and again i will put my trust",
+        "scan": "13 and again 1 ivill put my trust"
+      },
+      {
+        "source": "he also himself in like manner hath",
+        "scan": "he also himself m like manner hath"
+      },
+      {
+        "source": "manner hath been partaker of the same",
+        "scan": "manner hath been paitaker of the same"
+      },
+      {
+        "source": "were all their lifetime subject to servitude",
+        "scan": "were all their life time subject to servitude"
+      },
+      {
+        "source": "the seed of abraham he taketh hold",
+        "scan": "the seed of abraliam he taketh hold"
+      },
+      {
+        "source": "might be a propitiation for the sins",
+        "scan": "might be a pro pitiation for the sins"
+      },
+      {
+        "source": "wherein he himself hath suffered and been",
+        "scan": "wherein he himself bath suffered and been"
+      },
+      {
+        "source": "house hath greater honour than the house",
+        "scan": "house hath greater ho nour than the house"
+      },
+      {
+        "source": "things is god 5 and moses indeed",
+        "scan": "things is god 6 and moses indeed"
+      },
+      {
+        "source": "testimony of those things which were to",
+        "scan": "testimony of those thin which were to"
+      },
+      {
+        "source": "hold fast the confidence and glory of",
+        "scan": "hold fast the con fidence and glory of"
+      },
+      {
+        "source": "the end 7 wherefore as the holy",
+        "scan": "the end 7 wheremre as the holy"
+      },
+      {
+        "source": "holy ghost saith today if you shall",
+        "scan": "holy ghost saith to day if you shall"
+      },
+      {
+        "source": "as in the provocation in the day",
+        "scan": "as in the pro vocation in the day"
+      },
+      {
+        "source": "the desert 9 where your fathers tempted",
+        "scan": "the desert 9 whsre your fathers tempted"
+      },
+      {
+        "source": "this generation and i said they always",
+        "scan": "this generation and said they always"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "df7bdbb5be5d7c40aebea4b00861314b76ce22438b6bb31d9bd9094d1fa98d2b",
+  "bytes": 38687,
+  "checked": "2026-12-19"
+}

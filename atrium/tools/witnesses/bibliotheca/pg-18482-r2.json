@@ -1,0 +1,41 @@
+{
+  "id": "pg-18482-r2",
+  "kind": "public-domain-text",
+  "title": "The Most Ancient Lives of Saint Patrick Including the Life by Jocelin, Hitherto Unpublished in America, and His Extant Writings",
+  "author": "James O'Leary (ed.)",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/mostancientlives0000revj",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-18482-r2",
+  "derivedFrom": {
+    "edition": "pg-18482",
+    "text": "data/texts/pg-18482.txt",
+    "sha256": "c5dff515aa87f3dea983fb9b469cb6189318dd8fe6719c963eace5de914e418b",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "c5dff515aa87f3dea983fb9b469cb6189318dd8fe6719c963eace5de914e418b",
+  "iaWitness": {
+    "identifier": "mostancientlives0000revj",
+    "url": "https://archive.org/details/mostancientlives0000revj",
+    "year": 1883,
+    "publisher": "New York: P. J. Kenedy, 1883",
+    "ocrSha256": "60f9b523af954816ce54d7d99f32d3cd07a7d7c637758a115adea8c79323a70b",
+    "titlePageLeaf": "n8",
+    "printingNote": "New York: P. J. Kenedy, 1883. Seventh edition. Gutenberg's header states the fifth edition of 1880."
+  },
+  "collation": {
+    "agreement": 0.9518,
+    "agreementHyphensJoined": 0.9591,
+    "sourceWords": 102150,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-18482.json"
+  },
+  "sourceNotice": "THE MOST ANCIENT LIVES OF SAINT PATRICK;\n\nIncluding the Life by Jocelin, Hitherto Unpublished in America,\nand His Extant Writings.\n\nIllustrated with the Most Ancient Engravings\nof Our Great National Saint;\n\nWith a Preface and Chronological Table.\nby\nRev. James O'Leary, D.D.\n\nFifth Edition.\n\n\n\n\n\n\n\n[Frontispiece: Images of Saint Columba, Saint Patrick, and Saint\nBrigida, Taken from the Spicilegium Sanctorum, and engraven at Paris,\nA.D. 1629, by Messingham.]\n\n\n\n\nNew York:\nP. J. Kenedy, No. 5 Barclay Street.\n1880.\nEntered, according to Act of Congress, in the year 1874, by\nP. J. Kenedy,\nIn the Office of the Librarian of Congress, at Washington, D. C.\n\n\n\n\nTO THE\n\nRIGHT REV. T. W. CROKE, D.D.,\n\nBishop of Auckland, New Zealand,\n\nHOPING THAT HE MAY YET BE SET DOWN AS\n\nThe St. Patrick of New Zealand,\n\nFROM HIS FORMER PUPIL, COLABORER, AND COMPANION,\n\nJ. O'LEARY.\n\n\n\n\nTABLE OF CONTENTS\n\nPreface\n\nThe Confession of St. Patrick\n\nSt. Patrick's Epistle to Coroticus\n\nSt. Fiech's Metrical Life of St. Patrick\n\nTripartite Life: Part I\n\nTripartite Life: Part II\n\nTripartite Life: Part III\n\nThe Proeme of Jocelyn\n\nThe Life and Acts of St. Patrick by Jocelin\n\n   CHAPTER\n\n         I\n        II  How a Fountain burst forth, and how Sight\n            and Learning were given to the Blind.\n       III  Of the Stone of Saint Patrick.\n        IV  Of the Well dried up.\n         V  How he produced Fire from Ice.\n        VI  How the Sister of St. Patrick was healed.\n       VII  How he restored to Life his Foster",
+  "removedFromBody": [
+    "E-text prepared by Al Haines",
+    "Note: Project Gutenberg also has an HTML version of this file which includes the original illustrations. See 18482-h.htm or 18482-h.zip: (https://www.gutenberg.org/dirs/1/8/4/8/18482/18482-h/18482-h.htm) or (https://www.gutenberg.org/dirs/1/8/4/8/18482/18482-h.zip)"
+  ],
+  "sha256": "3d50f9d5d4b8daa91c9c676859c784052b7c3ca11ce4f6f2db481545e08d4a1b",
+  "bytes": 577539,
+  "checked": "2026-12-17"
+}

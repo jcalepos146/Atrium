@@ -1,0 +1,246 @@
+{
+  "id": "ebible-dra-ruth",
+  "kind": "public-domain-text",
+  "title": "The Book of Ruth (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/RUT01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Book of\nRuth\n\nRuth 1\n\n1 In the days of one of the judges, when the judges ruled, there came a famine in the land. And a certain man of Bethlehem Juda, went to sojourn in the land of Moab with his wife and his two sons.\n\n2 He was named Elimelech, and his wife, Noemi: and his two sons, the one Mahalon, and the other Chelion, Ephrathites of Bethlehem Juda. And entering into the country of Moab, they abode there.\n\n3 And Elimelech the husband of Noemi died: and she remained with her sons.\n\n4 And they took wives of the women of Moab, of which one was called Orpha, and the other Ruth. And they dwelt there ten years.\n\n5 And they both died, to wit, Mahalon and Chelion: and the woman was left alone, having lost both her sons and her husband.\n\n6 And she arose to go from the land of Moab to her own country with both her daughters in law: for she had heard that the Lord had looked upon his people, and had given them food.\n\n7 Wherefore she went forth out of the place of her sojournment, with both her daughters in law: and being now in the way to return into the land of Juda,\n\n8 She said to them: Go ye home to your mothers: the Lord deal mercifully with you, as you have dealt with the dead and with me.\n\n9 May he grant you to find rest in the houses of the husbands which you shall take. And she kissed them. And they lifted up their voice and began to weep,\n\n10 And to say: We will go on with thee to thy people.\n\n11 But she answered them: Return, my daughters: why come ye with me? have I a",
+  "sourceFileSha256": "44dfccca2fe2e8021f61dcd4d7caa9e1c1b55b6ef5520ad99d632b697e148230",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/RUT01.htm",
+      "sha256": "ae108a2f9f53bb44a15b3b16383551209ec3c548c97558e1a13f748cb99e9b92",
+      "file": "data/sources/html-pages/ebible-dra-ruth/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/RUT02.htm",
+      "sha256": "34d59c933822e666b00601f67d3cca1b0d02ef8a78b7029be1fa49a299dd6ed6",
+      "file": "data/sources/html-pages/ebible-dra-ruth/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/RUT03.htm",
+      "sha256": "f9fd374aea4a9276d972be13e0cfedac50f5b6cb672fd26792cca9048d3124a8",
+      "file": "data/sources/html-pages/ebible-dra-ruth/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/RUT04.htm",
+      "sha256": "c491e7dd04f684f1b20922f27d371884c06b0e8eee605a7ca2513975bdb394a4",
+      "file": "data/sources/html-pages/ebible-dra-ruth/04.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 2603,
+    "unknown": 12,
+    "readRate": 0.9954,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Chelion’s",
+    "Elimelech’s",
+    "Ephrathites",
+    "Mahalon’s",
+    "Mara",
+    "ephi",
+    "frumenty",
+    "mealtime",
+    "neighhour",
+    "threshingfloor",
+    "winnoweth",
+    "woman’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "BOOK OF RUTH.",
+      "to": "FIRST BOOK OF KINGS.",
+      "words": 3126,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 2692,
+    "scanWords": 3126,
+    "matchedWords": 2597,
+    "agreement": 0.9647,
+    "sampleDifferences": [
+      {
+        "source": "the book of ruth",
+        "scan": "book of ruth"
+      },
+      {
+        "source": "certain man of bethlehem juda went to",
+        "scan": "certain man of betlilehem juda went to"
+      },
+      {
+        "source": "his wife and his two sons 2",
+        "scan": "his wife and liis two sons 2"
+      },
+      {
+        "source": "chelion ephrathites of bethlehem juda and entering",
+        "scan": "chelion ephrathites of beth lehem juda and entering"
+      },
+      {
+        "source": "called orpha and the other ruth and",
+        "scan": "called orpha and ihe other ruth and"
+      },
+      {
+        "source": "was left alone having lost both her",
+        "scan": "was left alone 1 laving lost both her"
+      },
+      {
+        "source": "your ways for i am now spent",
+        "scan": "your ways for 1 am now spent"
+      },
+      {
+        "source": "for wedlock although i might conceive this",
+        "scan": "for wedlock although 1 might conceive this"
+      },
+      {
+        "source": "they were grown up and come to",
+        "scan": "they were grown uu and come to"
+      },
+      {
+        "source": "so my daughters i beseech you for",
+        "scan": "so my daughters 1 beseech you for"
+      },
+      {
+        "source": "orpha kissed her mother in law and",
+        "scan": "orpha kissed her mo ther in law and"
+      },
+      {
+        "source": "returned ruth stuck close to her mother",
+        "scan": "returned ruth stuck chse to her mother"
+      },
+      {
+        "source": "thou shalt dwell i also will dwell",
+        "scan": "thou shalt dwell 1 also will dwell"
+      },
+      {
+        "source": "the same will i die and there",
+        "scan": "the same will 1 die and there"
+      },
+      {
+        "source": "and there will i be buried the",
+        "scan": "and there will 1 be buried the"
+      },
+      {
+        "source": "to go with her would not be",
+        "scan": "to go with ber would not be"
+      },
+      {
+        "source": "almighty hath quite filled me with bitterness",
+        "scan": "almighty hath quite tilled me with bitterness"
+      },
+      {
+        "source": "with bitterness 21 i went out full",
+        "scan": "with bitterness 21 1 went out full"
+      },
+      {
+        "source": "with ruth the moabitess her daughter in",
+        "scan": "with ruth the moa bitess her daughter in"
+      },
+      {
+        "source": "and returned into bethlehem in the beginning",
+        "scan": "and returned into beth lehem in the beginning"
+      },
+      {
+        "source": "elimelech had a kinsman a powerful man",
+        "scan": "elimelech had a kins man a powerful man"
+      },
+      {
+        "source": "of the reapers wheresoever i shall find",
+        "scan": "of the reapers whereso ever i shall find"
+      },
+      {
+        "source": "me and she answered her go my",
+        "scan": "me and she an swered her go my"
+      },
+      {
+        "source": "owner of that field was booz who",
+        "scan": "owner of that held was jbooz who"
+      },
+      {
+        "source": "that field was booz who was of",
+        "scan": "that held was jbooz who was of"
+      },
+      {
+        "source": "the kindred of elimelech 4 and behold",
+        "scan": "the kindred of elimelcch 4 and beliold"
+      },
+      {
+        "source": "elimelech 4 and behold he came out",
+        "scan": "elimelcch 4 and beliold he came out"
+      },
+      {
+        "source": "maid is this 6 and he answered",
+        "scan": "maid is this g and he answered"
+      },
+      {
+        "source": "to ruth hear me daughter do not",
+        "scan": "to ruth hear roe daughter do not"
+      },
+      {
+        "source": "they reap for i have charged my",
+        "scan": "they reap for 1 have charged my"
+      },
+      {
+        "source": "go to the vessels and drink of",
+        "scan": "go to the ves sels and drink of"
+      },
+      {
+        "source": "waters whereof the servants drink 10 she",
+        "scan": "waters whereof the ser vants drink 10 she"
+      },
+      {
+        "source": "and she said i have found grace",
+        "scan": "and she said 1 have found grace"
+      },
+      {
+        "source": "heart of thy handmaid who am not",
+        "scan": "heart of thy hand i maid who am not"
+      },
+      {
+        "source": "to her at mealtime come thou hither",
+        "scan": "to her at meal time come thou hither"
+      },
+      {
+        "source": "bread and dip thy morsel in the",
+        "scan": "and i dip thv morsel in the"
+      },
+      {
+        "source": "ate and was filled and took the",
+        "scan": "ate and was rilled and j took"
+      },
+      {
+        "source": "before and booz commanded his servants saying",
+        "scan": "before and booz command i ed his servants saying"
+      },
+      {
+        "source": "and let no man rebuke her when",
+        "scan": "and let no mao rebuke s her"
+      },
+      {
+        "source": "a rod and threshing what she had",
+        "scan": "a rod and thrashing what she had"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "0b864fcd2ba5c7b00bf347f2c40c88cc72fa43da06d6133c028a07435b8b14bb",
+  "bytes": 14411,
+  "checked": "2026-12-18"
+}

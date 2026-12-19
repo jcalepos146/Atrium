@@ -1,0 +1,232 @@
+{
+  "id": "ebible-dra-habacuc",
+  "kind": "public-domain-text",
+  "title": "The Prophecy of Habacuc (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/HAB01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Book of\nHabakkuk\n\nHabakkuk 1\n\n1 The burden that Habacuc the prophet saw.\n\n2 How long, O Lord, shall I cry, and thou wilt not hear? shall I cry out to thee suffering violence, and thou wilt not save?\n\n3 Why hast thou shewn me iniquity and grievance, to see rapine and injustice before me? and there is a judgment, but opposition is more powerful.\n\n4 Therefore the law is torn in pieces, and judgment cometh not to the end: because the wicked prevaileth against the just, therefore wrong judgment goeth forth.\n\n5 Behold ye among the nations, and see: wonder, and be astonished: for a work is done in your days, which no man will believe when it shall be told.\n\n6 For behold, I will raise up the Chaldeans, a bitter and swift nation, marching upon the breadth of the earth, to possess the dwelling places that are not their own.\n\n7 They are dreadful, and terrible: from themselves shall their judgment, and their burden proceed.\n\n8 Their horses are lighter than leopards, and swifter than evening wolves; and their horsemen shall be spread abroad: for their horsemen shall come from afar, they shall fly as an eagle that maketh haste to eat.\n\n9 They shall all come to the prey, their face is like a burning wind: and they shall gather together captives as the sand.\n\n10 And their prince shall triumph over kings, and princes shall be his laughingstock: and he shall laugh at every strong hold, and shall cast up a mount, and shall take it.\n\n11 Then shall his spirit be changed, and he shall pass, an",
+  "sourceFileSha256": "d92953765c0e29d3da3124d6f531726eba4742f82a10dd767a559f7a30eb3e41",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/HAB01.htm",
+      "sha256": "36d2a0898f5fbe40bfbddc3a726bc53306c8289cc721ac1f98f3c204c3f34a9b",
+      "file": "data/sources/html-pages/ebible-dra-habacuc/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HAB02.htm",
+      "sha256": "e4910ad0c2eeb7d8f1d6072b632c21805ea07c41eec74db05229a69f9801d265",
+      "file": "data/sources/html-pages/ebible-dra-habacuc/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HAB03.htm",
+      "sha256": "c612bb1ac509c600b88204dfd75d67b5b7efae2cb2bd7e1441e8f97c99169a29",
+      "file": "data/sources/html-pages/ebible-dra-habacuc/03.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 1540,
+    "unknown": 3,
+    "readRate": 0.9981,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "men’s",
+    "prevaileth",
+    "struckest"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "PROPHECY OF HABACUC.",
+      "to": "PROPHECY OF SOPHONIAS.",
+      "words": 2762,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 1599,
+    "scanWords": 2762,
+    "matchedWords": 1546,
+    "agreement": 0.9669,
+    "sampleDifferences": [
+      {
+        "source": "the book of habakkuk habakkuk",
+        "scan": "time before the invasion of the chaldeans"
+      },
+      {
+        "source": "the book of habakkuk habakkuk 1 1 the burden that",
+        "scan": "the invasion of the chaldeans which"
+      },
+      {
+        "source": "out to thee suffering violence and thou",
+        "scan": "out to thee suffer ing violence and thou"
+      },
+      {
+        "source": "wilt not save 3 why hast thou",
+        "scan": "wilt not save a why hast thou"
+      },
+      {
+        "source": "wolves and their horsemen shall be spread",
+        "scan": "wolves and their horseman shall be spread"
+      },
+      {
+        "source": "like a burning wind and they shall gather",
+        "scan": "like a burning vvino ald they shall gather"
+      },
+      {
+        "source": "shall be his laughingstock and he shall",
+        "scan": "shall be his laughing stock and he shall"
+      },
+      {
+        "source": "him strong for correction 13 thy eyes",
+        "scan": "him strong for cor rection 13 thy eyes"
+      },
+      {
+        "source": "unjust things and holdest thy peace when",
+        "scan": "unjust things and boldest thy peace when"
+      },
+      {
+        "source": "when the wicked devoureth the man that",
+        "scan": "when the wicked de toureth the man that"
+      },
+      {
+        "source": "more just than himself 14 and thou",
+        "scan": "more just than him self 14 and thou"
+      },
+      {
+        "source": "be glad and rejoice 16 therefore will",
+        "scan": "be glad and re joice 16 therefore will"
+      },
+      {
+        "source": "his meat dainty 17 for this cause",
+        "scan": "his meat dainty n for this cause"
+      },
+      {
+        "source": "me and what i may answer to",
+        "scan": "me and what 1 may answer to"
+      },
+      {
+        "source": "me and said write the vision and",
+        "scan": "me and said w rite the vision and"
+      },
+      {
+        "source": "deceiveth him that drinketh it so shall",
+        "scan": "deceiveth him that drink eth it so shall"
+      },
+      {
+        "source": "nations and heap together unto him all",
+        "scan": "nations and heap toge ther unto him all"
+      },
+      {
+        "source": "shall be said woe to him that",
+        "scan": "shall be said vio to him that"
+      },
+      {
+        "source": "and for the iniquity of the land",
+        "scan": "and for the ini quity of the land"
+      },
+      {
+        "source": "dwell therein 9 woe to him that",
+        "scan": "dwell therein 9 wo to him that"
+      },
+      {
+        "source": "he may be delivered out of the",
+        "scan": "he may be de livered out of the"
+      },
+      {
+        "source": "shall answer 12 woe to him that",
+        "scan": "shall answer 12 wo to him that"
+      },
+      {
+        "source": "the sea 15 woe to him that",
+        "scan": "the sea 15 wo to him that"
+      },
+      {
+        "source": "may behold his nakedness 16 thou art",
+        "scan": "may behold his naked ness 16 thou art"
+      },
+      {
+        "source": "shameful vomiting shall be on thy glory",
+        "scan": "shameful vomiting shall he on thy glory"
+      },
+      {
+        "source": "because the forger thereof hath trusted in",
+        "scan": "because the forger thexeof hath trusted in"
+      },
+      {
+        "source": "dumb idols 19 woe to him that",
+        "scan": "dumb idols 19 wo to him that"
+      },
+      {
+        "source": "silence before him habakkuk 3 1 a prayer",
+        "scan": "silence before him chap iii 1 a prayer"
+      },
+      {
+        "source": "for ignorances 2 o lord i have heard thy hearing and",
+        "scan": "chap ill 2 loud 1 bo 1 e lieard thy hearing and"
+      },
+      {
+        "source": "ethiopia for their iniquity the curtains of",
+        "scan": "ethiopia for their ini quity the curtains of"
+      },
+      {
+        "source": "lord with the rivers or was thy",
+        "scan": "lord with the ri vers or was thy"
+      },
+      {
+        "source": "or thy indignation in the sea who",
+        "scan": "or thy indignation m the sea who"
+      },
+      {
+        "source": "up thy bow according to the oaths",
+        "scan": "up thy bow ac cording to the oaths"
+      },
+      {
+        "source": "of waters passed away the deep put forth",
+        "scan": "of waters passed ayvay tne deep put forth"
+      },
+      {
+        "source": "brightness of thy glittering spear 12 in",
+        "scan": "brightness of thy glitter ing spear 12 in"
+      },
+      {
+        "source": "laid bare his foundation even to the",
+        "scan": "laid bare his founda tion even to the"
+      },
+      {
+        "source": "the neck 14 thou hast cursed his",
+        "scan": "the neck 14 riiou hast cursed his"
+      },
+      {
+        "source": "of him that devoureth the poor man",
+        "scan": "of him that de voureth the poor man"
+      },
+      {
+        "source": "are girded 17 for the fig tree",
+        "scan": "are girded 17 eor the fig tree"
+      },
+      {
+        "source": "the stalls 18 but i will rejoice",
+        "scan": "the stalls 18 hut i will rejoice"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "141f23e79c16c14d999ba48db6119d8bc26bf3e41d3fb2b76423396c7f8b6765",
+  "bytes": 9070,
+  "checked": "2026-12-18"
+}

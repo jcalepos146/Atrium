@@ -1,0 +1,167 @@
+{
+  "id": "ebible-dra-aggeus",
+  "kind": "public-domain-text",
+  "title": "The Prophecy of Aggeus (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/HAG01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Book of\nHaggai\n\nHaggai 1\n\n1 In the second year of Darius the king, in the sixth month, in the first day of the month, the word of the Lord came by the hand of Aggeus the prophet, to Zorobabel the son of Salathiel, governor of Juda, and to Jesus the son of Josedec the high priest, saying:\n\n2 Thus saith the Lord of hosts, saying: This people saith: The time is not yet come for building the house of the Lord.\n\n3 And the word of the Lord came by the hand of Aggeus the prophet, saying:\n\n4 Is it time for you to dwell in ceiled houses, and this house lie desolate?\n\n5 And now thus saith the Lord of hosts: Set your hearts to consider your ways.\n\n6 You have sowed much, and brought in little: you have eaten, but have not had enough: you have drunk, but have not been filled with drink: you have clothed yourselves, but have not been warmed: and he that hath earned wages, put them into a bag with holes.\n\n7 Thus saith the Lord of hosts: Set Your hearts upon your ways:\n\n8 Go up to the mountain, bring timber, and build the house: and it shall be acceptable to me, and I shall be glorified, saith the Lord.\n\n9 You have looked for more, and behold it became less, and you brought it home, and I blowed it away: why, saith the Lord of hosts? because my house is desolate, and you make haste every man to his own house.\n\n10 Therefore the heavens over you were stayed from giving dew, and the earth was hindered from yielding her fruits:\n\n11 And I called for a drought upon the land, and upon the mount",
+  "sourceFileSha256": "04601ad2f80635dbd412e49f00e8ef49bdb5eb6850dc7eb136fe7cb4b3f71eac",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/HAG01.htm",
+      "sha256": "59510d4c1e97a260181b96dd5c3af77a62c8e6df5856e443eaeefd4100eb6e89",
+      "file": "data/sources/html-pages/ebible-dra-aggeus/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HAG02.htm",
+      "sha256": "e3194470e3f4321e3a193be6f91a7a0e2902eb73e0b1dd058b678b8b0757a234",
+      "file": "data/sources/html-pages/ebible-dra-aggeus/02.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 1168,
+    "unknown": 0,
+    "readRate": 1.0,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "PROPHECY OF AGGEUS.",
+      "to": "PEOPHECY OF ZACH ARIAS.",
+      "words": 1552,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 1208,
+    "scanWords": 1552,
+    "matchedWords": 1175,
+    "agreement": 0.9727,
+    "sampleDifferences": [
+      {
+        "source": "the book of haggai haggai",
+        "scan": "returned from the captivity of babylon in"
+      },
+      {
+        "source": "son of salathiel governor of juda and",
+        "scan": "son of salathiel goveinor of juda and"
+      },
+      {
+        "source": "you have clothed yourselves but have not",
+        "scan": "you have clothed your selves but have not"
+      },
+      {
+        "source": "it shall be acceptable to me and",
+        "scan": "it shall be accept able to me and"
+      },
+      {
+        "source": "to me and i shall be glorified",
+        "scan": "to me and 1 shall be glorified"
+      },
+      {
+        "source": "it home and i blowed it away",
+        "scan": "it home and 1 blowed it away"
+      },
+      {
+        "source": "the lord of hosts because my house",
+        "scan": "the lord of liosts because my house"
+      },
+      {
+        "source": "the son of josedec the high priest",
+        "scan": "the son of jo sedec the high priest"
+      },
+      {
+        "source": "the son of josedec the high priest",
+        "scan": "the son of jpsedec the high priest"
+      },
+      {
+        "source": "to that as nothing in your eyes",
+        "scan": "to that as no thing in your eyes"
+      },
+      {
+        "source": "fear not 7 for thus saith the",
+        "scan": "fear not 7 eor thus saith the"
+      },
+      {
+        "source": "land 8 and i will move all",
+        "scan": "land 8 and 1 will move all"
+      },
+      {
+        "source": "the desired of all nations shall come",
+        "scan": "the desired of ale nations shai l"
+      },
+      {
+        "source": "of all nations shall come and i",
+        "scan": "of ale nations shai l come and i"
+      },
+      {
+        "source": "four and twentieth day of the ninth",
+        "scan": "four and twentieth da of the ninth"
+      },
+      {
+        "source": "lord came to aggeus the prophet saying",
+        "scan": "lord came to ag geu3 the prophet saying"
+      },
+      {
+        "source": "one that is unclean by occasion of",
+        "scan": "one that is un clean by occasion of"
+      },
+      {
+        "source": "it shall be defiled 15 and aggeus",
+        "scan": "it shall be de filed 15 and aggeus"
+      },
+      {
+        "source": "that they have offered there shall be",
+        "scan": "that they have ofltered there shall be"
+      },
+      {
+        "source": "of the lord 17 when you went",
+        "scan": "of the lord t7 when you went"
+      },
+      {
+        "source": "became twenty 18 i struck you with",
+        "scan": "became twenty 18 1 struck you with"
+      },
+      {
+        "source": "tree and the pomegranate and the olive",
+        "scan": "tree and the pomegra nate and the olive"
+      },
+      {
+        "source": "lord came a second time to aggeus",
+        "scan": "lord came a se cond time to aggeus"
+      },
+      {
+        "source": "the four and twentieth day of the",
+        "scan": "the four and twen tieth day of the"
+      },
+      {
+        "source": "will take thee o zorobabel the son",
+        "scan": "will take thee 0 zorobabel the son"
+      },
+      {
+        "source": "the son of salathiel my servant saith",
+        "scan": "the son of sala thiel my servant saith"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "3664828b6dee250c377aba03f161469d4c2fb18957a3f6baab40d757b500ef50",
+  "bytes": 6866,
+  "checked": "2026-12-18"
+}

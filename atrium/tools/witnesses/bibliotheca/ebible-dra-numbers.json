@@ -1,0 +1,669 @@
+{
+  "id": "ebible-dra-numbers",
+  "kind": "public-domain-text",
+  "title": "The Book of Numbers (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/NUM01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Fourth Book of Moses,\nNumbers\n\nNumbers 1\n\n1 And the Lord spoke to Moses in the desert of Sinai in the tabernacle of the covenant, the first day of the second month, the second year of their going out of Egypt, saying:\n\n2 Take the sum of all the congregation of the children of Israel by their families, and houses, and the names of every one, as many as are of the male sex,\n\n3 From twenty years old and upwards, of all the men of Israel fit for war, and you shall number them by their troops, thou and Aaron.\n\n4 And there shall be with you the princes of the tribes, and of the houses in their kindreds,\n\n5 Whose names are these: Of Ruben, Elisur the son of Sedeur.\n\n6 Of Simeon, Salamiel the son of Surisaddai.\n\n7 Of Juda, Nahasson the son of Aminadab.\n\n8 Of Issachar, Nathanael the son of Suar.\n\n9 Of Zabulon, Eliab the son of Helon.\n\n10 And of the sons of Joseph: of Ephraim, Elisama the son of Ammiud: of Manasses, Gamaliel the son of Phadassur.\n\n11 Of Benjamin, Abidan the son of Gedeon.\n\n12 Of Dan, Ahiezer the son of Ammisaddai.\n\n13 Of Aser, Phegiel the son of Ochran.\n\n14 Of Gad, Eliasaph the son of Duel.\n\n15 Of Nephtali, Ahira the son of Enan.\n\n16 These are the most noble princes of the multitude by their tribes and kindreds, and the chiefs of the army of Israel:\n\n17 Whom Moses and Aaron took with all the multitude of the common people:\n\n18 And assembled them on the first day of the second month, reckoning them up by the kindreds, and houses, and families, and heads, and names o",
+  "sourceFileSha256": "1fef272d9f2f1a204347a5445405265327d2e3bdf53f5a342a4a6ff9a58207f4",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/NUM01.htm",
+      "sha256": "51ce9ffad1c2afc74921988338e348bb922a28a7b135bedbdb172578021d6ecd",
+      "file": "data/sources/html-pages/ebible-dra-numbers/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM02.htm",
+      "sha256": "1027112e3ece1a6473e0ce769ea7fbe2cff48ed7a030853d6da0c147a8f86692",
+      "file": "data/sources/html-pages/ebible-dra-numbers/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM03.htm",
+      "sha256": "314489bc795194ac6688459444f887fb6c3492794d69767afe651783687a6bef",
+      "file": "data/sources/html-pages/ebible-dra-numbers/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM04.htm",
+      "sha256": "d57bad41430fe2638bc3526060173c91ba625eb35fd4863b49756546b49f2ec9",
+      "file": "data/sources/html-pages/ebible-dra-numbers/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM05.htm",
+      "sha256": "22cc9fa3ceb2e9e4818c697129b3fcb6d2101acfdb33355d86dd8d8d5e522f84",
+      "file": "data/sources/html-pages/ebible-dra-numbers/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM06.htm",
+      "sha256": "fc5a2a67eb2ca68f6c7362e4486234b3ecfa6ed4b2d7cb7d0f66a2c88655d98e",
+      "file": "data/sources/html-pages/ebible-dra-numbers/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM07.htm",
+      "sha256": "223d64cfe77286684edadf524bbdaf39eede76eaa6d1e8266a82bb573b94daa1",
+      "file": "data/sources/html-pages/ebible-dra-numbers/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM08.htm",
+      "sha256": "c08de36e091d066c15687b059cf40169cd9fec84d6e6ab999342a6d597414796",
+      "file": "data/sources/html-pages/ebible-dra-numbers/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM09.htm",
+      "sha256": "e307065a4b7e7f705e853d45a8fdef0652031cd4e8eb53061818c33f48fbb8a0",
+      "file": "data/sources/html-pages/ebible-dra-numbers/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM10.htm",
+      "sha256": "bc3e0fb6f180d24f7d7fbef97483c11ca8de64b0020cdc44956c6a477c39d298",
+      "file": "data/sources/html-pages/ebible-dra-numbers/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM11.htm",
+      "sha256": "06ba32f702f7081dcecaea513ab6b21504503f859ed694b5dcc15df1dd0c0bcf",
+      "file": "data/sources/html-pages/ebible-dra-numbers/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM12.htm",
+      "sha256": "684a0c04ab3296d48e68f9466ed38b86db381121eb9f5993c20e907c51978423",
+      "file": "data/sources/html-pages/ebible-dra-numbers/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM13.htm",
+      "sha256": "c0addbc02bf997d5ef3e2b867e3c463ba0dfb993a71b2a2c1d43b2235a45b190",
+      "file": "data/sources/html-pages/ebible-dra-numbers/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM14.htm",
+      "sha256": "cca2e12dc8bc949dfced0655408d199adb56a2da1d59d0e7e9e80ea02e59ce5e",
+      "file": "data/sources/html-pages/ebible-dra-numbers/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM15.htm",
+      "sha256": "3c62328f45e3cc41710df8bcb5643d3e28e7dfbbc917504660910704f6fe8092",
+      "file": "data/sources/html-pages/ebible-dra-numbers/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM16.htm",
+      "sha256": "8e063c491f9b24b179d2942d38b51bb3785c72144422b82d93b32474163f7148",
+      "file": "data/sources/html-pages/ebible-dra-numbers/16.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM17.htm",
+      "sha256": "6b67605ef2767881c4b77272c2a3a2a09816944c7e4ebf9bfd4e9a4318f73d2f",
+      "file": "data/sources/html-pages/ebible-dra-numbers/17.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM18.htm",
+      "sha256": "de88846484a88abfa69f2b5660f74a9fab9874221ea4533539cdfa2f00ee729e",
+      "file": "data/sources/html-pages/ebible-dra-numbers/18.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM19.htm",
+      "sha256": "8dce6cb65cd35bc45c033db798f0dd7435959b1aa73ce6a3bd589c5ec264bc6c",
+      "file": "data/sources/html-pages/ebible-dra-numbers/19.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM20.htm",
+      "sha256": "9e548498c784350d7b8043a59bc959542793274869b2c442d9933c89ba782768",
+      "file": "data/sources/html-pages/ebible-dra-numbers/20.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM21.htm",
+      "sha256": "3cdfb9d62d1af41c6f6befe32591da63cf96860c0c6c16903141cfa52356f73e",
+      "file": "data/sources/html-pages/ebible-dra-numbers/21.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM22.htm",
+      "sha256": "4eb39e0963267b0443d801bfa3661bf956be4a3b5a1d7778d09fb0c32ee9a960",
+      "file": "data/sources/html-pages/ebible-dra-numbers/22.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM23.htm",
+      "sha256": "7d71c0e6387c3513385a361eeb2ec5fd8f6dee8b98904505e530d3c2a07f8862",
+      "file": "data/sources/html-pages/ebible-dra-numbers/23.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM24.htm",
+      "sha256": "db55ed184b0b89e2ae8f8c9c80540cb803144f98d2952031c7aa65d56a67151e",
+      "file": "data/sources/html-pages/ebible-dra-numbers/24.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM25.htm",
+      "sha256": "72a85bcc22d427f18fc3008e89681697199492fc286134a511bad1d7582d5e77",
+      "file": "data/sources/html-pages/ebible-dra-numbers/25.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM26.htm",
+      "sha256": "814cec9e97ceed4cff1195012f8c49d4d23ae7948c9ea1e2928457466d88b778",
+      "file": "data/sources/html-pages/ebible-dra-numbers/26.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM27.htm",
+      "sha256": "8f193fe3b4aee89db60f24d57c4df20e919e3687200f6ee979aa0d945405f05e",
+      "file": "data/sources/html-pages/ebible-dra-numbers/27.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM28.htm",
+      "sha256": "0d448e31e5466fc7691bd57814860aa7934724f58bc0811214bc92777f3c8199",
+      "file": "data/sources/html-pages/ebible-dra-numbers/28.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM29.htm",
+      "sha256": "e525dc933e848c04d86f8dc1738362b268b6566ff744ca6ebb7ce4dfb55720ee",
+      "file": "data/sources/html-pages/ebible-dra-numbers/29.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM30.htm",
+      "sha256": "71c0fd9644089efe3670293fc230ba7ad4e459b9efe72c8caf2f5e572c33f870",
+      "file": "data/sources/html-pages/ebible-dra-numbers/30.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM31.htm",
+      "sha256": "de0a1d420c8243e5261cc3c9547c4b97d0e3221df1a3d96db19cdc1ebaffcd5b",
+      "file": "data/sources/html-pages/ebible-dra-numbers/31.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM32.htm",
+      "sha256": "1b3c5ac7f27879e87a91dbd23379509ef3d076f65c85f038fbba0039e750325c",
+      "file": "data/sources/html-pages/ebible-dra-numbers/32.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM33.htm",
+      "sha256": "a8ea473f8b370e181cc5c9b1465ffc6fbbc968a972998238ff4b65df9555878c",
+      "file": "data/sources/html-pages/ebible-dra-numbers/33.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM34.htm",
+      "sha256": "16a6de5e1faaab79a0d7d98228726b865b1f6b96eff4a75b5d7a09215e604842",
+      "file": "data/sources/html-pages/ebible-dra-numbers/34.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM35.htm",
+      "sha256": "1e5511a96af34a3bb35348adda12b898d740ac869f1a3fbebf397ca7cdd1900c",
+      "file": "data/sources/html-pages/ebible-dra-numbers/35.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NUM36.htm",
+      "sha256": "1986f19c4b7b15b61a138eb9850707c41c867faf10e3af64a4cb8c093e9b5ef3",
+      "file": "data/sources/html-pages/ebible-dra-numbers/36.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 29806,
+    "unknown": 39,
+    "readRate": 0.9987,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Abihaiel",
+    "Ablesatim",
+    "Achiman",
+    "Aggi",
+    "Aggites",
+    "Ahiezar",
+    "Ahiram",
+    "Ahiramites",
+    "Ahiud",
+    "Amramites",
+    "Arada",
+    "Arielites",
+    "Arod",
+    "Arodites",
+    "Asbelites",
+    "Asriel",
+    "Asrielites",
+    "Baalmeon",
+    "Becherites",
+    "Belaites",
+    "Beon",
+    "Betharan",
+    "Bethnemra",
+    "Bethsi",
+    "Bocci",
+    "Brieites",
+    "Canath",
+    "Ceelatha",
+    "Cenezite",
+    "Charmites",
+    "Chaselon",
+    "Cin",
+    "Daphnis",
+    "Dibongab",
+    "Elidad",
+    "Elonites",
+    "Etroth",
+    "Evi",
+    "Geddiel",
+    "Gemalli",
+    "Guel",
+    "Gunites",
+    "Hamulites",
+    "Hanniel",
+    "Heberites",
+    "Hebroni",
+    "Hebronites",
+    "Helec",
+    "Helecites",
+    "Helisur",
+    "Henochites",
+    "Hepherites",
+    "Heran",
+    "Heranites",
+    "Heredites",
+    "Herites",
+    "Hupham",
+    "Huphamites",
+    "Igal",
+    "Jachinites",
+    "Jalel",
+    "Jalelites",
+    "Jaminites",
+    "Jasubites",
+    "Jeabarim",
+    "Jemnaites",
+    "Jesaar",
+    "Jesaarites",
+    "Jeserites",
+    "Jesiel",
+    "Jesielites",
+    "Jessuites",
+    "Jezer",
+    "Jezerites",
+    "Jogli",
+    "Lael",
+    "Lebni",
+    "Lebnites",
+    "Machi",
+    "Machirites",
+    "Melchielites",
+    "Moholites",
+    "Musites",
+    "Nahabi",
+    "Namuelites",
+    "Nehelescol",
+    "Nemra",
+    "Noemanites",
+    "Nophe",
+    "Ozan",
+    "Ozielites",
+    "Ozni",
+    "Oznites",
+    "Phalluites",
+    "Pharesites",
+    "Pharnach",
+    "Phedael",
+    "Pheleth",
+    "Phuaites",
+    "Raphu",
+    "Rebe",
+    "Recem",
+    "Remmomphares",
+    "Saban",
+    "Salmona",
+    "Sammua",
+    "Saredites",
+    "Saulites",
+    "Sechem",
+    "Sechemites",
+    "Sedada",
+    "Selaites",
+    "Sellem",
+    "Sellemites",
+    "Semeites",
+    "Semida",
+    "Semidaites",
+    "Semran",
+    "Semranites",
+    "Senna",
+    "Sephon",
+    "Sephonites",
+    "Sephtan",
+    "Settim",
+    "Sisai",
+    "Sodi",
+    "Sophan",
+    "Sthur",
+    "Suham",
+    "Sunites",
+    "Supham",
+    "Suphamites",
+    "Suriel",
+    "Susi",
+    "Suthalaites",
+    "Thehen",
+    "Thehenites",
+    "Tholaites",
+    "Vapsi",
+    "Zechur",
+    "Zephrona",
+    "appertaineth",
+    "day’s",
+    "husband’s",
+    "immolateth",
+    "king’s",
+    "loatheth",
+    "manslayer",
+    "man’s",
+    "moiety",
+    "mother’s",
+    "priest’s",
+    "raisin"
+  ],
+  "readGateConfirmedNames": {
+    "rule": "proper names the read gate does not know, printed in the dated scan's OCR of this book (owner decision, December 19, 2026)",
+    "rateBeforeConfirmation": 0.9949,
+    "unknownBeforeConfirmation": 153,
+    "confirmedOccurrences": 114,
+    "confirmedNames": [
+      "Abihaiel",
+      "Ablesatim",
+      "Achiman",
+      "Aggi",
+      "Ahiezar",
+      "Ahiram",
+      "Ahiramites",
+      "Ahiud",
+      "Amramites",
+      "Arada",
+      "Arod",
+      "Asbelites",
+      "Asriel",
+      "Asrielites",
+      "Baalmeon",
+      "Belaites",
+      "Betharan",
+      "Bethnemra",
+      "Bethsi",
+      "Bocci",
+      "Brieites",
+      "Canath",
+      "Ceelatha",
+      "Cenezite",
+      "Charmites",
+      "Chaselon",
+      "Daphnis",
+      "Dibongab",
+      "Elonites",
+      "Etroth",
+      "Evi",
+      "Geddiel",
+      "Gemalli",
+      "Guel",
+      "Gunites",
+      "Hamulites",
+      "Hanniel",
+      "Heberites",
+      "Hebroni",
+      "Hebronites",
+      "Helec",
+      "Helecites",
+      "Helisur",
+      "Henochites",
+      "Hepherites",
+      "Heran",
+      "Heranites",
+      "Heredites",
+      "Herites",
+      "Hupham",
+      "Huphamites",
+      "Igal",
+      "Jachinites",
+      "Jalel",
+      "Jeabarim",
+      "Jesaarites",
+      "Jeserites",
+      "Jesiel",
+      "Jessuites",
+      "Jezer",
+      "Jezerites",
+      "Jogli",
+      "Lael",
+      "Lebni",
+      "Machi",
+      "Machirites",
+      "Melchielites",
+      "Musites",
+      "Nahabi",
+      "Nehelescol",
+      "Nemra",
+      "Nophe",
+      "Ozan",
+      "Ozielites",
+      "Ozni",
+      "Oznites",
+      "Pharesites",
+      "Pharnach",
+      "Phedael",
+      "Pheleth",
+      "Phuaites",
+      "Raphu",
+      "Rebe",
+      "Recem",
+      "Remmomphares",
+      "Saban",
+      "Salmona",
+      "Sammua",
+      "Sechem",
+      "Sechemites",
+      "Sedada",
+      "Sellem",
+      "Sellemites",
+      "Semeites",
+      "Semida",
+      "Semidaites",
+      "Semran",
+      "Semranites",
+      "Senna",
+      "Sephon",
+      "Sephtan",
+      "Sisai",
+      "Sodi",
+      "Sophan",
+      "Sthur",
+      "Supham",
+      "Suphamites",
+      "Suriel",
+      "Susi",
+      "Suthalaites",
+      "Thehen",
+      "Thehenites",
+      "Vapsi",
+      "Zechur"
+    ]
+  },
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "BOOK OF NUMBERS.",
+      "to": "BOOK OF DEUTERONOMY.",
+      "words": 34912,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 31130,
+    "scanWords": 34912,
+    "matchedWords": 30012,
+    "agreement": 0.9641,
+    "sampleDifferences": [
+      {
+        "source": "the fourth book of",
+        "scan": "book of numbers this fourth book of"
+      },
+      {
+        "source": "troops thou and aaron 4 and there",
+        "scan": "troops thou and 4 and there"
+      },
+      {
+        "source": "the son of surisaddai 7 of juda",
+        "scan": "the son of su risiidddii 7 of juda"
+      },
+      {
+        "source": "aminadab 8 of issachar nathanael the son",
+        "scan": "aminadab 8 of issacliar nathanael the son"
+      },
+      {
+        "source": "ammiud of manasses gamaliel the son of",
+        "scan": "ammiud of manasses uamaliel the son of"
+      },
+      {
+        "source": "the son of phadassur 11 of benjamin",
+        "scan": "the son of phadeissur 11 of benjamin"
+      },
+      {
+        "source": "11 of benjamin abidan the son of",
+        "scan": "11 of benjamin abid an the son of"
+      },
+      {
+        "source": "12 of dan ahiezer the son of",
+        "scan": "12 of dan ahie er the son of"
+      },
+      {
+        "source": "that were of the male sex from",
+        "scan": "that were of fi h t male sex from"
+      },
+      {
+        "source": "simeon by their generations and families and",
+        "scan": "simeon by their gene rations and families and"
+      },
+      {
+        "source": "to war 23 fifty nine thousand three hundred",
+        "scan": "to war 23 fiftv niue thousand three hundred"
+      },
+      {
+        "source": "every one from twenty years old and",
+        "scan": "ii one from enty years old and"
+      },
+      {
+        "source": "hundred and fifty 26 of the sons",
+        "scan": "hundred and fifty 2d of the sons"
+      },
+      {
+        "source": "juda by their generations and families and",
+        "scan": "juda by their genera tions and families and"
+      },
+      {
+        "source": "houses of their kindreds by the names",
+        "scan": "houses of their kin dreds by the names"
+      },
+      {
+        "source": "up seventy four thousand six hundred 28",
+        "scan": "up seventy four thou sand six hundred 28"
+      },
+      {
+        "source": "issachar by their generations and families and",
+        "scan": "issachar by their gene rations and families and"
+      },
+      {
+        "source": "houses of their kindreds by the names",
+        "scan": "houses of their kin dreds by the names"
+      },
+      {
+        "source": "from twenty years old and upward all",
+        "scan": "from twenty years ola and upward all"
+      },
+      {
+        "source": "go forth to war 29 were reckoned",
+        "scan": "go forth to wan 29 were reckoned"
+      },
+      {
+        "source": "zabulon by the generations and families and",
+        "scan": "zabulon by the genera tions and families and"
+      },
+      {
+        "source": "houses of their kindreds were reckoned up",
+        "scan": "houses of their kin dreds were reckoned up"
+      },
+      {
+        "source": "the generations and families and houses of",
+        "scan": "the generations and fa milies and houses of"
+      },
+      {
+        "source": "of manasses by the generations and families",
+        "scan": "of manasses by uie generations and families"
+      },
+      {
+        "source": "and houses of their kindreds were reckoned",
+        "scan": "and houses of theu kindreds were reckoned"
+      },
+      {
+        "source": "benjamin by their generations and families and",
+        "scan": "benjamin by their ge neiations and families and"
+      },
+      {
+        "source": "old and upward all that were able",
+        "scan": "old and upward au that were able"
+      },
+      {
+        "source": "aser by their generations and families and",
+        "scan": "aser by their genera tions and families and"
+      },
+      {
+        "source": "houses of their kindreds were reckoned up",
+        "scan": "houses of their kin dreds were reckoned up"
+      },
+      {
+        "source": "nephtali by their generations and families and",
+        "scan": "nephtali by their gene rations and families and"
+      },
+      {
+        "source": "houses of their kindreds were reckoned up",
+        "scan": "houses of their kin dreds were reckoned up"
+      },
+      {
+        "source": "hundred 44 these era they who were",
+        "scan": "hundred 44 these are they who were"
+      },
+      {
+        "source": "about the tabernacle 51 when you are",
+        "scan": "about the tabernacle 61 when you are"
+      },
+      {
+        "source": "go forward the levites shall take down",
+        "scan": "go forward the le vites shall take down"
+      },
+      {
+        "source": "shall be slain 52 and the children",
+        "scan": "shall be slain 62 and the children"
+      },
+      {
+        "source": "multitude of the children of israel and",
+        "scan": "multitude of the chil dren of israel and"
+      },
+      {
+        "source": "of the testimony 54 and the children",
+        "scan": "of the testimony 64 and the children"
+      },
+      {
+        "source": "of israel did according to all things",
+        "scan": "of israel did accord ing to all things"
+      },
+      {
+        "source": "the lord had commanded moses numbers 2",
+        "scan": "the lord had com manded moses chap ii"
+      },
+      {
+        "source": "the houses of their kindreds round about",
+        "scan": "the houses of tneir kindreds round about"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "dac6b84a912fdef35cf75e19cb3682bbc43918be3fcc4304508d03969e4aa843",
+  "bytes": 163330,
+  "checked": "2026-12-19"
+}

@@ -1,0 +1,368 @@
+{
+  "id": "ebible-dra-machabees-1",
+  "kind": "public-domain-text",
+  "title": "The First Book of Machabees (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/1MA01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "THE FIRST BOOK OF THE\nMACCABEES\n\n1 Maccabees 1\n\n1 Now it came to pass, after that Alexander the son of Philip the Macedonian, who first reigned in Greece, coming out of the land of Cethim, had overthrown Darius king of the Persians and Medes:\n\n2 He fought many battles, and took the strong holds of all, and slew the kings of the earth:\n\n3 And he went through even to the ends of the earth, and took the spoils of many nations: and the earth was quiet before him.\n\n4 And he gathered a power, and a very strong army: and his heart was exalted and lifted up.\n\n5 And he subdued countries of nations, and princes: and they became tributaries to him.\n\n6 And after these things, he fell down upon his bed, and knew that he should die.\n\n7 And he called his servants the nobles that were brought up with him from his youth: and he divided his kingdom among them, while he was yet alive.\n\n8 And Alexander reigned twelve years, and he died.\n\n9 And his servants made themselves kings every one in his place:\n\n10 And they all put crowns upon themselves after his death, and their sons after them many years, and evils were multiplied in the earth.\n\n11 And there came out of them a wicked root, Antiochus the Illustrious, the son of king Antiochus, who had been a hostage at Rome: and he reigned in the hundred and thirty-seventh year of the kingdom of the Greeks.\n\n12 In those days there went out of Israel wicked men, and they persuaded many, saying: Let us go, and make a covenant with the heathens that are ro",
+  "sourceFileSha256": "f4ccf186be0f030a483c6bca42ecb76fe5a41c3bccd3f2bcdb110536c318047c",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/1MA01.htm",
+      "sha256": "0a308a7da5a3e97dc0279aaae057b24497dd62af8dfb3ddcf14dbccce6ce51a9",
+      "file": "data/sources/html-pages/ebible-dra-machabees-1/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1MA02.htm",
+      "sha256": "3a0ce4592ef460afe0b01542c74bb73e9063718621f39e34557381d5e26b2afd",
+      "file": "data/sources/html-pages/ebible-dra-machabees-1/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1MA03.htm",
+      "sha256": "c1caea47c3fb155da27836349c29d62e515b6fcb0932584f307a40e8b8124e6a",
+      "file": "data/sources/html-pages/ebible-dra-machabees-1/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1MA04.htm",
+      "sha256": "7fecc4f4ce49d071bebe2aab46138f8a22b02478eb78b154c041db646d2fb3d3",
+      "file": "data/sources/html-pages/ebible-dra-machabees-1/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1MA05.htm",
+      "sha256": "7db13aa05b118494772443a3bf2e16545b88d2ed8bc9db5562882b69e11de916",
+      "file": "data/sources/html-pages/ebible-dra-machabees-1/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1MA06.htm",
+      "sha256": "75fc71e8ee6dff80dc3fec400812d3c335adc3d7fff210cc08abfc98446d8208",
+      "file": "data/sources/html-pages/ebible-dra-machabees-1/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1MA07.htm",
+      "sha256": "2a3b67a0d4a2f477e1cb874e25982eccc5e419ae17a33a3c5b71a5495525903d",
+      "file": "data/sources/html-pages/ebible-dra-machabees-1/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1MA08.htm",
+      "sha256": "3da1ba342f0398c5e978967be7b785dd2830bf4b903bee663e0b4635145208ab",
+      "file": "data/sources/html-pages/ebible-dra-machabees-1/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1MA09.htm",
+      "sha256": "8ddfafc4ee24a17c45184d0177805634cffcf19bebaa3527f621a207d89dabb4",
+      "file": "data/sources/html-pages/ebible-dra-machabees-1/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1MA10.htm",
+      "sha256": "fe9183309f182b6cd44677fae80a0524b0891454550569d6a3b9a854fdbf00da",
+      "file": "data/sources/html-pages/ebible-dra-machabees-1/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1MA11.htm",
+      "sha256": "657db1dd9f61df31b0e3c898b604f63d63ea03b600019c580e6584861235f0f8",
+      "file": "data/sources/html-pages/ebible-dra-machabees-1/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1MA12.htm",
+      "sha256": "e8aa686b2124eaac5c252201d9a6074f1d8a8b41b9636c7f6b7a920fcc066dd4",
+      "file": "data/sources/html-pages/ebible-dra-machabees-1/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1MA13.htm",
+      "sha256": "a4d4f04d329ef34a0923eb9d3f121cfe32426daa7a7773b29ee0f2af5e8fde27",
+      "file": "data/sources/html-pages/ebible-dra-machabees-1/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1MA14.htm",
+      "sha256": "00d26035b0d6e199e674db392a1d17e9244664b0d14cfeb521cc19e3f85d6e06",
+      "file": "data/sources/html-pages/ebible-dra-machabees-1/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1MA15.htm",
+      "sha256": "f3ff3873ccaaf877c51fc94c06d6008c3a3a00f7ab52be93424b74557e75259e",
+      "file": "data/sources/html-pages/ebible-dra-machabees-1/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1MA16.htm",
+      "sha256": "8341a9422a0bcc68ed2fd58611616e74d7f1879fa0d6fd8cd358b88aa9815428",
+      "file": "data/sources/html-pages/ebible-dra-machabees-1/16.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 23327,
+    "unknown": 74,
+    "readRate": 0.9968,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Abaron",
+    "Acrabathane",
+    "Adarsa",
+    "Adazer",
+    "Addus",
+    "Adiada",
+    "Ador",
+    "Alicarnassus",
+    "Alima",
+    "Amath",
+    "Ammaus",
+    "Apherema",
+    "Apphus",
+    "Arbatis",
+    "Ariarathes",
+    "Asaramel",
+    "Asphar",
+    "Barasa",
+    "Bascama",
+    "Berea",
+    "Bethdagon",
+    "Bethzecha",
+    "Calphi",
+    "Capharsalama",
+    "Caphetetha",
+    "Casbon",
+    "Casphor",
+    "Celesyria",
+    "Ceteans",
+    "Chebron",
+    "Datheman",
+    "Delus",
+    "Dorymenus",
+    "Elul",
+    "Elymais",
+    "Emalchuel",
+    "Eumenes",
+    "Eupator",
+    "Eupolemus",
+    "Genesar",
+    "Gezeron",
+    "Gnidus",
+    "Israel’s",
+    "Jarib",
+    "Joarib",
+    "John’s",
+    "Masaloth",
+    "Myndus",
+    "Odares",
+    "Orthosias",
+    "Phaselis",
+    "Phaseron",
+    "Raphon",
+    "Salomi",
+    "Samus",
+    "Saura",
+    "Sephela",
+    "Simon’s",
+    "Thamnata",
+    "Thasi",
+    "Thopo",
+    "Tubin",
+    "Zabadeans",
+    "Zabdiel",
+    "Zamri",
+    "bordereth",
+    "day’s",
+    "idol’s",
+    "lion’s",
+    "prepuces",
+    "saltpans",
+    "sattest",
+    "swine’s",
+    "underwritten"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "FIRST BOOK OF MACHABEES.",
+      "to": "THE SECOND BOOK OF MACHABEES.",
+      "words": 26404,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 24288,
+    "scanWords": 26404,
+    "matchedWords": 23546,
+    "agreement": 0.9694,
+    "sampleDifferences": [
+      {
+        "source": "the first book of",
+        "scan": "first book of"
+      },
+      {
+        "source": "pass after that alexander the son of",
+        "scan": "pass after that alex ander the son of"
+      },
+      {
+        "source": "of philip the macedonian who first reigned",
+        "scan": "of philip the macedo nian who first reigned"
+      },
+      {
+        "source": "and medes 2 he fought many battles",
+        "scan": "and medes 2 lie fought many battles"
+      },
+      {
+        "source": "and took the strong holds of all",
+        "scan": "and took the btrong holds of all"
+      },
+      {
+        "source": "put crowns upon themselves after his death",
+        "scan": "put crowns upon them selves after his death"
+      },
+      {
+        "source": "they persuaded many saying let us go",
+        "scan": "they persuaded many say ing let us go"
+      },
+      {
+        "source": "laws of the nations 16 and they",
+        "scan": "laws of the na tions 16 and they"
+      },
+      {
+        "source": "kingdom was established before antiochus and he",
+        "scan": "kingdom was established be fore antiochus and he"
+      },
+      {
+        "source": "third year he returned and went up",
+        "scan": "third year he re turned and went up"
+      },
+      {
+        "source": "entered into the sanctuary and took away",
+        "scan": "entered into the sanc tuary and took away"
+      },
+      {
+        "source": "gold and the veil and the crowns",
+        "scan": "gold and the vail and the crowns"
+      },
+      {
+        "source": "the bride that set in the marriage",
+        "scan": "the bride that sat in the marriage"
+      },
+      {
+        "source": "moved for the inhabitants thereof and all",
+        "scan": "moved for the inha bitants thereof and all"
+      },
+      {
+        "source": "great slaughter and destroyed much people in",
+        "scan": "great slaughter and destroy ed much people in"
+      },
+      {
+        "source": "up armour and victuals and gathered together",
+        "scan": "up armour and vic tuals and gathered together"
+      },
+      {
+        "source": "the spoils of jerusalem 37 and laid",
+        "scan": "the spoils of je rusalem 37 and laid"
+      },
+      {
+        "source": "there and they became a great snare",
+        "scan": "there and they be came a great snare"
+      },
+      {
+        "source": "made the habitation to strangers and she",
+        "scan": "made the habitation of strangers and she"
+      },
+      {
+        "source": "her 41 her sanctuary was desolate like",
+        "scan": "her 41 her sanctuaiy was desolate like"
+      },
+      {
+        "source": "desolate like a wilderness her festival days",
+        "scan": "desolate like a wil derness her festival days"
+      },
+      {
+        "source": "to idols and profaned the sabbath 46",
+        "scan": "to idols and pro faned the sabbath 46"
+      },
+      {
+        "source": "forbid holocausts and sacrifices and atonements to",
+        "scan": "forbid holocausts and sa crifices and atonements to"
+      },
+      {
+        "source": "the temple of god 48 and should",
+        "scan": "the temple of qod 48 and should"
+      },
+      {
+        "source": "be immolated and unclean beasts 51 and",
+        "scan": "be immolated and nnclean beasts 51 and"
+      },
+      {
+        "source": "should leave their children uncircumcised and let",
+        "scan": "should leave their chil dren uncircumcised and let"
+      },
+      {
+        "source": "all uncleannesses and abominations to the end",
+        "scan": "all uncleannesses and abomina tions to the end"
+      },
+      {
+        "source": "and should change all the justifications of",
+        "scan": "and should change ail the justifications of"
+      },
+      {
+        "source": "justifications of god 52 and that whosoever",
+        "scan": "justifications of god 58 and that whosoever"
+      },
+      {
+        "source": "would not do according to the word",
+        "scan": "would not do ac cording to the word"
+      },
+      {
+        "source": "put to death 53 according to all",
+        "scan": "put to death 63 according to all"
+      },
+      {
+        "source": "whole kingdom and he appointed rulers over",
+        "scan": "whole kingdom and tie appointed rulers over"
+      },
+      {
+        "source": "do these things 54 and they commanded",
+        "scan": "do these things 64 and they commanded"
+      },
+      {
+        "source": "juda to sacrifice 55 then many of",
+        "scan": "juda to sacrifice 66 then many of"
+      },
+      {
+        "source": "the people were gathered to them that",
+        "scan": "the people were gather ed to them that"
+      },
+      {
+        "source": "in the land 56 and they drove",
+        "scan": "in the land 66 and they drove"
+      },
+      {
+        "source": "places of fugitives 57 on the fifteenth",
+        "scan": "places of fugitives 67 on the fifteenth"
+      },
+      {
+        "source": "the cities of juda round about 58",
+        "scan": "the cities of j uda round about 58"
+      },
+      {
+        "source": "people of israel determined with themselves that",
+        "scan": "people of israel de termined with themselves that"
+      },
+      {
+        "source": "and they chose rather to die than",
+        "scan": "and they chose ra ther to die than"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "5e0e0c3a5728b645da25752c1326562c72a6d855137477600cd00a17524b8234",
+  "bytes": 129236,
+  "checked": "2026-12-19"
+}
