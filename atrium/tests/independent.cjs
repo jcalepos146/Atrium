@@ -69,7 +69,7 @@ const base=process.env.ATRIUM_URL||'http://127.0.0.1:8766/index.html';
         await p.waitForSelector('.app-room a[href*="entry%2F1"]');
       }
     }
-    await p.goto(new URL('./denzinger/',base).href);
+    await p.goto(base+'#/apps/denz');
     await p.waitForSelector('[data-app="denz"]');
     for(const source of ['prdl','denz','fig']){
       const key=await p.evaluate(async s=>{

@@ -89,7 +89,13 @@ test('full application launch paths are distinct from catalog routes',()=>{
   const byId=new Map(apps.map(a=>[a.id,a]));
   assert.equal(byId.get('authors').launch,'Bossuet-Rule-of-Faith-and-Grace/reader.html');
   assert.equal(byId.get('quiz').launch,'#/assessment');
-  for(const id of ['bc','denz','fig','lect','prdl']){
+  for(const [id,route] of [['bc','bibliotheca/'],['denz','denzinger/'],['lect','lectionarium/']]){
+    const a=byId.get(id);
+    assert.equal(a.launch,route);
+    assert.match(a.launchLabel,/^Launch/);
+    assert.match(a.availability,/Original/);
+  }
+  for(const id of ['fig','prdl']){
     const a=byId.get(id);
     assert.equal(a.launchLabel,'Browse catalog');
     assert.match(a.availability,/Catalog/);

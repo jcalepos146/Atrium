@@ -1,0 +1,20 @@
+#study-tools,#study-list{font:normal .94rem/1.45 system-ui;color:var(--text)}
+#study-tools{margin:1em 0}
+.study-row{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+:is(#study-tools,#study-list) :is(button,input,select,textarea){font:inherit;border:1px solid var(--border-strong);background:var(--bg-raised);color:var(--text);padding:.55em .8em;border-radius:7px;max-width:100%;box-sizing:border-box}
+:is(#study-tools,#study-list) button{cursor:pointer}
+:is(#study-tools,#study-list) :is(button:hover,[aria-pressed=true]){background:var(--verd);color:var(--bg-raised)}
+:is(#study-tools,#study-list) :focus-visible{outline:3px solid var(--verd);outline-offset:2px}
+#study-tools a{color:var(--verd);text-decoration:underline}
+#study-tools textarea{width:100%;resize:vertical;margin-top:.6rem}
+#study-tools small,#study-list small{display:block;color:var(--text-mid);margin:.4rem 0}
+#study-list{padding:1.25rem;background:var(--bg-card);width:min(90vw,680px);border:1px solid var(--border);border-radius:14px;box-sizing:border-box;max-height:85dvh;margin:auto}
+#study-list::backdrop{background:#131522ab}
+#study-list input{flex:1;min-width:130px}
+#study-matches{max-height:50vh;overflow:auto}
+#study-matches button{text-align:left;display:block;width:100%;margin:.4rem 0}
+#study-matches b{display:block;font-size:.8em;letter-spacing:.04em}
+#study-tools [hidden]{display:none}
+.q-dot[data-flag]{box-shadow:0 0 0 2px var(--verd)}
+body.study-large #question-card :is(.question-text,.option-text){font-size:1.28rem;line-height:1.65}
+body.study-focus :is(#category-nav,#question-nav,.copy-prompt-btn){display:none!important}

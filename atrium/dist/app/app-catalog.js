@@ -121,9 +121,9 @@ export const apps = [
     "description": "The Catholic reading room, with authors, works, and verified editions.",
     "hint": "Browse by subject, author, and publication date.",
     "art": "aug",
-    "launch": "#/apps/bc",
-    "launchLabel": "Browse catalog",
-    "availability": "Catalog and references only"
+    "launch": "bibliotheca/",
+    "launchLabel": "Launch reading room",
+    "availability": "Original public reading room"
   },
   {
     "id": "denz",
@@ -132,9 +132,9 @@ export const apps = [
     "description": "Denzinger, councils, doctrinal cases, and source-linked references.",
     "hint": "Find Denzinger numbers and compare hosted works.",
     "art": "denz",
-    "launch": "#/apps/denz",
-    "launchLabel": "Browse catalog",
-    "availability": "Catalog and references only"
+    "launch": "denzinger/",
+    "launchLabel": "Launch Eodem Sensu",
+    "availability": "Original research modules; rights-cleared source texts"
   },
   {
     "id": "fig",
@@ -176,9 +176,9 @@ export const apps = [
     "description": "Liturgical traditions, calendar days, and reference texts.",
     "hint": "Filter traditions and calendar records.",
     "art": "lect",
-    "launch": "#/apps/lect",
-    "launchLabel": "Browse catalog",
-    "availability": "Catalog and references only"
+    "launch": "lectionarium/",
+    "launchLabel": "Launch Lectionarium",
+    "availability": "Original liturgical application"
   },
   {
     "id": "quiz",

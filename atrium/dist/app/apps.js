@@ -4,6 +4,8 @@ import {downloadText} from './reader.js';
 import {apps,artwork,filterApps,searchRecords} from './app-catalog.js';
 
 import {mount} from '../community.mjs';
+import {studyShelf,studyApps} from './study-apps.js';
+import {scientia,scriptorium} from './public-study.js';
 const migrateIds=ids=>[...new Set(ids.map(id=>id==='bossuet'?'authors':id))];
 const byId=new Map(apps.map(a=>[a.id,a]));
 const categories=[...new Set(apps.map(a=>a.category))];
@@ -44,7 +46,7 @@ function storefront(page){
   const initial=store.get('apps:storefront',{});
   page('App library',`<section class="app-store">
     <div class="app-store-head"><div><p class="eyebrow">Atrium software library</p><h1 class="title">Applications</h1><p class="lede">Launch bundled applications or browse their indexed records. Catalog-only entries do not contain the original application.</p></div><div class="acts"><a class="btn" href="#/lounge">Lounge</a><a class="btn" href="https://github.com/jcalepos146/Atrium/blob/main/atrium/docs/CONTRIBUTING-APPS.md">Submit an app</a></div></div>
-    <div class="app-feature"><div class="app-feature-copy"><p class="eyebrow">Featured library</p><h2>Bibliotheca</h2><p>Discover the Catholic tradition through its authors, works, and editions.</p><a class="btn primary" href="#/apps/bc">Explore library</a></div><img src="${esc(image({art:'bc'}))}" alt="Historic reading room of the Biblioteca Casanatense, Rome"></div>
+    <div class="app-feature"><div class="app-feature-copy"><p class="eyebrow">Featured library</p><h2>Bibliotheca</h2><p>Discover the Catholic tradition through its authors, works, and editions.</p><a class="btn primary" href="bibliotheca/">Explore library</a></div><img src="${esc(image({art:'bc'}))}" alt="Historic reading room of the Biblioteca Casanatense, Rome"></div>
     <p class="app-feature-credit">${credit({art:'bc'})}</p>
     <div class="app-toolbar"><label>Find an application<input type="search" id="app-search" placeholder="Search applications"></label><label>Category<select id="app-category" aria-label="Category"><option value="">All categories</option>${categories.map(c=>`<option>${esc(c)}</option>`).join('')}</select></label><label class="app-toggle"><input type="checkbox" id="app-saved"> My applications</label></div>
     <details class="community"><summary>Community apps and repository sync</summary><p>External sites open separately. Sync saves titles and authors on this device.</p><div id="partners"></div></details><section id="recent-apps"></section><div id="app-count" class="small" role="status"></div><div id="app-grid" class="app-grid"></div>
@@ -68,13 +70,14 @@ function storefront(page){
     const hit=apps.find(x=>a.getAttribute('href')===launch(x));if(hit)recordVisit(hit.id);
   });
   draw();
+  studyShelf(root);
 }
 
 const actions={
-  bc:[['Authors','#/people'],['Collections','#/collections'],['Library search','#/find/'],['My library','#/mine']],
-  denz:[['Source explorer','#/sources/denz'],['Scripture','#/apps/fig'],['Research desk','#/desk']],
+  bc:[['Launch original reading room','bibliotheca/'],['Authors','#/people'],['Collections','#/collections'],['Library search','#/find/'],['My library','#/mine']],
+  denz:[['Launch Eodem Sensu','denzinger/'],['Source Library','denzinger/sources/'],['Dogmatica','denzinger/dogmatica/'],['Research Atlas','denzinger/research/'],['Observatory','denzinger/progress/'],['Source explorer','#/sources/denz'],['Scripture','#/apps/fig'],['Research desk','#/desk']],
   fig:[['Bible references','#/sources/fig'],['Doctrinal citations','#/sources/denz'],['Research desk','#/desk']],
-  lect:[['Calendar records','#/sources/lect/East%20Syrian%201894'],['Solemnis chapel','solemnis/'],['Traditions','#/sources/lect']],
+  lect:[['Launch Lectionarium','lectionarium/'],['Cantus chant player','cantus/'],['Calendar records','#/sources/lect/East%20Syrian%201894'],['Solemnis chapel','solemnis/'],['Traditions','#/sources/lect']],
   authors:[['Launch original Bossuet reader','Bossuet-Rule-of-Faith-and-Grace/reader.html'],['Bossuet editions','#/work/'+enc('bossuet:work/rule-of-faith-and-grace')],['Bossuet sections','#/sources/bossuet'],['Research desk','#/desk']],
   prdl:[['Collected works','#/apps/authors'],['All authors','#/people'],['Source explorer','#/sources/prdl']],
   quiz:[['Start full assessment','#/assessment'],['Full window','quiz.html'],['Source question index','#/sources/quiz']],
@@ -91,6 +94,9 @@ function appHeader(a){
     <details class="app-credit"><summary>Artwork credit</summary>${credit(a)}</details></div></div>`;
 }
 export async function library(id,page){
+  if(Object.hasOwn(studyApps,id)){studyApps[id](page);return;}
+  if(id==='scientia'){scientia(page);return;}
+  if(id==='scriptorium'){scriptorium(page);return;}
   const legacy=id==='bossuet';
   if(legacy)id='authors';
   if(!byId.has(id)){storefront(page);return;}
