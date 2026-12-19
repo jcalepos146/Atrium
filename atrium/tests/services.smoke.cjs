@@ -5,10 +5,12 @@ const base=process.env.ATRIUM_URL||'http://127.0.0.1:8766/index.html';
  const b=await chromium.launch({executablePath:process.env.PW_CHROME||undefined,args:['--enable-unsafe-swiftshader']});
  try{
   const p=await b.newPage({serviceWorkers:'block'});const errors=[];
-  p.on('pageerror',e=>errors.push(e.message));
+  p.on('pageerror',e=>{errors.push(e.message);console.error('Page error:',e.message)});
   await p.route(/^https?:/,r=>new URL(r.request().url()).origin===new URL(base).origin?r.continue():r.abort());
   async function open(path){let r=await p.goto(new URL(path,base).href);assert.equal(r.status(),200);assert.equal(new URL(p.url()).origin,new URL(base).origin);}
   await open('lectionarium/');
+  await p.locator('#sanctuary .san-tile').first().waitFor();
+  await p.getByRole('button',{name:'Switch to the classic view'}).click();
   await p.locator('#tab-day').click();
   await p.waitForFunction(()=>document.querySelector('#cdOut')?.innerText.trim().length>100);
   await p.locator('#tab-office').click();
