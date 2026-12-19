@@ -53,3 +53,16 @@ The retained Bibliotheca reading-room runtime links to the refreshed native corp
 this as a wholesale upstream code merge: the December 17 AGPL code-license change, newer artwork,
 recordings, and the restricted name/look require separate review. This update does not change
 upstream hosting, DNS, licenses, private records, or publication workflows.
+
+## Reading Tools, AGPL application
+
+The distinct `reading-tools/` application uses the pinned upstream search algorithm (whole-word ranking
+and suggested titles), links authors and works to the native catalog, and offers parallel English/Latin
+scripture with chapter selection, paragraph links, and attributed citations. Both texts must match the
+catalog digest, and each pair is staged only if its pinned alignment witness and both text hashes match.
+It works from normal and compact local files; the native reader still owns notes and saved positions.
+The numeric chapter map adds 5,001 section links for 216 hosted editions whose exact hashes match the upstream structure. Printed headings are taken from the checked local text, not imported editorial prose. The app also offers chapter printing and opt-in on-device English speech when supported. No text is added or replaced. The separate app code and complete corresponding source archive are
+available from its footer, under AGPL-3.0-or-later; original Atrium/MIT code is not relicensed.
+The upstream site branding, art, audio, and newly generated PDFs/EPUBs are not imported. The independent
+catalog and full-text search remain available via native links. Further download/audio
+parity requires a separate edition-specific review and deployment capacity check.

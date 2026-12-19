@@ -43,7 +43,7 @@ jobs:
           server=$!
           trap 'kill "$server"' EXIT
           export ATRIUM_URL=http://127.0.0.1:8766/index.html
-          for suite in services.smoke independent apps.smoke sources.smoke smoke retro.smoke lounge.smoke scans.smoke; do
+          for suite in reading-tools.smoke services.smoke independent apps.smoke sources.smoke smoke retro.smoke lounge.smoke scans.smoke; do
             echo "Testing $suite"
             if [ "$suite" = scans.smoke ]; then
               env -u PW_CHROME node "atrium/tests/$suite.cjs"
@@ -59,6 +59,7 @@ jobs:
           node atrium/tests/independent.cjs
           node atrium/tests/apps.smoke.cjs
           node atrium/tests/compact.cjs
+          node atrium/tests/reading-tools.smoke.cjs
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: Atrium-compact
