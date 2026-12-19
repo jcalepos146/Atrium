@@ -48,6 +48,23 @@ cd ../../..
 python3 atrium/desktop/build.py ../Atrium-new --personal-kit ../Atrium
 ```
 
+To include the current rights-cleared public catalog in the new offline kit,
+first stage the normal public site from a validated checkout, then add
+`--public-snapshot ../AtriumPublic` to the personal build command. The same
+refresh can be run against a **separate copy** of the extracted kit:
+
+```sh
+python3 atrium/tools/stage_public.py ../AtriumPublic
+python3 atrium/desktop/public_snapshot.py ../AtriumPublic ../Atrium-new
+```
+
+The refresh verifies catalog paths, the staging checksum inventory, and all
+plain text bytes. It installs only missing content-addressed TXT files and
+replaces the bundled public catalog last. Existing private projects, imports,
+notes, and other books are not modified. A conflicting local book stops the
+refresh rather than being overwritten. Use normal staging, not a compact
+gzip tree. The desktop online sync remains available.
+
 Go 1.24.5 or newer is required. On Windows, exit the earlier launcher and run
 Atrium.exe in the new folder. The unsigned loopback launcher uses port 8711.
 Only use trusted local app packages. They run in the same origin as the client.

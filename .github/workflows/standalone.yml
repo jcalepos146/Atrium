@@ -3,7 +3,7 @@ on:
   push:
     branches: [codex/independent-library, codex/library-apps]
   pull_request:
-    paths: ['atrium/dist/**','atrium/tests/**','atrium/tools/**','.github/workflows/atrium-pages.yml','.github/workflows/standalone.yml','data/texts/**']
+    paths: ['atrium/dist/**','atrium/desktop/**','atrium/tests/**','atrium/tools/**','.github/workflows/atrium-pages.yml','.github/workflows/standalone.yml','data/texts/**']
   workflow_dispatch:
 permissions:
   contents: read
@@ -29,6 +29,7 @@ jobs:
           node --test atrium/tests/*.unit.mjs
           python3 atrium/tests/commons_pack_test.py
           python3 atrium/tests/text_pipeline_test.py
+          python3 atrium/tests/test_desktop_snapshot.py
           python3 atrium/tests/facsimiles_test.py
       - run: python3 atrium/tools/stage_public.py public
       - run: python3 atrium/tools/compact_site.py public compact

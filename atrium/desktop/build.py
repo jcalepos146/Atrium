@@ -35,7 +35,7 @@ Close the terminal or press Ctrl+C to stop the local server.
 """)
 
 
-def personal(kit, target):
+def personal(kit, target, public_snapshot=None):
     if kit in target.parents or target.is_relative_to(HERE.parents[1]):
         raise ValueError('Choose a new folder outside the kit and the repository')
     for name in ('projects/LECTIONARIUM-main/ordo.json', 'client/archivum/pdf.min.mjs',
@@ -60,14 +60,22 @@ def personal(kit, target):
         shutil.copytree(DIST/'Bossuet-Rule-of-Faith-and-Grace', target/'client/Bossuet-Rule-of-Faith-and-Grace', dirs_exist_ok=True)
         shutil.copy2(HERE/'Install.cmd', target)
         shutil.copy2(exe, target/'Atrium.exe')
+        if public_snapshot is not None:
+            from public_snapshot import refresh
+            total, added = refresh(public_snapshot, target)
+            print(f'Synchronized {total} verified distinct texts; {added} new files.')
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('output', type=Path)
     parser.add_argument('--personal-kit', type=Path)
+    parser.add_argument('--public-snapshot', type=Path,
+                        help='Normal verified Pages staging directory for a personal kit')
     args = parser.parse_args()
+    if args.public_snapshot and not args.personal_kit:
+        parser.error('--public-snapshot requires --personal-kit')
     if args.personal_kit:
-        personal(args.personal_kit.resolve(), args.output.resolve())
+        personal(args.personal_kit.resolve(), args.output.resolve(), args.public_snapshot)
     else:
         web(args.output)
