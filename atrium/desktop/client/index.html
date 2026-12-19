@@ -78,7 +78,7 @@ function show(){
  $('main').hidden=!!item;$('#reader').hidden=!item;
  if(!item){$('iframe').src='about:blank';last.focus();return}
  last=item;$('#name').textContent=item.querySelector('b').textContent;
- $('iframe').src=$('nav a').href=archive?'/study.html?new':({lect:'/lect-original/',cantus:'/cantus/',bossuet:'/Bossuet-Rule-of-Faith-and-Grace/',science:'/scientia.html',study:'/study.html',bc:'/hall/dev.html?quality=retro',vault:'/library.html'})[item.dataset.id]||'/'+item.dataset.id+'/';
+ $('iframe').src=$('nav a').href=archive?'/study.html?new':({lect:'/lect-original/',cantus:'/cantus/',bossuet:'/Bossuet-Rule-of-Faith-and-Grace/reader.html',science:'/scientia.html',study:'/study.html',bc:'/hall/dev.html?quality=retro',vault:'/library.html'})[item.dataset.id]||'/'+item.dataset.id+'/';
  $('#back').focus();
 }
 $('#back').onclick=()=>location.hash='';

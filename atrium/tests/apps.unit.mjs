@@ -87,7 +87,7 @@ test('existing source layer loads the checked-in catalog and all application sou
 
 test('full application launch paths are distinct from catalog routes',()=>{
   const byId=new Map(apps.map(a=>[a.id,a]));
-  assert.equal(byId.get('authors').launch,'Bossuet-Rule-of-Faith-and-Grace/');
+  assert.equal(byId.get('authors').launch,'Bossuet-Rule-of-Faith-and-Grace/reader.html');
   assert.equal(byId.get('quiz').launch,'#/assessment');
   for(const id of ['bc','denz','fig','lect','prdl']){
     const a=byId.get(id);

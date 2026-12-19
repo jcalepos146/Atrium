@@ -75,7 +75,7 @@ const actions={
   denz:[['Source explorer','#/sources/denz'],['Scripture','#/apps/fig'],['Research desk','#/desk']],
   fig:[['Bible references','#/sources/fig'],['Doctrinal citations','#/sources/denz'],['Research desk','#/desk']],
   lect:[['Calendar records','#/sources/lect/East%20Syrian%201894'],['Solemnis chapel','solemnis/'],['Traditions','#/sources/lect']],
-  authors:[['Launch original Bossuet reader','Bossuet-Rule-of-Faith-and-Grace/'],['Bossuet editions','#/work/'+enc('bossuet:work/rule-of-faith-and-grace')],['Bossuet sections','#/sources/bossuet'],['Research desk','#/desk']],
+  authors:[['Launch original Bossuet reader','Bossuet-Rule-of-Faith-and-Grace/reader.html'],['Bossuet editions','#/work/'+enc('bossuet:work/rule-of-faith-and-grace')],['Bossuet sections','#/sources/bossuet'],['Research desk','#/desk']],
   prdl:[['Collected works','#/apps/authors'],['All authors','#/people'],['Source explorer','#/sources/prdl']],
   quiz:[['Start full assessment','#/assessment'],['Full window','quiz.html'],['Source question index','#/sources/quiz']],
   vault:[['My library','#/mine'],['Rights and credits','#/credits']],

@@ -154,7 +154,7 @@ export const apps = [
     "description": "Collected works by author, including Bossuet and Augustine.",
     "hint": "Choose an author or search across collections.",
     "art": "bossuet",
-    "launch": "Bossuet-Rule-of-Faith-and-Grace/",
+    "launch": "Bossuet-Rule-of-Faith-and-Grace/reader.html",
     "launchLabel": "Launch Bossuet reader",
     "availability": "Original Bossuet reader and author catalog"
   },
