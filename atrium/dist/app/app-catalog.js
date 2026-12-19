@@ -121,7 +121,9 @@ export const apps = [
     "description": "The Catholic reading room, with authors, works, and verified editions.",
     "hint": "Browse by subject, author, and publication date.",
     "art": "aug",
-    "launch": "#/apps/bc"
+    "launch": "#/apps/bc",
+    "launchLabel": "Browse catalog",
+    "availability": "Catalog and references only"
   },
   {
     "id": "denz",
@@ -130,7 +132,9 @@ export const apps = [
     "description": "Denzinger, councils, doctrinal cases, and source-linked references.",
     "hint": "Find Denzinger numbers and compare hosted works.",
     "art": "denz",
-    "launch": "#/apps/denz"
+    "launch": "#/apps/denz",
+    "launchLabel": "Browse catalog",
+    "availability": "Catalog and references only"
   },
   {
     "id": "fig",
@@ -139,7 +143,9 @@ export const apps = [
     "description": "Biblical books, aliases, commentary, and doctrinal citations.",
     "hint": "Search books and follow related sources.",
     "art": "fig",
-    "launch": "#/apps/fig"
+    "launch": "#/apps/fig",
+    "launchLabel": "Browse catalog",
+    "availability": "Catalog and references only"
   },
   {
     "id": "authors",
@@ -148,7 +154,9 @@ export const apps = [
     "description": "Collected works by author, including Bossuet and Augustine.",
     "hint": "Choose an author or search across collections.",
     "art": "bossuet",
-    "launch": "#/apps/authors"
+    "launch": "Bossuet-Rule-of-Faith-and-Grace/",
+    "launchLabel": "Launch Bossuet reader",
+    "availability": "Original Bossuet reader and author catalog"
   },
   {
     "id": "prdl",
@@ -157,7 +165,9 @@ export const apps = [
     "description": "Early modern theologians and historical bibliography.",
     "hint": "Search authors, aliases, dates, and works.",
     "art": "jes",
-    "launch": "#/apps/prdl"
+    "launch": "#/apps/prdl",
+    "launchLabel": "Browse catalog",
+    "availability": "Catalog and references only"
   },
   {
     "id": "lect",
@@ -166,7 +176,9 @@ export const apps = [
     "description": "Liturgical traditions, calendar days, and reference texts.",
     "hint": "Filter traditions and calendar records.",
     "art": "lect",
-    "launch": "#/apps/lect"
+    "launch": "#/apps/lect",
+    "launchLabel": "Browse catalog",
+    "availability": "Catalog and references only"
   },
   {
     "id": "quiz",
@@ -175,7 +187,9 @@ export const apps = [
     "description": "Assess your theological profile and study the question bank.",
     "hint": "Browse questions and launch the full assessment.",
     "art": "thom",
-    "launch": "#/assessment"
+    "launch": "#/assessment",
+    "launchLabel": "Launch full quiz",
+    "availability": "Full assessment"
   },
   {
     "id": "solemnis",
@@ -184,7 +198,9 @@ export const apps = [
     "description": "A guided 3D study of the Christmas High Mass.",
     "hint": "Launch the chapel, study guide, and offline save controls.",
     "art": "fran",
-    "launch": "solemnis/"
+    "launch": "solemnis/",
+    "launchLabel": "Launch chapel",
+    "availability": "Standalone application"
   },
   {
     "id": "hall",
@@ -193,7 +209,9 @@ export const apps = [
     "description": "Walk a virtual library built from Atrium catalog records.",
     "hint": "Open the accessible 3D hall.",
     "art": "ben",
-    "launch": "#/hall"
+    "launch": "#/hall",
+    "launchLabel": "Launch Reading Hall",
+    "availability": "Native application"
   },
   {
     "id": "vault",
@@ -202,7 +220,9 @@ export const apps = [
     "description": "Find and download rights-cleared, checksum-verified texts.",
     "hint": "Filter editions and compare or download individual texts.",
     "art": "bern",
-    "launch": "#/apps/vault"
+    "launch": "#/apps/vault",
+    "launchLabel": "Browse editions",
+    "availability": "Native library"
   }
 ];
 export function filterApps(query, category, saved, favoritesOnly=false) {

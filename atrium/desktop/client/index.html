@@ -33,7 +33,9 @@ main{max-width:1250px;margin:auto}
 <a data-id="science" href="#scientia" title="Scientia · Trace doctrines across authors, centuries, and confessions."><img alt="" src="app-art/aug.jpg"><b>Scientia</b></a>
 <a data-id="study" href="#study" title="Scriptorium · Open Archivum to import PDFs, EPUBs, and scans."><img alt="" src="app-art/fig.webp"><b>Scriptorium</b></a>
 <a data-id="denz" href="#denz" title="Eodem Sensu · Browse the Enchiridion, source editions, and doctrinal cases."><img alt="" src="app-art/denz.webp"><b>Denzinger</b></a>
-<a data-id="lect" href="#lect" title="Lectionarium · Enter the 3D chapel, follow the Mass, and hear the chants."><img alt="" src="app-art/lect.webp"><b>Lectionarium</b></a>
+<a data-id="lect" href="#lect" title="Lectionarium · Original calendar, Mass, Office, and ceremony planner."><img alt="" src="app-art/lect.webp"><b>Lectionarium</b></a>
+<a data-id="cantus" href="#cantus" title="Cantus · Enter the 3D chapel and follow the chants."><img alt="" src="app-art/fran.jpg"><b>Cantus and Solemnis</b></a>
+<a data-id="bossuet" href="#bossuet" title="Original Rule of Faith and Grace reader"><img alt="" src="app-art/bossuet.webp"><b>Bossuet</b></a>
 <a data-id="quiz" href="#quiz" title="The Definitive Catholic Theology Quiz · Begin an assessment and review your results."><img alt="" src="app-art/thom.jpg"><b>Theology Quiz</b></a>
 <a data-id="bc" href="#hall" title="Reading Hall · Walk through the library and open a book offline."><img alt="" src="app-art/ben.jpg"><b>Reading Hall</b></a>
 <a data-id="vault" href="#books" title="Local catalog · Browse your downloaded editions and resume reading."><img alt="" src="app-art/bern.jpg"><b>Catalog</b></a>
@@ -58,7 +60,7 @@ main{max-width:1250px;margin:auto}
 import {mount} from './community.mjs';
 import {artwork} from './app/app-catalog.js';
 mount(document.querySelector('#partners'),true);
-for(const id of ['aug','fig','denz','lect','thom','ben','bern','jes']){
+for(const id of ['aug','fig','denz','lect','thom','ben','bern','jes','fran','bossuet']){
  const a=artwork[id],link=document.createElement('a');
  link.href=a.source;link.target='_blank';link.rel='noreferrer';link.textContent=a.title+' · '+a.author+' · '+a.license;
  document.querySelector('#art-list').append(link,document.createElement('br'));
@@ -76,7 +78,7 @@ function show(){
  $('main').hidden=!!item;$('#reader').hidden=!item;
  if(!item){$('iframe').src='about:blank';last.focus();return}
  last=item;$('#name').textContent=item.querySelector('b').textContent;
- $('iframe').src=$('nav a').href=archive?'/study.html?new':({lect:'/cantus/',science:'/scientia.html',study:'/study.html',bc:'/hall/dev.html?quality=retro',vault:'/library.html'})[item.dataset.id]||'/'+item.dataset.id+'/';
+ $('iframe').src=$('nav a').href=archive?'/study.html?new':({lect:'/lect-original/',cantus:'/cantus/',bossuet:'/Bossuet-Rule-of-Faith-and-Grace/',science:'/scientia.html',study:'/study.html',bc:'/hall/dev.html?quality=retro',vault:'/library.html'})[item.dataset.id]||'/'+item.dataset.id+'/';
  $('#back').focus();
 }
 $('#back').onclick=()=>location.hash='';
