@@ -1,0 +1,116 @@
+{
+  "id": "ebible-dra-abdias",
+  "kind": "public-domain-text",
+  "title": "The Prophecy of Abdias (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/OBA01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Book of\nObadiah\n\nObadiah 1\n\n1 The vision of Abdias. Thus saith the Lord God to Edom: We have heard a rumour from the Lord, and he hath sent an ambassador to the nations: Arise, and let us rise up to battle against him.\n\n2 Behold I have made thee small among the nations: thou art exceeding contemptible.\n\n3 The pride of thy heart hath lifted thee up, who dwellest in the clefts of the rocks, and settest up thy throne on high: who sayest in thy heart: Who shall bring me down to the ground?\n\n4 Though thou be exalted as an eagle, and though thou set thy nest among the stars: thence will I bring thee down, saith the Lord.\n\n5 If thieves had gone in to thee, if robbers by night, how wouldst thou have held thy peace? would they not have stolen till they had enough? if the grapegatherers had come in to thee, would they not have left thee at the least a cluster?\n\n6 How have they searched Esau, how have they sought out his hidden things?\n\n7 They have sent thee out even to the border: all the men of thy confederacy have deceived thee: the men of thy peace have prevailed against thee: they that eat with thee shall lay snares under thee: there is no wisdom in him.\n\n8 Shall not I in that day, saith the Lord, destroy the wise out of Edom, and understanding out of the mount of Esau?\n\n9 And thy valiant men of the south shall be afraid, that man may be cut off from the mount of Esau.\n\n10 For the slaughter, and for the iniquity against thy brother Jacob, confusion shall cover thee, and thou sh",
+  "sourceFileSha256": "7d24a0bad5fec47275676d36dfa8a286fefe399118585bac2bf702cb61092e00",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/OBA01.htm",
+      "sha256": "7d24a0bad5fec47275676d36dfa8a286fefe399118585bac2bf702cb61092e00",
+      "file": "data/sources/html-pages/ebible-dra-abdias/01.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 675,
+    "unknown": 1,
+    "readRate": 0.9985,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "stoodest"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "PROPHECY OF ABDIAS.",
+      "to": "PROPHECY OF",
+      "words": 884,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 697,
+    "scanWords": 884,
+    "matchedWords": 677,
+    "agreement": 0.9713,
+    "sampleDifferences": [
+      {
+        "source": "up to battle against him 2 behold",
+        "scan": "up to battle atfainst him 2 beholdt"
+      },
+      {
+        "source": "against him 2 behold i have made thee",
+        "scan": "atfainst him 2 beholdt have made thee"
+      },
+      {
+        "source": "who shall bring me down to the",
+        "scan": "who shall bring nae down to the"
+      },
+      {
+        "source": "enough if the grapegatherers had come in",
+        "scan": "enough if the grape gatherers had come in"
+      },
+      {
+        "source": "of edom and understanding out of the",
+        "scan": "of edom and under standing out of the"
+      },
+      {
+        "source": "from the mount of esau 10 for",
+        "scan": "from the mount oi esau 10 for"
+      },
+      {
+        "source": "day of their destruction and thou shalt",
+        "scan": "day of their destruc tion and thou shalt"
+      },
+      {
+        "source": "shalt thou enter into the gate of",
+        "scan": "shalt thou enter in to the gate of"
+      },
+      {
+        "source": "of their ruin neither shalt thou also",
+        "scan": "of their ruin nei ther shalt thou also"
+      },
+      {
+        "source": "stand in the crossways to kill them",
+        "scan": "stand in the cross ways to kill them"
+      },
+      {
+        "source": "holy mountain so all nations shall drink",
+        "scan": "holy mountain so ail nations shall drink"
+      },
+      {
+        "source": "nations shall drink continually and they shall",
+        "scan": "nations shall drink continu ally and they shall"
+      },
+      {
+        "source": "places of the chanaanites even to sarepta",
+        "scan": "places of the cha naanites even to sarepta"
+      },
+      {
+        "source": "in bosphorus shall possess the cities of",
+        "scan": "in bosphorus shall pos sess the cities of"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "81379e31c43be89d9c68d590965b0d471cabede4a6bd6683b078c6867e21ddaa",
+  "bytes": 4385,
+  "checked": "2026-12-18"
+}

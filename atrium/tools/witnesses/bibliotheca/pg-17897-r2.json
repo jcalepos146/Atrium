@@ -1,0 +1,40 @@
+{
+  "id": "pg-17897-r2",
+  "kind": "public-domain-text",
+  "title": "Summa Theologica, Part I-II (Pars Prima Secundae) From the Complete American Edition",
+  "author": "Thomas Aquinas",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/summatheologicao0006thom",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-17897-r2",
+  "derivedFrom": {
+    "edition": "pg-17897",
+    "text": "data/texts/pg-17897.txt",
+    "sha256": "9722b299e1a91c43f989a282ebd857c92fdde442611035cba002f94b817c2be0",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "9722b299e1a91c43f989a282ebd857c92fdde442611035cba002f94b817c2be0",
+  "iaWitness": {
+    "identifier": "summatheologicao0006thom",
+    "url": "https://archive.org/details/summatheologicao0006thom",
+    "year": 1915,
+    "publisher": "London: Burns Oates & Washbourne, 1915",
+    "ocrSha256": "3676323f6d6b786675c1f4eb1083c84327f3ebbde2e2b1a45b0bd9cd5b1ef677",
+    "titlePageLeaf": "n8",
+    "printingNote": "London: Burns Oates & Washbourne, 1915 (first printing; volume 8 lists a second edition of 1927). Part I-II, three volumes. Volumes 6 and 7 print no year on the title page; the versos of volumes 7 and 8 give the first printing as 1915 and the second edition as 1927."
+  },
+  "collation": {
+    "agreement": 0.9671,
+    "agreementHyphensJoined": 0.9732,
+    "sourceWords": 505264,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-17897.json"
+  },
+  "sourceNotice": "SUMMA THEOLOGICA\n\nPART I-II (\"Prima Secundae\")\n\nTranslated by\nFathers of the English Dominican Province\n\nBENZIGER BROTHERS\nNEW YORK\n________________________\n\nDEDICATION\n\nTo the Blessed Virgin\nMary Immaculate\nSeat of Wisdom\n________________________\n\nNOTE TO THIS ELECTRONIC EDITION\n\nThe text of this electronic edition was originally produced by Sandra\nK. Perry, Perrysburg, Ohio, and made available through the Christian\nClassics Ethereal Library <http://www.ccel.org>. I have eliminated\nunnecessary formatting in the text, corrected some errors in\ntranscription, and added the dedication, tables of contents,\nPrologue, and the numbers of the questions and articles, as they\nappeared in the printed translation published by Benziger Brothers.\nEach article is now designated by part, question number, and article\nnumber in brackets, like this:\n\n> SECOND ARTICLE [I, Q. 49, Art. 2]\n\n> Whether the Supreme Good, God, Is the Cause of Evil?\n\nIn a few places, where obvious errors appeared in the Benziger\nBrothers edition, I have corrected them by reference to a Latin text\nof the _Summa._ These corrections are indicated by English text in\nbrackets. For example, in Part I, Question 45, Article 2, the first\nsentence in the Benziger Brothers edition begins: \"Not only is it\nimpossible that anything should be created by God....\" By reference\nto the Latin, \"non solum _non_ est impossibile a Deo aliquid creari\"\n(emphasis added), this has been corrected to \"Not only is it [not]\nimpossible that anything s",
+  "removedFromBody": [
+    "E-text prepared by Sandra K. Perry, with corrections and supplementation by David McClamrock"
+  ],
+  "sha256": "fed5d02c06c85742321e21c556843c74493ca3833603a2750f40ce5cad6bc06d",
+  "bytes": 2829465,
+  "checked": "2026-12-17"
+}

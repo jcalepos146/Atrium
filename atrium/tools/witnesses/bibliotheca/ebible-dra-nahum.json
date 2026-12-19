@@ -1,0 +1,209 @@
+{
+  "id": "ebible-dra-nahum",
+  "kind": "public-domain-text",
+  "title": "The Prophecy of Nahum (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/NAM01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Book of\nNahum\n\nNahum 1\n\n1 The burden of Ninive. The book of the vision of Nahum the Elcesite.\n\n2 The Lord is a jealous God, and a revenger: the Lord is a revenger, and hath wrath: the Lord taketh vengeance on his adversaries, and he is angry with his enemies.\n\n3 The Lord is patient, and great in power, and will not cleanse and acquit the guilty. The Lord’s ways are in a tempest, and a whirlwind, and clouds are the dust of his feet.\n\n4 He rebuketh the sea, and drieth it up: and bringeth all the rivers to be a desert. Basan languisheth and Carmel: and the dower of Libanus fadeth away.\n\n5 The mountains tremble at him, and the hills are made desolate: and the earth hath quaked at his presence, and the world, and all that dwell therein.\n\n6 Who can stand before the face of his indignation? and who shall resist in the fierceness of his anger? his indignation is poured out like fire: and the rocks are melted by him.\n\n7 The Lord is good and giveth strength in the day of trouble: and knoweth them that hope in him.\n\n8 But with a flood that passeth by, he will make an utter end of the place thereof: and darkness shall pursue his enemies.\n\n9 What do ye devise against the Lord? he will make an utter end: there shall not rise a double affliction.\n\n10 For as thorns embrace one another: so while they are feasting and drinking together, they shall be consumed as stubble that is fully dry.\n\n11 Out of thee shall come forth one that imagineth evil against the Lord, contriving treachery in his",
+  "sourceFileSha256": "1919aebd58650e5a415d152f26dfcf8d615f3ecd2354500a9288c61f25ce6f78",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/NAM01.htm",
+      "sha256": "41cc84458f9fd811f6439c3522ddc783a3db45fcd0c5b1575766509f62aff71d",
+      "file": "data/sources/html-pages/ebible-dra-nahum/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NAM02.htm",
+      "sha256": "3620a4d68d3d35f9a056ebf78298bf53d3e83fa1e3aa5685ba185ee79108093a",
+      "file": "data/sources/html-pages/ebible-dra-nahum/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NAM03.htm",
+      "sha256": "cc8385c0c707fe2ab3672ffdf18721ab549cd30254851dfe63fc8c4fdea88bb7",
+      "file": "data/sources/html-pages/ebible-dra-nahum/03.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 1322,
+    "unknown": 4,
+    "readRate": 0.997,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Elcesite",
+    "Lord’s",
+    "imagineth",
+    "languisheth"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "PROPHECY OF NAHUM.",
+      "to": "PROPHECY OF HABACUC.",
+      "words": 1755,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 1372,
+    "scanWords": 1755,
+    "matchedWords": 1328,
+    "agreement": 0.9679,
+    "sampleDifferences": [
+      {
+        "source": "the book of nahum nahum",
+        "scan": "prophecy of nahum nahum"
+      },
+      {
+        "source": "god and a revenger the lord is",
+        "scan": "god and a re venger the lord is"
+      },
+      {
+        "source": "angry with his enemies 3 the lord",
+        "scan": "angry with his ene mies 3 the lord"
+      },
+      {
+        "source": "a desert basan languisheth and carmel and",
+        "scan": "a desert basan lan uisheth and carmel and"
+      },
+      {
+        "source": "carmel and the dower of libanus fadeth",
+        "scan": "carmel and the flower of libanus fadeth"
+      },
+      {
+        "source": "resist in the fierceness of his anger",
+        "scan": "resist in the lierceness of his anger"
+      },
+      {
+        "source": "poured out like fire and the rocks",
+        "scan": "poured out like lire and the rocks"
+      },
+      {
+        "source": "the rocks are melted by him 7",
+        "scan": "the rocks are melt ed by him 7"
+      },
+      {
+        "source": "double affliction 10 for as thorns embrace",
+        "scan": "double affliction 10 eor as thorns embrace"
+      },
+      {
+        "source": "will give a commandment concerning thee that",
+        "scan": "will give a command ment concerning thee that"
+      },
+      {
+        "source": "thou art disgraced 15 behold upon the",
+        "scan": "thou art disgraced 16 behold upon the"
+      },
+      {
+        "source": "the drivers are stupefied 4 they are",
+        "scan": "the drivers are stupifled 4 they are"
+      },
+      {
+        "source": "ways the chariots jostle one against another",
+        "scan": "ways the chariots justle one against another"
+      },
+      {
+        "source": "to and fro 5 he will muster",
+        "scan": "to and fro 6 he will muster"
+      },
+      {
+        "source": "captive and her bondwomen were led away",
+        "scan": "captive and her bond women were led away"
+      },
+      {
+        "source": "voice of thy messengers shall be heard",
+        "scan": "voice of thy messen gers shall be heard"
+      },
+      {
+        "source": "rapine shall not depart from thee 2",
+        "scan": "rapine shall not de part from thee 2"
+      },
+      {
+        "source": "and of the neighing horse and of",
+        "scan": "and of the neigh ing horse and of"
+      },
+      {
+        "source": "multitude of the fornications of the harlot",
+        "scan": "multitude of the forni cations of the harlot"
+      },
+      {
+        "source": "thy nakedness to the nations and thy",
+        "scan": "thy nakedness to tli0 nations and thy"
+      },
+      {
+        "source": "shame to kingdoms 6 and i will",
+        "scan": "shame to kingdoms and i will"
+      },
+      {
+        "source": "will make an example of thee 7",
+        "scan": "will make an ex ample of thee 7"
+      },
+      {
+        "source": "see thee shall flee from thee and",
+        "scan": "see thee shall nee from thee and"
+      },
+      {
+        "source": "i seek a comforter for thee 8",
+        "scan": "i seek a com forter for thee 8"
+      },
+      {
+        "source": "than the populous alexandria that dwelleth among",
+        "scan": "than the populous alex andria that dwelleth among"
+      },
+      {
+        "source": "among the rivers waters are round about",
+        "scan": "among the rivers wa ters are round about"
+      },
+      {
+        "source": "are its walls 9 ethiopia and egypt",
+        "scan": "are its walls y ethiopia and egypt"
+      },
+      {
+        "source": "africa and the libyans were thy helpers 10",
+        "scan": "africa and the libyangtwere thy helpers 10"
+      },
+      {
+        "source": "drunk and shalt be despised and thou",
+        "scan": "drunk and shalt he despised and thou"
+      },
+      {
+        "source": "despised and thou shalt seek help from",
+        "scan": "despised and thou ohalt seek help from"
+      },
+      {
+        "source": "fig trees with their green figs if",
+        "scan": "fig trees with tlieir green fige if"
+      },
+      {
+        "source": "with their green figs if they be",
+        "scan": "with tlieir green fige if they be"
+      },
+      {
+        "source": "spread himself and flown away 17 thy",
+        "scan": "spread himself and flew away 17 thy"
+      },
+      {
+        "source": "hath not thy wickedness passed continually",
+        "scan": "hath not thy wicked ness passed continually 47"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "0c02d32566114ebf11d7efae97714ba16cc667cbb758432d04ba134e2bbeb06e",
+  "bytes": 8041,
+  "checked": "2026-12-18"
+}

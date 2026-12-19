@@ -1,0 +1,283 @@
+{
+  "id": "ebible-dra-corinthians-2",
+  "kind": "public-domain-text",
+  "title": "The Second Epistle of St. Paul to the Corinthians (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/2CO01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "Paul’s Second Letter to the Corinthians\n\n2 Corinthians 1\n\n1 Paul, an apostle of Jesus Christ by the will of God, and Timothy our brother: to the church of God that is at Corinth, with all the saints that are in all Achaia:\n\n2 Grace unto you and peace from God our Father, and from the Lord Jesus Christ.\n\n3 Blessed be the God and Father of our Lord Jesus Christ, the Father of mercies, and the God of all comfort.\n\n4 Who comforteth us in all our tribulation; that we also may be able to comfort them who are in all distress, by the exhortation wherewith we also are exhorted by God.\n\n5 For as the sufferings of Christ abound in us: so also by Christ doth our comfort abound.\n\n6 Now whether we be in tribulation, it is for your exhortation and salvation: or whether we be comforted, it is for your consolation: or whether we be exhorted, it is for your exhortation and salvation, which worketh the enduring of the same sufferings which we also suffer.\n\n7 That our hope for you may be steadfast: knowing that as you are partakers of the sufferings, so shall you be also of the consolation.\n\n8 For we would not have you ignorant, brethren, of our tribulation, which came to us in Asia, that we were pressed out of measure above our strength, so that we were weary even of life.\n\n9 But we had in ourselves the answer of death, that we should not trust in ourselves, but in God who raiseth the dead.\n\n10 Who hath delivered and doth deliver us out of so great dangers: in whom we trust that he will yet als",
+  "sourceFileSha256": "0511b24e7efc75e59a5d84782051e20c90d8bb629d7a32c79c5b37c73333b165",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/2CO01.htm",
+      "sha256": "e0005f329103046f152c5137fc45c3d6e6a36cc9369b0708f7fdc2253a452e4c",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-2/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CO02.htm",
+      "sha256": "0e02aa09c628868610e063a928606507eb31fc3f146e781f1c7b8776f83f02b0",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-2/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CO03.htm",
+      "sha256": "1f6896b164159731a6cf35fe00268412efd72f4586e373ebc6677a997a564124",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-2/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CO04.htm",
+      "sha256": "e3ac25ec4272d567e44919b88c1d71da039ca7e1b9762cbdb9770d8b80ee1784",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-2/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CO05.htm",
+      "sha256": "3e952a80fb1aeed78f09b3375ee77e26bbff50bdafdfbad0dcac1561877e7628",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-2/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CO06.htm",
+      "sha256": "101da30252de8d32be161b9ad2ba5c4d9b04211ce1a5c74955cd4c27e1e902d1",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-2/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CO07.htm",
+      "sha256": "6e1165294d8aff171470fda655a5511dbc13b0dc6fd83b15484c205c4de5487d",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-2/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CO08.htm",
+      "sha256": "77fd9f47c18ede54ea8c0081d7678ba2a95631ebc3a636abbc32f4981704a6c3",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-2/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CO09.htm",
+      "sha256": "869c87a4495f38ecb90ab8a024709a059a3f0cc7a085dccec1ffcd7dc6a6c9e3",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-2/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CO10.htm",
+      "sha256": "c2c3ce268b77dca6eac3d35a65a1ba11e0e7b09ea6b939ea0b3e29ee7e41941f",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-2/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CO11.htm",
+      "sha256": "450297cbeeead79c5e0c7eaba4a995743e1608da3e55d02119f7eb04964097d7",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-2/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CO12.htm",
+      "sha256": "132f1831c58a2dd045b91a0816e5cee58b54049b897eb94f83d423edd60a6a91",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-2/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/2CO13.htm",
+      "sha256": "f22f8b186230d4e9443027a6204c3cb7c7849eae670c4aecd88f177b086418eb",
+      "file": "data/sources/html-pages/ebible-dra-corinthians-2/13.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 5998,
+    "unknown": 4,
+    "readRate": 0.9993,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Paul’s",
+    "exhalteth",
+    "men’s",
+    "sactification"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "SECOND EPISTLE OE ST. PAUL TO THE CORINTHIANS.",
+      "to": "EPISTLE OF ST. PAUL TO THE GALATIANS.",
+      "words": 7297,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 6280,
+    "scanWords": 7297,
+    "matchedWords": 5989,
+    "agreement": 0.9537,
+    "sampleDifferences": [
+      {
+        "source": "pauls second letter to",
+        "scan": "second epistle oe"
+      },
+      {
+        "source": "pauls second letter to the corinthians",
+        "scan": "second epistle oe st paul to the corinthians"
+      },
+      {
+        "source": "and timothy our brother to the church",
+        "scan": "and timothy our brcther to the church"
+      },
+      {
+        "source": "to the church of god that is",
+        "scan": "to the church ot god that is"
+      },
+      {
+        "source": "in all our tribulation that we also",
+        "scan": "in all our tribula tion that we also"
+      },
+      {
+        "source": "distress by the exhortation wherewith we also",
+        "scan": "distress by the exhorta tion wherewith we also"
+      },
+      {
+        "source": "exhorted by god 5 for as the",
+        "scan": "exhorted by god o for as the"
+      },
+      {
+        "source": "and salvation or whether we be comforted",
+        "scan": "and salvation or whe ther we be comforted"
+      },
+      {
+        "source": "is for your consolation or whether we",
+        "scan": "is for your consola tion or whether we"
+      },
+      {
+        "source": "and salvation which worketh the enduring of",
+        "scan": "and salvation which work eth the enduring of"
+      },
+      {
+        "source": "also of the consolation 8 for we",
+        "scan": "also of the con solation 8 for we"
+      },
+      {
+        "source": "pressed out of measure above our strength",
+        "scan": "pressed out of mea sure above our strength"
+      },
+      {
+        "source": "not trust in ourselves but in god",
+        "scan": "not trust in ouxselves but in god"
+      },
+      {
+        "source": "us 11 you helping withal in prayer",
+        "scan": "us 11 you nelping withal in prayer"
+      },
+      {
+        "source": "may be given by many in our",
+        "scan": "may be given lay many in our"
+      },
+      {
+        "source": "not in carnal wisdom but in the",
+        "scan": "not in carnal wis dom but in the"
+      },
+      {
+        "source": "god we have conversed in this world",
+        "scan": "god we have con versed in this world"
+      },
+      {
+        "source": "we write no other things to you",
+        "scan": "we write no ether things to you"
+      },
+      {
+        "source": "thus minded did i use lightness or",
+        "scan": "thus minded did 1 use lightness or"
+      },
+      {
+        "source": "timothy was not it is and it",
+        "scan": "timothy was not i is and it"
+      },
+      {
+        "source": "that confirmeth us with you in christ",
+        "scan": "that confirmeth us wdth you in christ"
+      },
+      {
+        "source": "hearts 23 but i call god to",
+        "scan": "hearts 23 but 1 call god to"
+      },
+      {
+        "source": "more to corinth 24 not because we",
+        "scan": "more to corinth not because we"
+      },
+      {
+        "source": "because we exercise dominion over your faith",
+        "scan": "because we exercise domuiion over your faith"
+      },
+      {
+        "source": "i ought to rejoice having confidence in",
+        "scan": "i ought to re joice having confidence in"
+      },
+      {
+        "source": "out of much affliction and anguish of",
+        "scan": "out of much afhiction and anguish of"
+      },
+      {
+        "source": "be made sorrowful but that you might",
+        "scan": "be made sorrowful put that you might"
+      },
+      {
+        "source": "might know the charity i have more",
+        "scan": "might know the chaiity i have more"
+      },
+      {
+        "source": "have more abundantly towards you 5 and",
+        "scan": "have more abundantly towaids you 6 and"
+      },
+      {
+        "source": "abundantly towards you 5 and if any",
+        "scan": "abundantly towaids you 6 and if any"
+      },
+      {
+        "source": "me but in part that i may",
+        "scan": "me but in pait that 1 may"
+      },
+      {
+        "source": "in part that i may not burden",
+        "scan": "in pait that 1 may not burden"
+      },
+      {
+        "source": "6 to him who is such a",
+        "scan": "6 to him that is such a"
+      },
+      {
+        "source": "rebuke is sufficient which is given by",
+        "scan": "rebuke is sufficient that is given by"
+      },
+      {
+        "source": "7 so that on the contrary you should rather",
+        "scan": "7 so that contrariwise you should rather"
+      },
+      {
+        "source": "you should rather forgive him and comfort him",
+        "scan": "you should rather pardon and comfort him"
+      },
+      {
+        "source": "lest perhaps such a one be swallowed",
+        "scan": "lest perhaps such an one be swallowed"
+      },
+      {
+        "source": "swallowed up with overmuch sorrow 8 wherefore",
+        "scan": "swallowed up with over much sorrow 8 for"
+      },
+      {
+        "source": "overmuch sorrow 8 wherefore i beseech you",
+        "scan": "much sorrow 8 for which cause i beseech you"
+      },
+      {
+        "source": "i write that i may know the",
+        "scan": "i write that 1 may know the"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "c8f5ad986f3605bb0ced56d69e9be50faebb769dbd481b20e3e1a9da7129ae0b",
+  "bytes": 33601,
+  "checked": "2026-12-19"
+}

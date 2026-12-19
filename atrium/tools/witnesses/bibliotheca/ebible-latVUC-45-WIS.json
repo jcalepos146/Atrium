@@ -1,0 +1,18 @@
+{
+ "id": "ebible-latVUC-45-WIS",
+ "kind": "public-domain-latin-source",
+ "title": "Sapientiae Solomonis (Clementine Vulgate, eBible.org latVUC, file 45-WISlatVUC.usfm)",
+ "source": "https://ebible.org/Scriptures/latVUC_usfm.zip",
+ "sourcePage": "https://ebible.org/latVUC",
+ "sourceName": "eBible.org",
+ "edition": "Clementine Vulgate of 1598, with the Glossa Ordinaria (Migne edition, 1880), as published by eBible.org (latVUC)",
+ "sourceNotice": "Public Domain. Language: Latine (Latin). Translation by: Jerome. HTML generated with Haiola by eBible.org 8 Dec 2026 from source files dated 12 Dec 2025.",
+ "rights": "Public domain in the USA (eBible.org lists it as Public Domain; the Clementine Vulgate is from 1592 to 1598 and the Migne printing from 1880). eBible.org notices retained.",
+ "rightsBasis": "pd-date",
+ "retrieved": "2026-12-11",
+ "archiveSha256": "ae12bacfab45884bde5a5583a6da07d2403b85d5d5ae22277150e332003af907",
+ "sha256": "45cd29405a3d1ef13c909e20736b0b40ce6f8d4fa800f037656801bfc0aeb6e7",
+ "bytes": 100655,
+ "pinned": "ebible-latVUC-45-WIS.usfm.gz (deterministic gzip of the file as published)",
+ "archive": "latVUC_usfm.zip"
+}

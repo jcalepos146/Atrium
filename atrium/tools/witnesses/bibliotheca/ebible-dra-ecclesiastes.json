@@ -1,0 +1,281 @@
+{
+  "id": "ebible-dra-ecclesiastes",
+  "kind": "public-domain-text",
+  "title": "Ecclesiastes (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/ECC01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "Ecclesiastes\nor, The Preacher\n\nEcclesiastes 1\n\n1 The words of Ecclesiastes, the son of David, king of Jerusalem.\n\n2 Vanity of vanities, said Ecclesiastes vanity of vanities, and all is vanity.\n\n3 What hath a man more of all his labour, that he taketh under the sun?\n\n4 One generation passeth away, and another generation cometh: but the earth standeth for ever.\n\n5 The sun riseth, and goeth down, and returneth to his place: and there rising again,\n\n6 Maketh his round by the south, and turneth again to the north: the spirit goeth forward surveying all places round about, and returneth to his circuits.\n\n7 All the rivers run into the sea, yet the sea doth not overflow: unto the place from whence the rivers come, they return, to flow again.\n\n8 All things are hard: man cannot explain them by word. The eye is not filled with seeing, neither is the ear filled with hearing.\n\n9 What is it that hath been? the same thing that shall be. What is it that hath been done? the same that shall be done.\n\n10 Nothing under the sun is new, neither is any man able to say: Behold this is new: for it hath already gone before in the ages that were before us.\n\n11 There is no remembrance of former things: nor indeed of those things which hereafter are to come, shall there be any remembrance with them that shall be in the latter end.\n\n12 I Ecclesiastes was king over Israel in Jerusalem,\n\n13 And I proposed in my mind to seek and search out wisely concerning all things that are done under the sun. This painfu",
+  "sourceFileSha256": "906fa9cb6ecf77d01a903b6a805c3f50ea7df6e5ec04caa29de136a17acaad91",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/ECC01.htm",
+      "sha256": "064a8020ebc8b92a85171bfa5c45f144ae6dd16c2e42f279d157c191c68d8e27",
+      "file": "data/sources/html-pages/ebible-dra-ecclesiastes/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ECC02.htm",
+      "sha256": "650162ecd941840d0ebaffd64b1ae3d99b18640ecf0e7e7a27b836b548c79f6c",
+      "file": "data/sources/html-pages/ebible-dra-ecclesiastes/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ECC03.htm",
+      "sha256": "d7b8eea7fd9974e6d823a358c76b31a1e1d86a445e09ffcd719cfed9f7aad6f0",
+      "file": "data/sources/html-pages/ebible-dra-ecclesiastes/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ECC04.htm",
+      "sha256": "fb2cf5c0de8724cabc8225ae90e293de9df52b175dc4318e37e6a8dd0aa00711",
+      "file": "data/sources/html-pages/ebible-dra-ecclesiastes/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ECC05.htm",
+      "sha256": "66e794426111565f510eb08b48572bf3a91c3ce6e579e804bd44e0960c801192",
+      "file": "data/sources/html-pages/ebible-dra-ecclesiastes/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ECC06.htm",
+      "sha256": "6a8c4adf7458f2242faae7cab2563b8e2fc956be27076aca12108d2d7f886835",
+      "file": "data/sources/html-pages/ebible-dra-ecclesiastes/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ECC07.htm",
+      "sha256": "7b07bd48c8f2c5f8e63b890b213b241334605ff76216f99c7f099d5c62debdb1",
+      "file": "data/sources/html-pages/ebible-dra-ecclesiastes/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ECC08.htm",
+      "sha256": "82b61cc37407964e7b4ec2a17fb0f31cfb7ef3f52372ec88842195cb7a35334e",
+      "file": "data/sources/html-pages/ebible-dra-ecclesiastes/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ECC09.htm",
+      "sha256": "6c513692f48175ff2391c1480e7fba2b6b11dcc2bd75ee600bd3fb5e7f4f1b0f",
+      "file": "data/sources/html-pages/ebible-dra-ecclesiastes/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ECC10.htm",
+      "sha256": "99ecc2de3ce7393c0219f5df7e9954928b96ca65fa23c70dacb1d8f8bc174138",
+      "file": "data/sources/html-pages/ebible-dra-ecclesiastes/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ECC11.htm",
+      "sha256": "2caa50c67ad7d83ba47d96c868085248b0a7adf80c8de1aa42fb117d44e407ae",
+      "file": "data/sources/html-pages/ebible-dra-ecclesiastes/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ECC12.htm",
+      "sha256": "6470d81594ddcb1aec8d81765d8c1fcae5a3fb8a0b404569c86ac7432574462e",
+      "file": "data/sources/html-pages/ebible-dra-ecclesiastes/12.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 5566,
+    "unknown": 7,
+    "readRate": 0.9987,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "foldeth",
+    "grinder’s",
+    "hunter’s",
+    "labourest",
+    "man’s",
+    "mother’s",
+    "one’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "ECCLESIASTES. This Book is called Ecclesiastes",
+      "to": "CANTICLE OF CANTICLES. This",
+      "words": 6691,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 5800,
+    "scanWords": 6691,
+    "matchedWords": 5594,
+    "agreement": 0.9645,
+    "sampleDifferences": [
+      {
+        "source": "the son of david king of jerusalem 2",
+        "scan": "the son of da vid idng of jerusalem 2"
+      },
+      {
+        "source": "vanities said ecclesiastes vanity of vanities and",
+        "scan": "vanities said ecclesiastes va nity of vanities and"
+      },
+      {
+        "source": "passeth away and another generation cometh but",
+        "scan": "passeth away and ano ther generation cometh but"
+      },
+      {
+        "source": "but the earth standeth for ever 5",
+        "scan": "but the earth stand eth for ever 5"
+      },
+      {
+        "source": "goeth down and returneth to his place",
+        "scan": "goeth down and re turneth to his place"
+      },
+      {
+        "source": "by the south and turneth again to",
+        "scan": "by the south ana turneth again to"
+      },
+      {
+        "source": "were before us 11 there is no",
+        "scan": "were before us h there is no"
+      },
+      {
+        "source": "there be any remembrance with them that",
+        "scan": "there be any re membrance with them that"
+      },
+      {
+        "source": "latter end 12 i ecclesiastes was king",
+        "scan": "latter end 12 1 ecclesiastes was king"
+      },
+      {
+        "source": "sun this painful occupation hath god given",
+        "scan": "sun this painful occu pation hath god given"
+      },
+      {
+        "source": "given to the children of men to",
+        "scan": "given to the childien of men to"
+      },
+      {
+        "source": "vexation of spirit 15 the perverse are",
+        "scan": "vexation of spirit 16 the perverse are"
+      },
+      {
+        "source": "corrected and the number of fools is infinite",
+        "scan": "corrected and the numberof fools is infinite"
+      },
+      {
+        "source": "heart saying behold i am become great and",
+        "scan": "heart saying behold lam become great and"
+      },
+      {
+        "source": "and have gone beyond all in wisdom",
+        "scan": "and have gone be yond all in wisdom"
+      },
+      {
+        "source": "withdraw my flesh from wine that i",
+        "scan": "withdraw my flesh fiom wine that i"
+      },
+      {
+        "source": "avoid folly till i might see what",
+        "scan": "avoid folly till 1 might see what"
+      },
+      {
+        "source": "of water to water therewith the wood",
+        "scan": "of water to wa ter therewith the wood"
+      },
+      {
+        "source": "i got me menservants and maidservants and",
+        "scan": "i got me men servants and maid ser"
+      },
+      {
+        "source": "me menservants and maidservants and had a",
+        "scan": "men servants and maid ser vants and had a"
+      },
+      {
+        "source": "of kings and provinces i made me",
+        "scan": "of kings and provin ces i made me"
+      },
+      {
+        "source": "sons of men cups and vessels to",
+        "scan": "sons of men clips and vessels to"
+      },
+      {
+        "source": "wine 9 and i surpassed in riches",
+        "scan": "wine 9 and 1 surpassed in riches"
+      },
+      {
+        "source": "whatsoever my eyes desired i refused them",
+        "scan": "whatsoever my eyes dc sired i re fused"
+      },
+      {
+        "source": "eyes desired i refused them not and",
+        "scan": "dc sired i re fused them not and"
+      },
+      {
+        "source": "every pleasure and delighting itself in the",
+        "scan": "every pleasure and delight ing itself in the"
+      },
+      {
+        "source": "laboured in vain i saw in all",
+        "scan": "laboured in vain 1 saw in all"
+      },
+      {
+        "source": "in darkness and i learned that they",
+        "scan": "in darkness and 1 learned that they"
+      },
+      {
+        "source": "die both alike 15 and i said",
+        "scan": "die both alike 16 and i said"
+      },
+      {
+        "source": "avail me that i have applied myself",
+        "scan": "avail me that 1 have applied myself"
+      },
+      {
+        "source": "was vanity 16 for there shall be",
+        "scan": "was vanity 16 tor there shall be"
+      },
+      {
+        "source": "my life when i saw that all",
+        "scan": "my life when 1 saw that all"
+      },
+      {
+        "source": "are evil and all vanity and vexation",
+        "scan": "are evil and au vanity and vexation"
+      },
+      {
+        "source": "i hated all my application wherewith i",
+        "scan": "i hated all ray application where with"
+      },
+      {
+        "source": "all my application wherewith i had earnestly",
+        "scan": "all ray application where with i had earnestly"
+      },
+      {
+        "source": "me 19 whom i know not whether",
+        "scan": "i 19 whom 1 know not whether"
+      },
+      {
+        "source": "labours with which i have laboured and",
+        "scan": "labours with which 1 have la boured"
+      },
+      {
+        "source": "which i have laboured and been solicitous",
+        "scan": "which 1 have la boured and been solicitous"
+      },
+      {
+        "source": "and my heart renounced labouring any more",
+        "scan": "and my heart re nounced labouring any more"
+      },
+      {
+        "source": "with which he bath been tormented under",
+        "scan": "with which he hath been tormented under"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "ae593ed0b1bdffbe2a2756ebcfe1f06220921892f0132a7585f0467c2328558a",
+  "bytes": 30313,
+  "checked": "2026-12-18"
+}

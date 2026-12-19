@@ -1,0 +1,377 @@
+{
+  "id": "ebible-dra-leviticus",
+  "kind": "public-domain-text",
+  "title": "The Book of Leviticus (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/LEV01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Third Book of Moses,\nLeviticus\n\nLeviticus 1\n\n1 And the Lord called Moses, and spoke to him from the tabernacle of the testimony, saying:\n\n2 Speak to the children of Israel, and thou shalt say to them: The man among you that shall offer to the Lord a sacrifice of the cattle, that is, offering victims of oxen and sheep,\n\n3 If his offering be a holocaust, and of the herd, he shall offer a male without blemish, at the door of the testimony, to make the Lord favourable to him:\n\n4 And he shall put his hand upon the head of the victim, and it shall be acceptable, and help to its expiation.\n\n5 And he shall immolate the calf before the Lord, and the priests the sons of Aaron shall offer the blood thereof, pouring it round about the altar, which is before the door of the tabernacle.\n\n6 And when they have flayed the victim, they shall cut the joints into pieces,\n\n7 And shall put fire on the altar, having before laid in order a pile of wood:\n\n8 And they shall lay the parts that are cut out in order thereupon, to wit, the head, and all things that cleave to the liver,\n\n9 The entrails and feet being washed with water: and the priest shall burn them upon the altar for a holocaust, and a sweet savour to the Lord.\n\n10 And if the offering be of the hocks, a holocaust of sheep or of goats, he shall offer a male without blemish:\n\n11 And he shall immolate it at the side of the altar that looketh to the north, before the Lord: but the sons of Aaron shall pour the blood thereof upon the altar r",
+  "sourceFileSha256": "2b4b06ab27e91a7f10933edff6ae7c6990f15209fe1ec9beb5276eef2d697737",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/LEV01.htm",
+      "sha256": "e1b7504215e7438586b9c4e6a8e30d0a39ca82643c0e8932b6647c8cd604cdba",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV02.htm",
+      "sha256": "747cfeb124bb0ed1cd777fd7d0192b534eecdf399bdb8ac1b3d983fee9db3d55",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV03.htm",
+      "sha256": "2e2b2a9b2773b3dbcc420531baafc3d6602cd4d4ba8898809cc977d2ed72fc3b",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV04.htm",
+      "sha256": "0f4509a5ea754a8b4bf38fbfacc51a4881c75c8eee9a58958b62a3315804755d",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV05.htm",
+      "sha256": "15f61db18cb3daa393947f18cf83214cefe2176a5fa4b6400cac8d562c8a1732",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV06.htm",
+      "sha256": "58b39f6c7de2c10b897e052a936c5fad34ef3bb76ec2f50b7c1efe3c6231ac45",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV07.htm",
+      "sha256": "4f83c9467a5bc2fc32df7669a8dfe0f5e917c8dc475e09f5664f3163e668adbf",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV08.htm",
+      "sha256": "bc42509fc5fecd812267ea83d81ee88ca917f4ab7aa5423929bb6da85f6cb5ab",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV09.htm",
+      "sha256": "ebd1d650492ae4bb199c25006faf36b03bc16102648086f6be47f4f3089b4644",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV10.htm",
+      "sha256": "86439b437989cd8037492279a2481cb6f52eae274d512240020b47ec1b7069d9",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV11.htm",
+      "sha256": "a1fd00d8eb26e5134f971d607a737584f425543a3dc7d5a6b250a5d8b11b1db0",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV12.htm",
+      "sha256": "ba872a587af7a7ec186a1b3a243127bd510c4d0b8c2bd6fba8f0c0f028948d42",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV13.htm",
+      "sha256": "ba8be0a1918076d06c0f462cc43169f51ae7741409b378d7e95d8afc0b009934",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV14.htm",
+      "sha256": "72ab96368ca93e3b7b9acf93e2c4210a15785b3f9b4ac8686930986678b1c975",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV15.htm",
+      "sha256": "b3c6666edf14c015e4f6efabd8f81b2ee501d4626f171a68e60e7deffde7b270",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV16.htm",
+      "sha256": "177fd09b406b991cfd88959b576f1f5558e05a783c79c1b10e4b68c4ca24d2d1",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/16.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV17.htm",
+      "sha256": "43e7a915a65d4c7dc0747e892203ba9c77975cf91ecb6f4076a60ca7ec700998",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/17.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV18.htm",
+      "sha256": "50a3e3f231713cc3e83ebb19deca8251f8f93d11a194219e137a5a4f019517f2",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/18.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV19.htm",
+      "sha256": "82a8d9c805cd096bcd9befd7b435c99532d3e0cd3daf7fa43b830da191e62705",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/19.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV20.htm",
+      "sha256": "28061c87197fd5d7d2dbf6a5d5b2258b549d66bbee41a524ac4b7fd86446a4e3",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/20.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV21.htm",
+      "sha256": "c2ce05aa30b8be299d17102a41f42ffb8661fb2ce4c659074822d63d1cdcb3d4",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/21.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV22.htm",
+      "sha256": "1edc376d06770c9e62719ec3db0ecec93672cb5cd5b841f742601c68b5aa9e65",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/22.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV23.htm",
+      "sha256": "e73d6478d2ab06346456eaa19b5653be0c12a52f2192b6faacc212aae3a0f1cc",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/23.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV24.htm",
+      "sha256": "17121a857aee608ad894864d260796cf10e5c8e429455b6905389a50af1c19f1",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/24.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV25.htm",
+      "sha256": "9cf8ac6f99a271d0228e4a6fc4ace444462b05b1a22253ff35c6d68cc61c8326",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/25.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV26.htm",
+      "sha256": "48e5ef4ffb0d197039fb2e2cd6dae808d12d05da16c9c47cb7c5b749778e04ac",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/26.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LEV27.htm",
+      "sha256": "9b2ca4799a36a578b95228af14097d3fef3e4489bad1a906e4ee35457f2be4da",
+      "file": "data/sources/html-pages/ebible-dra-leviticus/27.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 21734,
+    "unknown": 28,
+    "readRate": 0.9987,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Dabri",
+    "Elisaphan",
+    "Misael",
+    "Salumith",
+    "another’s",
+    "attacus",
+    "bindeth",
+    "bondservant",
+    "bruchus",
+    "cherogrillus",
+    "crookbacked",
+    "frumenty",
+    "hoppeth",
+    "houp",
+    "larus",
+    "mall’s",
+    "man’s",
+    "marrieth",
+    "ophiomachus",
+    "people’s",
+    "purifieth",
+    "reapest",
+    "roundwise",
+    "shepherd’s",
+    "stello",
+    "succeedeth",
+    "traileth",
+    "uncle’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "BOOK OF LEVITICUS.",
+      "to": "BOOK OF NUMBERS.",
+      "words": 25496,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 22619,
+    "scanWords": 25496,
+    "matchedWords": 21754,
+    "agreement": 0.9618,
+    "sampleDifferences": [
+      {
+        "source": "the third book of moses",
+        "scan": "book of leviticus"
+      },
+      {
+        "source": "third book of moses leviticus leviticus 1",
+        "scan": "book of leviticus this book"
+      },
+      {
+        "source": "tabernacle of the testimony saying 2 speak",
+        "scan": "tabernacle of the testi mony saying 2 speak"
+      },
+      {
+        "source": "sacrifice of the cattle that is offering",
+        "scan": "sacrifice of the cat tie that is offering"
+      },
+      {
+        "source": "it round about the altar which is",
+        "scan": "it round about tiie altar which is"
+      },
+      {
+        "source": "6 and when they have flayed the",
+        "scan": "6 and when thejr have flayed the"
+      },
+      {
+        "source": "shall burn them upon the altar for",
+        "scan": "shall burn them up on the altar for"
+      },
+      {
+        "source": "and a sweet savour to the lord",
+        "scan": "and a sweet sa vour to the lord"
+      },
+      {
+        "source": "be of the hocks a holocaust of",
+        "scan": "be of the flocks a holocaust of"
+      },
+      {
+        "source": "the head and all that cleave to",
+        "scan": "the head and au that cleave to"
+      },
+      {
+        "source": "altar for a holocaust and most sweet",
+        "scan": "altar for a ho locaust and most sweet"
+      },
+      {
+        "source": "or of young pigeons 15 the priest",
+        "scan": "or of young pi geons 15 the priest"
+      },
+      {
+        "source": "a holocaust and oblation of most sweet",
+        "scan": "a holocaust and obla tion of most sweet"
+      },
+      {
+        "source": "and all the frankincense and shall put",
+        "scan": "and all the frank incense and shall put"
+      },
+      {
+        "source": "but when thou offerest a sacrifice baked",
+        "scan": "but when thou offer est a sacrifice baked"
+      },
+      {
+        "source": "a sacrifice baked in the oven of",
+        "scan": "a sacrifice baked m the oven of"
+      },
+      {
+        "source": "be from the fryingpan of flour tempered",
+        "scan": "be from the frying pan of t a"
+      },
+      {
+        "source": "it 7 and if the sacrifice be",
+        "scan": "it 7 and it the sacrifice be"
+      },
+      {
+        "source": "burnt in the sacrifice to the lord",
+        "scan": "burnt in the sa crifice to the lord"
+      },
+      {
+        "source": "offer only the firstfruits of them and",
+        "scan": "offer only the first fruits of them and"
+      },
+      {
+        "source": "in all thy oblations thou shalt offer",
+        "scan": "in all thy obla tions thou shalt offer"
+      },
+      {
+        "source": "gift of the firstfruits of thy corn",
+        "scan": "gift of the first fruits of thy corn"
+      },
+      {
+        "source": "thou offer thy firstfruits to the lord",
+        "scan": "thou offer thy first fruits to the lord"
+      },
+      {
+        "source": "burn for a memorial of the gift",
+        "scan": "burn for a me morial of the gift"
+      },
+      {
+        "source": "and they shall burn them upon the",
+        "scan": "and they shall bmm them upon the"
+      },
+      {
+        "source": "the lord the fat and the whole",
+        "scan": "the lord the tat and the wnole"
+      },
+      {
+        "source": "fat and the whole rump 10 with",
+        "scan": "tat and the wnole rump 10 with"
+      },
+      {
+        "source": "the fat that covereth the belly and",
+        "scan": "the fat that co vereth the belly and"
+      },
+      {
+        "source": "the flanks and the fat of the",
+        "scan": "the flanks and tlie fat of the"
+      },
+      {
+        "source": "law for your generations and in all",
+        "scan": "law for your genera tions and m all"
+      },
+      {
+        "source": "your generations and in all your habitations",
+        "scan": "genera tions and m all your habitations"
+      },
+      {
+        "source": "spoke to moses saying 2 say to",
+        "scan": "spoke to moses say ing 2 say to"
+      },
+      {
+        "source": "thereof and shall sacrifice it to the",
+        "scan": "thereof and shall sacri fice it to the"
+      },
+      {
+        "source": "blood he shall sprinkle with it seven",
+        "scan": "blood he shall sprinltle with it seven"
+      },
+      {
+        "source": "veil of the sanctuary 7 and he",
+        "scan": "veil of the sanc tuary 7 and he"
+      },
+      {
+        "source": "upon the horns of the altar of",
+        "scan": "upon the horns oi the altar of"
+      },
+      {
+        "source": "of the sweet incense most acceptable to",
+        "scan": "of the sweet in cense most acceptable to"
+      },
+      {
+        "source": "entry of the tabernacle 8 and he",
+        "scan": "entry of the dido 8 and he"
+      },
+      {
+        "source": "well that which covereth the entrails as",
+        "scan": "well that which co vereth the entrails as"
+      },
+      {
+        "source": "is by the hanks and the fat",
+        "scan": "is by the flanks and the fat"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "ddb3b9e4dbcb015e1aefda11d885e2b2c227f6df4bbdf8f9caffe1fcd2a2b24c",
+  "bytes": 117488,
+  "checked": "2026-12-18"
+}

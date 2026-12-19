@@ -1,0 +1,243 @@
+{
+  "id": "ebible-dra-james",
+  "kind": "public-domain-text",
+  "title": "The Catholic Epistle of St. James (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/JAS01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Letter from James\n\nJames 1\n\n1 James the servant of God, and of our Lord Jesus Christ, to the twelve tribes which are scattered abroad, greeting.\n\n2 My brethren, count it all joy, when you shall fall into divers temptations;\n\n3 Knowing that the trying of your faith worketh patience.\n\n4 And patience hath a perfect work; that you may be perfect and entire, failing in nothing.\n\n5 But if any of you want wisdom, let him ask of God, who giveth to all men abundantly, and upbraideth not; and it shall be given him.\n\n6 But let him ask in faith, nothing wavering. For he that wavereth is like a wave of the sea, which is moved and carried about by the wind.\n\n7 Therefore let not that man think that he shall receive any thing of the Lord.\n\n8 A double minded man is inconstant in all his ways.\n\n9 But let the brother of low condition glory in his exaltation:\n\n10 And the rich, in his being low; because as the flower of the grass shall he pass away.\n\n11 For the sun rose with a burning heat, and parched the grass, and the flower thereof fell off, and the beauty of the shape thereof perished: so also shall the rich man fade away in his ways.\n\n12 Blessed is the man that endureth temptation; for when he hath been proved, he shall receive a crown of life, which God hath promised to them that love him.\n\n13 Let no man, when he is tempted, say that he is tempted by God. For God is not a tempter of evils, and he tempteth no man.\n\n14 But every man is tempted by his own concupiscence, being drawn away a",
+  "sourceFileSha256": "1566c5996019ce81ee0b31667ae2a3e3f5237d53c14bae5bbbb90d62e77e8b17",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/JAS01.htm",
+      "sha256": "e1801f4b643f6b15dd74d428f24c3339129ce87b83cc5aa54a926845a207a41c",
+      "file": "data/sources/html-pages/ebible-dra-james/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JAS02.htm",
+      "sha256": "0f971f40ec8cde0e6efc0af26ae41e01a2636d895e30ba7f4cc6e532607be7f4",
+      "file": "data/sources/html-pages/ebible-dra-james/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JAS03.htm",
+      "sha256": "a2011ebc94f5ce6c3a43e6dc67ba411e4a0b120366ced29d5f6596a5648a02fe",
+      "file": "data/sources/html-pages/ebible-dra-james/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JAS04.htm",
+      "sha256": "3e9fd5e25e863ce1404fe8ceb1e56ada78832d6e9788a2e5b44ffb7d805d1739",
+      "file": "data/sources/html-pages/ebible-dra-james/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JAS05.htm",
+      "sha256": "15832933ef07c20983b3e8e5b2845c5cbbd0376c3023cb744770232e1d0f4bc2",
+      "file": "data/sources/html-pages/ebible-dra-james/05.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 2328,
+    "unknown": 4,
+    "readRate": 0.9983,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "arrogancies",
+    "man’s",
+    "one’s",
+    "wavereth"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "CATHOLIC EPISTLE OF ST. JAMES THE APOSTLE.",
+      "to": "riBST EPISTLE OE ST. PETER THE APOSTLE.",
+      "words": 3316,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 2441,
+    "scanWords": 3316,
+    "matchedWords": 2346,
+    "agreement": 0.9611,
+    "sampleDifferences": [
+      {
+        "source": "you may be perfect and entire failing",
+        "scan": "you may be peifect and entire failing"
+      },
+      {
+        "source": "to all men abundantly and upbraideth not",
+        "scan": "to all men abun dantly and upbraideth not"
+      },
+      {
+        "source": "in faith nothing wavering for he that",
+        "scan": "in faith nothing wa vering for he that"
+      },
+      {
+        "source": "his being low because as the flower",
+        "scan": "his being low becaust as the flower"
+      },
+      {
+        "source": "flower thereof fell off and the beauty",
+        "scan": "flower thereof fell olf and the beauty"
+      },
+      {
+        "source": "he shall receive a crown of life",
+        "scan": "he shall receive the crown of life"
+      },
+      {
+        "source": "then when concupiscence hath conceived it bringeth forth",
+        "scan": "then when concupiscence liath con ceived it bringeth forth"
+      },
+      {
+        "source": "not err therefore my dearest brethren 17 every",
+        "scan": "not err therefore mydearest brethren 17 every"
+      },
+      {
+        "source": "beginning of his creatures 19 you know",
+        "scan": "beginning of his creature 19 lou know"
+      },
+      {
+        "source": "his creatures 19 you know my dearest",
+        "scan": "his creature 19 lou know my dearest"
+      },
+      {
+        "source": "but slow to speak and slow to",
+        "scan": "but slow to speakj and slow to"
+      },
+      {
+        "source": "of god 21 wherefore casting away all",
+        "scan": "of god 21 avherefore casting away all"
+      },
+      {
+        "source": "casting away all uncleanness and abundance of",
+        "scan": "casting away all unclean ness and abundance of"
+      },
+      {
+        "source": "looked into the perfect law of liberty",
+        "scan": "looked into the per fect law of liberty"
+      },
+      {
+        "source": "himself to be religious not bridling his",
+        "scan": "himself to be re ligious not bridling his"
+      },
+      {
+        "source": "his tongue but deceiving his own heart",
+        "scan": "his tongue but deceiv ing his own heart"
+      },
+      {
+        "source": "religion clean and undefiled before god and",
+        "scan": "religion clean and undetiled before god and"
+      },
+      {
+        "source": "to visit the fatherless and widows in",
+        "scan": "to visit the fa therless and widows in"
+      },
+      {
+        "source": "our lord jesus christ of glory with",
+        "scan": "itj lord jesus chbist of glory with"
+      },
+      {
+        "source": "come into your assembly a man having",
+        "scan": "come into your assem bly a man having"
+      },
+      {
+        "source": "there or sit under my footstool 4",
+        "scan": "there or sit unfler my footstool 4"
+      },
+      {
+        "source": "not judge within yourselves and are become",
+        "scan": "not judge within yomrselves and are become"
+      },
+      {
+        "source": "if then you fulfill the royal law",
+        "scan": "if then you fihfil the royal law"
+      },
+      {
+        "source": "the royal law according to the scriptures",
+        "scan": "the royal law accord ing to the scriptures"
+      },
+      {
+        "source": "thyself you do well 9 but if",
+        "scan": "thyself you do weu 9 but if"
+      },
+      {
+        "source": "thou shalt not commit adultery said also",
+        "scan": "thou shalt not com mit adultery said also"
+      },
+      {
+        "source": "above judgment 14 what shall it profit",
+        "scan": "above judgment 14 v at shall it profit"
+      },
+      {
+        "source": "ye warmed and filled yet give them",
+        "scan": "ye warmed and fiued yet give them"
+      },
+      {
+        "source": "and the scripture was fulfilled saying abraham",
+        "scan": "and the scripture w as fulfilled saying abraham"
+      },
+      {
+        "source": "a man is justified and not by",
+        "scan": "a man is jus tified and not by"
+      },
+      {
+        "source": "like manner also rahab the harlot was",
+        "scan": "like manner also eahab the harlot was"
+      },
+      {
+        "source": "justified by works receiving the messengers and",
+        "scan": "justified by works re ceiving the messengers and"
+      },
+      {
+        "source": "out another way 26 for even as",
+        "scan": "out another way 2g for even as"
+      },
+      {
+        "source": "brethren knowing that you receive the greater",
+        "scan": "brethren knowing that vou receive the greater"
+      },
+      {
+        "source": "and we turn about their whole body 4",
+        "scan": "and we turn abou heir whole body 4"
+      },
+      {
+        "source": "whole body 4 behold also ships whereas",
+        "scan": "whole body 4 beho ld also ships whereas"
+      },
+      {
+        "source": "a small helm whithersoever the force of",
+        "scan": "a small helm whitheisoever the force of"
+      },
+      {
+        "source": "governor willeth 5 even so the tongue",
+        "scan": "governor willeth 5 so the tongue"
+      },
+      {
+        "source": "small a fire kindleth a great wood",
+        "scan": "small a fire what a great wood"
+      },
+      {
+        "source": "a world of iniquity the tongue is",
+        "scan": "a world of ini quity the tongue is"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "5c23f58f9f297e7b17092573e9afecfff6442b93c37c56f34bc16ca0d86dfda8",
+  "bytes": 13563,
+  "checked": "2026-12-19"
+}

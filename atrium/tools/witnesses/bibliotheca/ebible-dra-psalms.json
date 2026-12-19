@@ -1,0 +1,995 @@
+{
+  "id": "ebible-dra-psalms",
+  "kind": "public-domain-text",
+  "title": "The Book of Psalms (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/PSA001.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Psalms\n\nPsalms 1\n\n1 Blessed is the man who hath not walked in the counsel of the ungodly, nor stood in the way of sinners, nor sat in the chair of pestilence.\n\n2 But his will is in the law of the Lord, and on his law he shall meditate day and night.\n\n3 And he shall be like a tree which is planted near the running waters, which shall bring forth its fruit, in due season. And his leaf shall not fall off: and all whatsoever he shall do shall prosper.\n\n4 Not so the wicked, not so: but like the dust, which the wind driveth from the face of the earth.\n\n5 Therefore the wicked shall not rise again in judgment: nor sinners in the council of the just.\n\n6 For the Lord knoweth the way of the just: and the way of the wicked shall perish.\n\nPsalms 2\n\n1 Why have the Gentiles raged, and the people devised vain things?\n\n2 The kings of the earth stood up, and the princes met together, against the Lord and against his Christ.\n\n3 Let us break their bonds asunder: and let us cast away their yoke from us.\n\n4 He that dwelleth in heaven shall laugh at them: and the Lord shall deride them.\n\n5 Then shall he speak to them in his anger, and trouble them in his rage.\n\n6 But I am appointed king by him over Sion his holy mountain, preaching his commandment.\n\n7 The Lord hath said to me: Thou art my son, this day have I begotten thee.\n\n8 Ask of me, and I will give thee the Gentiles for thy inheritance, and the utmost parts of the earth for thy possession.\n\n9 Thou shalt rule them with a rod of iron, and sh",
+  "sourceFileSha256": "2c1edf7202fb34c14266f3fbc2dc3389a2be152e1344ba7a651f4fa28fc8f435",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/PSA001.htm",
+      "sha256": "18dca5a024c0adfed7b7e97529c422e1dde8ba319bc1c1bf8ff29f7a6016ce81",
+      "file": "data/sources/html-pages/ebible-dra-psalms/001.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA002.htm",
+      "sha256": "9694c230631eb1af6773c6703540a36ab753507169ec0eb2d811a45cbaabff81",
+      "file": "data/sources/html-pages/ebible-dra-psalms/002.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA003.htm",
+      "sha256": "9d937d6fe99fbd7b0739fed9a5a80021c8398c4cb814e0e7b26559abe1e4db23",
+      "file": "data/sources/html-pages/ebible-dra-psalms/003.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA004.htm",
+      "sha256": "0e17adf5c7082e5abe20874a4ebf154f10792c7eeb9d2e46c98e9589a8f1615a",
+      "file": "data/sources/html-pages/ebible-dra-psalms/004.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA005.htm",
+      "sha256": "13a1c1ada4f9913af8f77a7c1d86aae0be9e444079fd523e07b9fd65a20b0d42",
+      "file": "data/sources/html-pages/ebible-dra-psalms/005.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA006.htm",
+      "sha256": "ad24009af8a0057ebe70e8752ae75b1365d46e539aa7cd7dde372ec596d33b8a",
+      "file": "data/sources/html-pages/ebible-dra-psalms/006.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA007.htm",
+      "sha256": "c3482e9420cf32fff574a310addb2b69a9be3219efdbc46fd9a6392af65247d5",
+      "file": "data/sources/html-pages/ebible-dra-psalms/007.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA008.htm",
+      "sha256": "dedb3c01d46b765a6e7c167a92df996baf887f0a0e2b44068fc5ff7c10300192",
+      "file": "data/sources/html-pages/ebible-dra-psalms/008.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA009.htm",
+      "sha256": "321f4501bddc1f01b124ddf872d5d10e1b693da5c17cca836b25589f3b6c2909",
+      "file": "data/sources/html-pages/ebible-dra-psalms/009.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA010.htm",
+      "sha256": "a2e6a7ae5ab64b9241e0a0ef0ff51eab1f78cb8e0f8d97559887946ea7498582",
+      "file": "data/sources/html-pages/ebible-dra-psalms/010.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA011.htm",
+      "sha256": "5131931e759d684913836681884a4a32e5ac9ea2654f1bca107c514651110d75",
+      "file": "data/sources/html-pages/ebible-dra-psalms/011.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA012.htm",
+      "sha256": "c1154787e9b59a08fd581a2db0e3868a4f69df4d72e4e5b1e6eac53afec42a79",
+      "file": "data/sources/html-pages/ebible-dra-psalms/012.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA013.htm",
+      "sha256": "dcde5b52edfb6df3c8a501d171c7bb263bc952a90c295871aa9c2753fb08c7ed",
+      "file": "data/sources/html-pages/ebible-dra-psalms/013.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA014.htm",
+      "sha256": "91192fe213bdf4e37f33b37576dd27c92739c0bf66903ba87201250c45178697",
+      "file": "data/sources/html-pages/ebible-dra-psalms/014.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA015.htm",
+      "sha256": "889b7b5dfac83958127e776bdf066216ad5e3073a4964e438bdaa5eba8dec295",
+      "file": "data/sources/html-pages/ebible-dra-psalms/015.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA016.htm",
+      "sha256": "4662de0dbc267c5710da493c96c28e5ddf970c11f6a93860bc514dc39d60a2f2",
+      "file": "data/sources/html-pages/ebible-dra-psalms/016.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA017.htm",
+      "sha256": "f8349d024ae827ce91a7929914867770400af7a206f9d85e5318513905f6a342",
+      "file": "data/sources/html-pages/ebible-dra-psalms/017.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA018.htm",
+      "sha256": "939f7657aa982938f9e065e08fad4c9b1dafe324c00b0dfd5f0464c789bb6a83",
+      "file": "data/sources/html-pages/ebible-dra-psalms/018.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA019.htm",
+      "sha256": "8c5c089d856d17336f18aa2ec362c21e17e0de40f7664a3861354a427bd9c074",
+      "file": "data/sources/html-pages/ebible-dra-psalms/019.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA020.htm",
+      "sha256": "96020d6cdd79f55214d7bfa0a78c93ad067d490ce0fff09d63b309f1c7c877b1",
+      "file": "data/sources/html-pages/ebible-dra-psalms/020.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA021.htm",
+      "sha256": "21cb528c6e11282c104b7611941c289a32777db52a70aa109c1e5c2b16abe206",
+      "file": "data/sources/html-pages/ebible-dra-psalms/021.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA022.htm",
+      "sha256": "8849fe202edc8c71e4cdbe46c074548f32abbae7476855750a81b225f161c63d",
+      "file": "data/sources/html-pages/ebible-dra-psalms/022.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA023.htm",
+      "sha256": "0825dbb62adbe9903fe45e0bac0c9025d8907c6303c44fb6b52cda76b09a7b34",
+      "file": "data/sources/html-pages/ebible-dra-psalms/023.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA024.htm",
+      "sha256": "790eeeabf4ed5b35afd305c1750dd091d3267c3de39839ca7a9279efed3660f5",
+      "file": "data/sources/html-pages/ebible-dra-psalms/024.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA025.htm",
+      "sha256": "50d7f254ba218198eecfbe8a276a6b32b77e438a31edce9da64523c9cb211850",
+      "file": "data/sources/html-pages/ebible-dra-psalms/025.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA026.htm",
+      "sha256": "26e2b63e8c3bf280b4caeedbe96a31fd0a885a4a70f401d69310a446fcacdaef",
+      "file": "data/sources/html-pages/ebible-dra-psalms/026.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA027.htm",
+      "sha256": "be53d27b7d1db60f9191379d03b77a47a2a8a8d060e0ffd7a294b42416c91086",
+      "file": "data/sources/html-pages/ebible-dra-psalms/027.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA028.htm",
+      "sha256": "104a32ce73ece50b5867d79a6acd7abbcd06e03765ecfb6c2515b12e19f7fed8",
+      "file": "data/sources/html-pages/ebible-dra-psalms/028.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA029.htm",
+      "sha256": "5e8e659d9b13ccc0ee20fe910ea019a4433f760f18467e2b7505c4c10396abae",
+      "file": "data/sources/html-pages/ebible-dra-psalms/029.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA030.htm",
+      "sha256": "e789a84ac8758ab8d5124f04b65f3eb160539a5b5b89f0ddfe3b43b185c0bf92",
+      "file": "data/sources/html-pages/ebible-dra-psalms/030.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA031.htm",
+      "sha256": "9baa56605d8dce3ea449ad0c30a00b258813fe7b2b9a8fe22328a68ef23b763c",
+      "file": "data/sources/html-pages/ebible-dra-psalms/031.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA032.htm",
+      "sha256": "fc61d3db0b33ed44b07c0203af3a63f13505ef0eecb41244763759b3e3f2c869",
+      "file": "data/sources/html-pages/ebible-dra-psalms/032.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA033.htm",
+      "sha256": "2088dc5e63ebd23c07dbfa13ad36ad212017d7e8b818df0d5642d980a91b453a",
+      "file": "data/sources/html-pages/ebible-dra-psalms/033.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA034.htm",
+      "sha256": "22f3d8b53bda0ec4eafa5030fab449c460498a5f71054f0351b6c1f36fc25285",
+      "file": "data/sources/html-pages/ebible-dra-psalms/034.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA035.htm",
+      "sha256": "f5fda4d4d1b5593296cf4d06ebf88bc27c14066f40d2f2707f7f09455336d1d0",
+      "file": "data/sources/html-pages/ebible-dra-psalms/035.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA036.htm",
+      "sha256": "85ac3005ccd67de183432dc480b6d2b823319380631ff1f33211b80654bcc3b1",
+      "file": "data/sources/html-pages/ebible-dra-psalms/036.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA037.htm",
+      "sha256": "bb403370d6eaa5131106178a3321289ab1d1fab49d41c0e353321085aa81cafa",
+      "file": "data/sources/html-pages/ebible-dra-psalms/037.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA038.htm",
+      "sha256": "420c349728a46ee0a764f6796230ad8336b5803263f1011ded8d8476fda6be21",
+      "file": "data/sources/html-pages/ebible-dra-psalms/038.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA039.htm",
+      "sha256": "b7da9646b35447bc443340256d818930145d3fb1e69bd92eb77091fee56d72eb",
+      "file": "data/sources/html-pages/ebible-dra-psalms/039.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA040.htm",
+      "sha256": "ec68127eedf38ee9e0c6a76f5877e1b41723812604c123bee29951cd558b110b",
+      "file": "data/sources/html-pages/ebible-dra-psalms/040.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA041.htm",
+      "sha256": "05c65414781dfb366828ef689f2da943579dbf0196093ba73317aaa6dfdd27a7",
+      "file": "data/sources/html-pages/ebible-dra-psalms/041.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA042.htm",
+      "sha256": "740a70649e40a416389163f59bf2be0936aa172c4c081e6745e28ac77158fdf3",
+      "file": "data/sources/html-pages/ebible-dra-psalms/042.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA043.htm",
+      "sha256": "9787fceba580141281d62d00bf75286a27b41ba694d8a7d528be930c99854eeb",
+      "file": "data/sources/html-pages/ebible-dra-psalms/043.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA044.htm",
+      "sha256": "98d15ca29b5789a6119f4fdcfc533d300e9755f86f94ebfbfc676a8f30479fa2",
+      "file": "data/sources/html-pages/ebible-dra-psalms/044.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA045.htm",
+      "sha256": "10601c35a064db18786cbab07636db33b7529e572dea7a37e0759fc3b19cf1fd",
+      "file": "data/sources/html-pages/ebible-dra-psalms/045.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA046.htm",
+      "sha256": "0a749b6c64689fafa243d48e40361b97c47e233d4f2629a9b7f37176fa72d5dd",
+      "file": "data/sources/html-pages/ebible-dra-psalms/046.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA047.htm",
+      "sha256": "f5ec26cc31d05469db83992d01431c562788a6ffac7465f55cea88abbd69173d",
+      "file": "data/sources/html-pages/ebible-dra-psalms/047.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA048.htm",
+      "sha256": "94d25a574dad61c6338347c0b830a943795fc9067c520cd6dab64903fde8b9af",
+      "file": "data/sources/html-pages/ebible-dra-psalms/048.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA049.htm",
+      "sha256": "356a85e663a0274882164fffe4acadd6b47ee5cae7b0782a2b33017598f588cc",
+      "file": "data/sources/html-pages/ebible-dra-psalms/049.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA050.htm",
+      "sha256": "d8273cd7bbf1283a3dd99a73c6050f404b9675f744eeb32a4596f7fd64f05c10",
+      "file": "data/sources/html-pages/ebible-dra-psalms/050.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA051.htm",
+      "sha256": "1224938e8146cdbe76252cdde58b21e94b98227b5ef300efc1bee1f4f4e9a983",
+      "file": "data/sources/html-pages/ebible-dra-psalms/051.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA052.htm",
+      "sha256": "3fb88690a1834d3e4547b8219dc2a863bb5cb5280a9d8bcf5c750a83daf17314",
+      "file": "data/sources/html-pages/ebible-dra-psalms/052.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA053.htm",
+      "sha256": "84272eb6b86a5ff459ef2b315cb2c4f038333c18c060e4f7a466b71e54a75e56",
+      "file": "data/sources/html-pages/ebible-dra-psalms/053.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA054.htm",
+      "sha256": "d9215f58612e8fb123100aea178aeb03cd404cb6968b0b7b5dd6ebc41e0cfc90",
+      "file": "data/sources/html-pages/ebible-dra-psalms/054.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA055.htm",
+      "sha256": "ed48ed7d60da69b40137b4c666d8a0ffae86843ebc742b7cae59da71ff8b9707",
+      "file": "data/sources/html-pages/ebible-dra-psalms/055.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA056.htm",
+      "sha256": "8e29654c0ae844e161a898eb9b5d493c95dfebbabe2b2a94ee251c868ead7cb5",
+      "file": "data/sources/html-pages/ebible-dra-psalms/056.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA057.htm",
+      "sha256": "74e93acf5ffaf0fa876dac56f9a516e7f370e20f018fe182c2f2cdf309aed716",
+      "file": "data/sources/html-pages/ebible-dra-psalms/057.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA058.htm",
+      "sha256": "a570c004e51facf54699871ee52db1c0e3c893ea58142d3cf2e8a922cb30a9d7",
+      "file": "data/sources/html-pages/ebible-dra-psalms/058.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA059.htm",
+      "sha256": "840a01825eb20f16207af8e5cbc0f5427660217a18deb78ee76d51596cad3c0f",
+      "file": "data/sources/html-pages/ebible-dra-psalms/059.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA060.htm",
+      "sha256": "0dc52c00dca65a27ceaa1dcf9aeeea039e1e825bc9fbba4ba4b4677f517674bb",
+      "file": "data/sources/html-pages/ebible-dra-psalms/060.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA061.htm",
+      "sha256": "a36a45b2056f80d6be6c970f28ece57734294424631a474482b9bbed61abd46c",
+      "file": "data/sources/html-pages/ebible-dra-psalms/061.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA062.htm",
+      "sha256": "bbcd41e701352a3328fa71ee793311fac3c95808f2cbd5771dca59fae6babdd5",
+      "file": "data/sources/html-pages/ebible-dra-psalms/062.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA063.htm",
+      "sha256": "0306dfeac04f6b2dd246fa10a550d92665152ca61e376cf96e4649b6f9a608cb",
+      "file": "data/sources/html-pages/ebible-dra-psalms/063.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA064.htm",
+      "sha256": "fb6412c477c3e68458e46392db603b947e5f6d09aaac950e4de25d5f0f60863f",
+      "file": "data/sources/html-pages/ebible-dra-psalms/064.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA065.htm",
+      "sha256": "a496831498acb9aae3b7b3c9589947d41940ccbf39857b9fb36525ed77a3c51a",
+      "file": "data/sources/html-pages/ebible-dra-psalms/065.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA066.htm",
+      "sha256": "b6c0aed6932a0f3568a4136db69087d7d09a572d1d5235b65646087537659bc3",
+      "file": "data/sources/html-pages/ebible-dra-psalms/066.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA067.htm",
+      "sha256": "ea0cc9078207398f62a43a4e87dc2cad53606a54d56c9b9308cdcdec432cf01d",
+      "file": "data/sources/html-pages/ebible-dra-psalms/067.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA068.htm",
+      "sha256": "9d6733d20f414336e916f82e8da80d8a7bbbe7e5f0b844ffc3368d3836ee9bf5",
+      "file": "data/sources/html-pages/ebible-dra-psalms/068.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA069.htm",
+      "sha256": "3b8ae8724fd23f94fed2ee754191c3a96242dd444a74e0759eb4186497b5d5ee",
+      "file": "data/sources/html-pages/ebible-dra-psalms/069.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA070.htm",
+      "sha256": "4c088e1cbd94d60ea38b2480bec72d7afbf3fbd729e7212411050b04ce05a4bd",
+      "file": "data/sources/html-pages/ebible-dra-psalms/070.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA071.htm",
+      "sha256": "16ad9c0e1012220e33d8bf56cbea671c77e4caef1ca0cd304c42b1a175b957fa",
+      "file": "data/sources/html-pages/ebible-dra-psalms/071.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA072.htm",
+      "sha256": "752df1b265132674e07ff692c4dadc0b6389ea5901f0a60e19e1e1fcc468d62d",
+      "file": "data/sources/html-pages/ebible-dra-psalms/072.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA073.htm",
+      "sha256": "04ebaebe57cade8d469266e5f23d168482ecf8df8bb6ca7dec6f5eb65c071176",
+      "file": "data/sources/html-pages/ebible-dra-psalms/073.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA074.htm",
+      "sha256": "872ac747b604de727ce360f58c8d819dc2a720496dfa7b9ab32be052668d6fdd",
+      "file": "data/sources/html-pages/ebible-dra-psalms/074.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA075.htm",
+      "sha256": "07425e977c264c46d331eb166a8c30df80970ed5f11ab2402f11c4a483a3ba89",
+      "file": "data/sources/html-pages/ebible-dra-psalms/075.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA076.htm",
+      "sha256": "7db97090c076b09d42aad7271d5375b1ce9fa31418e181d1a66585dcc0a606fe",
+      "file": "data/sources/html-pages/ebible-dra-psalms/076.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA077.htm",
+      "sha256": "2046e930d8c1041003dac09c64aff49665473c966082281f3daceb1edbe57a60",
+      "file": "data/sources/html-pages/ebible-dra-psalms/077.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA078.htm",
+      "sha256": "734ee585bfca45135c776c02767629a19f68c75124a17ee4bed1789d556b1475",
+      "file": "data/sources/html-pages/ebible-dra-psalms/078.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA079.htm",
+      "sha256": "a6a7958fe3dc7ee53a79a03f3095761bcad9eddea3b9b07893fb34e8fff41938",
+      "file": "data/sources/html-pages/ebible-dra-psalms/079.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA080.htm",
+      "sha256": "7aa3f043c6e8f555517c3a0ae86d13c28872e7221d80c79c07d3368279f3283e",
+      "file": "data/sources/html-pages/ebible-dra-psalms/080.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA081.htm",
+      "sha256": "bb924d466aaee555d941dd8acb7e2f35948da30f45b6521a7ff4c9228659b39c",
+      "file": "data/sources/html-pages/ebible-dra-psalms/081.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA082.htm",
+      "sha256": "638be4c349f95844f9a8cb6803e66054ca05ad54672ebba337d2c0b03fb2fae0",
+      "file": "data/sources/html-pages/ebible-dra-psalms/082.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA083.htm",
+      "sha256": "324e224c615265bc923f66f6839d78780ad0565e60f6bd3a3a0f2c234dfa4d4b",
+      "file": "data/sources/html-pages/ebible-dra-psalms/083.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA084.htm",
+      "sha256": "c777354171873e20e22ba36a8a68532c3d2f26946f8627ef5f3399ab44be402f",
+      "file": "data/sources/html-pages/ebible-dra-psalms/084.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA085.htm",
+      "sha256": "60f15ba78a5916115c8422c65fdaccf5ddca7d465fb6e1cbcd24adf5c19da228",
+      "file": "data/sources/html-pages/ebible-dra-psalms/085.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA086.htm",
+      "sha256": "a4974871c6d85b7aca215600121f20c4eaa839d2c194507e18cb1b4384ca1e21",
+      "file": "data/sources/html-pages/ebible-dra-psalms/086.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA087.htm",
+      "sha256": "59ae13f9de01c92830f023eaa558fc8025c02125d5f68ed49090f4be33d4617c",
+      "file": "data/sources/html-pages/ebible-dra-psalms/087.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA088.htm",
+      "sha256": "296dee307cef5a00aa3cefc817f56c998000f796806f7c90c8e2fe766a98a61d",
+      "file": "data/sources/html-pages/ebible-dra-psalms/088.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA089.htm",
+      "sha256": "ee15648e32eb4a46357d021ab77cb97f50724005dad6e9a8126acd6121fdc79d",
+      "file": "data/sources/html-pages/ebible-dra-psalms/089.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA090.htm",
+      "sha256": "8da66e21cd13b5afab770cf76fd0e43f0611854da5e0c1046405857792827034",
+      "file": "data/sources/html-pages/ebible-dra-psalms/090.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA091.htm",
+      "sha256": "85ba8556463a4a5bc8e3f98be19aa6ff0ee5e3993e0fac6e13542e51dd52e9b8",
+      "file": "data/sources/html-pages/ebible-dra-psalms/091.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA092.htm",
+      "sha256": "ffa8d1d8b9886db8bf6057a58854d08c32af3a44197937479d4491a858f9a2e3",
+      "file": "data/sources/html-pages/ebible-dra-psalms/092.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA093.htm",
+      "sha256": "f9fbbd501b54c1812d28dd2948833e7de8ce4df641e71a6a934ffd0e4a09d208",
+      "file": "data/sources/html-pages/ebible-dra-psalms/093.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA094.htm",
+      "sha256": "68a82f2bab9c48645a36d934d4261b5ae51181525bdd3af2f90d95956017f399",
+      "file": "data/sources/html-pages/ebible-dra-psalms/094.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA095.htm",
+      "sha256": "c8e2ef9142892ffe37f70f71f361a5a988b31ebd2722c6b9391529b711217013",
+      "file": "data/sources/html-pages/ebible-dra-psalms/095.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA096.htm",
+      "sha256": "dc9d528e2bbe7b553a6697f5e05639542aef48d86ebb43b900c41e12c282d6b0",
+      "file": "data/sources/html-pages/ebible-dra-psalms/096.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA097.htm",
+      "sha256": "78a25a571996f4d3bb7983b49db9a884784714231d2af85596a056449256b246",
+      "file": "data/sources/html-pages/ebible-dra-psalms/097.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA098.htm",
+      "sha256": "a0960f12ac34962ca4d67b0ebf9d13c5f4a95c868a978e9a4a3f17fefb580b29",
+      "file": "data/sources/html-pages/ebible-dra-psalms/098.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA099.htm",
+      "sha256": "0f807dc2c985df0960a8540265e3d60c0d552a40a54ca6a01f2b1b3eb091f988",
+      "file": "data/sources/html-pages/ebible-dra-psalms/099.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA100.htm",
+      "sha256": "da6a4f0f5d1f205e526a9d8194d22640b6c24a50dfbced1d8b80c013e1be3be8",
+      "file": "data/sources/html-pages/ebible-dra-psalms/100.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA101.htm",
+      "sha256": "277f4878944b0f849cdce1f4cb8a2ff0679d5f4a62b56007b8e2413089154646",
+      "file": "data/sources/html-pages/ebible-dra-psalms/101.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA102.htm",
+      "sha256": "672aa93152c629d486f129cc0d922277de69b7e5cb7f93b7d88ef77b231ec4c8",
+      "file": "data/sources/html-pages/ebible-dra-psalms/102.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA103.htm",
+      "sha256": "3d9196355dd7cb478a49478eac08d77989c96332edf9ac800e14ba825f6285b4",
+      "file": "data/sources/html-pages/ebible-dra-psalms/103.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA104.htm",
+      "sha256": "20b5e306c462500ff2bfcafd5cd702424ca7ccc88a6a28946ad5b06a98e21a4f",
+      "file": "data/sources/html-pages/ebible-dra-psalms/104.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA105.htm",
+      "sha256": "f9ed72ef57963cf83b7d8417a61fea37cf2fd9f6f3f1c532836844feb4f75134",
+      "file": "data/sources/html-pages/ebible-dra-psalms/105.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA106.htm",
+      "sha256": "6eec25869e8d296b834dc2ff61361304761730e806da9f5cb5f4cbe68c52e1dc",
+      "file": "data/sources/html-pages/ebible-dra-psalms/106.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA107.htm",
+      "sha256": "1ebc56f87411a813de3a869f74298b197cccb7c542917b1497c449d61d616824",
+      "file": "data/sources/html-pages/ebible-dra-psalms/107.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA108.htm",
+      "sha256": "8836e26a50866fc96ee861c18b9da377c2934292ff7e15893112389eec1b96c1",
+      "file": "data/sources/html-pages/ebible-dra-psalms/108.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA109.htm",
+      "sha256": "05596e3700f50abee3a822a7dffadbbac71eeb4aabe373f999e3cab530df4f8e",
+      "file": "data/sources/html-pages/ebible-dra-psalms/109.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA110.htm",
+      "sha256": "46573d0349e302aa2cad2fc67788205c66648a008974a635e381eeb48f575f87",
+      "file": "data/sources/html-pages/ebible-dra-psalms/110.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA111.htm",
+      "sha256": "c3dc0cf0541095f1837fa243ee0eba5e8f563f08a2c64878440409a7a0cb34a6",
+      "file": "data/sources/html-pages/ebible-dra-psalms/111.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA112.htm",
+      "sha256": "69fb5cb02cf4d01b28837498e5c6ca024e52a03385585c821c1b53650ead1558",
+      "file": "data/sources/html-pages/ebible-dra-psalms/112.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA113.htm",
+      "sha256": "08a343c5f364b98298760752cdfb6d126aac1eb264e14728dcf85aa5305f9a5a",
+      "file": "data/sources/html-pages/ebible-dra-psalms/113.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA114.htm",
+      "sha256": "d2c1301d103269123ef4208d478c50fb51e56649b244fee4157ef7941ba1444f",
+      "file": "data/sources/html-pages/ebible-dra-psalms/114.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA115.htm",
+      "sha256": "68870fbd71d7a972b533934542ab88284fb22d6e993580d975dc0d97256cee9e",
+      "file": "data/sources/html-pages/ebible-dra-psalms/115.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA116.htm",
+      "sha256": "05e557f644fcb06813120ed8a111460f761ac5d555407dd0578e30b23602d9eb",
+      "file": "data/sources/html-pages/ebible-dra-psalms/116.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA117.htm",
+      "sha256": "71fcfbe8263ec01adf268e0de772d4ed07d6ba4fbfe1147790f707d9ddf0ba46",
+      "file": "data/sources/html-pages/ebible-dra-psalms/117.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA118.htm",
+      "sha256": "384eab6293e45ad5523b86ec27bbbe95fc98d82854b0bf8f5e0b6d07bbba2657",
+      "file": "data/sources/html-pages/ebible-dra-psalms/118.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA119.htm",
+      "sha256": "e7ed68c6bbe5b8333be5a912baf8bec48a66c49133e6a5486777b1f5cb4782b3",
+      "file": "data/sources/html-pages/ebible-dra-psalms/119.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA120.htm",
+      "sha256": "94e65a558f6c5be6a492b59ef924fe222abdcc3f9530f6518d36397efa871d0d",
+      "file": "data/sources/html-pages/ebible-dra-psalms/120.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA121.htm",
+      "sha256": "6738e591606f607a2cd4386f41484921cac1b9e20458d0e1eed567faea60e6c9",
+      "file": "data/sources/html-pages/ebible-dra-psalms/121.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA122.htm",
+      "sha256": "6144b28f03af72d0d4f541eeaac4d642805616e640f80afe0064dbf779d0a099",
+      "file": "data/sources/html-pages/ebible-dra-psalms/122.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA123.htm",
+      "sha256": "2e1d2b66303e3759e0830f15201a98d044fc49cde34e663bff6f8f61378afbec",
+      "file": "data/sources/html-pages/ebible-dra-psalms/123.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA124.htm",
+      "sha256": "ed86d71ad89c64e0c5ebedc65b167a5f516a83befea6cc1749f4c2ad444b19c3",
+      "file": "data/sources/html-pages/ebible-dra-psalms/124.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA125.htm",
+      "sha256": "b39bbb0e11f532d84b460479a4a7428e5db593e3f9610dd5e3a8a9290ccf7ac5",
+      "file": "data/sources/html-pages/ebible-dra-psalms/125.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA126.htm",
+      "sha256": "dbabf0d1481c3f693ad0e69690d546ec1df92cc7706a01ad0356d38748a84c52",
+      "file": "data/sources/html-pages/ebible-dra-psalms/126.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA127.htm",
+      "sha256": "d9776f511f8458b21f667167e9d9e3dc6ee54b9a75b39efcc9f0f070b8c8bcad",
+      "file": "data/sources/html-pages/ebible-dra-psalms/127.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA128.htm",
+      "sha256": "1c43c658c6dffff23cf96c6fbd3b863fc6cfa1f57b67ef463ac810c60d6a366a",
+      "file": "data/sources/html-pages/ebible-dra-psalms/128.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA129.htm",
+      "sha256": "dd862176ae50bb857cf356cb9fe7c6c11c1e600a8237594acb0d730dc2442e99",
+      "file": "data/sources/html-pages/ebible-dra-psalms/129.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA130.htm",
+      "sha256": "153d6be3c5edd6d00c64789bd7018c8c95d5c82e0d0f9388870041d4c0139ea1",
+      "file": "data/sources/html-pages/ebible-dra-psalms/130.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA131.htm",
+      "sha256": "b2169b8a66c3c52c7530407bca10164fd5bc6a9707ccb809384798a6d29287d9",
+      "file": "data/sources/html-pages/ebible-dra-psalms/131.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA132.htm",
+      "sha256": "9ab2094960720c80e42cfad06ff1601f825d794275d1efd112a0d5fa76e70874",
+      "file": "data/sources/html-pages/ebible-dra-psalms/132.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA133.htm",
+      "sha256": "ce6f77df74381ce0dc22ee7fc678d45a492bb5ccbd9dfb556bb1cbda07c407dd",
+      "file": "data/sources/html-pages/ebible-dra-psalms/133.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA134.htm",
+      "sha256": "24af1f53ceb24656cdd95e242d8a2ed45af5b79465c3ef08a098bd8123cf7d51",
+      "file": "data/sources/html-pages/ebible-dra-psalms/134.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA135.htm",
+      "sha256": "b31d747e5f41b0925f40a18f73a9d4492a5e3d0ae7afaadeeee5e40bf4470158",
+      "file": "data/sources/html-pages/ebible-dra-psalms/135.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA136.htm",
+      "sha256": "1133b6ba3fcc593b1e11334ea781bf9b6eeab5fa9587ed3115abdbfe868a1627",
+      "file": "data/sources/html-pages/ebible-dra-psalms/136.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA137.htm",
+      "sha256": "08106fa3418ba719d6aa32f26cefe658d5a05928dd0efc1016928f5a8363e89a",
+      "file": "data/sources/html-pages/ebible-dra-psalms/137.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA138.htm",
+      "sha256": "3b3300fe62cba14bb7d415a5da6bb3ef1d7824c07f77429fb26cafac84731d32",
+      "file": "data/sources/html-pages/ebible-dra-psalms/138.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA139.htm",
+      "sha256": "56e3af93d4e69367296051d9abcce6cd1f0edc942a49067580cb194c4f556a31",
+      "file": "data/sources/html-pages/ebible-dra-psalms/139.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA140.htm",
+      "sha256": "468dc5b185c694cfb4c4a64ef400d493040d9ba0dd59fc37e754e1829ee635d3",
+      "file": "data/sources/html-pages/ebible-dra-psalms/140.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA141.htm",
+      "sha256": "cfadbad6886b34e9c832033d4b433ec04b7a60639ea27d274bb28a0ac23c599c",
+      "file": "data/sources/html-pages/ebible-dra-psalms/141.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA142.htm",
+      "sha256": "970baf2aea98ded32fe8be65c2ec49d2d596fb2553682b1102327b90f5141067",
+      "file": "data/sources/html-pages/ebible-dra-psalms/142.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA143.htm",
+      "sha256": "9b75bfddae7f5c6058891244c26f313dd59f2d50c38d72debf4b164c23438e1c",
+      "file": "data/sources/html-pages/ebible-dra-psalms/143.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA144.htm",
+      "sha256": "60104dfd468e52034dae1ba94914f6d58d8def70bc76c5934f64e3935002a0a7",
+      "file": "data/sources/html-pages/ebible-dra-psalms/144.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA145.htm",
+      "sha256": "a5c6eaf0f70f179f4b689dc9d8a25fbc23fab109e6bdb42e7b2e21dc171aa867",
+      "file": "data/sources/html-pages/ebible-dra-psalms/145.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA146.htm",
+      "sha256": "9df4ab4884dc92cefc91401ed3a0e9b1bb262745bbb645eaf2feb82d59c5b16b",
+      "file": "data/sources/html-pages/ebible-dra-psalms/146.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA147.htm",
+      "sha256": "25de2e13d708760dc099daf414023cb75424c17a9fc6b63dc8c0c3e42c22c3b5",
+      "file": "data/sources/html-pages/ebible-dra-psalms/147.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA148.htm",
+      "sha256": "edf04bb40119c8d30c077817d63d163a77914eae2c98d55e6b08cee9db52856d",
+      "file": "data/sources/html-pages/ebible-dra-psalms/148.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA149.htm",
+      "sha256": "c3a420a0349587b21881db82d4ed9c7c62f88ff1d35b03b3e5db46ac3c4f9fd9",
+      "file": "data/sources/html-pages/ebible-dra-psalms/149.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PSA150.htm",
+      "sha256": "3dcacd08f1632fe958c22fcdad9548100c56ee91db656548a8c0275a3afeecd1",
+      "file": "data/sources/html-pages/ebible-dra-psalms/150.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 44913,
+    "unknown": 31,
+    "readRate": 0.9993,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Cisson",
+    "GIMEL",
+    "Hermoniim",
+    "Maeleth",
+    "appeasest",
+    "battie",
+    "comedown",
+    "coverest",
+    "eagle’s",
+    "earthborn",
+    "fainteth",
+    "father’s",
+    "foreseeth",
+    "foundedst",
+    "framest",
+    "heart’s",
+    "hoarfrost",
+    "irchins",
+    "lion’s",
+    "men’s",
+    "mercy’s",
+    "potter’s",
+    "prospereth",
+    "scrivener",
+    "storeth",
+    "subduest",
+    "truth’s",
+    "turnedst",
+    "vanisheth",
+    "whetted",
+    "word’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00soui",
+    "url": "https://archive.org/details/holybibletransla00soui",
+    "year": 1912,
+    "publisher": "Souix City, IA : M. Fitzgibbon",
+    "ocr": "holybibletransla00soui_djvu.txt",
+    "ocrSha256": "28359cc1503b0268edac86480f048d5cea7fec62732aed1b145a4e9cf64b26e2",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "BOOK OF PSALMS",
+      "to": "BOOK OF PROVERBS",
+      "words": 58497,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 47605,
+    "scanWords": 58497,
+    "matchedWords": 46235,
+    "agreement": 0.9712,
+    "sampleDifferences": [
+      {
+        "source": "counsel of the ungodly nor stood in",
+        "scan": "counsel of the ungod ly nor stood in"
+      },
+      {
+        "source": "wicked shall perish psalms 2 1 why",
+        "scan": "wicked shall perish psalm 2 quare fremuerunt"
+      },
+      {
+        "source": "the lord shall deride them 5 then",
+        "scan": "the lord shall de ride them 5 then"
+      },
+      {
+        "source": "inheritance and the utmost parts of the",
+        "scan": "inheritance and the ut most parts of the"
+      },
+      {
+        "source": "earth for thy possession 9 thou shalt",
+        "scan": "earth for thy posses sion 9 b thou"
+      },
+      {
+        "source": "trust in him psalms 3 1 the",
+        "scan": "trust in him psalm 3 domine quid"
+      },
+      {
+        "source": "son absalom 2 why o lord are",
+        "scan": "son absalom 2 kings 15 2 w hy o lord are"
+      },
+      {
+        "source": "there is no salvation for him in",
+        "scan": "there is no sal vation for him in"
+      },
+      {
+        "source": "have risen up because the lord hath protected me",
+        "scan": "have risen up hath protected me"
+      },
+      {
+        "source": "thousands of the people surrounding me arise",
+        "scan": "thousands of the peo ple surrounding me arise"
+      },
+      {
+        "source": "upon thy people psalms 4 1 unto",
+        "scan": "upon thy people psalm 4 cum invocarem"
+      },
+      {
+        "source": "psalm for david 2 when i called",
+        "scan": "psalm for david when i called"
+      },
+      {
+        "source": "heart why do you love vanity and",
+        "scan": "heart why do 3rou love van ity"
+      },
+      {
+        "source": "do you love vanity and seek after",
+        "scan": "do 3rou love van ity and seek after"
+      },
+      {
+        "source": "your hearts be sorry for them upon",
+        "scan": "your hearts be sorr for them upon"
+      },
+      {
+        "source": "many say who sheweth us good things",
+        "scan": "many say who shew eth us good things"
+      },
+      {
+        "source": "thou hast given gladness in my heart",
+        "scan": "thou hast given glad ness in my heart"
+      },
+      {
+        "source": "the fruit of their corn their wine",
+        "scan": "the fruit of th ir corn their wine"
+      },
+      {
+        "source": "me in hope psalms 5 1 unto",
+        "scan": "me in hope psalm 5 verba mea"
+      },
+      {
+        "source": "that obtaineth the inheritance a psalm of",
+        "scan": "that obtaineth the inherit ance a psalm for"
+      },
+      {
+        "source": "inheritance a psalm of david 2 give",
+        "scan": "ance a psalm for david 2 ive"
+      },
+      {
+        "source": "of david 2 give ear o lord",
+        "scan": "for david 2 ive ear o lord"
+      },
+      {
+        "source": "to my words understand my cry 3",
+        "scan": "to my words un derstand my cry b"
+      },
+      {
+        "source": "of my prayer o my king and",
+        "scan": "of my prayer 0 my king and"
+      },
+      {
+        "source": "a god that willest iniquity 6 neither",
+        "scan": "a god that wiliest iniquity 6 neither"
+      },
+      {
+        "source": "of thy mercy i will come into",
+        "scan": "of thy mercy 1 will come into"
+      },
+      {
+        "source": "house i will worship towards thy holy",
+        "scan": "house i will wor ship towards thy holy"
+      },
+      {
+        "source": "from their devices according to the multitude",
+        "scan": "from their devices accord ing to the multitude"
+      },
+      {
+        "source": "multitude of their wickedness cast them out",
+        "scan": "multitude of their wicked nesses cast them out"
+      },
+      {
+        "source": "thy good will psalms 6 1 unto",
+        "scan": "thy good will i psalm 6 domine ne"
+      },
+      {
+        "source": "the octave 2 o lord rebuke me",
+        "scan": "the octave 2 lord rebuke me"
+      },
+      {
+        "source": "not in thy indignation nor chastise me",
+        "scan": "not in thy in dignation nor chastise me"
+      },
+      {
+        "source": "is troubled through indignation i have grown",
+        "scan": "is troubled through indigna tion i have grown"
+      },
+      {
+        "source": "hath heard my supplication the lord hath",
+        "scan": "hath heard my supplica tion the lord hath"
+      },
+      {
+        "source": "received my prayer 11 let all my",
+        "scan": "received my prayer 1 1 let all my"
+      },
+      {
+        "source": "let them be turned back and be",
+        "scan": "let them be turn ed back and be"
+      },
+      {
+        "source": "ashamed very speedily psalms 7 1 the",
+        "scan": "ashamed very speedily psalm 7 domine deus"
+      },
+      {
+        "source": "of jemini 2 kings 16 2 o",
+        "scan": "of jemini 2 king s 16 2 lord"
+      },
+      {
+        "source": "kings 16 2 o lord my god",
+        "scan": "s 16 2 lord my god"
+      },
+      {
+        "source": "to them that repaid me evils let",
+        "scan": "to them that re paid me evils let"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "770fc67e0506dc6f50c7ad0ce629b865e066eaf26e4fa35e414034b2890ab93d",
+  "bytes": 242873,
+  "checked": "2026-12-19"
+}

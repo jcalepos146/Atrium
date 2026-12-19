@@ -1,0 +1,236 @@
+{
+  "id": "ebible-dra-malachias",
+  "kind": "public-domain-text",
+  "title": "The Prophecy of Malachias (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/MAL01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Book of\nMalachi\n\nMalachi 1\n\n1 The burden of the word of the Lord to Israel by the hand of Malachias.\n\n2 I have loved you, saith the Lord: and you have said: Wherein hast thou loved us? Was not Esau brother to Jacob, saith the Lord, and I have loved Jacob,\n\n3 But have hated Esau? and I have made his mountains a wilderness, and given his inheritance to the dragons of the desert.\n\n4 But if Edom shall say: We are destroyed, but we will return and build up what hath been destroyed: thus saith the Lord of hosts: They shall build up, and I will throw down: and they shall be called the borders of wickedness, and the people with whom the Lord is angry for ever.\n\n5 And your eyes shall see, and you shall say: The Lord be magnified upon the border of Israel.\n\n6 The son honoureth the father, and the servant his master: if then I be a father, where is my honour? and if I be a master, where is my fear? saith the Lord of hosts.\n\n7 To you, O priests, that despise my name, and have said: Wherein have we despised thy name? You offer polluted bread upon my altar, and you say: Wherein have we polluted thee? In that you say: The table of the Lord is contemptible.\n\n8 If you offer the blind for sacrifice, is it not evil? and if you offer the lame and the sick, is it not evil? offer it to thy prince, if he will be pleased with it, or if he will regard thy face, saith the Lord of hosts.\n\n9 And now beseech ye the face of God, that he may have mercy on you, (for by your hand hath this been done,) if",
+  "sourceFileSha256": "feb948053b5d47e682f144d0eb520278c2f55df3c9ac6c94a2a1e24ad28466be",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/MAL01.htm",
+      "sha256": "f1ca4511dcfc6c71fa1ceaf84eaa88d66cb63254d262ec7f67f9f806d194c0f8",
+      "file": "data/sources/html-pages/ebible-dra-malachias/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAL02.htm",
+      "sha256": "bf9ee9c6127bd52aeb41268b39df3b3037088b7e7787342da7beec40e06eb640",
+      "file": "data/sources/html-pages/ebible-dra-malachias/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAL03.htm",
+      "sha256": "d9a7d6538497264fe1759f5e048113baf67ce2653890c49316d6b6220f8588b9",
+      "file": "data/sources/html-pages/ebible-dra-malachias/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MAL04.htm",
+      "sha256": "32ec29ec5dcd0982dac95e488d6ac6aa1c3faef2e93c2c763999148704f36f9d",
+      "file": "data/sources/html-pages/ebible-dra-malachias/04.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 1777,
+    "unknown": 2,
+    "readRate": 0.9989,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "fuller’s",
+    "unsufferable"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "PROPHECY OF MALACHIAS.",
+      "to": "FIRST BOOK OF MACHABEES.",
+      "words": 2483,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 1836,
+    "scanWords": 2483,
+    "matchedWords": 1772,
+    "agreement": 0.9651,
+    "sampleDifferences": [
+      {
+        "source": "the book of malachi malachi",
+        "scan": "name signifies the angel of the lord"
+      },
+      {
+        "source": "i have loved you saith the lord",
+        "scan": "i have loved yon saith the lord"
+      },
+      {
+        "source": "the lord and you have said wherein",
+        "scan": "the lord and vou have said wtierein"
+      },
+      {
+        "source": "you have said wherein hast thou loved",
+        "scan": "vou have said wtierein hast thou loved"
+      },
+      {
+        "source": "hated esau and i have made his",
+        "scan": "hated esau and 1 have made his"
+      },
+      {
+        "source": "edom shall say we are destroyed but",
+        "scan": "edom shall say y e are destroyed but"
+      },
+      {
+        "source": "the borders of wickedness and the people",
+        "scan": "the borders of wick edness and the people"
+      },
+      {
+        "source": "magnified upon the border of israel 6",
+        "scan": "magnified upon the bor der of israel 6"
+      },
+      {
+        "source": "the lord of hosts 7 to you",
+        "scan": "the lord of ho sts 7 to you"
+      },
+      {
+        "source": "thy name you offer polluted bread upon",
+        "scan": "thy name you oflfer polluted bread upon"
+      },
+      {
+        "source": "not evil and if you offer the",
+        "scan": "not evil and ff you offer the"
+      },
+      {
+        "source": "on my altar gratis i have no pleasure",
+        "scan": "on my altar iratis 1 have no pleasure"
+      },
+      {
+        "source": "you saith the lord of hosts and",
+        "scan": "you saith the ord of hosts and"
+      },
+      {
+        "source": "the going down my name is great",
+        "scan": "the going down ray name is great"
+      },
+      {
+        "source": "place there is sacrifice and there is",
+        "scan": "place there is sa crifice and there is"
+      },
+      {
+        "source": "is offered to my name a clean",
+        "scan": "is offered to ray name a clean"
+      },
+      {
+        "source": "behold of our labour and you puffed",
+        "scan": "behold of our la bour and you puffed"
+      },
+      {
+        "source": "brought in an offering shall i accept",
+        "scan": "brought in an offer ing shall i accept"
+      },
+      {
+        "source": "making a vow offereth in sacrifice that",
+        "scan": "making a vow offer eth in sacrifice tnat"
+      },
+      {
+        "source": "offereth in sacrifice that which is feeble",
+        "scan": "eth in sacrifice tnat which is feeble"
+      },
+      {
+        "source": "the lord for i am a great",
+        "scan": "the lord for 1 am a great"
+      },
+      {
+        "source": "ye priests this commandment is to you",
+        "scan": "ye priests this command ment is to you"
+      },
+      {
+        "source": "your blessings yea i will curse them",
+        "scan": "your blessings yea 1 will curse them"
+      },
+      {
+        "source": "and peace and i gave him fear",
+        "scan": "and peace and 1 gave him fear"
+      },
+      {
+        "source": "also made you contemptible and base before",
+        "scan": "also made you con temptible and base before"
+      },
+      {
+        "source": "our fathers 11 juda hath transgressed and abomination",
+        "scan": "our fathers 11 jiidahath transgressed and abomina"
+      },
+      {
+        "source": "hath transgressed and abomination hath been committed",
+        "scan": "jiidahath transgressed and abomina tion hath been committed"
+      },
+      {
+        "source": "hath profaned the holiness of the lord",
+        "scan": "hath profaned the holi ness of the lord"
+      },
+      {
+        "source": "youth 16 when thou shalt hate her",
+        "scan": "youth 16 when tnou shalt hate her"
+      },
+      {
+        "source": "juda and of jerusalem shall please the",
+        "scan": "juda and of jerusa lem shall please the"
+      },
+      {
+        "source": "speedy witness against sorcerers and adulterers and",
+        "scan": "speedy witness against sorcer ers and adulterers and"
+      },
+      {
+        "source": "hosts 6 for i am the lord",
+        "scan": "hosts 6 for 1 am the lord"
+      },
+      {
+        "source": "the lord and i change not and",
+        "scan": "the lord and 1 change not and"
+      },
+      {
+        "source": "jacob are not consumed 7 for from",
+        "scan": "jacob are not con sumed 7 for from"
+      },
+      {
+        "source": "have departed from my ordinances and have",
+        "scan": "have departed from ray ordinances and have"
+      },
+      {
+        "source": "them return to me and i will",
+        "scan": "them return to rae and i will"
+      },
+      {
+        "source": "tithes and in firstfruits 9 and you",
+        "scan": "tithes and in first fruits 9 and you"
+      },
+      {
+        "source": "tithes into the storehouse that there may",
+        "scan": "tithes into the store house that there may"
+      },
+      {
+        "source": "the lord if i open not unto",
+        "scan": "the lord if 1 open not unto"
+      },
+      {
+        "source": "have said he laboureth in vain that",
+        "scan": "have said he la boureth in vain that"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "86406e55c999a4bca7071fb4df85bf5b64ebc206c8652ab9346d99e5eff46db0",
+  "bytes": 10085,
+  "checked": "2026-12-18"
+}

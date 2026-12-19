@@ -1,0 +1,160 @@
+{
+  "id": "ebible-dra-jude",
+  "kind": "public-domain-text",
+  "title": "The Catholic Epistle of St. Jude (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/JUD01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Letter from Jude\n\nJude 1\n\n1 Jude, the servant of Jesus Christ, and brother of James: to them that are beloved in God the Father, and preserved in Jesus Christ, and called.\n\n2 Mercy unto you, and peace, and charity be fulfilled.\n\n3 Dearly beloved, taking all care to write unto you concerning your common salvation, I was under a necessity to write unto you: to beseech you to contend earnestly for the faith once delivered to the saints.\n\n4 For certain men are secretly entered in, (who were written of long ago unto this judgment,) ungodly men, turning the grace of our Lord God into riotousness, and denying the only sovereign Ruler, and our Lord Jesus Christ.\n\n5 I will therefore admonish you, though ye once knew all things, that Jesus, having saved the people out of the land of Egypt, did afterwards destroy them that believed not:\n\n6 And the angels who kept not their principality, but forsook their own habitation, he hath reserved under darkness in everlasting chains, unto the judgment of the great day.\n\n7 As Sodom and Gomorrha, and the neighbouring cities, in like manner, having given themselves to fornication, and going after other flesh, were made an example, suffering the punishment of eternal fire.\n\n8 In like manner these men also defile the flesh, and despise dominion, and blaspheme majesty.\n\n9 When Michael the archangel, disputing with the devil, contended about the body of Moses, he durst not bring against him the judgment of railing speech, but said: The Lord command ",
+  "sourceFileSha256": "c3c7da3c3fb48e03fd19c83ca528dc44b5e33f18828fc3468fefbf8b4781a750",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/JUD01.htm",
+      "sha256": "c3c7da3c3fb48e03fd19c83ca528dc44b5e33f18828fc3468fefbf8b4781a750",
+      "file": "data/sources/html-pages/ebible-dra-jude/01.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 623,
+    "unknown": 1,
+    "readRate": 0.9984,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "gain’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "CATHOLIC EPISTLE OF ST. JUDE THE APOSTLE.",
+      "to": "THE APOCALYPSE OF ST. JOHN THE APOSTLE.",
+      "words": 1405,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 649,
+    "scanWords": 1405,
+    "matchedWords": 617,
+    "agreement": 0.9507,
+    "sampleDifferences": [
+      {
+        "source": "them that are beloved in god the",
+        "scan": "them that are be loved in god the"
+      },
+      {
+        "source": "all care to write unto you concerning",
+        "scan": "all care to vrrite unto you concerning"
+      },
+      {
+        "source": "your common salvation i was under a",
+        "scan": "your common salvation was under a"
+      },
+      {
+        "source": "into riotousness and denying the only sovereign",
+        "scan": "into riotousness and deny ing the only sovereign"
+      },
+      {
+        "source": "the only sovereign ruler and our lord",
+        "scan": "the only sovereign lluler and our lord"
+      },
+      {
+        "source": "lord jesus christ 5 i will therefore",
+        "scan": "lord jesus christ 6 i will therefore"
+      },
+      {
+        "source": "kept not their principality but forsook their",
+        "scan": "kept not their prin cipality but forsook their"
+      },
+      {
+        "source": "in everlasting chains unto the judgment of",
+        "scan": "in everlasting chains imto the judgment of"
+      },
+      {
+        "source": "fornication and going after other flesh were",
+        "scan": "fornication and going ter other flesh were"
+      },
+      {
+        "source": "dominion and blaspheme majesty 9 when michael",
+        "scan": "dominion and blaspheme majestv 9 when michael"
+      },
+      {
+        "source": "when michael the archangel disputing with the",
+        "scan": "when michael the arch angel disputing with the"
+      },
+      {
+        "source": "are corrupted 11 woe unto them for",
+        "scan": "are corrupted 11 wo unto them for"
+      },
+      {
+        "source": "perished in the contradiction of core 12",
+        "scan": "perished in the contra diction of core 12"
+      },
+      {
+        "source": "without fear feeding themselves clouds without water",
+        "scan": "without fear feeding them selves clouds without water"
+      },
+      {
+        "source": "the roots 13 raging waves of the",
+        "scan": "the roots 13 ilaging waves of the"
+      },
+      {
+        "source": "murmurers full of complaints walking according to",
+        "scan": "murmurers full of com plaints walking according to"
+      },
+      {
+        "source": "to their own desires and their mouth",
+        "scan": "to their own de su es and their mouth"
+      },
+      {
+        "source": "have been spoken before by the apostles",
+        "scan": "have been spoken be fore by the apostles"
+      },
+      {
+        "source": "come mockers walking according to their own",
+        "scan": "come mockers walking accord ing to their own"
+      },
+      {
+        "source": "they who separate themselves sensual men having",
+        "scan": "they who separate them selves sensual men having"
+      },
+      {
+        "source": "my beloved building yourselves upon your most",
+        "scan": "my beloved building your selves upon your most"
+      },
+      {
+        "source": "garment which is carnal 24 now to",
+        "scan": "garment which is car nal 24 now to"
+      },
+      {
+        "source": "present you spotless before the presence of",
+        "scan": "present you spotless be fore the presence of"
+      },
+      {
+        "source": "exceeding joy in the coming of our lord jesus",
+        "scan": "exceeding joy in thecomingof our lord jesus"
+      },
+      {
+        "source": "saviour through jesus christ our lord be",
+        "scan": "saviour through jesus chbist our lord be"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "038f97146f34c6e3e153cb857198d5374dd5e3e26a9ddc164929d1204bba496a",
+  "bytes": 4579,
+  "checked": "2026-12-19"
+}

@@ -1,0 +1,333 @@
+{
+  "id": "ebible-dra-apocalypse",
+  "kind": "public-domain-text",
+  "title": "The Apocalypse of St. John (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/REV01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Revelation to John\n\nRevelation 1\n\n1 The Revelation of Jesus Christ, which God gave unto him, to make known to his servants the things which must shortly come to pass: and signified, sending by his angel to his servant John,\n\n2 Who hath given testimony to the word of God, and the testimony of Jesus Christ, what things soever he hath seen.\n\n3 Blessed is he, that readeth and heareth the words of this prophecy; and keepeth those things which are written in it; for the time is at hand.\n\n4 John to the seven churches which are in Asia. Grace be unto you and peace from him that is, and that was, and that is to come, and from the seven spirits which are before his throne,\n\n5 And from Jesus Christ, who is the faithful witness, the first begotten of the dead, and the prince of the kings of the earth, who hath loved us, and washed us from our sins in his own blood,\n\n6 And hath made us a kingdom, and priests to God and his Father, to him be glory and empire for ever and ever. Amen.\n\n7 Behold, he cometh with the clouds, and every eye shall see him, and they also that pierced him. And all the tribes of the earth shall bewail themselves because of him. Even so. Amen.\n\n8 I am Alpha and Omega, the beginning and the end, saith the Lord God, who is, and who was, and who is to come, the Almighty.\n\n9 I John, your brother and your partner in tribulation, and in the kingdom, and patience in Christ Jesus, was in the island, which is called Patmos, for the word of God, and for the testimony of Jes",
+  "sourceFileSha256": "18af1015886e1b131ae3647a286af0c2ee11646bee04571750f9ffae28986c63",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/REV01.htm",
+      "sha256": "f4b584754e90ff5a6b8a11e0da8c9d4a11ab4aee55496a14bf5a53e441c6c229",
+      "file": "data/sources/html-pages/ebible-dra-apocalypse/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/REV02.htm",
+      "sha256": "28f6493c663c61ad4fcae7a2b908cd462607dc9cb84008504f5ff8d1fd3e0af3",
+      "file": "data/sources/html-pages/ebible-dra-apocalypse/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/REV03.htm",
+      "sha256": "bb6cb8a7e01b8eaa94c8369ee4198aba60fca20242f0cc7e0d4cd9ada75b0cb6",
+      "file": "data/sources/html-pages/ebible-dra-apocalypse/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/REV04.htm",
+      "sha256": "9ce0f7063e9f4a0aa3b2e0db99de44db87e0cb030f90477c8d26bfc896ae0f1a",
+      "file": "data/sources/html-pages/ebible-dra-apocalypse/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/REV05.htm",
+      "sha256": "8377e127f76db171df090bb63bde8dc35cfee21f4800d4778f43223cfa4a7e14",
+      "file": "data/sources/html-pages/ebible-dra-apocalypse/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/REV06.htm",
+      "sha256": "1d00a5ffe28436c924008e94ff32be44e24ddea6bff990541c5d2921492aca4e",
+      "file": "data/sources/html-pages/ebible-dra-apocalypse/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/REV07.htm",
+      "sha256": "938a37c1caafff602da9cfc65a1fa8ca447085f948d950204717b90e1cdab6a8",
+      "file": "data/sources/html-pages/ebible-dra-apocalypse/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/REV08.htm",
+      "sha256": "fc13a588f802aa4986fbe25e1366ae4fa47cad8c6dc95f8ebc0b89f9238a93e3",
+      "file": "data/sources/html-pages/ebible-dra-apocalypse/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/REV09.htm",
+      "sha256": "cb89d2d6f81e44511c865ef3bd682200f56b40fc34f79d1ba28247aa3db58421",
+      "file": "data/sources/html-pages/ebible-dra-apocalypse/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/REV10.htm",
+      "sha256": "5c06f5a438b48af44bd47a0b9d7215240da2d8f02e57f76b9354cdd232709f15",
+      "file": "data/sources/html-pages/ebible-dra-apocalypse/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/REV11.htm",
+      "sha256": "b69fc6ef0402df53fbcb4df5c27a62389fe4d6d0c96af6110d7d632a5a634fbf",
+      "file": "data/sources/html-pages/ebible-dra-apocalypse/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/REV12.htm",
+      "sha256": "6fbc8897ee8e417084d8284a017dcf8d3cbf3415f91ae1bd78f0a784ddd8bec5",
+      "file": "data/sources/html-pages/ebible-dra-apocalypse/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/REV13.htm",
+      "sha256": "1ecb5aebb6647f524f74d2694a0637d615996c2f3b7750fb8dd6431378eb9129",
+      "file": "data/sources/html-pages/ebible-dra-apocalypse/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/REV14.htm",
+      "sha256": "2e9b538747545ff53d3f743465c544c4f7df7d497dba3605cd5c21fa8412ea89",
+      "file": "data/sources/html-pages/ebible-dra-apocalypse/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/REV15.htm",
+      "sha256": "aa8181e9d5f8f6ef755a92d19b4669db0919a56e03be0015a9616bb5d0e9f5b9",
+      "file": "data/sources/html-pages/ebible-dra-apocalypse/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/REV16.htm",
+      "sha256": "9a73f27054e362a37993bab2d65fbc15b0111a1a75d766d9f47e180c00b7562d",
+      "file": "data/sources/html-pages/ebible-dra-apocalypse/16.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/REV17.htm",
+      "sha256": "d1ac19b8f45bbfeea5ef3701910b3f9c9791dfb549c14a5549958297b006f880",
+      "file": "data/sources/html-pages/ebible-dra-apocalypse/17.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/REV18.htm",
+      "sha256": "744ee16b54bebcac2ffc958a99a15cc9f960376e207f97213ca3c6bb2373cd78",
+      "file": "data/sources/html-pages/ebible-dra-apocalypse/18.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/REV19.htm",
+      "sha256": "37bbd33471b1f4f077a3210608660bb505b24bd03ac789d9e49675399029aecc",
+      "file": "data/sources/html-pages/ebible-dra-apocalypse/19.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/REV20.htm",
+      "sha256": "7eb334e21710e7d42e2080498a28c99f1bd526d62a1b31b38d894081e95535bd",
+      "file": "data/sources/html-pages/ebible-dra-apocalypse/20.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/REV21.htm",
+      "sha256": "438c124a073eb90b1475ce9dc9c986c6628214e88ecc13cb157868b1c19047d4",
+      "file": "data/sources/html-pages/ebible-dra-apocalypse/21.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/REV22.htm",
+      "sha256": "9b692d4d651509c91ceb29580d0d1f80f415712a1bc7782e476702c1fda6957e",
+      "file": "data/sources/html-pages/ebible-dra-apocalypse/22.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 12065,
+    "unknown": 9,
+    "readRate": 0.9993,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Abaddon",
+    "Armagedon",
+    "Christ’s",
+    "Exterminans",
+    "Nephthali",
+    "chrysoprasus",
+    "death’s",
+    "eyesalve",
+    "jacinth"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "THE APOCALYPSE OF ST. JOHN THE APOSTLE.",
+      "to": "A TABLE OF EPISTLES AND GOSPELS.",
+      "words": 24649,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 12492,
+    "scanWords": 24649,
+    "matchedWords": 11896,
+    "agreement": 0.9523,
+    "sampleDifferences": [
+      {
+        "source": "revelation to john revelation 1 1 the revelation of",
+        "scan": "where st john loas in banishment by order of the cruel emperor"
+      },
+      {
+        "source": "the kingdom and patience in christ jesus",
+        "scan": "the kingdom and pa tlence in christ jesus"
+      },
+      {
+        "source": "as snow and his eyes were as",
+        "scan": "as snow and liis eyes were as"
+      },
+      {
+        "source": "dead and he laid his right hand",
+        "scan": "dead and he imd his right hand"
+      },
+      {
+        "source": "dead and behold i am living for",
+        "scan": "dead and behold 1 am living for"
+      },
+      {
+        "source": "saith he who holdeth the seven stars",
+        "scan": "saith he who hold eth the seven stars"
+      },
+      {
+        "source": "right hand who walketh in the midst",
+        "scan": "right hand who tvalketh in the midst"
+      },
+      {
+        "source": "them that are evil and thou hast",
+        "scan": "them that are evu and thou hast"
+      },
+      {
+        "source": "patience and hast endured for my name",
+        "scan": "patience and hast en dured for my name"
+      },
+      {
+        "source": "hast not fainted 4 but i have somewhat",
+        "scan": "hast not fainted izbut i have somewhat"
+      },
+      {
+        "source": "somewhat against thee because thou hast left",
+        "scan": "somewhat against thee be cause thou hast left"
+      },
+      {
+        "source": "things saith the first and the last",
+        "scan": "things saith the eirst and the last"
+      },
+      {
+        "source": "of satan 10 fear none of those",
+        "scan": "of satan 10 pear none of those"
+      },
+      {
+        "source": "which thou shalt suffer behold the devil will",
+        "scan": "which thou shalt suifer beholc the devil will"
+      },
+      {
+        "source": "the church of pergamus write these things",
+        "scan": "the church of per amus write these things"
+      },
+      {
+        "source": "saith he that hath the sharp two",
+        "scan": "saith he that ath the sharp two"
+      },
+      {
+        "source": "edged sword 13 i know where thou",
+        "scan": "edged sword 13 1 know where tnou"
+      },
+      {
+        "source": "i know where thou dwellest where the",
+        "scan": "1 know where tnou dwellest where the"
+      },
+      {
+        "source": "is and thou holdest fast my name",
+        "scan": "is and thou boldest fast my name"
+      },
+      {
+        "source": "days when antipas was my faithful witness",
+        "scan": "days when antipas vxis my faithful witness"
+      },
+      {
+        "source": "to cast a stumblingblock before the children",
+        "scan": "to cast a stumbling block before the children"
+      },
+      {
+        "source": "to commit fornication 15 so hast thou",
+        "scan": "to commit fornication 16 so hast thou"
+      },
+      {
+        "source": "manner do penance if not i will come",
+        "scan": "manner do penance or else i will come"
+      },
+      {
+        "source": "will fight against them with the sword",
+        "scan": "will fight against thee with the sword"
+      },
+      {
+        "source": "fine brass 19 i know thy works",
+        "scan": "fine brass 19 1 know thy works"
+      },
+      {
+        "source": "ministry and thy patience and thy last",
+        "scan": "ministry and thy pa tience and thy last"
+      },
+      {
+        "source": "servants to commit fornication and to eat",
+        "scan": "servants to commit forni cation and to eat"
+      },
+      {
+        "source": "be in very great tribulation except they",
+        "scan": "be in very jgreat tribulation except they"
+      },
+      {
+        "source": "and i will kill her children with",
+        "scan": "and i will idll her children with"
+      },
+      {
+        "source": "and hearts and i will give to",
+        "scan": "and hearts and v will give to"
+      },
+      {
+        "source": "and he shall rule them with a",
+        "scan": "and he shall rvile them with a"
+      },
+      {
+        "source": "name of being alive and thou art",
+        "scan": "name of being auve and thou art"
+      },
+      {
+        "source": "works full before my god 3 have",
+        "scan": "works full before mv god 3 have"
+      },
+      {
+        "source": "shalt not watch i will come to",
+        "scan": "shalt not watch 1 will come to"
+      },
+      {
+        "source": "they are worthy 5 he that shall",
+        "scan": "they are worthy 6 he that shall"
+      },
+      {
+        "source": "thus be clothed in white garments and i",
+        "scan": "thus be clothed ill wliite garments and i"
+      },
+      {
+        "source": "and no man shutteth shutteth and no",
+        "scan": "and no man shut teth shutteth and no"
+      },
+      {
+        "source": "behold i have given before thee a",
+        "scan": "behold i have giv en before thee a"
+      },
+      {
+        "source": "hast a little strength and hast kept",
+        "scan": "hast a little strengtli and hast kept"
+      },
+      {
+        "source": "the hour of the temptation which shall",
+        "scan": "the hour of temptation which shall"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "610374f67c2ec5a28da1a20503560ba91e4faf9375ecfb19c98e6ec9077dd639",
+  "bytes": 64732,
+  "checked": "2026-12-19"
+}

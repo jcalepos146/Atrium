@@ -1,0 +1,555 @@
+{
+  "id": "ebible-dra-genesis",
+  "kind": "public-domain-text",
+  "title": "The Book of Genesis (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/GEN01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The First Book of Moses,\nGenesis\n\nGenesis 1\n\n1 In the beginning God created heaven, and earth.\n\n2 And the earth was void and empty, and darkness was upon the face of the deep; and the spirit of God moved over the waters.\n\n3 And God said: Be light made. And light was made.\n\n4 And God saw the light that it was good; and he divided the light from the darkness.\n\n5 And he called the light Day, and the darkness Night; and there was evening and morning one day.\n\n6 And God said: Let there be a firmament made amidst the waters: and let it divide the waters from the waters.\n\n7 And God made a firmament, and divided the waters that were under the firmament, from those that were above the firmament, and it was so.\n\n8 And God called the firmament, Heaven; and the evening and morning were the second day.\n\n9 God also said: Let the waters that are under the heaven, be gathered together into one place: and let the dry land appear. And it was so done.\n\n10 And God called the dry land, Earth; and the gathering together of the waters, he called Seas. And God saw that it was good.\n\n11 And he said: Let the earth bring forth the green herb, and such as may seed, and the fruit tree yielding fruit after its kind, which may have seed in itself upon the earth. And it was so done.\n\n12 And the earth brought forth the green herb, and such as yieldeth seed according to its kind, and the tree that beareth fruit, having seed each one according to its kind. And God saw that it was good.\n\n13 And the evening and ",
+  "sourceFileSha256": "39b3f8db6b69a296e2ca7fe19ff3e4f3f52c0e679f7f46e3a2f4fff36a7ce683",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/GEN01.htm",
+      "sha256": "4f5d53951ad08a9b03a1d6307d87389613c9d60c89ef743d94426959dcb08545",
+      "file": "data/sources/html-pages/ebible-dra-genesis/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN02.htm",
+      "sha256": "ffb9e31387134360c263a7f1327cf321e86cc41023bb46e9485c48901cd739a3",
+      "file": "data/sources/html-pages/ebible-dra-genesis/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN03.htm",
+      "sha256": "4be6df307694125cd28aafa2bdb8f739a8a40e8f287ba5fe5cd7d2ae92812651",
+      "file": "data/sources/html-pages/ebible-dra-genesis/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN04.htm",
+      "sha256": "0ee30b9d1512c46e18a9625361f2e90ef614f48ad17b607a96b48ea9e1a0b94e",
+      "file": "data/sources/html-pages/ebible-dra-genesis/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN05.htm",
+      "sha256": "7cb52906a30d919060deabd9910cac868d02422178eb81f5a4a28c59919190fb",
+      "file": "data/sources/html-pages/ebible-dra-genesis/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN06.htm",
+      "sha256": "2e7cc229331ef52431f887d8596b09ba9385bd46b27a76840e7ef147d674ab08",
+      "file": "data/sources/html-pages/ebible-dra-genesis/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN07.htm",
+      "sha256": "01d0c3eef21a74b18b5e2e97ef22d88b6e1ab8d51dec5bc2c80408612c790ebc",
+      "file": "data/sources/html-pages/ebible-dra-genesis/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN08.htm",
+      "sha256": "c00be1fd091b48baf786c7e3a629995d5adf943a94a5b594e31b12995049021c",
+      "file": "data/sources/html-pages/ebible-dra-genesis/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN09.htm",
+      "sha256": "8e5b90f98fd57b6a53ce4a22748ac5ceeea636ba58e34b274a98b8c9385bfa37",
+      "file": "data/sources/html-pages/ebible-dra-genesis/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN10.htm",
+      "sha256": "ae5e979d88d2cb9a5d3475bd529b7c691e312ac10ebdefc6efea543b829ac76f",
+      "file": "data/sources/html-pages/ebible-dra-genesis/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN11.htm",
+      "sha256": "647944493b2c2163abc6eaa7929ca3891c1225ed8f28f3a22a78003a98cc81c6",
+      "file": "data/sources/html-pages/ebible-dra-genesis/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN12.htm",
+      "sha256": "0db72a0e56865d2f9742be6a969367ee99992cd07a8b7f3e0d545aae0e979c5f",
+      "file": "data/sources/html-pages/ebible-dra-genesis/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN13.htm",
+      "sha256": "2196ecb9c49bbf6dd146df10ac4111b182caa5d2719b9f9c096976f724bc8ba1",
+      "file": "data/sources/html-pages/ebible-dra-genesis/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN14.htm",
+      "sha256": "e065a8df7da9a626b4e9bc1258c34e5769fce21ee14c50c125a0e45ecbb4a531",
+      "file": "data/sources/html-pages/ebible-dra-genesis/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN15.htm",
+      "sha256": "bbb5d4bc63824274c7f0bbdddbc44a15b6b43ab095ac3b8a2714d5b1ef6a870e",
+      "file": "data/sources/html-pages/ebible-dra-genesis/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN16.htm",
+      "sha256": "a78ba677c42d5b56779038d87412e6a3f39f3d65b3beb5ddd2eba734651327c4",
+      "file": "data/sources/html-pages/ebible-dra-genesis/16.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN17.htm",
+      "sha256": "5696ea14612d0b0351de328c443e094b4838309f50fff15459cd401e627ef6fe",
+      "file": "data/sources/html-pages/ebible-dra-genesis/17.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN18.htm",
+      "sha256": "38dc3d5eb5129e751572272dcd48d662f61e5a8f2f2ae374b1741939f5088891",
+      "file": "data/sources/html-pages/ebible-dra-genesis/18.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN19.htm",
+      "sha256": "a64b25b01e4139d2b80ba77c1430a7378d0452fb2cf6666b088e5e46bc9be13e",
+      "file": "data/sources/html-pages/ebible-dra-genesis/19.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN20.htm",
+      "sha256": "f31febf659bc61c6580b8260f5bf4914a46c7ebb333a743f3110980642b180a3",
+      "file": "data/sources/html-pages/ebible-dra-genesis/20.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN21.htm",
+      "sha256": "cd1f241b0ac042abe276cea4ed07fd3a25de896a81f5804637240cdb90b79d07",
+      "file": "data/sources/html-pages/ebible-dra-genesis/21.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN22.htm",
+      "sha256": "da9677d1ea0095bc3090ac9c6d3b99e716657aecc7beb7faacfa2666aed1be90",
+      "file": "data/sources/html-pages/ebible-dra-genesis/22.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN23.htm",
+      "sha256": "28416803418e062df26b7099b8a5809dd1f8acc10d86e03a54ecc7e3e1f230a6",
+      "file": "data/sources/html-pages/ebible-dra-genesis/23.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN24.htm",
+      "sha256": "f274bbe7a4cbfa8033cdb48b62ffe8619e8a9e33949a93cf5ec09da264042a8b",
+      "file": "data/sources/html-pages/ebible-dra-genesis/24.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN25.htm",
+      "sha256": "42c1ba26852017253d515b74eff3bb442d6112d1337309cc4bb7b85973582569",
+      "file": "data/sources/html-pages/ebible-dra-genesis/25.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN26.htm",
+      "sha256": "ba9eca6e1c8e5a2ef314ac8080457845eb82a8c57ad6b560a491f3c131b0fea4",
+      "file": "data/sources/html-pages/ebible-dra-genesis/26.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN27.htm",
+      "sha256": "2422c745b6e18e7cdfa54eafeb45d4646481320329034e264357ee2eb91d5d5b",
+      "file": "data/sources/html-pages/ebible-dra-genesis/27.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN28.htm",
+      "sha256": "daa71773c535acac43eb08eb6dee4bc2a00c62dcb4e66b09a643b186d5879003",
+      "file": "data/sources/html-pages/ebible-dra-genesis/28.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN29.htm",
+      "sha256": "882cdeb26e6c28496155b6dab7050ed6751fe106b632b4cb9117f35845dea157",
+      "file": "data/sources/html-pages/ebible-dra-genesis/29.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN30.htm",
+      "sha256": "cb865b620cafebf97da19da10adfa6aca62ca375fb3ab3c68a2ee1c2b8ee7c41",
+      "file": "data/sources/html-pages/ebible-dra-genesis/30.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN31.htm",
+      "sha256": "5857c538bd0a8856a98c2b331ee9f240da55d30f67affd3bcf07fdc25cd2ff75",
+      "file": "data/sources/html-pages/ebible-dra-genesis/31.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN32.htm",
+      "sha256": "d2502d328b582cc0b96bd6dba820357e3b0b46b1670d3d2e5ece72c7108581a5",
+      "file": "data/sources/html-pages/ebible-dra-genesis/32.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN33.htm",
+      "sha256": "fb8fc2365a5a8055b4edec2310223c78aa5245a8f07236beaef7f50a77ec6784",
+      "file": "data/sources/html-pages/ebible-dra-genesis/33.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN34.htm",
+      "sha256": "75530630d232d8c5d3cb6e281e110839a09ef55d5238ab5cc48e726352d2de6d",
+      "file": "data/sources/html-pages/ebible-dra-genesis/34.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN35.htm",
+      "sha256": "23e5ec2a8196225141e1cc12dab65f9a71fda9b8fb05d456a1f86146d0def300",
+      "file": "data/sources/html-pages/ebible-dra-genesis/35.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN36.htm",
+      "sha256": "b6500c753c7bada610883ffdcbeaa4ac0d2fc7db86b7ec41066cdaf3540870bc",
+      "file": "data/sources/html-pages/ebible-dra-genesis/36.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN37.htm",
+      "sha256": "845ccdc426be444546bab7902577f587d5ac0e140fa13266f0ff6808c80e787d",
+      "file": "data/sources/html-pages/ebible-dra-genesis/37.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN38.htm",
+      "sha256": "172512d41e6cbd74110d1612c011f272c59adecfa66cbe432cf1e785536f5229",
+      "file": "data/sources/html-pages/ebible-dra-genesis/38.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN39.htm",
+      "sha256": "95e37c762e6b43370e43284ccd804d7327951e02f78c2f39190d1f4f0ca2cb48",
+      "file": "data/sources/html-pages/ebible-dra-genesis/39.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN40.htm",
+      "sha256": "67ad280d7d514f4ef7c037671e3292d5d965fea8ecae5a3580e797eac1630f7a",
+      "file": "data/sources/html-pages/ebible-dra-genesis/40.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN41.htm",
+      "sha256": "2e9540c2fd5348bca68001114113035d540f361ffd62171b7f5984468d82637c",
+      "file": "data/sources/html-pages/ebible-dra-genesis/41.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN42.htm",
+      "sha256": "4669f21148294aad2ce96df05a7e2a4916eafd4b98b159db985fc5a098e6e5ee",
+      "file": "data/sources/html-pages/ebible-dra-genesis/42.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN43.htm",
+      "sha256": "aff9e0f036201d424d726ff671ce0ec1faba4ec9a0565698b9bdae0fa9fd6494",
+      "file": "data/sources/html-pages/ebible-dra-genesis/43.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN44.htm",
+      "sha256": "69d16b14a8794aa94dbe8f0688a77e209ff8a5bc970b3bc7adc2b69082c01661",
+      "file": "data/sources/html-pages/ebible-dra-genesis/44.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN45.htm",
+      "sha256": "c4a25ea895119de18420fc122287863848e3a94c927b669f03342a6ae8d41856",
+      "file": "data/sources/html-pages/ebible-dra-genesis/45.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN46.htm",
+      "sha256": "96ae7daef48a79631ea30fe386c69170be6013a93823cfd0358a3f5cec5a262c",
+      "file": "data/sources/html-pages/ebible-dra-genesis/46.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN47.htm",
+      "sha256": "cd43dd9dcb56a5c63bb057c80fd6f4d173664118a63c36d4febe125238ac60ee",
+      "file": "data/sources/html-pages/ebible-dra-genesis/47.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN48.htm",
+      "sha256": "d5f092f486c9dc7939ab31964512b3f7e2bd8db37dd9c2a489602f7b965937b9",
+      "file": "data/sources/html-pages/ebible-dra-genesis/48.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN49.htm",
+      "sha256": "aafb65e567d3a81df063fa0139b74138767e2470eceba5628b4dbc9cb5d7cca9",
+      "file": "data/sources/html-pages/ebible-dra-genesis/49.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GEN50.htm",
+      "sha256": "4c83dc4492b254cf85ef7ebe08b12d24a33d7aeefeb8ea8f469b52b8d93e8a0c",
+      "file": "data/sources/html-pages/ebible-dra-genesis/50.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 36353,
+    "unknown": 91,
+    "readRate": 0.9975,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Acan",
+    "Alvan",
+    "Amorrhean",
+    "Areli",
+    "Arodi",
+    "Astarothcarnaim",
+    "Atad",
+    "Azau",
+    "Benjamin’s",
+    "Benoni",
+    "Bersa",
+    "Capthorim",
+    "Cedmonites",
+    "Cetthim",
+    "Chalanne",
+    "Chasluim",
+    "Chorreans",
+    "Cineans",
+    "Debora",
+    "Echi",
+    "Emim",
+    "Ephraim’s",
+    "Ephron’s",
+    "Esebon",
+    "Gaham",
+    "Gomorrhites",
+    "Hadar",
+    "Haggi",
+    "Hamdan",
+    "Hevilath",
+    "Hoba",
+    "Horrite",
+    "Ismael’s",
+    "Israel’s",
+    "Jahelel",
+    "Jamne",
+    "Jedlaph",
+    "Jescha",
+    "Jessuri",
+    "Jethram",
+    "Jethur",
+    "Latusim",
+    "Lesa",
+    "Lia’s",
+    "Loomin",
+    "Mahanaim",
+    "Maheleth",
+    "Manahat",
+    "Mesram",
+    "Misphat",
+    "Mophim",
+    "Nachor’s",
+    "Nepthuim",
+    "Noema",
+    "Ochozath",
+    "Ophim",
+    "Pheldas",
+    "Phuth",
+    "Sabatacha",
+    "Sallem",
+    "Sara’s",
+    "Semeber",
+    "Semron",
+    "Sennaab",
+    "Sephar",
+    "Sephian",
+    "Sichem’s",
+    "Sohar",
+    "Tabee",
+    "Tahas",
+    "Uzal",
+    "Zuzim",
+    "another’s",
+    "bed’s",
+    "biteth",
+    "camel’s",
+    "deflowering",
+    "exequies",
+    "horse’s",
+    "husband’s",
+    "leanfleshed",
+    "lion’s",
+    "lord’s",
+    "men’s",
+    "sack’s",
+    "seedtime",
+    "selfwill",
+    "threateneth",
+    "well’s",
+    "wife’s",
+    "younger’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "BOOK OF GENESIS.",
+      "to": "BOOK OF EXODUS.",
+      "words": 45106,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 37934,
+    "scanWords": 45106,
+    "matchedWords": 36474,
+    "agreement": 0.9615,
+    "sampleDifferences": [
+      {
+        "source": "the first book of moses",
+        "scan": "book of genesis"
+      },
+      {
+        "source": "first book of moses genesis genesis 1",
+        "scan": "book of genesis this hook"
+      },
+      {
+        "source": "called the light day and the darkness",
+        "scan": "called the light hay and the darkness"
+      },
+      {
+        "source": "there be a firmament made amidst the",
+        "scan": "there be a firma ment made amidst the"
+      },
+      {
+        "source": "and let it divide the waters from",
+        "scan": "and let it di vide the waters from"
+      },
+      {
+        "source": "a firmament and divided the waters that",
+        "scan": "a firmament and di vided the waters that"
+      },
+      {
+        "source": "were under the firmament from those that",
+        "scan": "were under the firma ment from those that"
+      },
+      {
+        "source": "were above the firmament and it was",
+        "scan": "were above the fir mament and it was"
+      },
+      {
+        "source": "heaven and the evening and morning were",
+        "scan": "heaven and the evenmg and morning were"
+      },
+      {
+        "source": "morning were the second day 9 god",
+        "scan": "morning were the se cond day 9 god"
+      },
+      {
+        "source": "he called seas and god saw that",
+        "scan": "he called seas a nd god saw that"
+      },
+      {
+        "source": "said let the earth bring forth the",
+        "scan": "said let the eaith bring forth the"
+      },
+      {
+        "source": "that beareth fruit having seed each one",
+        "scan": "that beareth fruit hav ing seed each one"
+      },
+      {
+        "source": "seed each one according to its kind",
+        "scan": "seed each one accordihg to its kind"
+      },
+      {
+        "source": "and the morning were the third day",
+        "scan": "and the morning w ere the third day"
+      },
+      {
+        "source": "years 15 to shine in the firmament",
+        "scan": "years 15 to sliine in the firmament"
+      },
+      {
+        "source": "life and the fowl that may fly",
+        "scan": "life and the fowd that may fly"
+      },
+      {
+        "source": "over the earth under the firmament of",
+        "scan": "over the earth imder the firmament of"
+      },
+      {
+        "source": "kinds and every winged fowl according to",
+        "scan": "kinds and every wdnged fowl according to"
+      },
+      {
+        "source": "and let the birds be multiplied upon",
+        "scan": "and let the biids be multiplied upon"
+      },
+      {
+        "source": "and it was so done 25 and",
+        "scan": "and it was sc done 25 and"
+      },
+      {
+        "source": "cattle and every thing that creepeth on",
+        "scan": "cattle and every thmg that creepeth on"
+      },
+      {
+        "source": "let him have dominion over the fishes",
+        "scan": "let him have do minion over the fishes"
+      },
+      {
+        "source": "to his own image to the image",
+        "scan": "to his own im age to the image"
+      },
+      {
+        "source": "blessed them saying increase and multiply and",
+        "scan": "blessed them saying in crease and multiply and"
+      },
+      {
+        "source": "and all living creatures that move upon",
+        "scan": "and all living crea tures that move upon"
+      },
+      {
+        "source": "i have given you every herb bearing",
+        "scan": "i have given joii every herb bearing"
+      },
+      {
+        "source": "there is life that they may have",
+        "scan": "there is life thnt they may have"
+      },
+      {
+        "source": "the earth were finished and all the",
+        "scan": "the earth were finish ed and all the"
+      },
+      {
+        "source": "ended his work which he had made",
+        "scan": "ended his work whiih he had made"
+      },
+      {
+        "source": "his work which he had done 3",
+        "scan": "his work which lie had done 3"
+      },
+      {
+        "source": "seventh day and sanctified it because in",
+        "scan": "seventh day and sanctifiec it because in"
+      },
+      {
+        "source": "the lord god had not rained upon",
+        "scan": "the lord god nad not rained upon"
+      },
+      {
+        "source": "till the earth 6 but a spring",
+        "scan": "till the earth g but a spring"
+      },
+      {
+        "source": "of the earth watering all the surface",
+        "scan": "of the earth wa tering all the surface"
+      },
+      {
+        "source": "had planted a paradise of pleasure from",
+        "scan": "had planted a par dise of pleasure from"
+      },
+      {
+        "source": "and evil 10 and a river went",
+        "scan": "and evil 10 ana a river went"
+      },
+      {
+        "source": "paradise which from thence is divided into",
+        "scan": "paradise which from ihence is divided into"
+      },
+      {
+        "source": "the land of hevilath where gold groweth",
+        "scan": "the land of hevi lath where gold groweth"
+      },
+      {
+        "source": "third river is tigris the same passeth",
+        "scan": "third river is ti gris the same passeth"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "0dc5924335735b1e8a9289f0c5abcca5fd0bf893c3725071ac691e2033c60b06",
+  "bytes": 194656,
+  "checked": "2026-12-19"
+}

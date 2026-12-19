@@ -1,0 +1,150 @@
+{
+  "id": "ebible-dra-jonas",
+  "kind": "public-domain-text",
+  "title": "The Prophecy of Jonas (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/JON01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Book of\nJonah\n\nJonah 1\n\n1 Now the word of the Lord came to Jonas the son of Amathi, saying:\n\n2 Arise, and go to Ninive the great city, and preach in it: for the wickedness thereof is come up before me.\n\n3 And Jonas rose up to flee into Tharsis from the face of the Lord, and he went down to Joppe, and found a ship going to Tharsis: and he paid the fare thereof, and went down into it, to go with them to Tharsis from the face of the Lord.\n\n4 But the Lord sent a great wind into the sea: and a great tempest was raised in the sea, and the ship was in danger to be broken.\n\n5 And the mariners were afraid, and the men cried to their god: and they cast forth the wares that were in the ship, into the sea, to lighten it of them: and Jonas went down into the inner part of the ship, and fell into a deep sleep.\n\n6 And the shipmaster came to him, and said to him: Why art thou fast asleep? rise up, call upon thy God, if so be that God will think of us, that we may not perish.\n\n7 And they said every one to his fellow: Come, and let us cast lots, that we may know why this evil is upon us. And they cast lots, and the lot fell upon Jonas.\n\n8 And they said to him: Tell us for what cause this evil is upon us, what is thy business? of what country art thou? and whither goest thou? or of what people art thou?\n\n9 And he said to them: I am a Hebrew, and I fear the Lord the God of heaven, who made both the sea and the dry land.\n\n10 And the men were greatly afraid, and they said to him: Why hast thou",
+  "sourceFileSha256": "8a244fe3d572afbe58fdbb737ae60528a3a37a97f583c7f380f7467f518acc98",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/JON01.htm",
+      "sha256": "e6dc102c8c59576cb0920df57e446c29562b2e8579c41be680cc196baba83fe0",
+      "file": "data/sources/html-pages/ebible-dra-jonas/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JON02.htm",
+      "sha256": "a73d800aa34e50bb831f0d0759d0d4913279283b014b48fc286395e3bb28dfe4",
+      "file": "data/sources/html-pages/ebible-dra-jonas/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JON03.htm",
+      "sha256": "4f143b9f4575234e6b93f0450628cc1d6ae9a77c2ebc867d800676be2347a2f7",
+      "file": "data/sources/html-pages/ebible-dra-jonas/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JON04.htm",
+      "sha256": "a8917ed4b0151411a44e4f1bed702c703f070896175e431fea0dca3494479636",
+      "file": "data/sources/html-pages/ebible-dra-jonas/04.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 1358,
+    "unknown": 4,
+    "readRate": 0.9971,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Amathi",
+    "day’s",
+    "man’s",
+    "shipmaster"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "TIII5 PROPHECY OF",
+      "to": "PHOPHECY OF MICHEAS.",
+      "words": 1858,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 1410,
+    "scanWords": 1858,
+    "matchedWords": 1378,
+    "agreement": 0.9773,
+    "sampleDifferences": [
+      {
+        "source": "the book of jonah jonah",
+        "scan": "prophesied in the reign of jeroboam the"
+      },
+      {
+        "source": "the book of jonah jonah 1 1 now the word of",
+        "scan": "the reign of jeroboam the second as"
+      },
+      {
+        "source": "to be broken 5 and the mariners",
+        "scan": "to be broken 6 and the mariners"
+      },
+      {
+        "source": "6 and the shipmaster came to him",
+        "scan": "6 and the ship master came to him"
+      },
+      {
+        "source": "we beseech thee o lord let us",
+        "scan": "we beseech thee 0 lord let us"
+      },
+      {
+        "source": "feared the lord exceedingly and sacrificed victims",
+        "scan": "feared the lord exceed ingly and sacrificed victims"
+      },
+      {
+        "source": "out of my affliction to the lord",
+        "scan": "out of my afflic tion to the lord"
+      },
+      {
+        "source": "passed over me 5 and i said",
+        "scan": "passed over me 6 and i said"
+      },
+      {
+        "source": "the dry land jonah 3 1 and the",
+        "scan": "the dry land k psal 119 1 i psal"
+      },
+      {
+        "source": "preach in it the preaching that i bid thee",
+        "scan": "preach in it tlie preaciungtbat i bid thee"
+      },
+      {
+        "source": "and put on sackcloth from the greatest",
+        "scan": "and put on sack cloth from the greatest"
+      },
+      {
+        "source": "be proclaimed and published in ninive from",
+        "scan": "be proclaimed and ublished in ninive from"
+      },
+      {
+        "source": "mouth of the king and of his",
+        "scan": "mouth of the ing and of his"
+      },
+      {
+        "source": "went before to flee into tharsis for",
+        "scan": "went before to floe into tharsis for"
+      },
+      {
+        "source": "and of much compassion and easy to",
+        "scan": "and of much com passion and easy to"
+      },
+      {
+        "source": "for it is better for me to",
+        "scan": "for it is bettor for me to"
+      },
+      {
+        "source": "the shadow till he might see what",
+        "scan": "the shadow till ho might see what"
+      },
+      {
+        "source": "the ivy for which thou hast not",
+        "scan": "the ivy for winch thou hast not"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "39d4b2ee1ef403ee1cd4d97a0c0d2c8b6e90c33cb3412ec5b85ec0ffd9ff32a6",
+  "bytes": 7607,
+  "checked": "2026-12-18"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "pg-1653-r2",
+  "kind": "public-domain-text",
+  "title": "The Imitation of Christ",
+  "author": "Thomas à Kempis",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/confessionofstau0007edwa",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-1653-r2",
+  "derivedFrom": {
+    "edition": "pg-1653",
+    "text": "data/texts/pg-1653.txt",
+    "sha256": "7631799607b0ede62f1bd7ed2a8eb62d89524451a3c41e9ad2b5cbf4c2aa5383",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "7631799607b0ede62f1bd7ed2a8eb62d89524451a3c41e9ad2b5cbf4c2aa5383",
+  "iaWitness": {
+    "identifier": "confessionofstau0007edwa",
+    "url": "https://archive.org/details/confessionofstau0007edwa",
+    "year": 1909,
+    "publisher": "New York: P. F. Collier & Son Company, 1909",
+    "ocrSha256": "95c8ab1f4b0a7646d681335497905ad6df5e3671b0907593340503bff8c11ce6",
+    "titlePageLeaf": "n10",
+    "printingNote": "New York: P. F. Collier & Son Company, 1909 (Harvard Classics volume 7). The title page prints no year; its verso gives copyright 1909."
+  },
+  "collation": {
+    "agreement": 0.9541,
+    "agreementHyphensJoined": 0.9611,
+    "sourceWords": 63661,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-1653.json"
+  },
+  "sourceNotice": "The Imitation of Christ\n\nby Thomas à Kempis\n\nTranslated by Rev. William Benham\n\n\nContents\n\n INTRODUCTORY NOTE\n THE IMITATION OF CHRIST\n\n THE FIRST BOOK ADMONITIONS PROFITABLE FOR THE SPIRITUAL LIFE\n CHAPTER I Of the imitation of Christ, and of contempt of the world and all its vanities\n CHAPTER II Of thinking humbly of oneself\n CHAPTER III Of the knowledge of truth\n CHAPTER IV Of prudence in action\n CHAPTER V Of the reading of Holy Scriptures\n CHAPTER VI Of inordinate affections\n CHAPTER VII Of fleeing from vain hope and pride\n CHAPTER VIII Of the danger of too much familiarity\n CHAPTER IX Of Obedience and Subjection\n CHAPTER X Of the danger of superfluity of words\n CHAPTER XI Of seeking peace of mind and of spiritual progress\n CHAPTER XII Of the uses of adversity\n CHAPTER XIII Of resisting temptation\n CHAPTER XIV On avoiding rash judgment\n CHAPTER XV Of works of charity\n CHAPTER XVI Of bearing with the faults of others\n CHAPTER XVII Of a Religious life\n CHAPTER XVIII Of the example of the holy fathers\n CHAPTER XIX Of the exercises of a religious man\n CHAPTER XX Of the love of solitude and silence\n CHAPTER XXI Of compunction of heart\n CHAPTER XXII On the contemplation of human misery\n CHAPTER XXIII Of meditation upon death\n CHAPTER XXIV Of the judgment and punishment of the wicked\n CHAPTER XXV Of the zealous amendment of our whole life\n\n THE SECOND BOOK ADMONITIONS CONCERNING THE INNER LIFE\n CHAPTER I Of the inward life\n CHAPTER II Of lowly submission\n CHAPTER III Of the good",
+  "removedFromBody": [],
+  "sha256": "75e81455c88daba760014ac48de37ec644f456105a5910754357d47ba51e1628",
+  "bytes": 348855,
+  "checked": "2026-12-17"
+}

@@ -1,0 +1,541 @@
+{
+  "id": "ebible-dra-nehemias",
+  "kind": "public-domain-text",
+  "title": "The Book of Nehemias (Second Esdras) (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/NEH01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Book of\nNehemiah\n\nNehemiah 1\n\n1 The words of Nehemias the son of Helchias. And it came to pass in the month of Casleu, in the twentieth year, as I was in the castle of Susa,\n\n2 That Hanani one of my brethren came, he and some men of Juda; and I asked them concerning the Jews, that remained and were left of the captivity, and concerning Jerusalem.\n\n3 And they said to me: They that have remained, and are left of the captivity there in the province, are in great affliction, and reproach: and the wall of Jerusalem is broken down, and the gates thereof are burnt with fire.\n\n4 And when I had heard these words, I sat down, and wept, and mourned for many days: and I fasted, and prayed before the face of the God of heaven.\n\n5 And I said: I beseech thee, O Lord God of heaven, strong, great, and terrible, who keepest covenant and mercy with those that love thee, and keep thy commandments:\n\n6 Let thy ears be attentive, and thy eyes open, to hear the prayer of thy servant, which I pray before thee now, night and day, for the children of Israel thy servants: and I confess the sins of the children of Israel, by which they have sinned against thee: I and my father’s house have sinned.\n\n7 We have been seduced by vanity, and have not kept thy commandments, and ceremonies and judgments, which thou hast commanded thy servant Moses.\n\n8 Remember the word that thou commandedst to Moses thy servant, saying: If you shall transgress, I will scatter you abroad among the nations:\n\n9 But if you retur",
+  "sourceFileSha256": "d14c673f192dc51dbb08b336af3c951a1bb438837990ca85701b87ae337652b8",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/NEH01.htm",
+      "sha256": "e8cec19565f875a44f99f07f8b6be2cbbdba00fc608d20f3230d07021117bff9",
+      "file": "data/sources/html-pages/ebible-dra-nehemias/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NEH02.htm",
+      "sha256": "8f8f38b3c5f1b699f4364dcd79e86ce2d6aa0867c284b2e1f34b0b9f36aa92a9",
+      "file": "data/sources/html-pages/ebible-dra-nehemias/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NEH03.htm",
+      "sha256": "c56f8cdc0427a7655b5db1ff7f14a3e6841e85862fc89e0e7db0800a8fefb4f4",
+      "file": "data/sources/html-pages/ebible-dra-nehemias/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NEH04.htm",
+      "sha256": "e17a2bc4ab5adb25a9e6612b52b3639daeb778a3d5d246affcc4f1eae2903aa8",
+      "file": "data/sources/html-pages/ebible-dra-nehemias/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NEH05.htm",
+      "sha256": "f7943e615e48433dc06258c8fd1270e99b03693ba99102fabdc31f3310b804ae",
+      "file": "data/sources/html-pages/ebible-dra-nehemias/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NEH06.htm",
+      "sha256": "ed5c5f77a9b79d29544bba7b34f6e7d6d6e4784b5c4025181cb6c65cea07b3fd",
+      "file": "data/sources/html-pages/ebible-dra-nehemias/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NEH07.htm",
+      "sha256": "8189dd60c3a4bdace18af6cac3aa325e153ff177d705b7d0ae56572c046e2ea8",
+      "file": "data/sources/html-pages/ebible-dra-nehemias/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NEH08.htm",
+      "sha256": "d6497b611e184506f6734b23d6858d6fd9842f7e8b9ac539926cda7cb682a574",
+      "file": "data/sources/html-pages/ebible-dra-nehemias/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NEH09.htm",
+      "sha256": "93ca695449d9b5c10b7f8cc1ada2b1951ec85c03ad96d7178838561b23d0cfd4",
+      "file": "data/sources/html-pages/ebible-dra-nehemias/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NEH10.htm",
+      "sha256": "c39f17fcadf8aca79f2ddc386080d1c177d65d533d8a8782566789ee50f680e2",
+      "file": "data/sources/html-pages/ebible-dra-nehemias/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NEH11.htm",
+      "sha256": "f144dd2b28c4b3f1fea3c1acc73135954e06ea75b11af70b3749b43b7dd48f65",
+      "file": "data/sources/html-pages/ebible-dra-nehemias/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NEH12.htm",
+      "sha256": "01cbfcc6459d4bb8f3d183292a363fc37ce8e587afee5deedf57b7dd8b6a1449",
+      "file": "data/sources/html-pages/ebible-dra-nehemias/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/NEH13.htm",
+      "sha256": "0f84051bd29d5ace9e1f72eac9a7b02603744f96683e9bd1a22cb8800d164f9e",
+      "file": "data/sources/html-pages/ebible-dra-nehemias/13.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 10529,
+    "unknown": 14,
+    "readRate": 0.9987,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Accus",
+    "Addon",
+    "Ahazi",
+    "Amassai",
+    "Amsi",
+    "Anaia",
+    "Anan",
+    "Anania",
+    "Ania",
+    "Araia",
+    "Arem",
+    "Asnaa",
+    "Athaias",
+    "Azanias",
+    "Azaricam",
+    "Azboc",
+    "Aziam",
+    "Azreel",
+    "Baninu",
+    "Bannui",
+    "Bavai",
+    "Begoai",
+    "Begoia",
+    "Belgia",
+    "Belsam",
+    "Benni",
+    "Besloth",
+    "Besodia",
+    "Bethacharam",
+    "Bethazmoth",
+    "Bethphaleth",
+    "Celai",
+    "Celita",
+    "Celtia",
+    "Chanani",
+    "Colaia",
+    "Darcon",
+    "Delaia",
+    "Echaia",
+    "Enadad",
+    "Etheel",
+    "Eziel",
+    "Gabaonite",
+    "Galalai",
+    "Gaspha",
+    "Gebbai",
+    "Gezem",
+    "Habia",
+    "Haccus",
+    "Hachelai",
+    "Hagaba",
+    "Hanadad",
+    "Hanni",
+    "Haromaph",
+    "Hasbadana",
+    "Hasebna",
+    "Hasebnia",
+    "Hasebonia",
+    "Hasem",
+    "Hazia",
+    "Hazir",
+    "Helchias",
+    "Helci",
+    "Helcia",
+    "Hezechias",
+    "Hezecia",
+    "Isaia",
+    "Jadon",
+    "Jahala",
+    "Jeddel",
+    "Jeddua",
+    "Jezraia",
+    "Jodaia",
+    "Maai",
+    "Maazia",
+    "Madia",
+    "Malalai",
+    "Maraia",
+    "Masia",
+    "Mechmas",
+    "Megphias",
+    "Melcias",
+    "Meltias",
+    "Merezebel",
+    "Mesezebel",
+    "Mesizabel",
+    "Mespharath",
+    "Metabeel",
+    "Michea",
+    "Milicho",
+    "Moadia",
+    "Mochona",
+    "Nahamani",
+    "Nebai",
+    "Neballat",
+    "Nephussim",
+    "Nethuphati",
+    "Noadias",
+    "Nob",
+    "Odia",
+    "Phalea",
+    "Phalel",
+    "Pharida",
+    "Phashur",
+    "Phelelia",
+    "Phelti",
+    "Pheltia",
+    "Raamias",
+    "Sabathai",
+    "Sarebia",
+    "Sarebias",
+    "Sebnia",
+    "Selemia",
+    "Seleph",
+    "Selmai",
+    "Senua",
+    "Sephtai",
+    "Siaa",
+    "Siaha",
+    "Sobec",
+    "Soha",
+    "Sophereth",
+    "Sothai",
+    "Tebbaoth",
+    "Telmela",
+    "Uria",
+    "Zanoa",
+    "Zebedei",
+    "Zethu",
+    "father’s",
+    "goldsmith’s",
+    "leftest",
+    "seep",
+    "threwest"
+  ],
+  "readGateConfirmedNames": {
+    "rule": "proper names the read gate does not know, printed in the dated scan's OCR of this book (owner decision, December 19, 2026)",
+    "rateBeforeConfirmation": 0.9873,
+    "unknownBeforeConfirmation": 134,
+    "confirmedOccurrences": 120,
+    "confirmedNames": [
+      "Accus",
+      "Addon",
+      "Ahazi",
+      "Amsi",
+      "Anaia",
+      "Anan",
+      "Ania",
+      "Araia",
+      "Arem",
+      "Asnaa",
+      "Athaias",
+      "Azanias",
+      "Azaricam",
+      "Azboc",
+      "Aziam",
+      "Azreel",
+      "Baninu",
+      "Bannui",
+      "Bavai",
+      "Begoai",
+      "Begoia",
+      "Belgia",
+      "Belsam",
+      "Benni",
+      "Besloth",
+      "Besodia",
+      "Bethacharam",
+      "Bethazmoth",
+      "Bethphaleth",
+      "Celai",
+      "Celita",
+      "Celtia",
+      "Colaia",
+      "Darcon",
+      "Delaia",
+      "Echaia",
+      "Enadad",
+      "Etheel",
+      "Eziel",
+      "Gabaonite",
+      "Galalai",
+      "Gaspha",
+      "Gebbai",
+      "Gezem",
+      "Habia",
+      "Haccus",
+      "Hachelai",
+      "Hagaba",
+      "Hanadad",
+      "Hanni",
+      "Hasbadana",
+      "Hasebna",
+      "Hasebnia",
+      "Hasebonia",
+      "Hasem",
+      "Hazia",
+      "Hazir",
+      "Helci",
+      "Helcia",
+      "Hezecia",
+      "Isaia",
+      "Jadon",
+      "Jahala",
+      "Jeddel",
+      "Jezraia",
+      "Jodaia",
+      "Maai",
+      "Maazia",
+      "Madia",
+      "Malalai",
+      "Maraia",
+      "Masia",
+      "Mechmas",
+      "Megphias",
+      "Melcias",
+      "Meltias",
+      "Merezebel",
+      "Mesezebel",
+      "Mespharath",
+      "Metabeel",
+      "Michea",
+      "Milicho",
+      "Mochona",
+      "Nahamani",
+      "Nebai",
+      "Neballat",
+      "Nephussim",
+      "Nethuphati",
+      "Noadias",
+      "Nob",
+      "Odia",
+      "Phalea",
+      "Phalel",
+      "Pharida",
+      "Phashur",
+      "Phelelia",
+      "Phelti",
+      "Pheltia",
+      "Raamias",
+      "Sabathai",
+      "Sarebia",
+      "Sarebias",
+      "Sebnia",
+      "Selemia",
+      "Seleph",
+      "Selmai",
+      "Senua",
+      "Sephtai",
+      "Siaa",
+      "Siaha",
+      "Sobec",
+      "Soha",
+      "Sophereth",
+      "Sothai",
+      "Tebbaoth",
+      "Telmela",
+      "Uria",
+      "Zanoa",
+      "Zebedei",
+      "Zethu"
+    ]
+  },
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "BOOK OF NEHEMIAS, WHICH IS CALLED THE SECOND OF ESDRAS.",
+      "to": "BOOK OF TOBIAS.",
+      "words": 11738,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 10946,
+    "scanWords": 11738,
+    "matchedWords": 10504,
+    "agreement": 0.9596,
+    "sampleDifferences": [
+      {
+        "source": "the book of nehemiah",
+        "scan": "book of nehemias"
+      },
+      {
+        "source": "the book of nehemiah nehemiah 1 1 the words of",
+        "scan": "book of nehemias which is called the second of"
+      },
+      {
+        "source": "the son of helchias and it came",
+        "scan": "the son of hel jl chias and it came"
+      },
+      {
+        "source": "captivity and concerning jerusalem 3 and they",
+        "scan": "captivity and concerning je rusalem 3 and they"
+      },
+      {
+        "source": "they that have remained and are left",
+        "scan": "they that have re mained and are left"
+      },
+      {
+        "source": "left of the captivity there in the",
+        "scan": "left of the c tivity there in the"
+      },
+      {
+        "source": "great affliction and reproach and the wall",
+        "scan": "great affliction and re proach and the wall"
+      },
+      {
+        "source": "heard these words i sat down and",
+        "scan": "heard these words 1 sat down and"
+      },
+      {
+        "source": "heaven 5 and i said i beseech",
+        "scan": "heaven 5 and 1 said i beseech"
+      },
+      {
+        "source": "heaven strong great and terrible who keepest",
+        "scan": "heaven strong great ana terrible who keepest"
+      },
+      {
+        "source": "thy servants and i confess the sins",
+        "scan": "thy servants and 1 confess the sins"
+      },
+      {
+        "source": "thy commandments and ceremonies and judgments which",
+        "scan": "thy commandments and cere monies and judgments which"
+      },
+      {
+        "source": "which thou hast commanded thy servant moses",
+        "scan": "which thou hast com manded thy servant moses"
+      },
+      {
+        "source": "word that thou commandedst to moses thy",
+        "scan": "word that thou com mandest to moses thy"
+      },
+      {
+        "source": "twentieth year of artaxerxes the king that",
+        "scan": "twentieth year of artax erxes the king that"
+      },
+      {
+        "source": "thou dost not appear to be sick",
+        "scan": "thou dost not ap pear to be sick"
+      },
+      {
+        "source": "god of heaven 5 and i said",
+        "scan": "god of heaven 6 and i said"
+      },
+      {
+        "source": "time 7 and i said to the",
+        "scan": "time 7 and 1 said to the"
+      },
+      {
+        "source": "me over till i come into judea",
+        "scan": "me over till 1 come into judea"
+      },
+      {
+        "source": "king gave me according to the good",
+        "scan": "king gave me ac cording to the good"
+      },
+      {
+        "source": "me 9 and i came to the",
+        "scan": "me 9 and 1 came to the"
+      },
+      {
+        "source": "horsemen 10 and sanaballat the horonite and tobias",
+        "scan": "horsemen 10 and sanaballatthe horonite and tobias"
+      },
+      {
+        "source": "prosperity of the children of israel 11",
+        "scan": "prosperity of the chil dren of israel 11"
+      },
+      {
+        "source": "in the night i and some few",
+        "scan": "in the night 1 and some few"
+      },
+      {
+        "source": "to do in jerusalem and there was",
+        "scan": "to do in jeru salem and there was"
+      },
+      {
+        "source": "beast with me but the beast that",
+        "scan": "beast with me hut the beast that"
+      },
+      {
+        "source": "the beast that i rode upon 13",
+        "scan": "the beast that 1 rode upon 13"
+      },
+      {
+        "source": "and before the dragon fountain and to",
+        "scan": "and before the dr on fountain and to"
+      },
+      {
+        "source": "dung gate and i viewed the wall",
+        "scan": "dung gate and 1 viewed the wall"
+      },
+      {
+        "source": "gate of the fountain and to the",
+        "scan": "gate of the foun tain and to the"
+      },
+      {
+        "source": "night by the torrent and viewed the",
+        "scan": "night by the tor rent and viewed the"
+      },
+      {
+        "source": "went or what i did neither had",
+        "scan": "went or what 1 did neither had"
+      },
+      {
+        "source": "gates thereof are consumed with fire come",
+        "scan": "gates thereof are con sumed with fire come"
+      },
+      {
+        "source": "reproach 18 and i shewed them how",
+        "scan": "reproach 18 and 1 shewed them how"
+      },
+      {
+        "source": "the horonite and tobias the servant the",
+        "scan": "the horonite and to bias the servant the"
+      },
+      {
+        "source": "king 20 and i answered them and",
+        "scan": "king 20 and 1 answered them and"
+      },
+      {
+        "source": "nor justice nor remembrance in jerusalem nehemiah",
+        "scan": "nor justice nor re membrance in jerusalem chap"
+      },
+      {
+        "source": "3 1 then eliasib the high priest",
+        "scan": "the builders then veliaslb the high priest"
+      },
+      {
+        "source": "doors thereof and tire locks and the",
+        "scan": "doors thereof and the locks and the"
+      },
+      {
+        "source": "to them built marimuth the son of",
+        "scan": "to them built maiimuth the son of"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "4981dd75f564fdaa9a760b903f5deede2a2f26760b9aa706618b5385d2c45f81",
+  "bytes": 58638,
+  "checked": "2026-12-19"
+}

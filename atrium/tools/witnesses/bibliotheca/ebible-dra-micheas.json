@@ -1,0 +1,261 @@
+{
+  "id": "ebible-dra-micheas",
+  "kind": "public-domain-text",
+  "title": "The Prophecy of Micheas (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/MIC01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Book of\nMicah\n\nMicah 1\n\n1 The word of the Lord that came to Micheas the Morasthite, in the days of Joathan, Achaz, and Ezechias, kings of Juda: which he saw concerning Samaria and Jerusalem.\n\n2 Hear, all ye people: and let the earth give ear, and all that is therein: and let the Lord God be a witness to you, the Lord from his holy temple.\n\n3 For behold the Lord will come forth out of his place: and he will come down, and will tread upon the high places of the earth.\n\n4 And the mountains shall be melted under him: and the valleys shall be cleft, as wax before the fire, and as waters that run down a steep place.\n\n5 For the wickedness of Jacob is all this, and for the sins of the house of Israel. What is the wickedness of Jacob? is it not Samaria? and what are the high places of Juda? are they not Jerusalem?\n\n6 And I will make Samaria as a heap of stones in the field when a vineyard is planted: and I will bring down the stones thereof into the valley, and will lay her foundations bare.\n\n7 And all her graven things shall be cut in pieces, and all her wages shall be burnt with fire, and I will bring to destruction all her idols: for they were gathered together of the hire of a harlot, and unto the hire of a harlot they shall return.\n\n8 Therefore will I lament and howl: I will go stripped and naked: I will make a wailing like the dragons, and a mourning like the ostriches.\n\n9 Because her wound is desperate, because it is come even to Juda, it hath touched the gate of my people ",
+  "sourceFileSha256": "7260250bc500df06165ce7f1270f1791e2ff2ce942c23b49cbb7005272919152",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/MIC01.htm",
+      "sha256": "9746f1c8bc6491aed6d177b2b7cc5c9418ba29d8b1b8b69c33eef7c32ed6e89f",
+      "file": "data/sources/html-pages/ebible-dra-micheas/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MIC02.htm",
+      "sha256": "155f70f1957d67de6c1d6afe57555b0259b95206736ad8e76a4592ea30d92c6a",
+      "file": "data/sources/html-pages/ebible-dra-micheas/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MIC03.htm",
+      "sha256": "15e3202000865774111f4b69581a6a0615c2686d28c8cdf5e19290d96169ad36",
+      "file": "data/sources/html-pages/ebible-dra-micheas/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MIC04.htm",
+      "sha256": "64cbd5df4325324a88661cb195160c50efbbca2972d856a179d1a3d1aa275e27",
+      "file": "data/sources/html-pages/ebible-dra-micheas/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MIC05.htm",
+      "sha256": "3946762d637fb6399a78c1772ce93fc74bc69cea496e1b44565e9313682fb01f",
+      "file": "data/sources/html-pages/ebible-dra-micheas/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MIC06.htm",
+      "sha256": "dc3a62b19fd787e5d3b0570dfd72208d8470a9714b92026da324de04c3b985c5",
+      "file": "data/sources/html-pages/ebible-dra-micheas/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/MIC07.htm",
+      "sha256": "3c3bc6dc4dcf96af8d33052349b6fa563843497f5ce5759ce2f44246b61c6a15",
+      "file": "data/sources/html-pages/ebible-dra-micheas/07.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 3210,
+    "unknown": 12,
+    "readRate": 0.9963,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Amri",
+    "Balach",
+    "Lachis",
+    "Maresa",
+    "Morasthite",
+    "Nemrod",
+    "Odollam",
+    "firstripe",
+    "gleaneth",
+    "hunteth",
+    "man’s",
+    "tarrieth"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "PHOPHECY OF MICHEAS.",
+      "to": "PROPHECY OF NAHUM.",
+      "words": 4897,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 3321,
+    "scanWords": 4897,
+    "matchedWords": 3229,
+    "agreement": 0.9723,
+    "sampleDifferences": [
+      {
+        "source": "the book of micah micah",
+        "scan": "town in the tribe of juda was"
+      },
+      {
+        "source": "concerning samaria and jerusalem 2 hear all",
+        "scan": "concerning samaria and jeru salem 2 hear all"
+      },
+      {
+        "source": "the mountains shall be melted under him",
+        "scan": "the mountains shall he melted un der"
+      },
+      {
+        "source": "shall be melted under him and the",
+        "scan": "shall he melted un der him and the"
+      },
+      {
+        "source": "is it not samaria and what are",
+        "scan": "is it not sama ria and what are"
+      },
+      {
+        "source": "a heap of stones in the field when",
+        "scan": "a heap of itonesin the field when"
+      },
+      {
+        "source": "howl i will go stripped and naked i",
+        "scan": "howl i will o stript and naked i"
+      },
+      {
+        "source": "will make a wailing like the dragons",
+        "scan": "will make a wail ing like the dragons"
+      },
+      {
+        "source": "house of dust sprinkle yourselves with dust",
+        "scan": "house of dust sprinwe yourselves with dust"
+      },
+      {
+        "source": "dwelleth in the confines the house adjoining",
+        "scan": "dwelleth in the con fines the house adjourning"
+      },
+      {
+        "source": "confines the house adjoining shall receive mourning",
+        "scan": "fines the house adjourning shall receive mourning"
+      },
+      {
+        "source": "the gate of jerusalem 13 a tumult",
+        "scan": "the gate of jerusa lem 13 a tumult"
+      },
+      {
+        "source": "it is the beginning of sin to",
+        "scan": "it is the begin ning of sin to"
+      },
+      {
+        "source": "for thy delicate children enlarge thy baldness",
+        "scan": "for thy delicate chiidren enlarge thy baldness"
+      },
+      {
+        "source": "that which is unprofitable and work evil",
+        "scan": "that which is un profitable and work evil"
+      },
+      {
+        "source": "houses they have forcibly taken away and",
+        "scan": "houses they have forci bly taken away and"
+      },
+      {
+        "source": "be sung with melody by them that",
+        "scan": "be sung with me lody by them that"
+      },
+      {
+        "source": "he depart from me whereas he is",
+        "scan": "he depart from ms whereas he is"
+      },
+      {
+        "source": "spirit and that i rather spoke a",
+        "scan": "spirit and that 1 rather spoke a"
+      },
+      {
+        "source": "spoke a lie i will let drop",
+        "scan": "spoke a lie 1 will let drop"
+      },
+      {
+        "source": "wine and of drunkenness and it shall",
+        "scan": "wine and of drunk enness and it shall"
+      },
+      {
+        "source": "shall drop 12 i will assemble and",
+        "scan": "shall drop 12 1 will assemble and"
+      },
+      {
+        "source": "together as a flock in the fold",
+        "scan": "together as a hock in the fold"
+      },
+      {
+        "source": "midst of the sheepcotes they shall make",
+        "scan": "midst of the sheepcots they shall make"
+      },
+      {
+        "source": "multitude of men 13 for he shall",
+        "scan": "multitude of men 12 for he shall"
+      },
+      {
+        "source": "flayed their skin from off them and",
+        "scan": "flayed their skin frorri off them and"
+      },
+      {
+        "source": "as they have behaved wickedly in their",
+        "scan": "as they have be haved wickedly in their"
+      },
+      {
+        "source": "you instead of divination and the sun",
+        "scan": "you instead of di vination and the sun"
+      },
+      {
+        "source": "unto jacob his wickedness and to israel",
+        "scan": "unto jacob his wicked ness and to israel"
+      },
+      {
+        "source": "the top of mountains and high above",
+        "scan": "the top of moun tains and high above"
+      },
+      {
+        "source": "up to the mountain of the lord",
+        "scan": "up to the moun tain of the lord"
+      },
+      {
+        "source": "teach us of his ways and we",
+        "scan": "teach us of hig ways and we"
+      },
+      {
+        "source": "judge among many people and rebuke strong",
+        "scan": "judge among many peo ple and rebuke strong"
+      },
+      {
+        "source": "their swords into ploughshares and their spears",
+        "scan": "their swords into plough shares and their spears"
+      },
+      {
+        "source": "had cast out i will gather up",
+        "scan": "had cast out 1 will gather up"
+      },
+      {
+        "source": "hath gathered them together as the hay",
+        "scan": "hath gathered them to gether as the hay"
+      },
+      {
+        "source": "and thy hoofs i will make brass",
+        "scan": "and thy hoofs 1 will make brass"
+      },
+      {
+        "source": "laid waste o daughter of the robber",
+        "scan": "laid waste o daugh ter of the robber"
+      },
+      {
+        "source": "of israel 2 and thou bethlehem ephrata",
+        "scan": "of israel 2 vand thou bethlehem ephrata"
+      },
+      {
+        "source": "shall be cut off 10 and it",
+        "scan": "shall be cut fif 10 and it"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "3377a6cd3f9e840937504e33061c2038ffdc7d7ff3d9fec52859b73788e27ffe",
+  "bytes": 17718,
+  "checked": "2026-12-18"
+}

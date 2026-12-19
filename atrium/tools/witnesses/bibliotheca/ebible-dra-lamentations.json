@@ -1,0 +1,241 @@
+{
+  "id": "ebible-dra-lamentations",
+  "kind": "public-domain-text",
+  "title": "The Lamentations of Jeremias (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/LAM01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The\nLamentations\nof Jeremiah\n\nLamentations 1\n\n1 Aleph. How doth the city sit solitary that was full of people! how is the mistress of the Gentiles become as a widow: the princes of provinces made tributary!\n\n2 Beth. Weeping she hath wept in the night, and her tears are on her cheeks: there is none to comfort her among all them that were dear to her: all her friends have despised her, and are become her enemies.\n\n3 Ghimel. Juda hath removed her dwelling place because of her affliction, and the greatness of her bondage: she hath dwelt among the nations, and she hath found no rest: all her persecutors have taken her in the midst of straits.\n\n4 Daleth. The ways of Sion mourn, because there are none that come to the solemn feast: all her gates are broken down: her priests sigh: her virgins are in affliction, and she is oppressed with bitterness.\n\n5 He. Her adversaries are become her lords, her enemies are enriched: because the Lord hath spoken against her for the multitude of her iniquities: her children are led into captivity: before the face of the oppressor.\n\n6 Vau. And from the daughter of Sion all her beauty is departed: her princes are become like rams that find no pastures: and they are gone away without strength before the face of the pursuer.\n\n7 Zain. Jerusalem hath remembered the days of her affliction, and prevarication of all her desirable things which she had from the days of old, when her people fell in the enemy’s hand, and there was no helper: the enemies have seen",
+  "sourceFileSha256": "40dafc44b5aab6b7e40ca77ef438e0f099bb2f14a58c0b41550e1270182c8fe7",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/LAM01.htm",
+      "sha256": "dbcc2f41c297d2d6a069fbce5dd7848b3676cb99776d8caa47c5136c03400417",
+      "file": "data/sources/html-pages/ebible-dra-lamentations/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LAM02.htm",
+      "sha256": "3b8a3acde7d7d49254482346601ad703b6c495feab2fb080f799daefb744002f",
+      "file": "data/sources/html-pages/ebible-dra-lamentations/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LAM03.htm",
+      "sha256": "52b2df78266a04c0433d79140f15f195f362455bec24a7637b2eee7c1ed739ff",
+      "file": "data/sources/html-pages/ebible-dra-lamentations/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LAM04.htm",
+      "sha256": "a9ebb9b7e83d8178a9eff7b83a4bbc781c369a4987364d8ecb054907bbc81d75",
+      "file": "data/sources/html-pages/ebible-dra-lamentations/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LAM05.htm",
+      "sha256": "90052c6db08448018958fba7bcf887becf82e399fde31aadd499b0fab2551821",
+      "file": "data/sources/html-pages/ebible-dra-lamentations/05.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 3653,
+    "unknown": 2,
+    "readRate": 0.9995,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "enemy’s",
+    "potter’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "LAMENTATIONS OF JEREMIAS.",
+      "to": "PROPHECY OF BARUCH.",
+      "words": 4125,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 3812,
+    "scanWords": 4125,
+    "matchedWords": 3656,
+    "agreement": 0.9591,
+    "sampleDifferences": [
+      {
+        "source": "the lamentations of jeremiah",
+        "scan": "lamentations of jeremias"
+      },
+      {
+        "source": "full of people how is the mistress",
+        "scan": "full of people hoio is the mistress"
+      },
+      {
+        "source": "in the night and her tears are on",
+        "scan": "in the night andher tears areonher cheeks"
+      },
+      {
+        "source": "and her tears are on her cheeks there is",
+        "scan": "night andher tears areonher cheeks there is"
+      },
+      {
+        "source": "all them that were dear to her",
+        "scan": "all them that w e dear to her"
+      },
+      {
+        "source": "her friends have despised her and are",
+        "scan": "her friends have de spised her and are"
+      },
+      {
+        "source": "hath removed her dwelling place because of",
+        "scan": "hath removed her dwell ing place because of"
+      },
+      {
+        "source": "of sion mourn because there are none",
+        "scan": "of sion mourn be cause there are none"
+      },
+      {
+        "source": "bitterness 5 he her adversaries are become her lords her enemies",
+        "scan": "bitterness 5 he heradversariesarebecomeher lords her enemies"
+      },
+      {
+        "source": "strength before the face of the pursuer",
+        "scan": "strength before the faee of the pursuer"
+      },
+      {
+        "source": "the pursuer 7 zain jerusalem hath remembered",
+        "scan": "the pursuer 7 zai7i jerusalem hath remembered"
+      },
+      {
+        "source": "her sabbaths 8 heth jerusalem hath grievously",
+        "scan": "chap ii 8 beth jerusalem hath grievously"
+      },
+      {
+        "source": "unstable all that honoured her have despised",
+        "scan": "unstable all that ho lou ed her have despised"
+      },
+      {
+        "source": "turned backward 9 teth her filthiness is",
+        "scan": "turned backward 9 tith her filthiness is"
+      },
+      {
+        "source": "remembered her end she is wonderfully cast",
+        "scan": "remembered her end siie is wonderfully cast"
+      },
+      {
+        "source": "not having a comforter behold o lord",
+        "scan": "not having a com forter behold p lord"
+      },
+      {
+        "source": "a comforter behold o lord my affliction",
+        "scan": "com forter behold p lord my affliction"
+      },
+      {
+        "source": "lord my affliction because the enemy is",
+        "scan": "lord my affliction be cause the enemy is"
+      },
+      {
+        "source": "given all their precious things for food",
+        "scan": "given all their precioi things for food"
+      },
+      {
+        "source": "sorrow like to my sorrow for he",
+        "scan": "sorrow like to ray sorrow for he"
+      },
+      {
+        "source": "day of his fierce anger 13 mem from",
+        "scan": "day of his tigrcg tin gr 13 mem from"
+      },
+      {
+        "source": "hath sent fire into my bones and",
+        "scan": "hath sent fire in to my bones and"
+      },
+      {
+        "source": "day long 14 nun the yoke of",
+        "scan": "day long 14 amm the yoke of"
+      },
+      {
+        "source": "hath trodden the winepress for the virgin",
+        "scan": "hath trodden the wine press for the virgin"
+      },
+      {
+        "source": "virgin daughter of juda 16 ain therefore",
+        "scan": "virgin daughter of ju da 16 ain therefore"
+      },
+      {
+        "source": "water because the comforter the relief of",
+        "scan": "water because the com forter the relief of"
+      },
+      {
+        "source": "the relief of my soul is far",
+        "scan": "the relief of ray soul is far"
+      },
+      {
+        "source": "is as a menstruous woman among them",
+        "scan": "is as a men struous woman among them"
+      },
+      {
+        "source": "for i have provoked his mouth to",
+        "scan": "for i have pro voked his mouth to"
+      },
+      {
+        "source": "my sorrow my virgins and my young",
+        "scan": "my sorrow my yirgins and mv young"
+      },
+      {
+        "source": "my virgins and my young men are",
+        "scan": "my yirgins and mv young men are"
+      },
+      {
+        "source": "captivity 19 coph i called for my",
+        "scan": "captivity 19 coph 1 called for my"
+      },
+      {
+        "source": "their souls 20 res behold o lord",
+        "scan": "their souls 20 lies behold o lord"
+      },
+      {
+        "source": "i am in distress my bowels are",
+        "scan": "i am in dis tress my bowels are"
+      },
+      {
+        "source": "within me for i am full of",
+        "scan": "within me for 1 am full of"
+      },
+      {
+        "source": "heart is sorrowful lamentations 2 1 aleph how hath",
+        "scan": "heart is sorrowful a jeiem chap ii aleph tt ow"
+      },
+      {
+        "source": "2 1 aleph how hath the lord",
+        "scan": "chap ii aleph tt ow hath the lord"
+      },
+      {
+        "source": "not remembered his footstool in the day",
+        "scan": "not remembered his foot stool in the day"
+      },
+      {
+        "source": "hath cast down headlong and hath not",
+        "scan": "hath cast down head long and hath not"
+      },
+      {
+        "source": "all that was beautiful in jacob he",
+        "scan": "all that was beau tiful in jacob he"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "4944029170ec28ebc2c92701aff5bee22b418e0ac0dd354c5b6216ed27dba3d3",
+  "bytes": 20747,
+  "checked": "2026-12-18"
+}

@@ -1,0 +1,261 @@
+{
+  "id": "ebible-dra-canticle",
+  "kind": "public-domain-text",
+  "title": "The Canticle of Canticles (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/SNG01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Song of Solomon\n\nSong of Solomon 1\n\n1 Let him kiss me with the kiss of his mouth: for thy breasts are better than wine,\n\n2 Smelling sweet of the best ointments. Thy name is as oil poured out: therefore young maidens have loved thee.\n\n3 Draw me: we will run after thee to the odour of thy ointments. The king hath brought me into his storerooms: we will be glad and rejoice in thee, remembering thy breasts more than wine: the righteous love thee.\n\n4 I am black but beautiful, O ye daughters of Jerusalem, as the tents of Cedar, as the curtains of Solomon.\n\n5 Do not consider me that I am brown, because the sun hath altered my colour: the sons of my mother have fought against me, they have made me the keeper in the vineyards: my vineyard I have not kept.\n\n6 Shew me, O thou whom my soul loveth, where thou feedest, where thou liest in the midday, lest I begin to wander after the flocks of thy companions.\n\n7 If thou know not thyself, O fairest among women, go forth, and follow after the steps of the flocks, and feed thy kids beside the tents of the shepherds.\n\n8 To my company of horsemen, in Pharao’s chariots, have I likened thee, O my love.\n\n9 Thy cheeks are beautiful as the turtledove’s, thy neck as jewels.\n\n10 We will make thee chains of gold, inlaid with silver.\n\n11 While the king was at his repose, my spikenard sent forth the odour thereof.\n\n12 A bundle of myrrh is my beloved to me, he shall abide between my breasts.\n\n13 A cluster of cypress my love is to me, in the vineyards o",
+  "sourceFileSha256": "61ebb654a9fc6ac4b3ada1b9656fa3757738c93985c89cb6ae2895abacd9f4b8",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/SNG01.htm",
+      "sha256": "3c93a3b06832efd32ce88b7f533794dc9a07fa0d999d127efc55af3235c27c4b",
+      "file": "data/sources/html-pages/ebible-dra-canticle/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/SNG02.htm",
+      "sha256": "a7416843f44ebeeaeadc01fbe45b5e2b1c2aa82ee54ca09722ddfb0ac422a01b",
+      "file": "data/sources/html-pages/ebible-dra-canticle/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/SNG03.htm",
+      "sha256": "2caa7040466c65fd124282ca7fb8d351805f38ac10f954eae0d380ceaed459d7",
+      "file": "data/sources/html-pages/ebible-dra-canticle/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/SNG04.htm",
+      "sha256": "f6dbbadb41635847824168ad86bcb0095923581391882f957b9b08ceb9985a7a",
+      "file": "data/sources/html-pages/ebible-dra-canticle/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/SNG05.htm",
+      "sha256": "27c52f15ed849b742d39d4abaa249798501ae2610865b900692dbd4c15086207",
+      "file": "data/sources/html-pages/ebible-dra-canticle/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/SNG06.htm",
+      "sha256": "7ecbd5db8d6d50b5470c0b3ea9594db959291257aae8c7b1ccba017f48cfe796",
+      "file": "data/sources/html-pages/ebible-dra-canticle/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/SNG07.htm",
+      "sha256": "8504ab5b65c43cf9c46d4fc8421cd9019999383e3edd509d87ffae6cba730825",
+      "file": "data/sources/html-pages/ebible-dra-canticle/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/SNG08.htm",
+      "sha256": "a148cd45e21701b0ed25cae81534f9a0040e7bec742dfabe7df13008f0c0effe",
+      "file": "data/sources/html-pages/ebible-dra-canticle/08.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 2658,
+    "unknown": 7,
+    "readRate": 0.9974,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Amana",
+    "Pharao’s",
+    "Sanir",
+    "fishpools",
+    "man’s",
+    "prince’s",
+    "turtledove’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "CANTICLE OF CANTICLES. This",
+      "to": "BOOK OF WISDOM.",
+      "words": 4155,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 2782,
+    "scanWords": 4155,
+    "matchedWords": 2646,
+    "agreement": 0.9511,
+    "sampleDifferences": [
+      {
+        "source": "the song of solomon song",
+        "scan": "is called the canticle of canticles that"
+      },
+      {
+        "source": "poured out therefore young maidens have loved",
+        "scan": "poured out therefore yom maidens have loved"
+      },
+      {
+        "source": "me into his storerooms we will be",
+        "scan": "me into his store rooms we will be"
+      },
+      {
+        "source": "we will be glad and rejoice in",
+        "scan": "we will be lad and rejoice in"
+      },
+      {
+        "source": "thee remembering thy breasts more than wine",
+        "scan": "thee remembering thy reasts more than wine"
+      },
+      {
+        "source": "love thee 4 i am black but beautiful",
+        "scan": "love thee 4 lam black but beautiful"
+      },
+      {
+        "source": "keeper in the vineyards my vineyard i",
+        "scan": "keeper in the vine yards my vineyard i"
+      },
+      {
+        "source": "liest in the midday lest i begin",
+        "scan": "liest in the mid day lest i begin"
+      },
+      {
+        "source": "of horsemen in pharaos chariots have i",
+        "scan": "of horsemen in ph araos chariots have i"
+      },
+      {
+        "source": "beautiful as the turtledoves thy neck as",
+        "scan": "beautiful as the turtle doves thy neck as"
+      },
+      {
+        "source": "chains of gold inlaid with silver 11",
+        "scan": "chains of gold in laid with silver 11"
+      },
+      {
+        "source": "a cluster of cypress my love is",
+        "scan": "a cluster of cyprus my love is"
+      },
+      {
+        "source": "shadow whom i desired and his fruit",
+        "scan": "shadow whom i de sired and his fruit"
+      },
+      {
+        "source": "ye daughters of jerusalem by the roes",
+        "scan": "ye daughters of jerusa lem by the roes"
+      },
+      {
+        "source": "upon the mountains skipping over the hills",
+        "scan": "upon the mountains skip ping over the hills"
+      },
+      {
+        "source": "dove in the clefts of the rock",
+        "scan": "dove in the clifts of the rock"
+      },
+      {
+        "source": "thy voice is sweet and thy face",
+        "scan": "thy voice is swcet and thy face"
+      },
+      {
+        "source": "thy face comely 15 catch us the",
+        "scan": "thy face comely 16 catch us the"
+      },
+      {
+        "source": "to him who feedeth among the lilies",
+        "scan": "to him who feodeth among the lilies"
+      },
+      {
+        "source": "bether song of solomon 3 1 in my bed by",
+        "scan": "the glory of his hwnaniig n my bed by"
+      },
+      {
+        "source": "the watchmen who keep the city found",
+        "scan": "the watchmen who kept the city found"
+      },
+      {
+        "source": "that bore me 5 i adjure you",
+        "scan": "that bore me 6 i adjure you"
+      },
+      {
+        "source": "jerusalem by the roes and the harts",
+        "scan": "jerusalem by the rocs and the harts"
+      },
+      {
+        "source": "10 the pillars thereof he made of silver",
+        "scan": "10 the pillars thereoi ho made of silver"
+      },
+      {
+        "source": "11 go forth ye daughters of sion",
+        "scan": "11 go forth ve daughters of sion"
+      },
+      {
+        "source": "day of his espousals and in the",
+        "scan": "day of his espou sals and in the"
+      },
+      {
+        "source": "of his heart song of solomon 4",
+        "scan": "of his heart chap iv christ sets forth thegmees of his spouse"
+      },
+      {
+        "source": "what is hid within thy hair is",
+        "scan": "what is hid w ithin thy hair is"
+      },
+      {
+        "source": "hid within 4 thy neck is as",
+        "scan": "hid within 4 thjr neck is as"
+      },
+      {
+        "source": "of david which is built with bulwarks",
+        "scan": "of david which 18 built with bulwarks"
+      },
+      {
+        "source": "of valiant men 5 thy two breasts",
+        "scan": "of valiant men 6 thy two breasts"
+      },
+      {
+        "source": "which feed among the lilies 6 till",
+        "scan": "which feed among lilies 6 till"
+      },
+      {
+        "source": "art all fair o my love and",
+        "scan": "art all fair 0 my love and"
+      },
+      {
+        "source": "heart my sister my spouse thou hast",
+        "scan": "heart my sister mt spouse thouha3twounded my"
+      },
+      {
+        "source": "sister my spouse thou hast wounded my heart with",
+        "scan": "sister mt spouse thouha3twounded my heart with"
+      },
+      {
+        "source": "of thy ointments above all aromatical spices",
+        "scan": "of thy ointments abbve all aromatical spices"
+      },
+      {
+        "source": "is a garden enclosed a garden enclosed",
+        "scan": "is a garden enclos ed a garden enclosed"
+      },
+      {
+        "source": "a paradise of pomegranates with the fruits",
+        "scan": "a paradise of pomegra nates with the fruits"
+      },
+      {
+        "source": "of the orchard cypress with spikenard 14",
+        "scan": "of the orchard cyprus with spikenard 14"
+      },
+      {
+        "source": "the chief perfumes 15 the fountain of",
+        "scan": "the chief perfumes 16 the fountain of"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "49c73d31354cb37b6c6f269c15bbd944125a2e391ff2a27177376331eaab2f5e",
+  "bytes": 14984,
+  "checked": "2026-12-18"
+}

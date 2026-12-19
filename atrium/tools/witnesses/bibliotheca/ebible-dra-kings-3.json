@@ -1,0 +1,404 @@
+{
+  "id": "ebible-dra-kings-3",
+  "kind": "public-domain-text",
+  "title": "The Third Book of Kings (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/1KI01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The First Book of Kings\n\n1 Kings 1\n\n1 Now king David was old, and advanced in years: and when he was covered with clothes, he was not warm.\n\n2 His servants therefore said to him: Let us seek for our lord the king, a young virgin, and let her stand before the king, and cherish him, and sleep in his bosom, and warm our lord the king.\n\n3 So they sought a beautiful young woman in all the coasts of Israel, and they found Abisag a Sunamitess, and brought her to the king.\n\n4 And the damsel was exceeding beautiful, and she slept with the king: and served him, but the king did not know her.\n\n5 And Adonias the son of Haggith exalted himself, saying: I will be king. And he made himself chariots and horsemen, and fifty men to run before him.\n\n6 Neither did his father rebuke him at any time, saying: Why hast thou done this? And he also was very beautiful, the next in birth after Absalom.\n\n7 And he conferred with Joab the son of Sarvia, and with Abiathar the priest, who furthered Adonias’s side.\n\n8 But Sadoc the priest, and Banaias the son of Joiada, and Nathan the prophet, and Semei, and Rei, and the strength of David’s army was not with Adonias.\n\n9 And Adonias having slain rams and calves, and all fat cattle by the stone of Zoheleth, which was near the fountain Rogel, invited all his brethren the king’s sons, and all the men of Juda, the king’s servants:\n\n10 But Nathan the prophet, and Banaias, and all the valiant men, and Solomon his brother, he invited not.\n\n11 And Nathan said to Beths",
+  "sourceFileSha256": "9d6976e038710f4c4631d927722e2901efa3894c8da69ee5e364a804c079877d",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/1KI01.htm",
+      "sha256": "8eb39a0de8a117f5fdade6491c0dc0472d1bb8af33a57459c5b7852a4567816f",
+      "file": "data/sources/html-pages/ebible-dra-kings-3/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1KI02.htm",
+      "sha256": "4c74fda015132e739348444eaebf1969562a448665155d3fdba3205aab01c9c0",
+      "file": "data/sources/html-pages/ebible-dra-kings-3/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1KI03.htm",
+      "sha256": "4d9d256866152a08be2776e58aa08b3c34e7fa976a5c5b2318f57d2e2f6bd7fe",
+      "file": "data/sources/html-pages/ebible-dra-kings-3/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1KI04.htm",
+      "sha256": "263a497a739ad7cac0ef771da4181821788ed64aeb23f8428f3f178183eeafd3",
+      "file": "data/sources/html-pages/ebible-dra-kings-3/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1KI05.htm",
+      "sha256": "5cc58b0131e5d5b519a86fbbb9e34baece44bde0352cb58f8d9abffa1fe461f0",
+      "file": "data/sources/html-pages/ebible-dra-kings-3/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1KI06.htm",
+      "sha256": "fef2e632f204221b8f5c770c7aeb26cacb8133b4e8e015324b77550c40e5526c",
+      "file": "data/sources/html-pages/ebible-dra-kings-3/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1KI07.htm",
+      "sha256": "9728a643407331294b25579170c40dce1ccb03c36e51d3993e7602f4ccbfe69e",
+      "file": "data/sources/html-pages/ebible-dra-kings-3/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1KI08.htm",
+      "sha256": "1730278a15efce56337dd805bd9497dc4ae102414353de7e251757b82abb2d58",
+      "file": "data/sources/html-pages/ebible-dra-kings-3/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1KI09.htm",
+      "sha256": "1f5b6128272a99b19f61d04b53f653507df821272745353e55449c8463c0e802",
+      "file": "data/sources/html-pages/ebible-dra-kings-3/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1KI10.htm",
+      "sha256": "dc28f8e5cf6a6f65467dcc118e7db7b3c7025a1f51f3d379b8d5e5b88aed7147",
+      "file": "data/sources/html-pages/ebible-dra-kings-3/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1KI11.htm",
+      "sha256": "88a38e28f5cb2869f02b2d70f15f136ac1915c1e41673780ac7e3718510a5394",
+      "file": "data/sources/html-pages/ebible-dra-kings-3/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1KI12.htm",
+      "sha256": "e2c13225fcbf74c4003516c6f4bb88af295f5ec1b7fcc3bfc913548029c6589b",
+      "file": "data/sources/html-pages/ebible-dra-kings-3/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1KI13.htm",
+      "sha256": "89241d4142760456861b58f45a33d99d13b7b87f31122fc06c54b7c17ae2040f",
+      "file": "data/sources/html-pages/ebible-dra-kings-3/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1KI14.htm",
+      "sha256": "d00de0af3d87a841c81f89c7bd1ae482bdf3c4166010aa0d48c1754359a8f6af",
+      "file": "data/sources/html-pages/ebible-dra-kings-3/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1KI15.htm",
+      "sha256": "448091a683c25ead09393df8588b5a0c99ba4c31a851139b98ff53075c5bde8e",
+      "file": "data/sources/html-pages/ebible-dra-kings-3/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1KI16.htm",
+      "sha256": "6d20482be3afb597774df2a85307654cfd670fd9697306a6cb3ab37d0998c4c8",
+      "file": "data/sources/html-pages/ebible-dra-kings-3/16.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1KI17.htm",
+      "sha256": "cd18ab22560d494c888f4548ec7ac5a8f93446e5f37af5efcbee4f12d6b23d1c",
+      "file": "data/sources/html-pages/ebible-dra-kings-3/17.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1KI18.htm",
+      "sha256": "5410029256ebac0fbd5d249615677467b1e2a229030501621d40bca0daf5ed8c",
+      "file": "data/sources/html-pages/ebible-dra-kings-3/18.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1KI19.htm",
+      "sha256": "1d874e296df494c1226504573c4e0d3d1b6e451e3b391fc4d1814d84bbaf6aca",
+      "file": "data/sources/html-pages/ebible-dra-kings-3/19.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1KI20.htm",
+      "sha256": "6542a89b031332ef3f44977329811b1aedec936a2a5d70ac8de07abb307cfdab",
+      "file": "data/sources/html-pages/ebible-dra-kings-3/20.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1KI21.htm",
+      "sha256": "153f95f7929d10cba583a4b067dc726ae191c7231ed0655d73dc0cb461d7f70f",
+      "file": "data/sources/html-pages/ebible-dra-kings-3/21.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1KI22.htm",
+      "sha256": "7ea3d126362e16f857ee0eb4b464fd3a5fd79178cdbed671506e44be7040e216",
+      "file": "data/sources/html-pages/ebible-dra-kings-3/22.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 24364,
+    "unknown": 80,
+    "readRate": 0.9967,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Abda",
+    "Abeldomum",
+    "Abelmehula",
+    "Abelmeula",
+    "Achab’s",
+    "Adonias’s",
+    "Ahia",
+    "Ahion",
+    "Ahisar",
+    "Ailath",
+    "Arsa",
+    "Aruboth",
+    "Azuba",
+    "Baalath",
+    "Baloth",
+    "Bana",
+    "Basemath",
+    "Benabinadab",
+    "Bendecar",
+    "Bengaber",
+    "Benhesed",
+    "Benhur",
+    "Bethanan",
+    "Cenneroth",
+    "Chabul",
+    "Chalcol",
+    "Deli",
+    "Dorda",
+    "Eliada",
+    "Elihoreph",
+    "Elon",
+    "Ethanim",
+    "Ethbaal",
+    "Ezrahite",
+    "Gaber",
+    "Gazan",
+    "Giblians",
+    "Heman",
+    "Heser",
+    "Hezion",
+    "Hiel",
+    "Husi",
+    "Jecmaan",
+    "Jeroboam’s",
+    "Jezabel’s",
+    "Manaim",
+    "Namsi",
+    "Nephath",
+    "Palmira",
+    "Pharue",
+    "Razon",
+    "Salai",
+    "Sareda",
+    "Sartham",
+    "Sarthana",
+    "Sarua",
+    "Segub",
+    "Sisa",
+    "Tabremon",
+    "Tapheth",
+    "Thaphsa",
+    "Zabud",
+    "Zoheleth",
+    "answeredst",
+    "batties",
+    "brother’s",
+    "chamfered",
+    "citterns",
+    "cracknels",
+    "day’s",
+    "handbreadth",
+    "intergraven",
+    "letter’s",
+    "man’s",
+    "men’s",
+    "name’s",
+    "servant’s",
+    "suborn",
+    "troublest",
+    "woman’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "THIED BOOK OF KINGS.",
+      "to": "FOURTH BOOK OF KINGS.",
+      "words": 28805,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 25225,
+    "scanWords": 28805,
+    "matchedWords": 24466,
+    "agreement": 0.9699,
+    "sampleDifferences": [
+      {
+        "source": "the first book of kings",
+        "scan": "thied book of kings"
+      },
+      {
+        "source": "damsel was exceeding beautiful and she slept",
+        "scan": "damsel was exceeding beauti ful and she slept"
+      },
+      {
+        "source": "not know her 5 and adonias the",
+        "scan": "not know her 6 and adonias the"
+      },
+      {
+        "source": "run before him 6 neither did his",
+        "scan": "run before him fi neither did his"
+      },
+      {
+        "source": "the stone of zoheleth which was near",
+        "scan": "the stone of zo heleth which was near"
+      },
+      {
+        "source": "the prophet and banaias and all the",
+        "scan": "the prophet and bananias and all the"
+      },
+      {
+        "source": "of thy son solomon 13 go and",
+        "scan": "of thy son solo mon 13 go and"
+      },
+      {
+        "source": "he shall sit on my throne why",
+        "scan": "he shall sit in my throne why"
+      },
+      {
+        "source": "bowed herself and worshipped the king and",
+        "scan": "bowed herself and wor shipped the king and"
+      },
+      {
+        "source": "but solomon thy servant he invited not",
+        "scan": "but solomon thy ser vant he invited not"
+      },
+      {
+        "source": "his fathers that i and my son",
+        "scan": "his fathers that 1 and my son"
+      },
+      {
+        "source": "the king saying nathan the prophet is",
+        "scan": "the king saying na than the prophet is"
+      },
+      {
+        "source": "is gone down today and hath killed",
+        "scan": "is gone down to day and hath killed"
+      },
+      {
+        "source": "and abiathar the priest and they are",
+        "scan": "and abiathar the riest and they are"
+      },
+      {
+        "source": "eating and drinking before him and saying",
+        "scan": "eating and drinking efore him and saying"
+      },
+      {
+        "source": "save king adonias 26 but me thy",
+        "scan": "save king adonias 2g but me thy"
+      },
+      {
+        "source": "told me thy servant who should sit",
+        "scan": "told me thy ser vant who should sit"
+      },
+      {
+        "source": "the god of israel saying solomon thy",
+        "scan": "the god of isiael saying solomon thy"
+      },
+      {
+        "source": "the prophet and banaias the son of",
+        "scan": "the prophet and ba naias the son of"
+      },
+      {
+        "source": "set my son solomon upon my mule",
+        "scan": "set my son solo mon upon ray mule"
+      },
+      {
+        "source": "son solomon upon my mule and bring",
+        "scan": "solo mon upon ray mule and bring"
+      },
+      {
+        "source": "there king over israel and you shall",
+        "scan": "there king over is rael and you shall"
+      },
+      {
+        "source": "my stead and i will appoint him",
+        "scan": "my stead and 1 will appoint him"
+      },
+      {
+        "source": "israel and over juda 36 and banaias",
+        "scan": "israel and over j uda 36 and banaias"
+      },
+      {
+        "source": "oil out of the tabernacle and anointed",
+        "scan": "oil out of tlie tabernacle and anointed"
+      },
+      {
+        "source": "tabernacle and anointed solomon and they sounded",
+        "scan": "tabernacle and anointed so lomon and they sounded"
+      },
+      {
+        "source": "pipes and rejoiced with a great joy",
+        "scan": "pipes and rejoiced w ith a great joy"
+      },
+      {
+        "source": "all that were invited by him heard",
+        "scan": "all that were in vited by him heard"
+      },
+      {
+        "source": "king 44 and hath sent with him",
+        "scan": "king 44 and iiath sent with him"
+      },
+      {
+        "source": "and nathan the prophet have anointed him",
+        "scan": "and nathan the pxophet have anointed him"
+      },
+      {
+        "source": "48 and he said blessed be the",
+        "scan": "48 and he s id blessed be the"
+      },
+      {
+        "source": "told solomon saying behold adonias fearing king",
+        "scan": "told solomon saying be hold adonias fearing king"
+      },
+      {
+        "source": "he charged his son solomon saying 2",
+        "scan": "he charged his sou solomon saying 2"
+      },
+      {
+        "source": "may confirm his words which he hath",
+        "scan": "may confirm his word s which he hath"
+      },
+      {
+        "source": "son of ner and to amasa the son",
+        "scan": "son of ner andto amasa the son"
+      },
+      {
+        "source": "the sons of berzellai the galaadite and",
+        "scan": "the sons of ber 1 ellai the galaadite and"
+      },
+      {
+        "source": "met me when i fled from the",
+        "scan": "met me when 1 fled from the"
+      },
+      {
+        "source": "meet me when i passed over the",
+        "scan": "meet me when 1 passed over the"
+      },
+      {
+        "source": "passed over the jordan and i swore",
+        "scan": "passed over the 1 iordan and 1 swore"
+      },
+      {
+        "source": "the jordan and i swore to him",
+        "scan": "1 iordan and 1 swore to him"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "e62ba5404eb0480bc206b0ab79bf43d33b11d55eed5e91b2ffae764e44ed2021",
+  "bytes": 129298,
+  "checked": "2026-12-19"
+}

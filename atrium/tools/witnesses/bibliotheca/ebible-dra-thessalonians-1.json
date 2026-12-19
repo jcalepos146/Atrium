@@ -1,0 +1,243 @@
+{
+  "id": "ebible-dra-thessalonians-1",
+  "kind": "public-domain-text",
+  "title": "The First Epistle of St. Paul to the Thessalonians (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/1TH01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "Paul’s First Letter to the Thessalonians\n\n1 Thessalonians 1\n\n1 Paul and Sylvanus and Timothy: to the church of the Thessalonians, in God the Father, and in the Lord Jesus Christ.\n\n2 Grace be to you and peace. We give thanks to God always for you all; making a remembrance of you in our prayers without ceasing,\n\n3 Being mindful of the work of your faith, and labour, and charity, and of the enduring of the hope of our Lord Jesus Christ before God and our Father:\n\n4 Knowing, brethren beloved of God, your election:\n\n5 For our gospel hath not been unto you in word only, but in power also, and in the Holy Ghost, and in much fulness, as you know what manner of men we have been among you for your sakes.\n\n6 And you became followers of us, and of the Lord; receiving the word in much tribulation, with joy of the Holy Ghost:\n\n7 So that you were made a pattern to all that believe in Macedonia and in Achaia.\n\n8 For from you was spread abroad the word of the Lord, not only in Macedonia, and in Achaia, but also in every place, your faith which is towards God, is gone forth, so that we need not to speak any thing.\n\n9 For they themselves relate of us, what manner of entering in we had unto you; and how you turned to God from idols, to serve the living and true God.\n\n10 And to wait for his Son from heaven (whom he raised up from the dead,) Jesus, who hath delivered us from the wrath to come.\n\n1 Thessalonians 2\n\n1 For yourselves know, brethren, our entrance in unto you, that it was not in vain:\n\n",
+  "sourceFileSha256": "5cd1fb8ddb28662debd7fb8d13c81926adce270688f8f8d3cbbb13f167d67170",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/1TH01.htm",
+      "sha256": "43cef36fc665b9a23044bf7d53090945d89412923bdf2f047054b16b9cc031d2",
+      "file": "data/sources/html-pages/ebible-dra-thessalonians-1/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1TH02.htm",
+      "sha256": "78dabe374cc8e867cc6b55f1cf1bca9c846d2142b440747160a802128782d1db",
+      "file": "data/sources/html-pages/ebible-dra-thessalonians-1/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1TH03.htm",
+      "sha256": "1d5b247c66b6ee7de53ab96d7816f1116092381bdb741a8e0f3d510a6bb94f50",
+      "file": "data/sources/html-pages/ebible-dra-thessalonians-1/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1TH04.htm",
+      "sha256": "3c15db9e5ae62c03d64fd0d07054b5a825cde57e71a8e24931a219091af85e54",
+      "file": "data/sources/html-pages/ebible-dra-thessalonians-1/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1TH05.htm",
+      "sha256": "32a28cae274b2905d0c9f438f7f682b32c1278c14b6797bc61db70562617e19f",
+      "file": "data/sources/html-pages/ebible-dra-thessalonians-1/05.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 1871,
+    "unknown": 4,
+    "readRate": 0.9979,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Paul’s",
+    "coutrymen",
+    "man’s",
+    "work’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "PIRST EPISTLE OP ST. PAUL TO THE THESSALONIANS.",
+      "to": "SECOND EPISTLE OF ST. PAUL TO THE THESSALONIANS.",
+      "words": 2385,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 1969,
+    "scanWords": 2385,
+    "matchedWords": 1895,
+    "agreement": 0.9624,
+    "sampleDifferences": [
+      {
+        "source": "pauls first letter to the thessalonians",
+        "scan": "pirst epistle op st paul to the thessalonians"
+      },
+      {
+        "source": "the lord jesus christ 2 grace be",
+        "scan": "the lord jesus chbist 2 grace be"
+      },
+      {
+        "source": "our lord jesus christ before god and",
+        "scan": "our lord jesus chkist before god and"
+      },
+      {
+        "source": "word in much tribulation with joy of",
+        "scan": "word in much tri bulation with joy of"
+      },
+      {
+        "source": "all that believe in macedonia and in",
+        "scan": "all that believe m macedonia and in"
+      },
+      {
+        "source": "faith which is towards god is gone",
+        "scan": "faith which is towaids god is gone"
+      },
+      {
+        "source": "us from the wrath to come 1",
+        "scan": "us from the wiath to come chap"
+      },
+      {
+        "source": "know brethren our entrance in unto you",
+        "scan": "know brethren our en 1 trance in unto you"
+      },
+      {
+        "source": "might have been burdensome to you as",
+        "scan": "might have been burden some to you as"
+      },
+      {
+        "source": "the apostles of christ but we became",
+        "scan": "the apostles of chbist but we became"
+      },
+      {
+        "source": "we would gladly impart unto you not",
+        "scan": "we would gladly im art unto you not"
+      },
+      {
+        "source": "gospel of god but also our own",
+        "scan": "gospel of god ut also our own"
+      },
+      {
+        "source": "become most dear unto us 9 for",
+        "scan": "become most dear imto us 9 for"
+      },
+      {
+        "source": "in what manner entreating and comforting you",
+        "scan": "in what manner entreat ing and comforting you"
+      },
+      {
+        "source": "13 therefore we also give thanks to",
+        "scan": "13 therefore we al o give thanks to"
+      },
+      {
+        "source": "brethren are become followers of the churches",
+        "scan": "brethren are become follow ers of the churches"
+      },
+      {
+        "source": "in judea in christ jesus for you",
+        "scan": "in judea in chbist jesus for you"
+      },
+      {
+        "source": "from your own coutrymen even as they",
+        "scan": "from your own covidtrymen even as they"
+      },
+      {
+        "source": "our lord jesus christ at his coming",
+        "scan": "our lord jesus chbist at his coming"
+      },
+      {
+        "source": "at his coming 20 for you are",
+        "scan": "at his coming 29 for you are"
+      },
+      {
+        "source": "joy 1 thessalonians 3 1 for which cause forbearing",
+        "scan": "for the thessalonians or which cause forbearing"
+      },
+      {
+        "source": "we thought it good to remain at",
+        "scan": "we thought it go od to remain at"
+      },
+      {
+        "source": "the gospel of christ to confirm you",
+        "scan": "the gospel of chkist to confirm you"
+      },
+      {
+        "source": "exhort you concerning your faith 3 that",
+        "scan": "exhort you concerning yo ur faith 3 that"
+      },
+      {
+        "source": "3 that no man should be moved",
+        "scan": "3 that no nmn should be moved"
+      },
+      {
+        "source": "we should suffer tribulations as also it",
+        "scan": "we should suffer tribula tions as also ic"
+      },
+      {
+        "source": "tribulations as also it is come to",
+        "scan": "tions as also ic is come to"
+      },
+      {
+        "source": "and you know 5 for this cause",
+        "scan": "and you know 6 for this cause"
+      },
+      {
+        "source": "your faith lest perhaps he that tempteth",
+        "scan": "your faith lest per haps he that tempteth"
+      },
+      {
+        "source": "face and may accomplish those things that",
+        "scan": "face and may accom plish those things that"
+      },
+      {
+        "source": "our lord jesus christ direct our way",
+        "scan": "our lord jesus chbist direct our way"
+      },
+      {
+        "source": "our lord jesus christ with all his",
+        "scan": "our lord jesus chbist with all his"
+      },
+      {
+        "source": "you have received from us how you",
+        "scan": "you have received of us how you"
+      },
+      {
+        "source": "his vessel in sanctification and honour 5",
+        "scan": "his vessel in santification and i honour"
+      },
+      {
+        "source": "that no man overreach nor circumvent his",
+        "scan": "that no man over reach nor cir cumvent"
+      },
+      {
+        "source": "man overreach nor circumvent his brother in",
+        "scan": "over reach nor cir cumvent his brother in"
+      },
+      {
+        "source": "called us unto uncleanness but unto sanctification",
+        "scan": "called us unto un cleanness but unto sanctification"
+      },
+      {
+        "source": "the charity of brotherhood we have no",
+        "scan": "the charity of brother hood we have no"
+      },
+      {
+        "source": "hands as we commanded you and that",
+        "scan": "hands as we com manded you and that"
+      },
+      {
+        "source": "are alive who remain unto the coming",
+        "scan": "are alive who re main unto the coming"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "419214ae7784f833e7e8fd673b40aaba9470e5839d54ae40eab4f234a3e50309",
+  "bytes": 11156,
+  "checked": "2026-12-19"
+}

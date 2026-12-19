@@ -1,0 +1,303 @@
+{
+  "id": "ebible-dra-tobias",
+  "kind": "public-domain-text",
+  "title": "The Book of Tobias (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/TOB01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "TOBIT\n\nTobit 1\n\n1 Tobias of the tribe and city of Nephtali, (which is in the upper parts of Galilee above Naasson, beyond the way that leadeth to the west, having on the right hand the city of Sephet,)\n\n2 When he was made captive in the days of Salmanasar king of the Assyrians, even in his captivity, forsook not the way of truth,\n\n3 But every day gave all he could get to his brethren his fellow captives, that were of his kindred.\n\n4 And when he was younger than any of the tribe of Nephtali, yet did he no childish thing in his work.\n\n5 Moreover when all went to the golden calves which Jeroboam king of Israel had made, he alone fled the company of all,\n\n6 And went to Jerusalem to the temple of the Lord, and there adored the Lord God of Israel, offering faithfully all his firstfruits, and his tithes,\n\n7 So that in the third year he gave all his tithes to the proselytes, and strangers.\n\n8 These and such like things did he observe when but a boy according to the law of God.\n\n9 But when he was a man, he took to wife Anna of his own tribe, and had a son by her, whom he called after his own name,\n\n10 And from his infancy he taught him to fear God, and to abstain from all sin.\n\n11 And when by the captivity he with his wife and his son and all his tribe was come to the city of Ninive,\n\n12 (When all ate of the meats of the Gentiles) he kept his soul and never was defiled with their meats.\n\n13 And because he was mindful of the Lord with all his heart, God gave him favour in the sight of ",
+  "sourceFileSha256": "7ae23d50260e95606bdbbc9428901210e5415847344ed009ce4a76c7adce6871",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/TOB01.htm",
+      "sha256": "1e13e880d8d2922e63f66b5b8e7971ff63f0a9874f3ddb96f5601ad6b44ae42f",
+      "file": "data/sources/html-pages/ebible-dra-tobias/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/TOB02.htm",
+      "sha256": "8f36ff8e8e2bfaf05c595628cb6a65a1fe9c95de39656cef2b1a7533522569c5",
+      "file": "data/sources/html-pages/ebible-dra-tobias/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/TOB03.htm",
+      "sha256": "460234296692f8a203026c5548c862a6885a25685a703ecc37176c1ff573cc10",
+      "file": "data/sources/html-pages/ebible-dra-tobias/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/TOB04.htm",
+      "sha256": "8fbf4f64dd9355e296cf9e62641bc7b38935d6816e866b288ae30233a6e3f954",
+      "file": "data/sources/html-pages/ebible-dra-tobias/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/TOB05.htm",
+      "sha256": "811e36ce94274d450925c634bfc05260c431a734dfa364e2f41c31d264f4aa49",
+      "file": "data/sources/html-pages/ebible-dra-tobias/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/TOB06.htm",
+      "sha256": "76b8b6bf53f45696da6e48a88f25baa5b394658b9d440588ad0a292292ff62e1",
+      "file": "data/sources/html-pages/ebible-dra-tobias/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/TOB07.htm",
+      "sha256": "6eabbbaaff312f548f146188d67a7053227106dc647ad747d6a72c08ad80fe2d",
+      "file": "data/sources/html-pages/ebible-dra-tobias/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/TOB08.htm",
+      "sha256": "63fb912b59346dce86f808eb8ee7025aff5a6d06a4435e2479e03031003bf4ef",
+      "file": "data/sources/html-pages/ebible-dra-tobias/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/TOB09.htm",
+      "sha256": "69f79e94835f40d5948c616334f6c4971e942a5483465e5c3b8698b8c00ec4db",
+      "file": "data/sources/html-pages/ebible-dra-tobias/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/TOB10.htm",
+      "sha256": "13dbc132b472bb74fd5cbb4144d9cc5853d628fcd1fef1b258a13d44e9751f85",
+      "file": "data/sources/html-pages/ebible-dra-tobias/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/TOB11.htm",
+      "sha256": "46d3798b4eac7935317f34e5e7e755be64c2c141302b43c2abf96ee4924809dd",
+      "file": "data/sources/html-pages/ebible-dra-tobias/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/TOB12.htm",
+      "sha256": "af3ca96e884cdd8f2573c0407156bd67aa23baab1162bb05f75920c090a30a49",
+      "file": "data/sources/html-pages/ebible-dra-tobias/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/TOB13.htm",
+      "sha256": "8f64acf22d47613cd815e196b80b983b233e509507b533129df52f98d90a0d52",
+      "file": "data/sources/html-pages/ebible-dra-tobias/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/TOB14.htm",
+      "sha256": "f330332621940b7d2ceb0970524648384532ca6f90812b37a0177f409f25ed59",
+      "file": "data/sources/html-pages/ebible-dra-tobias/14.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 7039,
+    "unknown": 19,
+    "readRate": 0.9973,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Asmodeus",
+    "Ecbatana",
+    "Naasson",
+    "Nabath",
+    "Sephet",
+    "Tobias’s",
+    "angel’s",
+    "buriedst",
+    "captiveof",
+    "carriest",
+    "hirest",
+    "inquirest",
+    "irreprehensibly",
+    "menservants",
+    "numbereth",
+    "storest",
+    "swallow’s",
+    "wife’s",
+    "womenservants"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "BOOK OF TOBIAS.",
+      "to": "BOOK OF JUDITH.",
+      "words": 8379,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 7351,
+    "scanWords": 8379,
+    "matchedWords": 7100,
+    "agreement": 0.9659,
+    "sampleDifferences": [
+      {
+        "source": "tobit tobit 1 1 tobias of the",
+        "scan": "book of tobias this book"
+      },
+      {
+        "source": "and city of nephtali which is in",
+        "scan": "and city of neph jl thali which is hi"
+      },
+      {
+        "source": "nephtali which is in the upper parts",
+        "scan": "thali which is hi the upper parts"
+      },
+      {
+        "source": "made he alone fled the company of",
+        "scan": "made he alone tied the company of"
+      },
+      {
+        "source": "faithfully all his firstfruits and his tithes",
+        "scan": "faithfully all his first fruits and his tithes"
+      },
+      {
+        "source": "things did he observe when but a",
+        "scan": "things did he ob serve when but a"
+      },
+      {
+        "source": "12 when all ate of the meats",
+        "scan": "12 when all eat of the meats"
+      },
+      {
+        "source": "meats of the gentiles he kept his",
+        "scan": "meats of the gen tiles he kept his"
+      },
+      {
+        "source": "god gave him favour in the sight",
+        "scan": "god gave him fa vour in the sight"
+      },
+      {
+        "source": "leave to go whithersoever he would with",
+        "scan": "leave to go whither soever he would with"
+      },
+      {
+        "source": "gave them wholesome admonitions 16 and when he",
+        "scan": "gave them wholesome admo nitions 1 and when he"
+      },
+      {
+        "source": "was come to rages a city of",
+        "scan": "was come to ra es a city of"
+      },
+      {
+        "source": "among all his kindred and comforted them",
+        "scan": "among all his kin dred and comforted them"
+      },
+      {
+        "source": "the king he commanded him to be",
+        "scan": "the king he com manded him to be"
+      },
+      {
+        "source": "good dinner was prepared in tobiass house",
+        "scan": "good dinner was pre pared in tobiases house"
+      },
+      {
+        "source": "was prepared in tobiass house 2 he",
+        "scan": "pre pared in tobiases house 2 he"
+      },
+      {
+        "source": "bury him cautiously 5 and when he",
+        "scan": "bury him cautiously 6 and when he"
+      },
+      {
+        "source": "the body he ate bread with mourning",
+        "scan": "the body he eat bread with mourning"
+      },
+      {
+        "source": "into lamentation and mourning 7 so when",
+        "scan": "into lamentation and moimning 7 so when"
+      },
+      {
+        "source": "neighbours blamed him saying once already commandment",
+        "scan": "neighbours blamed him say ing once already commandment"
+      },
+      {
+        "source": "house and at midnight buried them 10",
+        "scan": "house and at mid night buried them 10"
+      },
+      {
+        "source": "it happened one day that being wearied",
+        "scan": "it happened one daj that being wearied"
+      },
+      {
+        "source": "the lord therefore permitted to happen to",
+        "scan": "the lord therefore per mitted to happen to"
+      },
+      {
+        "source": "job 13 for whereas he had always",
+        "scan": "job 13 for vyhereas he had always"
+      },
+      {
+        "source": "and kept his commandments he repined not",
+        "scan": "and kept his command ments he repined not"
+      },
+      {
+        "source": "life saying 16 where is thy hope",
+        "scan": "it is 16 ns here is thy hope"
+      },
+      {
+        "source": "for which thou gavest alms and buriedst",
+        "scan": "for which thou gav est alms and buriedst"
+      },
+      {
+        "source": "the children of the saints and look",
+        "scan": "the children of saints and look"
+      },
+      {
+        "source": "her hands 20 whereby it came to",
+        "scan": "her hands 20 wliereby it came to"
+      },
+      {
+        "source": "pass that she received a young kid",
+        "scan": "pass that she re ceived a young kid"
+      },
+      {
+        "source": "husband heard it bleating he said take",
+        "scan": "husband heard it bleat ing he said take"
+      },
+      {
+        "source": "neither remember my offenses nor those of",
+        "scan": "neither remember my offences nor those of"
+      },
+      {
+        "source": "not obeyed thy commandments therefore are we",
+        "scan": "not obeyed thy command ments therefore are we"
+      },
+      {
+        "source": "great are thy judgments because we have",
+        "scan": "great are thy judg ments because we have"
+      },
+      {
+        "source": "have not walked sincerely before thee 6",
+        "scan": "have not walked sincere ly before thee 6"
+      },
+      {
+        "source": "spirit to be received in peace for",
+        "scan": "spirit to be re ceived in peace for"
+      },
+      {
+        "source": "thee upon the earth thou murderer of",
+        "scan": "thee upon the eaith thou murderer of"
+      },
+      {
+        "source": "as thou hast already killed seven husbands",
+        "scan": "as thou hast al ready killed seven husbands"
+      },
+      {
+        "source": "for three days and three nights did",
+        "scan": "for three days aiid three nights did"
+      },
+      {
+        "source": "deliver her from this reproach 12 and",
+        "scan": "deliver her from tliis reproach 12 and"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "4f694a156a6872ec819ee8a4cf60f23b0d1236594f5e3b9d61edd7988b3bac7f",
+  "bytes": 38046,
+  "checked": "2026-12-18"
+}

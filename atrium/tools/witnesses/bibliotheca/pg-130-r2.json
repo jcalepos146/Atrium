@@ -1,0 +1,38 @@
+{
+  "id": "pg-130-r2",
+  "kind": "public-domain-text",
+  "title": "Orthodoxy",
+  "author": "G. K. Chesterton",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/orthodoxy0000ches",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-130-r2",
+  "derivedFrom": {
+    "edition": "pg-130",
+    "text": "data/texts/pg-130.txt",
+    "sha256": "ec525c93afddb05465bf6fa0af8f873078b8e42a2a24f9b999582994f054fdf2",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "ec525c93afddb05465bf6fa0af8f873078b8e42a2a24f9b999582994f054fdf2",
+  "iaWitness": {
+    "identifier": "orthodoxy0000ches",
+    "url": "https://archive.org/details/orthodoxy0000ches",
+    "year": 1909,
+    "publisher": "New York; London: John Lane Company; John Lane, The Bodley Head, 1909",
+    "ocrSha256": "ca0bbf1beef0b7280112a4abb0fec1ca4033be7a2ce0b724e521fb7f01097ca1",
+    "titlePageLeaf": "n6",
+    "printingNote": "New York; London: John Lane Company; John Lane, The Bodley Head, 1909. n7: Copyright 1908 by John Lane Company; The Plimpton Press"
+  },
+  "collation": {
+    "agreement": 0.9849,
+    "agreementHyphensJoined": 0.9977,
+    "sourceWords": 64104,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-130.json"
+  },
+  "sourceNotice": "This etext was proofread by Martin Ward and compared against a separate\ncopy scanned by Mike Perry.\n\n\n\nORTHODOXY\n\nby\n\nGILBERT K. CHESTERTON\n\n\n\n\n\n\n\nPREFACE\n\n\n     This book is meant to be a companion to \"Heretics,\" and to\nput the positive side in addition to the negative.  Many critics\ncomplained of the book called \"Heretics\" because it merely criticised\ncurrent philosophies without offering any alternative philosophy.\nThis book is an attempt to answer the challenge.  It is unavoidably\naffirmative and therefore unavoidably autobiographical.  The writer has\nbeen driven back upon somewhat the same difficulty as that which beset\nNewman in writing his Apologia; he has been forced to be egotistical\nonly in order to be sincere.  While everything else may be different\nthe motive in both cases is the same.  It is the purpose of the writer\nto attempt an explanation, not of whether the Christian Faith can\nbe believed, but of how he personally has come to believe it.\nThe book is therefore arranged upon the positive principle of a riddle\nand its answer.  It deals first with all the writer's own solitary\nand sincere speculations and then with all the startling style in\nwhich they were all suddenly satisfied by the Christian Theology.\nThe writer regards it as amounting to a convincing creed.  But if\nit is not that it is at least a repeated and surprising coincidence.\n\n                                           Gilbert K. Chesterton.\n\n\n\n\n\nCONTENTS\n\n\n   I.  Introduction in Defence of Everythi",
+  "removedFromBody": [],
+  "sha256": "fd75a04293dbbd4433f0367d130f333d88d67501e4ecdce312a5668a503ea2a1",
+  "bytes": 357020,
+  "checked": "2026-12-17"
+}

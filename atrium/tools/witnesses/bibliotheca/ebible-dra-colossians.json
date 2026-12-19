@@ -1,0 +1,237 @@
+{
+  "id": "ebible-dra-colossians",
+  "kind": "public-domain-text",
+  "title": "The Epistle of St. Paul to the Colossians (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/COL01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "Paul’s Letter to the Colossians\n\nColossians 1\n\n1 Paul, an apostle of Jesus Christ, by the will of God, and Timothy, a brother,\n\n2 To the saints and faithful brethren in Christ Jesus, who are at Colossa.\n\n3 Grace be to you and peace from God our Father, and from the Lord Jesus Christ. We give thanks to God, and the Father of our Lord Jesus Christ, praying always for you.\n\n4 Hearing your faith in Christ Jesus, and the love which you have towards all the saints.\n\n5 For the hope that is laid up for you in heaven, which you have heard in the word of the truth of the gospel,\n\n6 Which is come unto you, as also it is in the whole world, and bringeth forth fruit and groweth, even as it doth in you, since the day you heard and knew the grace of God in truth.\n\n7 As you learned of Epaphras, our most beloved fellow servant, who is for you a faithful minister of Christ Jesus;\n\n8 Who also hath manifested to us your love in the spirit.\n\n9 Therefore we also, from the day that we heard it, cease not to pray for you, and to beg that you may be filled with the knowledge of his will, in all wisdom, and spiritual understanding:\n\n10 That you may walk worthy of God, in all things pleasing; being fruitful in every good work, and increasing in the knowledge of God:\n\n11 Strengthened with all might, according to the power of his glory, in all patience and longsuffering with joy,\n\n12 Giving thanks to God the Father, who hath made us worthy to be partakers of the lot of the saints in light:\n\n13 Who hath d",
+  "sourceFileSha256": "dfbd3d2fdc55422314fb7de4f3c2e46387467c85807de6be7e7c30a43bd78639",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/COL01.htm",
+      "sha256": "84523ae40a5e691cccf6e8794719299e2c72ca67ab22bd194cdb1398a7d0ed0b",
+      "file": "data/sources/html-pages/ebible-dra-colossians/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/COL02.htm",
+      "sha256": "fc090652608879125b17e9368e7ec2c58754077293bd748bcd6e18d67c1389c2",
+      "file": "data/sources/html-pages/ebible-dra-colossians/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/COL03.htm",
+      "sha256": "3499d32fe25dad6d0d57e515bf2d341c809dcc4ba81d341b1f79b3beee5b9336",
+      "file": "data/sources/html-pages/ebible-dra-colossians/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/COL04.htm",
+      "sha256": "4e99ae080818286241b8b5aa05a8188b2360d19f31e1448800380fb4736601b6",
+      "file": "data/sources/html-pages/ebible-dra-colossians/04.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 2004,
+    "unknown": 3,
+    "readRate": 0.9985,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Barnabus",
+    "Colossa",
+    "Paul’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "EPISTLE OF ST. PAUL TO THE COLOSSIANS.",
+      "to": "PIRST EPISTLE OP ST. PAUL TO THE THESSALONIANS.",
+      "words": 3080,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 2103,
+    "scanWords": 3080,
+    "matchedWords": 2016,
+    "agreement": 0.9586,
+    "sampleDifferences": [
+      {
+        "source": "pauls letter to the colossians",
+        "scan": "epistle of st paul to the colossians"
+      },
+      {
+        "source": "faithful brethren in christ jesus who are",
+        "scan": "faithful brethren in ciiiii st jesus who are"
+      },
+      {
+        "source": "are at colossa 3 grace be to",
+        "scan": "are at colossa d grace be to"
+      },
+      {
+        "source": "jesus christ we give thanks to god",
+        "scan": "jesus christ we ive thanks to god"
+      },
+      {
+        "source": "of the gospel 6 which is come",
+        "scan": "of the gospel g which is come"
+      },
+      {
+        "source": "whole world and bringeth forth fruit and",
+        "scan": "whole world and brmgeth forth fruit and"
+      },
+      {
+        "source": "the day you heard and knew the",
+        "scan": "the day you heaid and knew the"
+      },
+      {
+        "source": "filled with the knowledge of his will",
+        "scan": "filled with the know ledge of his will"
+      },
+      {
+        "source": "all patience and longsuffering with joy 12",
+        "scan": "all patience and long suffering with joy 12"
+      },
+      {
+        "source": "the father who hath made us worthy",
+        "scan": "the father who nath made us worthy"
+      },
+      {
+        "source": "invisible god the firstborn of every creature",
+        "scan": "invisible god the first born of every creature"
+      },
+      {
+        "source": "of every creature 16 for in him",
+        "scan": "of every creature ig for in him"
+      },
+      {
+        "source": "or dominations or principalities or powers all",
+        "scan": "or dominations or prin cipalities or powers all"
+      },
+      {
+        "source": "the beginning the firstborn from the dead",
+        "scan": "the beginning the first born from the dead"
+      },
+      {
+        "source": "the father that all fullness should dwell 20",
+        "scan": "the father that ail fulness should dwell 20"
+      },
+      {
+        "source": "and unspotted and blameless before him 23",
+        "scan": "and unspotted and blamele ss before him 23"
+      },
+      {
+        "source": "creation that is under heaven whereof i",
+        "scan": "creation that is imder heaven whereof i"
+      },
+      {
+        "source": "made a minister according to the dispensation",
+        "scan": "made a minister accord ing to the dispensation"
+      },
+      {
+        "source": "that i may fulfill the word of",
+        "scan": "that i may fulfil the word of"
+      },
+      {
+        "source": "i labour striving according to his working",
+        "scan": "i labour striving accord ing to his working"
+      },
+      {
+        "source": "colossians 2 1 for i would have",
+        "scan": "from christ 1 or i would have"
+      },
+      {
+        "source": "you know what manner of care i",
+        "scan": "you know what man ner of care i"
+      },
+      {
+        "source": "that are at laodicea and whosoever have",
+        "scan": "that are at laocucea and whosoever have"
+      },
+      {
+        "source": "may be comforted being instructed in charity",
+        "scan": "may be comforted be ing instructed in charity"
+      },
+      {
+        "source": "understanding unto the knowledge of the mystery",
+        "scan": "understanding unto the know ledge of the mystery"
+      },
+      {
+        "source": "hid all the treasures of wisdom and",
+        "scan": "hid all the treasiues of wisdom and"
+      },
+      {
+        "source": "4 now this i say that no",
+        "scan": "4 now this 1 say that no"
+      },
+      {
+        "source": "loftiness of words 5 for though i",
+        "scan": "loftiness of words 6 for though i"
+      },
+      {
+        "source": "you rejoicing and beholding your order and",
+        "scan": "you rejoicing and behold ing your order and"
+      },
+      {
+        "source": "in him and confirmed in the faith",
+        "scan": "in him and confirm ed in the faith"
+      },
+      {
+        "source": "cheat you by philosophy and vain deceit",
+        "scan": "cheat you by phi losophy and vain deceit"
+      },
+      {
+        "source": "for in him dwelleth all the fulness",
+        "scan": "for in him dweueth all the fulness"
+      },
+      {
+        "source": "of the godhead corporeally 10 and you",
+        "scan": "of the godhead corporally 10 and you"
+      },
+      {
+        "source": "by hand in despoiling of the body",
+        "scan": "by hand in despoil ing of the body"
+      },
+      {
+        "source": "but in the circumcision of christ 12",
+        "scan": "but in the cir cumcision of christ 12"
+      },
+      {
+        "source": "the uncircumcision of your flesh he hath",
+        "scan": "the uncircumcision of the flesh he hath"
+      },
+      {
+        "source": "us which was contrary to us and",
+        "scan": "us which was con trary to us and"
+      },
+      {
+        "source": "and despoiling the principalities and powers he",
+        "scan": "and despoiling the piincipaiities and powers he"
+      },
+      {
+        "source": "over them in himself 16 let no",
+        "scan": "over them in him self 16 let no"
+      },
+      {
+        "source": "a shadow of things to come but",
+        "scan": "a shadow of tilings to come but"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "45ca80126132a52061741cdf4a5edacffbb4fe271ad9db85a136141e36a44908",
+  "bytes": 12046,
+  "checked": "2026-12-19"
+}

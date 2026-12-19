@@ -33,3 +33,23 @@ Add an actual launch link only after tests of meaningful workflows with the orig
 - App library study shelf: original Repetitio, Disputatio and Chronicon, assessment flags and notes; Scientia searches the public full-text index; Scriptorium/Archivum opens local PDF/text files and exports local notes. Browser storage differs from desktop filesystem archives, private index, synchronization, and EPUB/import database. Further parity is not claimed.
 - The staged releases unpack reviewed archives from numbered 256 KiB parts, validating complete and per-file hashes. No original private archive is published. Generated HTML is staged, not tracked as standalone index files.
 - CI `services.smoke.cjs` tests direct runtime routes while blocking all external origins. Optional third-party sources, live sessions and other remote enhancements cannot be expected to work with the external origin blocked. Do not claim live parity until CI and Pages deployment pass.
+
+## Bibliotheca corpus supplement (December 19, 2026)
+
+The native Atrium Bibliotheca catalog supplements the earlier source snapshot with public-domain texts
+from [upstream commit b9de275](https://github.com/BibliothecaCatholica/bibliotheca-catholica/commit/b9de27558585830321b0e7c490b2af88cdb13785).
+The supplement contains 79 new work records and 162 readable editions: 71 Douay-Rheims books, 73
+Clementine Vulgate reading texts, nine corrected/reissued English editions, and nine scan transcriptions.
+The existing IDs and bytes remain unchanged. The native app, search, and offline snapshot share the
+staged catalog and checked text files. Latin entries are separate reading editions, not a claim that the
+upstream verse-by-verse alignment UI has been ported.
+
+The catalog metadata is CC0. The texts retain original notices and their edition-specific US
+public-domain basis. The manifest pins each source record, text SHA-256, original upstream location,
+and witness printing; verbatim source records are retained under tools/witnesses/bibliotheca.
+Six same-ID checksum changes are recorded but not adopted, to preserve existing text bytes and notes.
+
+The retained Bibliotheca reading-room runtime links to the refreshed native corpus. Do not treat
+this as a wholesale upstream code merge: the December 17 AGPL code-license change, newer artwork,
+recordings, and the restricted name/look require separate review. This update does not change
+upstream hosting, DNS, licenses, private records, or publication workflows.

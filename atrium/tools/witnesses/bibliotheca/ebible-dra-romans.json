@@ -1,0 +1,314 @@
+{
+  "id": "ebible-dra-romans",
+  "kind": "public-domain-text",
+  "title": "The Epistle of St. Paul to the Romans (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/ROM01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "Paul’s Letter to the\nRomans\n\nRomans 1\n\n1 Paul, a servant of Jesus Christ, called to be an apostle, separated unto the gospel of God,\n\n2 Which he had promised before, by his prophets, in the holy scriptures,\n\n3 Concerning his Son, who was made to him of the seed of David, according to the flesh,\n\n4 Who was predestinated the Son of God in power, according to the spirit of sanctification, by the resurrection of our Lord Jesus Christ from the dead;\n\n5 By whom we have received grace and apostleship for obedience to the faith, in all nations, for his name;\n\n6 Among whom are you also the called of Jesus Christ:\n\n7 To all that are at Rome, the beloved of God, called to be saints. Grace to you, and peace from God our Father, and from the Lord Jesus Christ.\n\n8 First I give thanks to my God, through Jesus Christ, for you all, because your faith is spoken of in the whole world.\n\n9 For God is my witness, whom I serve in my spirit in the gospel of his Son, that without ceasing I make a commemoration of you;\n\n10 Always in my prayers making request, if by any means now at length I may have a prosperous journey, by the will of God, to come unto you.\n\n11 For I long to see you, that I may impart unto you some spiritual grace, to strengthen you:\n\n12 That is to say, that I may be comforted together in you, by that which is common to us both, your faith and mine.\n\n13 And I would not have you ignorant, brethren, that I have often purposed to come unto you, (and have been hindered hitherto,) that I ",
+  "sourceFileSha256": "32c883d3d8b44ffda8b5480e79c25a2a03e90dfcc0e16cdcaeddb94f434523c1",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/ROM01.htm",
+      "sha256": "360529cc0c16ed3fbc728ab1394a7567ca3f1a5dcb0eead3b0449e103b2b58c2",
+      "file": "data/sources/html-pages/ebible-dra-romans/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ROM02.htm",
+      "sha256": "fcd47942a34646b32c805e1f7fb30013d6f4014f93d0c0f23e6352e3154d933a",
+      "file": "data/sources/html-pages/ebible-dra-romans/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ROM03.htm",
+      "sha256": "03ea3a851d6d012de0b6aebd94988b0b0a01722b75544946239097259c2dd6eb",
+      "file": "data/sources/html-pages/ebible-dra-romans/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ROM04.htm",
+      "sha256": "662463b731b4d790f08e318b13e29d033ecc9932e0b4f11951a980efcd47619e",
+      "file": "data/sources/html-pages/ebible-dra-romans/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ROM05.htm",
+      "sha256": "f344073b51c8536eff5346fa6d7bac2decb45645f5cc55a93cdae2ee940d0058",
+      "file": "data/sources/html-pages/ebible-dra-romans/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ROM06.htm",
+      "sha256": "5babb76c7c6c4d74938f8c981fa4bf5d8c0de51d57b7ffd78bcfa558f01b91ed",
+      "file": "data/sources/html-pages/ebible-dra-romans/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ROM07.htm",
+      "sha256": "7b0eb66cbcdc4f9a6e3869ef2d85fd0570baf0d0ef7ccd05e2cba552c5228a01",
+      "file": "data/sources/html-pages/ebible-dra-romans/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ROM08.htm",
+      "sha256": "0f46db6abfcc5cb695ed05242cad53536b31c847fb746949d2c53ee570eaef5c",
+      "file": "data/sources/html-pages/ebible-dra-romans/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ROM09.htm",
+      "sha256": "2b9156279630c19b7c9ca31877198362eeecac11ea88943cda19bfb02138f6ce",
+      "file": "data/sources/html-pages/ebible-dra-romans/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ROM10.htm",
+      "sha256": "f205b2fab6dc76ce0108acd243c5b8b44dab6aa2a5019d45d3a3e7e7f401ffc7",
+      "file": "data/sources/html-pages/ebible-dra-romans/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ROM11.htm",
+      "sha256": "a3ac4e28a46f8df0c6104b3acae706b711e564b0a89900c42254672ce83ede22",
+      "file": "data/sources/html-pages/ebible-dra-romans/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ROM12.htm",
+      "sha256": "d32b53ee671e9eeeb513b45a81af88d08a1095b85b1bf9cc7d84191d688d26b4",
+      "file": "data/sources/html-pages/ebible-dra-romans/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ROM13.htm",
+      "sha256": "800db14f5147432c47f8016b0528f4a81c5d7a574c1c48e79e078ae75cbf6ee9",
+      "file": "data/sources/html-pages/ebible-dra-romans/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ROM14.htm",
+      "sha256": "3014d217403080acef25dc77b66af7bcaddc4de0d24f61fca8f4d51d85bfbacd",
+      "file": "data/sources/html-pages/ebible-dra-romans/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ROM15.htm",
+      "sha256": "1c9ba9ff050bb0dcdc5bd99c6d2d7b83fafcc01e69c6e872bc850563a42922ef",
+      "file": "data/sources/html-pages/ebible-dra-romans/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ROM16.htm",
+      "sha256": "a32bfe5b0e453bd6d55a88bb9062932259bf17d27c46d32d90ba3677bceceb40",
+      "file": "data/sources/html-pages/ebible-dra-romans/16.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 9462,
+    "unknown": 20,
+    "readRate": 0.9979,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Ampliatus",
+    "Asyncritus",
+    "Epenetus",
+    "Junias",
+    "Lord’s",
+    "Patrobas",
+    "Paul’s",
+    "Persis",
+    "Phebe",
+    "Quartus",
+    "Stachys",
+    "Tryphaena",
+    "Tryphosa",
+    "approvest",
+    "brother’s",
+    "contradicteth",
+    "firstfruit",
+    "repliest",
+    "stealest",
+    "termeth"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "EPISTLE OF ST. PAUL THE APOSTLE TO THE ROMANS.",
+      "to": "PIEST EPISTLE OP ST. PAUL TO THE CORINTHIANS.",
+      "words": 13998,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 9911,
+    "scanWords": 13998,
+    "matchedWords": 9492,
+    "agreement": 0.9577,
+    "sampleDifferences": [
+      {
+        "source": "pauls letter to the romans",
+        "scan": "epistle of st paul the apostle to the romans"
+      },
+      {
+        "source": "separated unto the gospel of god 2",
+        "scan": "separated unto the gos pel of god 2"
+      },
+      {
+        "source": "according to the flesh 4 who was",
+        "scan": "according to the fiesh 4 who was"
+      },
+      {
+        "source": "the spirit of sanctification by the resurrection",
+        "scan": "the spirit of sanctifi cation by the resurrection"
+      },
+      {
+        "source": "of our lord jesus christ from the",
+        "scan": "of our lord je sus christ from the"
+      },
+      {
+        "source": "from the dead 5 by whom we",
+        "scan": "from the dead o by whom we"
+      },
+      {
+        "source": "the faith in all nations for his",
+        "scan": "the faith in ail nations for his"
+      },
+      {
+        "source": "6 among whom are you also the",
+        "scan": "6 among whom aie you also the"
+      },
+      {
+        "source": "the called of jesus christ 7 to",
+        "scan": "the called of j esus christ 7 to"
+      },
+      {
+        "source": "to you and peace from god our",
+        "scan": "to you and eeace from god our"
+      },
+      {
+        "source": "from god our father and from the",
+        "scan": "from god our bather and from the"
+      },
+      {
+        "source": "my god through jesus christ for you",
+        "scan": "my god through iesus christ for you"
+      },
+      {
+        "source": "his son that without ceasing i make",
+        "scan": "his son that with out ceasing i make"
+      },
+      {
+        "source": "now at length i may have a",
+        "scan": "now at length 1 may have a"
+      },
+      {
+        "source": "you 11 for i long to see",
+        "scan": "you 11 for 1 long to see"
+      },
+      {
+        "source": "that i may impart unto you some",
+        "scan": "that i may im part unto you some"
+      },
+      {
+        "source": "unto you some spiritual grace to strengthen",
+        "scan": "unto you some spuitual grace to strengthen"
+      },
+      {
+        "source": "is common to us both your faith",
+        "scan": "is common to u3 both your faith"
+      },
+      {
+        "source": "hindered hitherto that i might have some",
+        "scan": "hindered hitherto that 1 might have some"
+      },
+      {
+        "source": "to the unwise i am a debtor",
+        "scan": "to the unwise 1 am a debtor"
+      },
+      {
+        "source": "you also that are at rome 16",
+        "scan": "you also that aie at rome 16"
+      },
+      {
+        "source": "revealed therein from faith unto faith as",
+        "scan": "the therein from faitli unto faith as"
+      },
+      {
+        "source": "as it is written the just man",
+        "scan": "as it is writ ten the just man"
+      },
+      {
+        "source": "the just man liveth by faith 18",
+        "scan": "the just man uveth by faith 18"
+      },
+      {
+        "source": "glory of the incorruptible god into the",
+        "scan": "glory of the in corruptible god into the"
+      },
+      {
+        "source": "god into the likeness of the image",
+        "scan": "god into the iflkeness of the image"
+      },
+      {
+        "source": "birds and of fourfooted beasts and of",
+        "scan": "birds and of four footed beasts and of"
+      },
+      {
+        "source": "own bodies among themselves 25 who changed",
+        "scan": "own bodies among them selves 25 who changed"
+      },
+      {
+        "source": "and served the creature rather than the",
+        "scan": "and served the crea ture rather than the"
+      },
+      {
+        "source": "the men also leaving the natural use",
+        "scan": "the men also leav ing the natural use"
+      },
+      {
+        "source": "the women have burned in their lusts",
+        "scan": "the women have burn ed in their lusts"
+      },
+      {
+        "source": "is filthy and receiving in themselves the recompense",
+        "scan": "is filthy and receivingin themselves the recompense"
+      },
+      {
+        "source": "being filled with all iniquity malice fornication",
+        "scan": "being filled with au iniquity malice fornication"
+      },
+      {
+        "source": "contention deceit malignity whisperers 30 detractors hateful",
+        "scan": "contention deceit malignity whis perers 30 detracters hateful"
+      },
+      {
+        "source": "malignity whisperers 30 detractors hateful to god",
+        "scan": "whis perers 30 detracters hateful to god"
+      },
+      {
+        "source": "hateful to god contumelious proud haughty inventors",
+        "scan": "hateful to god contume lious proud haughty inventors"
+      },
+      {
+        "source": "things disobedient to parents 31 foolish dissolute",
+        "scan": "things disobedient to paients 31 foolish dissolute"
+      },
+      {
+        "source": "do such things are worthy of death",
+        "scan": "do such things aie worthy of death"
+      },
+      {
+        "source": "shalt escape the judgment of god 4",
+        "scan": "shalt escape the judg ment of god 4"
+      },
+      {
+        "source": "and patience and longsuffering knowest thou not",
+        "scan": "and patience and lon suffering knowest thou not"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "724473b99ebea99f315c62168a1d0871e8e12be2c74a7a29f0c6018ecb510e35",
+  "bytes": 52486,
+  "checked": "2026-12-19"
+}

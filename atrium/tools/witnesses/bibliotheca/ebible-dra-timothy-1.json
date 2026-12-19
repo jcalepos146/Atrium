@@ -1,0 +1,248 @@
+{
+  "id": "ebible-dra-timothy-1",
+  "kind": "public-domain-text",
+  "title": "The First Epistle of St. Paul to Timothy (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/1TI01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "Paul’s First Letter to Timothy\n\n1 Timothy 1\n\n1 Paul, an apostle of Jesus Christ, according to the commandment of God our Saviour, and of Christ Jesus our hope:\n\n2 To Timothy, his beloved son in faith. Grace, mercy, and peace from God the Father, and from Christ Jesus our Lord.\n\n3 As I desired thee to remain at Ephesus when I went into Macedonia, that thou mightest charge some not to teach otherwise,\n\n4 Not to give heed to fables and endless genealogies: which furnish questions rather than the edification of God, which is in faith.\n\n5 Now the end of the commandment is charity, from a pure heart, and a good conscience, and an unfeigned faith.\n\n6 From which things some going astray, are turned aside unto vain babbling:\n\n7 Desiring to be teachers of the law, understanding neither the things they say, nor whereof they affirm.\n\n8 But we know that the law is good, if a man use it lawfully:\n\n9 Knowing this, that the law is not made for the just man, but for the unjust and disobedient, for the ungodly, and for sinners, for the wicked and defiled, for murderers of fathers, and murderers of mothers, for manslayers,\n\n10 For fornicators, for them who defile themselves with mankind, for menstealers, for liars, for perjured persons, and whatever other thing is contrary to sound doctrine,\n\n11 Which is according to the gospel of the glory of the blessed God, which hath been committed to my trust.\n\n12 I give thanks who hath strengthened me, even to Christ Jesus our Lord, for that he hath count",
+  "sourceFileSha256": "3963e139df3cdf7a892755af6d2330bb9d5d62b3dc4c1cdfc2b660da0bab30f1",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/1TI01.htm",
+      "sha256": "7e6016afcc4a54f7026771c9f5c58799c4912a220e78933d699cfc3131ec310c",
+      "file": "data/sources/html-pages/ebible-dra-timothy-1/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1TI02.htm",
+      "sha256": "4655a22f8cb236d936fa843b0a309bb91cda1b32b51878472fa20434b3420278",
+      "file": "data/sources/html-pages/ebible-dra-timothy-1/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1TI03.htm",
+      "sha256": "317f273fad8b1d1dc3336c321f3c4a37c8d8a199c48f85a83171730fe75d3eba",
+      "file": "data/sources/html-pages/ebible-dra-timothy-1/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1TI04.htm",
+      "sha256": "d592d3b33b3cd42ade5fa2ce8e2e20ba6fe971e7645e38388bd256875402d4e7",
+      "file": "data/sources/html-pages/ebible-dra-timothy-1/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1TI05.htm",
+      "sha256": "85991294eb3507104be4f28c6b65366c0ece0e941a3c4815521a248c631e1d8a",
+      "file": "data/sources/html-pages/ebible-dra-timothy-1/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1TI06.htm",
+      "sha256": "ede383dd99eb79785e62315feeba3dd1f24adb0c17abc23f889d741b78895218",
+      "file": "data/sources/html-pages/ebible-dra-timothy-1/06.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 2235,
+    "unknown": 4,
+    "readRate": 0.9982,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Paul’s",
+    "busybodies",
+    "menstealers",
+    "stomach’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00soui",
+    "url": "https://archive.org/details/holybibletransla00soui",
+    "year": 1912,
+    "publisher": "Souix City, IA : M. Fitzgibbon",
+    "ocr": "holybibletransla00soui_djvu.txt",
+    "ocrSha256": "28359cc1503b0268edac86480f048d5cea7fec62732aed1b145a4e9cf64b26e2",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "FIRST EPISTLE OF ST. PAUL TO TIMOTHY",
+      "to": "SECOND EPISTLE OF ST. PAUL TO TIMOTHY",
+      "words": 3145,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 2360,
+    "scanWords": 3145,
+    "matchedWords": 2274,
+    "agreement": 0.9636,
+    "sampleDifferences": [
+      {
+        "source": "pauls first letter to",
+        "scan": "first epistle of"
+      },
+      {
+        "source": "pauls first letter to timothy 1",
+        "scan": "first epistle of st paul to timothy st"
+      },
+      {
+        "source": "of jesus christ according to the commandment",
+        "scan": "of jesus christ ac cording to the commandment"
+      },
+      {
+        "source": "to remain at ephesus when i went",
+        "scan": "to remain at ephe sus when i went"
+      },
+      {
+        "source": "fables and endless genealogies which furnish questions",
+        "scan": "gen ealogies endless which furnish questions"
+      },
+      {
+        "source": "of the law understanding neither the things",
+        "scan": "of the law un derstanding neither the things"
+      },
+      {
+        "source": "but for the unjust and disobedient for",
+        "scan": "but for the un just and disobedient for"
+      },
+      {
+        "source": "the wicked and defiled for murderers of",
+        "scan": "the wicked and de filed for murderers of"
+      },
+      {
+        "source": "of fathers and murderers of mothers for",
+        "scan": "of fathers and mur derers of mothers for"
+      },
+      {
+        "source": "with mankind for menstealers for liars for",
+        "scan": "with mankind for men stealers for liars for"
+      },
+      {
+        "source": "thanks who hath strengthened me even to",
+        "scan": "thanks who hath strength ened me even to"
+      },
+      {
+        "source": "counted me faithful putting me in the",
+        "scan": "counted me faithful put ting me in the"
+      },
+      {
+        "source": "contumelious but i obtained the mercy of",
+        "scan": "contumelious but i ob tained the mercy of"
+      },
+      {
+        "source": "might shew forth all patience for the",
+        "scan": "might shew forth ail patience for the"
+      },
+      {
+        "source": "according to the prophecies going before on",
+        "scan": "according to the prophe cies going before on"
+      },
+      {
+        "source": "rejecting have made shipwreck concerning the faith",
+        "scan": "rejecting have made ship v reck concerning the faith"
+      },
+      {
+        "source": "is hymeneus and alexander whom i have",
+        "scan": "is hymeneus and alexan der whom i have"
+      },
+      {
+        "source": "delivered up to satan that they may",
+        "scan": "delivered up to sa tan that they may"
+      },
+      {
+        "source": "learn not to blaspheme 1 timothy 2 1 i",
+        "scan": "learn not to blas pheme chapter 2 prayers are"
+      },
+      {
+        "source": "are in high station that we may",
+        "scan": "are in high stations that we may"
+      },
+      {
+        "source": "up pure hands without anger and contention",
+        "scan": "up pure hands with out anger and contention"
+      },
+      {
+        "source": "11 let the woman learn in silence",
+        "scan": "11 let the women learn in silence"
+      },
+      {
+        "source": "be saved through childbearing if she continue",
+        "scan": "be saved through child bearing if she continue"
+      },
+      {
+        "source": "sanctification with sobriety 1 timothy 3 1 a",
+        "scan": "sanctification with sobriety chapter 3 what sort"
+      },
+      {
+        "source": "have a good testimony of them who",
+        "scan": "have a good testi mony of them who"
+      },
+      {
+        "source": "the mystery of faith in a pure",
+        "scan": "the mystery of faitli in a pure"
+      },
+      {
+        "source": "sober faithful in all things 12 let",
+        "scan": "sober faithful in ali things 12 let"
+      },
+      {
+        "source": "themselves a good degree and much confidence",
+        "scan": "themselves a good de gree and much confidence"
+      },
+      {
+        "source": "oughtest to behave thyself in the house",
+        "scan": "oughtest to behave thy self in the house"
+      },
+      {
+        "source": "in the spirit appeared unto angels hath",
+        "scan": "in the spirit ap peared unto angels hath"
+      },
+      {
+        "source": "up in glory 1 timothy 4 1 now",
+        "scan": "up in glory chapter 4 he warns"
+      },
+      {
+        "source": "created to be received with thanksgiving by",
+        "scan": "created to be re ceived with thanksgiving by"
+      },
+      {
+        "source": "rejected that is received with thanksgiving 5",
+        "scan": "rejected that is re ceived with thanksgiving 5"
+      },
+      {
+        "source": "the brethren thou shalt be a good",
+        "scan": "timothy threu thou slialt be a good"
+      },
+      {
+        "source": "and old wives fables and exercise thyself",
+        "scan": "and old wives fa bles and exercise thyself"
+      },
+      {
+        "source": "for therefore we labor and are reviled",
+        "scan": "for therefore we labour and are re"
+      },
+      {
+        "source": "labor and are reviled because we hope",
+        "scan": "labour and are re viled because we hope"
+      },
+      {
+        "source": "in faith in chastity 13 till i",
+        "scan": "in faith in chastit 13 till i"
+      },
+      {
+        "source": "given thee by prophesy with imposition of",
+        "scan": "given thee by prophecy with imposition of"
+      },
+      {
+        "source": "hands of the priesthood 15 meditate upon",
+        "scan": "hands of the priest hood 15 meditate upon"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "5e287f1258660a88e05ffb20ac9e9a1fc76af23a5d19e99872d711478e2786d4",
+  "bytes": 13900,
+  "checked": "2026-12-19"
+}

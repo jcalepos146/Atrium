@@ -1,0 +1,38 @@
+{
+  "id": "pg-18755-r2",
+  "kind": "public-domain-text",
+  "title": "Summa Theologica, Part II-II (Secunda Secundae) Translated by Fathers of the English Dominican Province",
+  "author": "Thomas Aquinas",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/summatheologicao0009thom",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-18755-r2",
+  "derivedFrom": {
+    "edition": "pg-18755",
+    "text": "data/texts/pg-18755.txt",
+    "sha256": "eeea1030b31e6c5d4b6fb7522770f108902d704cb2eee56bae1b10b1afa57b6f",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "eeea1030b31e6c5d4b6fb7522770f108902d704cb2eee56bae1b10b1afa57b6f",
+  "iaWitness": {
+    "identifier": "summatheologicao0009thom",
+    "url": "https://archive.org/details/summatheologicao0009thom",
+    "year": 1920,
+    "publisher": "London: Burns Oates & Washbourne, 1920 to 1929",
+    "ocrSha256": "667eeeec7058dda220bec54374fdec6e5489f7e1393ae86bd7c96b46774bbb1b",
+    "titlePageLeaf": "n8",
+    "printingNote": "London: Burns Oates & Washbourne, 1920 to 1929. Part II-II, six volumes: volumes 10, 12, 13 and 14 are dated 1921 to 1929; volumes 9 and 11 print no year (the archive.org record dates volume 9 to 1920). Every volume is before 1930."
+  },
+  "collation": {
+    "agreement": 0.9573,
+    "agreementHyphensJoined": 0.9623,
+    "sourceWords": 731443,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-18755.json"
+  },
+  "sourceNotice": "Produced by Sandra K. Perry, with corrections and\nsupplementation by David McClamrock\n\n\n\n\n\n\nSUMMA THEOLOGICA\n\nPART II-II (\"Secunda Secundae\")\n\nTranslated by\nFathers of the English Dominican Province\n\nBENZIGER BROTHERS\nNEW YORK\n________________________\n\nDEDICATION\n\nTo the Blessed Virgin\nMary Immaculate\nSeat of Wisdom\n________________________\n\nNOTE TO THIS ELECTRONIC EDITION\n\nThe text of this electronic edition was originally produced by Sandra\nK. Perry, Perrysburg, Ohio, and made available through the Christian\nClassics Ethereal Library <http://www.ccel.org>. I have eliminated\nunnecessary formatting in the text, corrected some errors in\ntranscription, and added the dedication, tables of contents,\nPrologue, and the numbers of the questions and articles, as they\nappeared in the printed translation published by Benziger Brothers.\nEach article is now designated by part, question number, and article\nnumber in brackets, like this:\n\n> SECOND ARTICLE [I, Q. 49, Art. 2]\n\n> Whether the Supreme Good, God, Is the Cause of Evil?\n\nIn a few places, where obvious errors appeared in the Benziger\nBrothers edition, I have corrected them by reference to a Latin text\nof the _Summa._ These corrections are indicated by English text in\nbrackets. For example, in Part I, Question 45, Article 2, the first\nsentence in the Benziger Brothers edition begins: \"Not only is it\nimpossible that anything should be created by God....\" By reference\nto the Latin, \"non solum _non_ est impossibile a Deo aliquid creari",
+  "removedFromBody": [],
+  "sha256": "417737f1568ebdd4987aefa1d0f8b3a173b8b38e6df5d7d15bd28b1680956668",
+  "bytes": 4116106,
+  "checked": "2026-12-17"
+}

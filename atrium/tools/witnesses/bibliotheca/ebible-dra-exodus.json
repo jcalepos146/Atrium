@@ -1,0 +1,478 @@
+{
+  "id": "ebible-dra-exodus",
+  "kind": "public-domain-text",
+  "title": "The Book of Exodus (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/EXO01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Second Book of Moses,\nExodus\n\nExodus 1\n\n1 These are the names of the children of Israel, that went into Egypt with Jacob: they went in, every man with his household:\n\n2 Ruben, Simeon, Levi, Juda,\n\n3 Issachar, Zabulon, and Benjamin,\n\n4 Dan, and Nephtali, Gad and Aser.\n\n5 And all the souls that came out of Jacob’s thigh, were seventy: but Joseph was in Egypt.\n\n6 After he was dead, and all his brethren, and all that generation,\n\n7 The children of Israel increased, and sprung up into multitudes, and growing exceedingly strong they filled the land.\n\n8 In the mean time there arose a new king over Egypt, that knew not Joseph:\n\n9 And he said to his people: Behold the people of the children of Israel are numerous and stronger than we.\n\n10 Come, let us wisely oppress them, lest they multiply: and if any war shall rise against us, join with our enemies, and having overcome us, depart out of the land.\n\n11 Therefore he set over them masters of the works, to afflict them with burdens, and they built for Pharao cities of tabernacles, Phithom and Ramesses.\n\n12 But the more they oppressed them, the more they were multiplied, and increased:\n\n13 And the Egyptians hated the children of Israel, and afflicted them and mocked them:\n\n14 And they made their life bitter with hard works in clay, and brick, and with all manner of service, wherewith they were overcharged in the works of the earth.\n\n15 And the king of Egypt spoke to the midwives of the Hebrews: of whom one was called Sephora, the othe",
+  "sourceFileSha256": "ef4b690dfb326c608311a7de82445d45fdffd828891729ddfe2144c6dd66dce7",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/EXO01.htm",
+      "sha256": "f6c96a82b742ecf4b3d12f67c434218b669d918d18512659308b83d3dc6ccdc3",
+      "file": "data/sources/html-pages/ebible-dra-exodus/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO02.htm",
+      "sha256": "b83e1f591932031676ce3f6e2c0e34573fe6fb2cce41ba49c2888c66551d428d",
+      "file": "data/sources/html-pages/ebible-dra-exodus/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO03.htm",
+      "sha256": "327d19a60f4d20b2d8e3753dfdd8532b3f16601006bb43fb2f4ce4b83f58b0d1",
+      "file": "data/sources/html-pages/ebible-dra-exodus/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO04.htm",
+      "sha256": "609bb6e3bb1f9ff548191b6802caa47dc96926afc222bad1f911f4ba5a8f77a7",
+      "file": "data/sources/html-pages/ebible-dra-exodus/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO05.htm",
+      "sha256": "ecac71b3cbe9338f3d5eb7d9933db7e945a408dce2e871f04b0e231be7543496",
+      "file": "data/sources/html-pages/ebible-dra-exodus/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO06.htm",
+      "sha256": "cba98633582abf96b84eab811990fda1913c6cc524f78fbb28ee954942d7c61b",
+      "file": "data/sources/html-pages/ebible-dra-exodus/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO07.htm",
+      "sha256": "7de305c41d82c32fe89605407014ecdfa202c51582b4d5672e479b2c37ae339e",
+      "file": "data/sources/html-pages/ebible-dra-exodus/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO08.htm",
+      "sha256": "ec4947ddd2d1edc9de12dc6fc19e1017fc9b26591c2220225178a948ead894f2",
+      "file": "data/sources/html-pages/ebible-dra-exodus/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO09.htm",
+      "sha256": "2170c7b608109da9005b037a5ce68e5f081ab2139a71eb08cc14371440d2863f",
+      "file": "data/sources/html-pages/ebible-dra-exodus/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO10.htm",
+      "sha256": "1a4445798a2ed0d9290c2a11b51feb67c33f6bfa7c778196db8949581dda89e5",
+      "file": "data/sources/html-pages/ebible-dra-exodus/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO11.htm",
+      "sha256": "4e74e0df7797778b38f23849872f6c0a64a8eab77cfc3d550442b7da7148315f",
+      "file": "data/sources/html-pages/ebible-dra-exodus/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO12.htm",
+      "sha256": "8821bcd12723844a618b828f568dd2ea43fe165ac8583e884829d9ae5fa0be8d",
+      "file": "data/sources/html-pages/ebible-dra-exodus/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO13.htm",
+      "sha256": "8af0cff4db7a06f4467c638fe6dacd4dd26890523dbd36f199b7bf396cfb4721",
+      "file": "data/sources/html-pages/ebible-dra-exodus/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO14.htm",
+      "sha256": "85d0fa169ac18e3b1b6afbd8f8e7d0b78607181a85e23bbb732318d64846a6ff",
+      "file": "data/sources/html-pages/ebible-dra-exodus/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO15.htm",
+      "sha256": "00eb7aea59d557f34739ee2a95f8ba308ccc62f30a6a6730e5a447e8792df2f8",
+      "file": "data/sources/html-pages/ebible-dra-exodus/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO16.htm",
+      "sha256": "01c79bad9abc48f0a9e517846640ea3f9aa271bf79a39eceb585a9f022e0113a",
+      "file": "data/sources/html-pages/ebible-dra-exodus/16.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO17.htm",
+      "sha256": "6a67fb988b0d7aa49c28bc459d7ffbcd1ac219e8e5ba61908261b5561fb202e6",
+      "file": "data/sources/html-pages/ebible-dra-exodus/17.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO18.htm",
+      "sha256": "54ad17a6c8dcf77b2d86bdd1a560b9f92ffba5439aed88f09e7593925c003d52",
+      "file": "data/sources/html-pages/ebible-dra-exodus/18.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO19.htm",
+      "sha256": "32d1bae77d88aace64e0a6dbee43a7c3fba274a4a01f89d1d29b1d59bfd838c8",
+      "file": "data/sources/html-pages/ebible-dra-exodus/19.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO20.htm",
+      "sha256": "24122d38e803103f69d5d36e1fcdd27141b005dbe82e83dbfdb02f8604bbbb2c",
+      "file": "data/sources/html-pages/ebible-dra-exodus/20.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO21.htm",
+      "sha256": "f61958d2b495ef6c368e06ef2c0ad85924440068200eb9865faf0a9c6b0fde0d",
+      "file": "data/sources/html-pages/ebible-dra-exodus/21.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO22.htm",
+      "sha256": "0227b757f4eff13abaa66b8fe9b2066cd3a2107994c73370855b7fcfcbf1ae1a",
+      "file": "data/sources/html-pages/ebible-dra-exodus/22.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO23.htm",
+      "sha256": "d7a7fe727031be056ee48862f3ec6436ccfd25480116b94ef919e1f45bf81e4b",
+      "file": "data/sources/html-pages/ebible-dra-exodus/23.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO24.htm",
+      "sha256": "16f21edc1def09912b0b1a31c08d22606ed8d534f7f745da5b152bba2bd7e7f4",
+      "file": "data/sources/html-pages/ebible-dra-exodus/24.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO25.htm",
+      "sha256": "a1810a065bc6caefc603449497640328cf5bd7607a3f36abee5708843effea85",
+      "file": "data/sources/html-pages/ebible-dra-exodus/25.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO26.htm",
+      "sha256": "0149cf18e6b7d66aa86b3d218255819f8403507bb719ab728441b452a5754522",
+      "file": "data/sources/html-pages/ebible-dra-exodus/26.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO27.htm",
+      "sha256": "d7f626f8e5230caeb61613dff5068dfd386ceb903ade0959087d6f36ff595d71",
+      "file": "data/sources/html-pages/ebible-dra-exodus/27.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO28.htm",
+      "sha256": "421197a2614e54ad93a093adb3d6c4d81cfed165724df07c684dd17ebff42f23",
+      "file": "data/sources/html-pages/ebible-dra-exodus/28.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO29.htm",
+      "sha256": "1b6e61684fd1a5d6b57fd957400567e46cbb93a1eee061ef06c1720bde77b6ab",
+      "file": "data/sources/html-pages/ebible-dra-exodus/29.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO30.htm",
+      "sha256": "8c40ec792418db5892caf9bec696d87038558d1c82c4649f378e9eb29dcb1267",
+      "file": "data/sources/html-pages/ebible-dra-exodus/30.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO31.htm",
+      "sha256": "2eb0237e8d4d74009fdcc29104d276a3029a34011d43b737f154162d0fd5e222",
+      "file": "data/sources/html-pages/ebible-dra-exodus/31.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO32.htm",
+      "sha256": "f039fbcd41dfec47a1f80b451c43b5c443a5928802ca5640b0c84b76c3684acd",
+      "file": "data/sources/html-pages/ebible-dra-exodus/32.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO33.htm",
+      "sha256": "59156b8a41abac960f077b8999f0c2fbb2021e73874773e8328a9eb79baa4b9f",
+      "file": "data/sources/html-pages/ebible-dra-exodus/33.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO34.htm",
+      "sha256": "beb37ec3a0b1963ba5f554623b965493c694716b50c511092c6328529c49b2f2",
+      "file": "data/sources/html-pages/ebible-dra-exodus/34.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO35.htm",
+      "sha256": "df5aba9ebae15b068e29d6e4068bb84b3090f362f12e5c9df68c183211d16d8a",
+      "file": "data/sources/html-pages/ebible-dra-exodus/35.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO36.htm",
+      "sha256": "942c18ab847cabfc03cfab52b86bcdb202ee428a7b1c91828af1506c620b6090",
+      "file": "data/sources/html-pages/ebible-dra-exodus/36.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO37.htm",
+      "sha256": "d141ebd47cd5fdca0f2323a75c6db75e89c4519ceebe5b68057d7b4ebb65df1c",
+      "file": "data/sources/html-pages/ebible-dra-exodus/37.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO38.htm",
+      "sha256": "12d8d6bd2c4c3c3307f5e3e4803b3f3d2d894253013d3b5cffb4e5690f0544c2",
+      "file": "data/sources/html-pages/ebible-dra-exodus/38.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO39.htm",
+      "sha256": "0d258b36c625711b5b004fddb713ea5008a2efa7f3cbb2898da8f66bc88bef15",
+      "file": "data/sources/html-pages/ebible-dra-exodus/39.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EXO40.htm",
+      "sha256": "4cbb1a0b13720cd8a1c4920477685e94236283cbe9839b4503495078e1a9bf5a",
+      "file": "data/sources/html-pages/ebible-dra-exodus/40.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 30574,
+    "unknown": 64,
+    "readRate": 0.9979,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Abiasaph",
+    "Ahod",
+    "Amram’s",
+    "Caath’s",
+    "Chanaanitess",
+    "Charmi",
+    "Corites",
+    "Elizaphan",
+    "Etham",
+    "Hesron",
+    "Jachin",
+    "Jacob’s",
+    "Jamin",
+    "Jamuel",
+    "Jochabed",
+    "Joseph’s",
+    "Lobni",
+    "Magdal",
+    "Manhu",
+    "Mizael",
+    "Moholi",
+    "Musi",
+    "Nahason",
+    "Nepheg",
+    "Nephtali",
+    "Phallu",
+    "Phithom",
+    "Phua",
+    "Phutiel",
+    "Raguel",
+    "Ramesse",
+    "Ramesses",
+    "Rubel",
+    "Sethri",
+    "Zabulon",
+    "Zechri",
+    "boardwork",
+    "child’s",
+    "chode",
+    "copulateth",
+    "enemy’s",
+    "engraver’s",
+    "ephi",
+    "firstling",
+    "forepart",
+    "lateward",
+    "maid’s",
+    "master’s",
+    "men’s",
+    "obols",
+    "oliveyard",
+    "onycha",
+    "people’s",
+    "pothooks",
+    "priest’s",
+    "putrified",
+    "sojourneth",
+    "stacte",
+    "stretchedst",
+    "strowed",
+    "sweetsmelling",
+    "sworest",
+    "timbrel",
+    "woman’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "BOOK OF EXODUS.",
+      "to": "BOOK OF LEVITICUS.",
+      "words": 36586,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 31825,
+    "scanWords": 36586,
+    "matchedWords": 30667,
+    "agreement": 0.9636,
+    "sampleDifferences": [
+      {
+        "source": "into egypt with jacob they went in",
+        "scan": "into egypt with ja cob they went in"
+      },
+      {
+        "source": "man with his household 2 ruben simeon",
+        "scan": "man with his house hold 2 ruben simeon"
+      },
+      {
+        "source": "aser 5 and all the souls that",
+        "scan": "aser 5 and ail the souls that"
+      },
+      {
+        "source": "came out of jacobs thigh were seventy",
+        "scan": "came out of ja cobs thigh were seventy"
+      },
+      {
+        "source": "multitudes and growing exceedingly strong they filled",
+        "scan": "multitudes and growing ex ceedingly strong they filled"
+      },
+      {
+        "source": "of israel are numerous and stronger than",
+        "scan": "of israel are nume rous and stronger than"
+      },
+      {
+        "source": "our enemies and having overcome us depart",
+        "scan": "our enemies and hav ing overcome us depart"
+      },
+      {
+        "source": "overcome us depart out of the land",
+        "scan": "overcome us depart aut of the land"
+      },
+      {
+        "source": "set over them masters of the works",
+        "scan": "set over them masteis of uhe works"
+      },
+      {
+        "source": "them masters of the works to afflict",
+        "scan": "them masteis of uhe works to afflict"
+      },
+      {
+        "source": "tabernacles phithom and ramesses 12 but the",
+        "scan": "tabernacles phithom and kamesses 12 but the"
+      },
+      {
+        "source": "of the earth 15 and the king",
+        "scan": "of the earth 16 and the king"
+      },
+      {
+        "source": "to the hebrew women and the time",
+        "scan": "to the hebrew vvomen and the time"
+      },
+      {
+        "source": "they themselves are skillful in the office",
+        "scan": "they themselves are skilful in the office"
+      },
+      {
+        "source": "office of a midwife and they are",
+        "scan": "office of a mid wife and they are"
+      },
+      {
+        "source": "into the river whatsoever of the female",
+        "scan": "into the river what soever of the female"
+      },
+      {
+        "source": "sedges by the rivers brink 4 his",
+        "scan": "sedges by the iivers brink 4 his"
+      },
+      {
+        "source": "would be done 5 and behold the",
+        "scan": "would be done 6 and behold the"
+      },
+      {
+        "source": "moses saying because i took him out",
+        "scan": "moses saying because 1 took him out"
+      },
+      {
+        "source": "saw no one there he slew the",
+        "scan": "saw no one tliere he slew the"
+      },
+      {
+        "source": "this come to be known 15 and",
+        "scan": "this come to de known 15 and"
+      },
+      {
+        "source": "known 15 and pharao heard of this",
+        "scan": "known 15 and eharao heard of this"
+      },
+      {
+        "source": "man of egypt delivered us from the",
+        "scan": "man of egypt de livered us from the"
+      },
+      {
+        "source": "and moses swore that he would dwell",
+        "scan": "and moses swore tliat he would dwell"
+      },
+      {
+        "source": "took sephora his daughter to wife 22",
+        "scan": "took sephora his daugh ter to wife 22"
+      },
+      {
+        "source": "the hand of pharao 23 now after",
+        "scan": "the hand of phtirao 23 now after"
+      },
+      {
+        "source": "children of israel groaning cried out because",
+        "scan": "children of israel groan ing cried out because"
+      },
+      {
+        "source": "up unto god from the works 24",
+        "scan": "up unto god fiom the works 24"
+      },
+      {
+        "source": "works 24 and he heard their groaning",
+        "scan": "works 24 and ne heard their groaning"
+      },
+      {
+        "source": "their groaning and remembered the covenant which",
+        "scan": "their groaning and re membered the covenant which"
+      },
+      {
+        "source": "mountain of god horeb 2 and the",
+        "scan": "mountain of god horen 2 and the"
+      },
+      {
+        "source": "saw that he went forward to see",
+        "scan": "saw that he wont forward to see"
+      },
+      {
+        "source": "him out of the midst of the",
+        "scan": "him out of tjie midst of the"
+      },
+      {
+        "source": "god of thy father the god of",
+        "scan": "god of thy fa ther the god of"
+      },
+      {
+        "source": "god of jacob moses hid his face",
+        "scan": "god of jacob mose hid his face"
+      },
+      {
+        "source": "have seen their affliction wherewith they are",
+        "scan": "have seen their afflic tion wherewith they are"
+      },
+      {
+        "source": "send thee to pharao that thou mayst",
+        "scan": "send thee to pha rao that thou mayst"
+      },
+      {
+        "source": "god who am i that i should",
+        "scan": "god who am 1 that i should"
+      },
+      {
+        "source": "a sign that i have sent thee",
+        "scan": "a sign that 1 have sent thee"
+      },
+      {
+        "source": "brought my people out of egypt thou",
+        "scan": "brought my people jut of egypt thou"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "50076e29024e9d6c3dc05c17b900120b6319d172792ba2fb500b7d3af21a88d2",
+  "bytes": 164225,
+  "checked": "2026-12-18"
+}

@@ -1,0 +1,716 @@
+{
+  "id": "ebible-dra-josue",
+  "kind": "public-domain-text",
+  "title": "The Book of Josue (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/JOS01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Book of\nJoshua\n\nJoshua 1\n\n1 Now it came to pass after the death of Moses the servant of the Lord, that the Lord spoke to Josue the son of Nun, the minister of Moses, and said to him:\n\n2 Moses my servant is dead: arise, and pass over this Jordan, thou and thy people with thee, into the land which I will give to the children of Israel.\n\n3 I will deliver to you every place that the sole of your foot shall tread upon, as I have said to Moses.\n\n4 From the desert and from Libanus unto the great river Euphrates, all the land of the Hethites unto the great sea toward the going; down of the sun, shall be your border.\n\n5 No man shall be able to resist you all the days of thy life: as I have been with Moses, so will I be with thee: I will not leave thee, nor forsake thee.\n\n6 Take courage, and be strong: for thou shalt divide by lot to this people the land, for which I swore to their fathers, that I would deliver it to them.\n\n7 Take courage therefore, and be very valiant: that thou mayst observe and do all the law, which Moses my servant hath commanded thee: turn not from it to the right hand or to the left, that thou mayst understand all things which thou dost.\n\n8 Let not the book of this law depart from thy mouth: but thou shalt meditate on it day and night, that thou mayst observe and do all things that are written in it: then shalt thou direct thy way, and understand it.\n\n9 Behold I command thee, take courage, and be strong. Fear not and be not dismayed: because the Lord thy God ",
+  "sourceFileSha256": "8d8235f52b5049701215be87f05718961be6ae6752242e91f3277c066381dfb1",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/JOS01.htm",
+      "sha256": "523a2d5a59664941cb54647ab63e2393652083e809eeac61cd377986bf683143",
+      "file": "data/sources/html-pages/ebible-dra-josue/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOS02.htm",
+      "sha256": "82d6c09f304d4d95a1331d4f329fe6aa60dfec24f5b0a14d330bc83a59ea0e67",
+      "file": "data/sources/html-pages/ebible-dra-josue/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOS03.htm",
+      "sha256": "56bd5ce36dd96e914666ccb2c957009018090bdc6def5197a5f1e19ec9767f9d",
+      "file": "data/sources/html-pages/ebible-dra-josue/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOS04.htm",
+      "sha256": "2a56e4cf34a7fd117a705cc927907dfb1256d9db858e99da5a45a0c724f90b82",
+      "file": "data/sources/html-pages/ebible-dra-josue/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOS05.htm",
+      "sha256": "bd03c3c364e2c4e1d62613d9954ffd888c41789700d089f041936aa2153266d4",
+      "file": "data/sources/html-pages/ebible-dra-josue/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOS06.htm",
+      "sha256": "b129a95e36f25ea466f4a722bdab04031ed198df6b9e8f6f15b41ff3c4696070",
+      "file": "data/sources/html-pages/ebible-dra-josue/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOS07.htm",
+      "sha256": "1f0e0a2fe65ef143f2663d14890e523111a4f35d9ab1c3bfd693978d6971cd0d",
+      "file": "data/sources/html-pages/ebible-dra-josue/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOS08.htm",
+      "sha256": "7616c0b882781b3c903250526d529cf2fb52c784da9c7d532d677eba3b88aecc",
+      "file": "data/sources/html-pages/ebible-dra-josue/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOS09.htm",
+      "sha256": "4e1cd2810fd9f8b4cbb7992079d23f2cad126695594706e56910d19776b3a448",
+      "file": "data/sources/html-pages/ebible-dra-josue/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOS10.htm",
+      "sha256": "20622801767d2db3bc002853335367e4aebdb0dc52d59790c0e58868679439c1",
+      "file": "data/sources/html-pages/ebible-dra-josue/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOS11.htm",
+      "sha256": "9514e14d043865a0836eb2b960b439fb2c2c7ed41c1abbca733d7fe8ee9d117e",
+      "file": "data/sources/html-pages/ebible-dra-josue/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOS12.htm",
+      "sha256": "9f7257f1e1b3f24fba88ec192274ca2fd4bea2ee67434c45fcea1d8f4cf5e1fc",
+      "file": "data/sources/html-pages/ebible-dra-josue/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOS13.htm",
+      "sha256": "7fbc74b5c38bb0604080c700dc6ba5c19b90bc575d3ac794c8dbae0a1d39719c",
+      "file": "data/sources/html-pages/ebible-dra-josue/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOS14.htm",
+      "sha256": "9776c1c88a3fc29d687beb24a8279bce508b4ad3dd6ffa7fce787cb31762edce",
+      "file": "data/sources/html-pages/ebible-dra-josue/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOS15.htm",
+      "sha256": "2e9456840477bb6b992e9208a89a88bcb8b580d9540fe4dc3d825a62944f1643",
+      "file": "data/sources/html-pages/ebible-dra-josue/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOS16.htm",
+      "sha256": "317b2d5d9b049a7bfbe1fa9f9b1c93595aa13f2d6f5378ec0e46087ccb5d70d4",
+      "file": "data/sources/html-pages/ebible-dra-josue/16.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOS17.htm",
+      "sha256": "243ee5b7cf6b7d58859296a0e4ce239b9ff7126984114aee6d8597bd722fff79",
+      "file": "data/sources/html-pages/ebible-dra-josue/17.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOS18.htm",
+      "sha256": "b8d1efd1b9182dbbef009dd52d0b0856276ff3ea1e229a143393a22e535e2787",
+      "file": "data/sources/html-pages/ebible-dra-josue/18.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOS19.htm",
+      "sha256": "3f276a9090a96aee9d60bbd9f4c6b61616cd9c7f7c15d34671c5134c473b23a4",
+      "file": "data/sources/html-pages/ebible-dra-josue/19.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOS20.htm",
+      "sha256": "b11b4be04ac2494b0b4d69bc1292c5d02ff7486413272ed645dad27f36c72c81",
+      "file": "data/sources/html-pages/ebible-dra-josue/20.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOS21.htm",
+      "sha256": "dac037f77047245c55fdf1eacf75a25338679dccd039d36267a2eb2fb285b788",
+      "file": "data/sources/html-pages/ebible-dra-josue/21.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOS22.htm",
+      "sha256": "5227a43e49a978fcfc6e643143646190549060afbea7298453e7795cb2273b2d",
+      "file": "data/sources/html-pages/ebible-dra-josue/22.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOS23.htm",
+      "sha256": "6af57a7bd495c525e8860173ddf1f87207f15666a4db047290a4881d1097c6fb",
+      "file": "data/sources/html-pages/ebible-dra-josue/23.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JOS24.htm",
+      "sha256": "34d21b6af48c9e088c5712d1d3a03d3ae011a3ec2f24d60c75fc08000b0ce1e5",
+      "file": "data/sources/html-pages/ebible-dra-josue/24.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 17892,
+    "unknown": 36,
+    "readRate": 0.998,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Abaran",
+    "Abenboen",
+    "Accain",
+    "Accronites",
+    "Achzib",
+    "Achziba",
+    "Acron",
+    "Adada",
+    "Adami",
+    "Adithaim",
+    "Adom",
+    "Adommim",
+    "Adommin",
+    "Adullam",
+    "Amaad",
+    "Amam",
+    "Amosa",
+    "Amthar",
+    "Anaharath",
+    "Aphara",
+    "Araba",
+    "Archi",
+    "Arebba",
+    "Arecon",
+    "Ascalonites",
+    "Asem",
+    "Asena",
+    "Asergadda",
+    "Assedim",
+    "Athmatha",
+    "Athor",
+    "Avim",
+    "Axaph",
+    "Azanotthabor",
+    "Baalmaon",
+    "Bamothbaal",
+    "Barach",
+    "Bascath",
+    "Baziothia",
+    "Bessur",
+    "Beten",
+    "Bethanoth",
+    "Bethemec",
+    "Bethiesimoth",
+    "Bethlebaoth",
+    "Bethmarchaboth",
+    "Bethphelet",
+    "Bethpheses",
+    "Bethphogor",
+    "Bethsimoth",
+    "Beththaphua",
+    "Bethul",
+    "Betonim",
+    "Boen",
+    "Cabul",
+    "Caphara",
+    "Caphira",
+    "Carcaa",
+    "Cartha",
+    "Carthan",
+    "Casaloth",
+    "Casis",
+    "Cateth",
+    "Ceseleththabor",
+    "Cesil",
+    "Cethlis",
+    "Chali",
+    "Chebbon",
+    "Cheslon",
+    "Cibsaim",
+    "Cidimoth",
+    "Cina",
+    "Damna",
+    "Danna",
+    "Debara",
+    "Debbaseth",
+    "Delean",
+    "Dimona",
+    "Edema",
+    "Edri",
+    "Ehac",
+    "Eleph",
+    "Elmelech",
+    "Eltecon",
+    "Elthece",
+    "Eltheco",
+    "Emona",
+    "Enaim",
+    "Enhadda",
+    "Enhasor",
+    "Ensemes",
+    "Esaan",
+    "Esem",
+    "Esna",
+    "Esriel",
+    "Estaol",
+    "Estemo",
+    "Gabae",
+    "Gabam",
+    "Gabathon",
+    "Gabee",
+    "Gazites",
+    "Gedera",
+    "Gederothaim",
+    "Gethhepher",
+    "Gideroth",
+    "Hadassa",
+    "Hagla",
+    "Halcath",
+    "Halhul",
+    "Hammoth",
+    "Hanathon",
+    "Hapharaim",
+    "Hasersusa",
+    "Hassemon",
+    "Helcath",
+    "Heleph",
+    "Herem",
+    "Herma",
+    "Hevi",
+    "Hirsemes",
+    "Holon",
+    "Hucuca",
+    "Istemo",
+    "Jachanan",
+    "Jagur",
+    "Janum",
+    "Japhie",
+    "Jaramoth",
+    "Jarephel",
+    "Jarim",
+    "Jassa",
+    "Jebnael",
+    "Jebneel",
+    "Jecnam",
+    "Jeconam",
+    "Jecthel",
+    "Jedala",
+    "Jephleti",
+    "Jephtahel",
+    "Jephtha",
+    "Jephthael",
+    "Jeron",
+    "Jeta",
+    "Jethela",
+    "Jethnam",
+    "Jethson",
+    "Jota",
+    "Jucadam",
+    "Labana",
+    "Labanath",
+    "Lebaoth",
+    "Lecum",
+    "Leheman",
+    "Maara",
+    "Magdalel",
+    "Magdalgad",
+    "Mareth",
+    "Masepha",
+    "Maserephoth",
+    "Maserophot",
+    "Meddin",
+    "Megeddo",
+    "Mejarcon",
+    "Merala",
+    "Mesphe",
+    "Naaratha",
+    "Nebsan",
+    "Neceb",
+    "Nehiel",
+    "Nesib",
+    "Nopheth",
+    "Odullam",
+    "Oham",
+    "Ophera",
+    "Pharam",
+    "Rabboth",
+    "Ramath",
+    "Rameth",
+    "Reccath",
+    "Saananim",
+    "Sabarim",
+    "Sabee",
+    "Sachacha",
+    "Sama",
+    "Samaraim",
+    "Sanan",
+    "Saphon",
+    "Sarathasar",
+    "Sarea",
+    "Sarohen",
+    "Sarthan",
+    "Sechrona",
+    "Sehesima",
+    "Selebin",
+    "Sensenna",
+    "Sihor",
+    "Sior",
+    "Sunem",
+    "Telem"
+  ],
+  "readGateConfirmedNames": {
+    "rule": "proper names the read gate does not know, printed in the dated scan's OCR of this book (owner decision, December 19, 2026)",
+    "rateBeforeConfirmation": 0.9883,
+    "unknownBeforeConfirmation": 210,
+    "confirmedOccurrences": 174,
+    "confirmedNames": [
+      "Abaran",
+      "Abenboen",
+      "Accain",
+      "Accronites",
+      "Achzib",
+      "Achziba",
+      "Acron",
+      "Adada",
+      "Adami",
+      "Adithaim",
+      "Adommim",
+      "Adommin",
+      "Adullam",
+      "Amam",
+      "Amosa",
+      "Amthar",
+      "Aphara",
+      "Araba",
+      "Archi",
+      "Arebba",
+      "Arecon",
+      "Ascalonites",
+      "Asem",
+      "Asena",
+      "Asergadda",
+      "Assedim",
+      "Athmatha",
+      "Athor",
+      "Avim",
+      "Axaph",
+      "Azanotthabor",
+      "Baalmaon",
+      "Bamothbaal",
+      "Barach",
+      "Bascath",
+      "Bessur",
+      "Beten",
+      "Bethanoth",
+      "Bethemec",
+      "Bethiesimoth",
+      "Bethlebaoth",
+      "Bethmarchaboth",
+      "Bethpheses",
+      "Bethphogor",
+      "Bethsimoth",
+      "Beththaphua",
+      "Bethul",
+      "Betonim",
+      "Boen",
+      "Cabul",
+      "Caphara",
+      "Caphira",
+      "Carcaa",
+      "Cartha",
+      "Casaloth",
+      "Casis",
+      "Ceseleththabor",
+      "Cesil",
+      "Cethlis",
+      "Chali",
+      "Chebbon",
+      "Cibsaim",
+      "Cidimoth",
+      "Cina",
+      "Damna",
+      "Danna",
+      "Debara",
+      "Debbaseth",
+      "Delean",
+      "Dimona",
+      "Edema",
+      "Eleph",
+      "Elmelech",
+      "Eltecon",
+      "Elthece",
+      "Eltheco",
+      "Emona",
+      "Enaim",
+      "Enhasor",
+      "Ensemes",
+      "Esaan",
+      "Esem",
+      "Esna",
+      "Esriel",
+      "Estaol",
+      "Estemo",
+      "Gabae",
+      "Gabam",
+      "Gabathon",
+      "Gedera",
+      "Gederothaim",
+      "Gethhepher",
+      "Gideroth",
+      "Hadassa",
+      "Hagla",
+      "Halcath",
+      "Halhul",
+      "Hammoth",
+      "Hanathon",
+      "Hasersusa",
+      "Hassemon",
+      "Helcath",
+      "Heleph",
+      "Herma",
+      "Hevi",
+      "Hirsemes",
+      "Istemo",
+      "Jagur",
+      "Janum",
+      "Japhie",
+      "Jaramoth",
+      "Jarephel",
+      "Jarim",
+      "Jassa",
+      "Jebnael",
+      "Jebneel",
+      "Jeconam",
+      "Jecthel",
+      "Jedala",
+      "Jephleti",
+      "Jephtahel",
+      "Jephtha",
+      "Jephthael",
+      "Jeron",
+      "Jeta",
+      "Jethela",
+      "Jethnam",
+      "Jethson",
+      "Jota",
+      "Jucadam",
+      "Labana",
+      "Labanath",
+      "Lebaoth",
+      "Lecum",
+      "Leheman",
+      "Maara",
+      "Magdalel",
+      "Mareth",
+      "Masepha",
+      "Maserephoth",
+      "Maserophot",
+      "Mejarcon",
+      "Merala",
+      "Mesphe",
+      "Naaratha",
+      "Nebsan",
+      "Nesib",
+      "Nopheth",
+      "Odullam",
+      "Oham",
+      "Pharam",
+      "Ramath",
+      "Rameth",
+      "Reccath",
+      "Saananim",
+      "Sabarim",
+      "Sabee",
+      "Sachacha",
+      "Samaraim",
+      "Sanan",
+      "Saphon",
+      "Sarea",
+      "Sarohen",
+      "Sarthan",
+      "Sehesima",
+      "Selebin",
+      "Sihor",
+      "Sior",
+      "Sunem",
+      "Telem",
+      "Thacasin",
+      "Thanath",
+      "Tharela",
+      "Themna"
+    ]
+  },
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "BOOK OF JOSUE.",
+      "to": "BOOK OF JUDGES.",
+      "words": 20760,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 18574,
+    "scanWords": 20760,
+    "matchedWords": 17913,
+    "agreement": 0.9644,
+    "sampleDifferences": [
+      {
+        "source": "the book of joshua",
+        "scan": "book of josue"
+      },
+      {
+        "source": "of nun the minister of moses and",
+        "scan": "of nun the mi nister of moses and"
+      },
+      {
+        "source": "the land which i will give to",
+        "scan": "the land which 1 will give to"
+      },
+      {
+        "source": "of israel 3 i will deliver to",
+        "scan": "of israel 3 1 will deliver to"
+      },
+      {
+        "source": "tread upon as i have said to",
+        "scan": "tread upon as 1 have said to"
+      },
+      {
+        "source": "have said to moses 4 from the",
+        "scan": "have said to imoses 4 from the"
+      },
+      {
+        "source": "be your border 5 no man shall",
+        "scan": "be your border 6 no man shall"
+      },
+      {
+        "source": "thy life as i have been with",
+        "scan": "thy life as 1 have been with"
+      },
+      {
+        "source": "have been with moses so will i",
+        "scan": "have been with mo ses so will i"
+      },
+      {
+        "source": "and be very valiant that thou mayst",
+        "scan": "and be very va liant that thou raayst"
+      },
+      {
+        "source": "valiant that thou mayst observe and do",
+        "scan": "liant that thou raayst observe and do"
+      },
+      {
+        "source": "my servant hath commanded thee turn not",
+        "scan": "my servant hath com manded thee turn not"
+      },
+      {
+        "source": "that thou mayst understand all things which",
+        "scan": "that thou mayst under stand all things which"
+      },
+      {
+        "source": "it 9 behold i command thee take",
+        "scan": "it 9 behold 1 command thee take"
+      },
+      {
+        "source": "and be not dismayed because the lord",
+        "scan": "and be not dismay ed because the lord"
+      },
+      {
+        "source": "people and say 11 prepare you victuals",
+        "scan": "people and say n prepare you victuals"
+      },
+      {
+        "source": "of hand and fight for them 15",
+        "scan": "of hand and tight for them 15"
+      },
+      {
+        "source": "rest to your brethren as he hath",
+        "scan": "rest to your breth ren as he hath"
+      },
+      {
+        "source": "and they also possess the land which",
+        "scan": "and they also pos sess the land which"
+      },
+      {
+        "source": "lord gave you beyond the jordan toward",
+        "scan": "lord gave you oeyond the jordan toward"
+      },
+      {
+        "source": "jordan toward the rising of the sun",
+        "scan": "jordan toward the ris ing of the sun"
+      },
+      {
+        "source": "of the sun 16 and they made",
+        "scan": "of the sun id and they made"
+      },
+      {
+        "source": "josue and said all that thou hast",
+        "scan": "josue and said au that thou hast"
+      },
+      {
+        "source": "he that shall gainsay thy mouth and",
+        "scan": "he that shall gain say thy mouth and"
+      },
+      {
+        "source": "that thou shalt command him let him",
+        "scan": "that thou shalt com mand him let him"
+      },
+      {
+        "source": "only take thou courage and do manfully",
+        "scan": "only take thou cou rage and do manfully"
+      },
+      {
+        "source": "nun sent from setim two men to",
+        "scan": "nun sent from se tim two men to"
+      },
+      {
+        "source": "the time of shutting the gate in",
+        "scan": "the time of shotting the gate in"
+      },
+      {
+        "source": "are gone pursue after them quickly and",
+        "scan": "are gone pursue af ter them quickly and"
+      },
+      {
+        "source": "water of the red sea at your",
+        "scan": "water of the bed sea at your"
+      },
+      {
+        "source": "in when you came out of egypt",
+        "scan": "in when you c me out of egypt"
+      },
+      {
+        "source": "kings of the amorrhites that were beyond",
+        "scan": "kings of the amorr hites that were beyond"
+      },
+      {
+        "source": "whom you slew 11 and hearing these",
+        "scan": "whom you slew il and hearing these"
+      },
+      {
+        "source": "things we were affrighted and our heart",
+        "scan": "things we were af frighted and our heait"
+      },
+      {
+        "source": "affrighted and our heart fainted away neither",
+        "scan": "frighted and our heait fainted away neither"
+      },
+      {
+        "source": "my father and mother my brethren and",
+        "scan": "my father and mo ther my brethren and"
+      },
+      {
+        "source": "we shall be blameless of this oath",
+        "scan": "we shall be bhuneless of this oath"
+      },
+      {
+        "source": "as you have spoken so be it",
+        "scan": "as you have spok en so be it"
+      },
+      {
+        "source": "came to the mountains and stayed there",
+        "scan": "came to the moun tains and stayed there"
+      },
+      {
+        "source": "them were returned for having sought them through",
+        "scan": "them were returned f or hav ing sought them through"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "def6d1cf7d46cb9e32476d3b8f668f25f40753aed35d1d13173d1c8255fa20ef",
+  "bytes": 97203,
+  "checked": "2026-12-19"
+}

@@ -1,0 +1,67 @@
+"""Verify the real pinned corpus against a disposable public catalog."""
+import json
+from pathlib import Path
+import shutil
+import sys
+import tempfile
+import unittest
+
+ROOT = Path(__file__).resolve().parents[2]
+DIST = ROOT / 'atrium/dist'
+sys.path.insert(0, str(ROOT / 'atrium/tools'))
+from bibliotheca_sync import apply
+from accessions import apply as accessions
+
+
+class BibliothecaSync(unittest.TestCase):
+    def setUp(self):
+        self.t = tempfile.TemporaryDirectory()
+        self.addCleanup(self.t.cleanup)
+        self.stage = Path(self.t.name)
+        (self.stage / 'data').mkdir()
+        (self.stage / 'texts').mkdir()
+        for name in ('catalog', 'status', 'inventory', 'accessions', 'historical', 'readings', 'bibliotheca-upstream'):
+            shutil.copyfile(DIST / 'data' / (name + '.json'), self.stage / 'data' / (name + '.json'))
+        self.manifest = json.loads((self.stage / 'data/bibliotheca-upstream.json').read_bytes())
+        for r in self.manifest['works']:
+            for i in r['editions']:
+                name = i['edition']['text']['local']
+                shutil.copyfile(DIST / name, self.stage / name)
+        self.doc = json.loads((self.stage / 'data/catalog.json').read_bytes())
+        accessions(self.stage, self.doc)
+
+    def test_additions_are_pinned_and_existing_entries_preserved(self):
+        before = {e['id']: e for w in self.doc['works'] for e in w['editions']}
+        nworks = len(self.doc['works'])
+        apply(ROOT, self.stage, self.doc)
+        after = {e['id']: e for w in self.doc['works'] for e in w['editions']}
+        self.assertEqual(len(self.doc['works']), nworks + 79)
+        self.assertEqual(len(after), len(before) + 162)
+        self.assertEqual({k: after[k] for k in before}, before)
+        self.assertEqual(sum(e['language'] == 'Latin' for k,e in after.items() if k not in before),73)
+        self.assertEqual(len(self.manifest['heldSameId']),6)
+        self.assertIn('bc:edition/ebible-dra-matthew-la',after)
+        self.assertIn('bc:edition/ia-oftheloveofgod-nb',after)
+        status=json.loads((self.stage/'data/status.json').read_bytes())
+        self.assertEqual(status['metrics']['hostedEditions'],sum(x['rights']['hosting']=='hosted' for x in after.values()))
+        self.assertEqual(status['metrics']['works'],len(self.doc['works']))
+
+    def test_corrupt_text_rejected_before_catalog_mutation(self):
+        item=self.manifest['works'][-1]['editions'][-1]
+        (self.stage/item['edition']['text']['local']).write_bytes(b'corrupt')
+        before=json.dumps(self.doc)
+        with self.assertRaises(ValueError):
+            apply(ROOT,self.stage,self.doc)
+        self.assertEqual(json.dumps(self.doc),before)
+
+    def test_existing_edition_overwrite_rejected(self):
+        item=self.manifest['works'][0]['editions'][0]
+        self.doc['works'][0]['editions'].append(item['edition'])
+        before=json.dumps(self.doc)
+        with self.assertRaises(ValueError):
+            apply(ROOT,self.stage,self.doc)
+        self.assertEqual(json.dumps(self.doc),before)
+
+
+if __name__ == '__main__':
+    unittest.main()

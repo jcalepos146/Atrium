@@ -1,0 +1,451 @@
+{
+  "id": "ebible-dra-deuteronomy",
+  "kind": "public-domain-text",
+  "title": "The Book of Deuteronomy (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/DEU01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Fifth Book of Moses,\nDeuteronomy\n\nDeuteronomy 1\n\n1 These are the words, which Moses spoke to all Israel beyond the Jordan, in the plain wilderness, over against the Red Sea, between Pharan and Thophel and Laban and Haseroth, where there is very much gold:\n\n2 Eleven days’ journey from Horeb by the way of Mount Seir to Cadesbarne.\n\n3 In the fortieth year, the eleventh month, the first day of the month, Moses spoke to the children of Israel all that the Lord had commanded him to say to them:\n\n4 After that he had slain Sehon king of the Amorrhites, who dwelt in Hesebon: and Og king of Basan who abode in Astaroth, and in Edrai,\n\n5 Beyond the Jordan in the land of Moab. And Moses began to expound the law, and to say:\n\n6 The Lord our God spoke to us in Horeb, saying: You have stayed long enough in this mountain:\n\n7 Turn you, and come to the mountain of the Amorrhites, and to the other places that are next to it, the plains and the hills and the vales towards the south, and by the sea shore, the land of the Chanaanites, and of Libanus, as far as the great river Euphrates.\n\n8 Behold, said he, I have delivered it to you: go in and possess it, concerning which the Lord swore to your fathers Abraham, Isaac, and Jacob, that he would give it to them, and to their seed after them.\n\n9 And I said to you at that time:\n\n10 I alone am not able to bear you: for the Lord your God hath multiplied you, and you are this day as the stars of heaven, for multitude.\n\n11 (The Lord God of your fathers ",
+  "sourceFileSha256": "dc1202bf9fdd3bbcea993e5e67a49739f5fc6b498285bb28198705eb9b56adf0",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/DEU01.htm",
+      "sha256": "9457143240ec29d1ce7de775889f876b2010fc47f0054cacffe805a727154ec7",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU02.htm",
+      "sha256": "ea13ddf6201dd4ed07d565a67390510e48026cc8101d89e60fbf5206e41059b5",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU03.htm",
+      "sha256": "6379d7c1827079ff9e13322e31048cc6abd011f4c4d6a59fb0d70363d1b59501",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU04.htm",
+      "sha256": "867832bb2c1b7fcfba0ae99ccd8b7adf66f1612aa0630300064076c62aa60bb7",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU05.htm",
+      "sha256": "ed65cf00e11b6922a1613b23ac0334c46fd027a9ef020be87079fdb4f6b3ddac",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU06.htm",
+      "sha256": "1c93888f5d043b59d316c7d6e4858fea19e15c93c6249a997e4e80c9238e6fa7",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU07.htm",
+      "sha256": "315bb9ca697eee8dbbcd47573afc1b5dc6e9387f28045df94c4bb1aca25e3588",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU08.htm",
+      "sha256": "997f19cc914d95416f8a7f40c438d65fbbdd91851cd33ad4ea3e7b0c917efccf",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU09.htm",
+      "sha256": "d9eb844d2079ffba82167151116d553edc73deb7b5cdf43376f37d70b15df292",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU10.htm",
+      "sha256": "1e3bafd451ecca07e50eb5bdc511d66a96eacafbbf921578e235d769215c2f4b",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU11.htm",
+      "sha256": "25df8d962c1efc96002c4a9f7ffc8474f9d93a838b2f016969b9032285349ca5",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU12.htm",
+      "sha256": "18bb19ceda7e33960486204679a48d12a7a39bde83114de9b7dae285b44d91ed",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU13.htm",
+      "sha256": "64655a4db5f91c5092431f0ac61d8d42bbe1f15415fe8f2715c82f22f428fd6e",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU14.htm",
+      "sha256": "92f11a9a32190852d22fca7e6125361435bad135a3b9dfb4b077ea3b274a88fe",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU15.htm",
+      "sha256": "f5eb9eb3a19c822a879297165f72efad0b35372b537854761ecb6f283183cb8f",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU16.htm",
+      "sha256": "8fbbefe77715720d93cb1b5c6e80c4524107a62ed420835c789f7d280525294a",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/16.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU17.htm",
+      "sha256": "81e6b8bd7dd52eb5b1c4a14207bc0e780e29a9117c5c4a54c9f731460d40a878",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/17.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU18.htm",
+      "sha256": "21219d20e5bd10b5141bfee5b4b28451eb027a5858fd9885af87dd786a26005d",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/18.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU19.htm",
+      "sha256": "eff0b0a71295eda834af0bd514f4486953a261435b1c642a57acf840ea7d897f",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/19.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU20.htm",
+      "sha256": "23b40368324dd04a40129cfc374cd007abb2c50fd53889b0342f49e3e1ce3e2d",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/20.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU21.htm",
+      "sha256": "fff44f3f6e87cdad85749a0276df0e0776eae95df88f00f0353e05c2f7fd4e1a",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/21.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU22.htm",
+      "sha256": "a3eeb8f83d85927421731dc4515448a91104122379e5abc28b700b98036ef83f",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/22.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU23.htm",
+      "sha256": "11d44833b72f139f286d8f1072f1752412cabc419d2b9df70800cf1d26879b1f",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/23.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU24.htm",
+      "sha256": "d76e953d52eabe2c18eca583000b6493896fc76c9879cc4122fee37b43486f12",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/24.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU25.htm",
+      "sha256": "7e9723fe22e197fcd5db09fdda57ce8575b73b5fb615243fc1b02b9c9561d365",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/25.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU26.htm",
+      "sha256": "4d7887677f9af47c82fecea4f6f8ef67121fe34472a64349531e4c56a488289b",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/26.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU27.htm",
+      "sha256": "084a495e1f3339982dbc05401a0dffd250e19928dcd97b18cc5769d81b42710e",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/27.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU28.htm",
+      "sha256": "930398cf6aafc7d2110ae3c2fbaf1feb87970de8c683a825ddd03449346ed034",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/28.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU29.htm",
+      "sha256": "7baf15bc91f013bd5407c3a142e2b6c1aa767a164eb0be8775a5f8a610f7275d",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/29.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU30.htm",
+      "sha256": "27a4ddb79ff852f65d1b743902503ae7a901e61d8c9457d7f9fb8973c21cf0c5",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/30.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU31.htm",
+      "sha256": "c8a855779064e8ca53b28ff7b2b81c3ca0c28b42f28ac57cb78d5a9e4ff410ec",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/31.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU32.htm",
+      "sha256": "dd0fa002f23b592d1dd362aa1563809ddf4ca050906973f1554dfb9eeb283a6f",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/32.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU33.htm",
+      "sha256": "b1566815b9f01aaf76651c6549972929a481b31efe0ff5495d76e4f3f6c0715c",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/33.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DEU34.htm",
+      "sha256": "823621c7894ac4ffda5f44871f476596592f5b3c8694d291dd5355ca9f95b596",
+      "file": "data/sources/html-pages/ebible-dra-deuteronomy/34.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 27028,
+    "unknown": 67,
+    "readRate": 0.9975,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Abarim",
+    "Adama",
+    "Arnon",
+    "Asiongaber",
+    "Astaroth",
+    "Beroth",
+    "Bosor",
+    "Cademoth",
+    "Cenereth",
+    "Elath",
+    "Gadgad",
+    "Galgala",
+    "Gergezite",
+    "Gessuri",
+    "Golan",
+    "Haserim",
+    "Haseroth",
+    "Havoth",
+    "Horma",
+    "Jacan",
+    "Jasa",
+    "Jetebatha",
+    "Machati",
+    "Mosera",
+    "Nazarite",
+    "Rabbath",
+    "Ramoth",
+    "Sanir",
+    "Sarion",
+    "Seboim",
+    "Segor",
+    "Selcha",
+    "Thophel",
+    "Zomzommims",
+    "afterbirths",
+    "bird’s",
+    "camelopardalus",
+    "chamois",
+    "cherogril",
+    "damsel’s",
+    "daughter’s",
+    "dipsas",
+    "enemy’s",
+    "friend’s",
+    "furthermost",
+    "grype",
+    "husband’s",
+    "innocent’s",
+    "maintaineth",
+    "mamzer",
+    "menservants",
+    "men’s",
+    "other’s",
+    "perverteth",
+    "priest’s",
+    "provokedst",
+    "pygarg",
+    "raven’s",
+    "refit",
+    "ringtail",
+    "shear",
+    "traineth",
+    "trustedst",
+    "vowest",
+    "widow’s",
+    "womanservant",
+    "woman’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "BOOK OF DEUTERONOMY.",
+      "to": "BOOK OF JOSUE.",
+      "words": 31782,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 28021,
+    "scanWords": 31782,
+    "matchedWords": 27107,
+    "agreement": 0.9674,
+    "sampleDifferences": [
+      {
+        "source": "the fifth book of moses",
+        "scan": "book of deuteronomy"
+      },
+      {
+        "source": "fifth book of moses deuteronomy deuteronomy 1",
+        "scan": "book of deuteronomy this hook"
+      },
+      {
+        "source": "are the words which moses spoke to",
+        "scan": "are the words wdiich moses spoke to"
+      },
+      {
+        "source": "the great river euphrates 8 behold said",
+        "scan": "the great river eu phrates 8 behold said"
+      },
+      {
+        "source": "behold said he i have delivered it",
+        "scan": "behold said he 1 have delivered it"
+      },
+      {
+        "source": "would give it to them and to",
+        "scan": "would give it tc them and to"
+      },
+      {
+        "source": "i alone am not able to bear your",
+        "scan": "i alone am notable to bear your"
+      },
+      {
+        "source": "to bear your business and the charge",
+        "scan": "to bear your busi ness and the charge"
+      },
+      {
+        "source": "you and your differences 13 let me",
+        "scan": "you and your difter ences 13 let me"
+      },
+      {
+        "source": "and such whose conversation is approved among",
+        "scan": "and such whose conver sation is approved among"
+      },
+      {
+        "source": "your tribes that i may appoint them",
+        "scan": "your tribes that 1 may appoint them"
+      },
+      {
+        "source": "tribunes and centurions and officers over fifties",
+        "scan": "tribunes and centurions ana officers over hi"
+      },
+      {
+        "source": "and officers over fifties and over tens",
+        "scan": "ana officers over hi ties and over tens"
+      },
+      {
+        "source": "you all things 16 and i commanded",
+        "scan": "you all things l i and i commanded"
+      },
+      {
+        "source": "no difference of persons you shall hear",
+        "scan": "no difference of per sons you shall hear"
+      },
+      {
+        "source": "to me and i will hear it",
+        "scan": "to me and 1 will hear it"
+      },
+      {
+        "source": "mountain of the amorrhite as the lord",
+        "scan": "mountain of the amorrliite as the lord"
+      },
+      {
+        "source": "hand of the amorrhite and destroy us",
+        "scan": "hand of the amorr hite and destroy us"
+      },
+      {
+        "source": "go up the messengers have terrified our",
+        "scan": "go up the messen gers have terrified our"
+      },
+      {
+        "source": "all 31 and in the wilderness as",
+        "scan": "all 31 and ill the wilderness as"
+      },
+      {
+        "source": "and said 35 not one of the",
+        "scan": "and said 35 snot one of the"
+      },
+      {
+        "source": "and to his children because he hath",
+        "scan": "and to his childrenj because he hath"
+      },
+      {
+        "source": "thee exhort and encourage him and he",
+        "scan": "thee exhort and encou rage him and he"
+      },
+      {
+        "source": "and they shall possess it 40 but",
+        "scan": "and they shall pos sess it 40 but"
+      },
+      {
+        "source": "go into the wilderness by the way",
+        "scan": "go into the wilder ness by the way"
+      },
+      {
+        "source": "way of the red sea 41 and",
+        "scan": "way of the lied sea 41 and"
+      },
+      {
+        "source": "fight not for i am not with",
+        "scan": "fight not for 1 am not with"
+      },
+      {
+        "source": "i spoke and you hearkened not but",
+        "scan": "i spoke and ou hearkened not but"
+      },
+      {
+        "source": "but resisting the commandment of the lord",
+        "scan": "but resisting the comm uidment of the lord"
+      },
+      {
+        "source": "and swelling with pride you went up",
+        "scan": "and swelling with price you went up"
+      },
+      {
+        "source": "you from seir as far as horma",
+        "scan": "you from seir es far as horma"
+      },
+      {
+        "source": "returned and wept before the lord he",
+        "scan": "returned and wept be fore the lord he"
+      },
+      {
+        "source": "leadeth to the red sea as the",
+        "scan": "leadeth to the lied sea as the"
+      },
+      {
+        "source": "borders of your brethren the children of",
+        "scan": "borders of your bre thren the children of"
+      },
+      {
+        "source": "tread upon because i have given mount",
+        "scan": "tread upon because 1 have given mount"
+      },
+      {
+        "source": "shall draw waters for money and shall",
+        "scan": "shall draw waters fur money and shall"
+      },
+      {
+        "source": "thee in every work of thy hands",
+        "scan": "thee in every wmrk of thy hands"
+      },
+      {
+        "source": "had passed by our brethren the children",
+        "scan": "had passed by oiir brethren the children"
+      },
+      {
+        "source": "against them for i will not give",
+        "scan": "against them for 1 will not give"
+      },
+      {
+        "source": "their land because i have given ar",
+        "scan": "their land because 1 have given ar"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "c75f7a87e5a8533462879eb33a85d4dd81e94f34b4e9eb3bf03e3a5b311e443f",
+  "bytes": 144219,
+  "checked": "2026-12-18"
+}

@@ -1,0 +1,372 @@
+{
+  "id": "ebible-dra-luke",
+  "kind": "public-domain-text",
+  "title": "The Gospel According to St. Luke (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/LUK01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Good News According to\nLuke\n\nLuke 1\n\n1 Forasmuch as many have taken in hand to set forth in order a narration of the things that have been accomplished among us;\n\n2 According as they have delivered them unto us, who from the beginning were eyewitnesses and ministers of the word:\n\n3 It seemed good to me also, having diligently attained to all things from the beginning, to write to thee in order, most excellent Theophilus,\n\n4 That thou mayest know the verity of those words in which thou hast been instructed.\n\n5 There was in the days of Herod, the king of Judea, a certain priest named Zachary, of the course of Abia; and his wife was of the daughters of Aaron, and her name Elizabeth.\n\n6 And they were both just before God, walking in all the commandments and justifications of the Lord without blame.\n\n7 And they had no son, for that Elizabeth was barren, and they both were well advanced in years.\n\n8 And it came to pass, when he executed the priestly function in the order of his course before God,\n\n9 According to the custom of the priestly office, it was his lot to offer incense, going into the temple of the Lord.\n\n10 And all the multitude of the people was praying without, at the hour of incense.\n\n11 And there appeared to him an angel of the Lord, standing on the right side of the alter of incense.\n\n12 And Zachary seeing him, was troubled, and fear fell upon him.\n\n13 But the angel said to him: Fear not, Zachary, for thy prayer is heard; and thy wife Elizabeth shall bear thee a ",
+  "sourceFileSha256": "b0808be027e6297eb93167fd2d1171ea576dcc9b22aab72d14d2f857b69032f4",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/LUK01.htm",
+      "sha256": "7436b7ee23ae78cc3779613d15b5121465eec8624b648762283d2a9dbb94b825",
+      "file": "data/sources/html-pages/ebible-dra-luke/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LUK02.htm",
+      "sha256": "5ea10ff68f993c853a6de1e89595a078fcc5c492311c3cd5ec2f327b7266843f",
+      "file": "data/sources/html-pages/ebible-dra-luke/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LUK03.htm",
+      "sha256": "fecf799c63713b9c72cad6e93379a2710677d49f63f7c47a77946e796e24c6c6",
+      "file": "data/sources/html-pages/ebible-dra-luke/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LUK04.htm",
+      "sha256": "16abf3925364aa36604fb26edbf5e9f4723e6406f9a6c9906c4c12d20257545f",
+      "file": "data/sources/html-pages/ebible-dra-luke/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LUK05.htm",
+      "sha256": "35da4f0fc82ac586a0e7f1724ae763fa9b7520dee4d8d3c75d7af9f6da539591",
+      "file": "data/sources/html-pages/ebible-dra-luke/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LUK06.htm",
+      "sha256": "d0217b390c976b780c9c22c4cccd57c84bf6f54e9505f9931e9bb27cf01ffdb2",
+      "file": "data/sources/html-pages/ebible-dra-luke/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LUK07.htm",
+      "sha256": "10633909ab4f8308de52a6b4e29eb61fbaba01a7a1a6791100bce86afd7dac75",
+      "file": "data/sources/html-pages/ebible-dra-luke/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LUK08.htm",
+      "sha256": "6d38c697366d9c049a197ff6bb1792bfc579d46ce7fe6bdcaf463d0a2a7037cc",
+      "file": "data/sources/html-pages/ebible-dra-luke/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LUK09.htm",
+      "sha256": "f1b1aef6ca8a7dda1fc283ddf8b9cfcc574a4f245164eaee19c34d95795e109b",
+      "file": "data/sources/html-pages/ebible-dra-luke/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LUK10.htm",
+      "sha256": "e5467bf6dcd8c045130c31d75a673d224e2e88ebf9700613c6fbebd6483b9585",
+      "file": "data/sources/html-pages/ebible-dra-luke/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LUK11.htm",
+      "sha256": "e9900ac29f2e8e5dd5cf7cc37ae830fb042eb364d5912a3d8c82784aa7c626e2",
+      "file": "data/sources/html-pages/ebible-dra-luke/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LUK12.htm",
+      "sha256": "2294f744905a9f300701dc0c20584455025e49a3df874df6cc72d5ee3cb901d6",
+      "file": "data/sources/html-pages/ebible-dra-luke/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LUK13.htm",
+      "sha256": "8c6bacdb59dca003044db41aa74f7a1ed927bbb4082d0e8523e65a17be5c99b4",
+      "file": "data/sources/html-pages/ebible-dra-luke/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LUK14.htm",
+      "sha256": "e559cb802609fc49bb0ffe737fdd1715b16e3ffe1953e3720c17126190c6cfd7",
+      "file": "data/sources/html-pages/ebible-dra-luke/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LUK15.htm",
+      "sha256": "10848547c65ff0e5047131faf57425fcbc2099079b9e16b6cfd3420699bfe0a6",
+      "file": "data/sources/html-pages/ebible-dra-luke/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LUK16.htm",
+      "sha256": "9b93ffcb25ad933287c5b9e3188edf622cede48ba04ecf2291b7347e528049dc",
+      "file": "data/sources/html-pages/ebible-dra-luke/16.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LUK17.htm",
+      "sha256": "d34f7cecae56692d5797085f32c53b1468173b75f4e642c8e5879f3f52e8462b",
+      "file": "data/sources/html-pages/ebible-dra-luke/17.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LUK18.htm",
+      "sha256": "c9059153218f39640549f960c1b2467031060074773ace4fb3b45fa210f36eba",
+      "file": "data/sources/html-pages/ebible-dra-luke/18.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LUK19.htm",
+      "sha256": "d498f0d29efc31e35fe841b2a01551bef7d6372df494d8500b570743eb19c841",
+      "file": "data/sources/html-pages/ebible-dra-luke/19.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LUK20.htm",
+      "sha256": "eba2c922463f7f08328dceed635c852a514bcf38e599b315b809662df73082fd",
+      "file": "data/sources/html-pages/ebible-dra-luke/20.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LUK21.htm",
+      "sha256": "5ad4180ffcb80160b75ef9b0834bc3303d37371f8b966c6422b6f602602d83c3",
+      "file": "data/sources/html-pages/ebible-dra-luke/21.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LUK22.htm",
+      "sha256": "e221f4554a4004caa70158ff642f5edda7c2d056a6ca54526cfa700fd78eb91b",
+      "file": "data/sources/html-pages/ebible-dra-luke/22.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LUK23.htm",
+      "sha256": "a8037d4c7a1006bc964a1fa5b8b9718ac3f0a9104ed1ae0bc091bba90c71eea1",
+      "file": "data/sources/html-pages/ebible-dra-luke/23.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/LUK24.htm",
+      "sha256": "f36d1768024ecf8e6ebf4c1be5e9e13cdad7c09506ac0eacdea0add9b81ab7c2",
+      "file": "data/sources/html-pages/ebible-dra-luke/24.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 25564,
+    "unknown": 38,
+    "readRate": 0.9985,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Abilina",
+    "Abraham’s",
+    "Cosan",
+    "Elizabeth’s",
+    "Helmadan",
+    "Henos",
+    "Hesli",
+    "Iturea",
+    "Janne",
+    "Jorim",
+    "Lazareth",
+    "Lot’s",
+    "Malaleel",
+    "Mathatha",
+    "Mathusale",
+    "Melea",
+    "Menna",
+    "Nachor",
+    "Nagge",
+    "Pharisee’s",
+    "Ragau",
+    "Reza",
+    "Sarug",
+    "Trachonitis",
+    "agreeth",
+    "another’s",
+    "cumbereth",
+    "day’s",
+    "keft",
+    "mother’s",
+    "priest’s",
+    "rendeth",
+    "reproachest",
+    "seizeth",
+    "stone’s",
+    "teareth",
+    "virgin’s",
+    "wife’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "ACCORDING TO ST. LUKE.",
+      "to": "ACCOEDING TO ST. JOHN.",
+      "words": 30769,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 26739,
+    "scanWords": 30769,
+    "matchedWords": 25621,
+    "agreement": 0.9582,
+    "sampleDifferences": [
+      {
+        "source": "the good news according to luke",
+        "scan": "according to st"
+      },
+      {
+        "source": "them unto us who from the beginning",
+        "scan": "them unto us w ho from the beginning"
+      },
+      {
+        "source": "the beginning were eyewitnesses and ministers of",
+        "scan": "the beginning were eye witnesses and ministers of"
+      },
+      {
+        "source": "me also having diligently attained to all",
+        "scan": "me also having dili gently attained to all"
+      },
+      {
+        "source": "things from the beginning to write to",
+        "scan": "things from the begin ning to write to"
+      },
+      {
+        "source": "in order most excellent theophilus 4 that",
+        "scan": "in order most excel lent theophilus 4 that"
+      },
+      {
+        "source": "4 that thou mayest know the verity",
+        "scan": "4 that thou rnayest know the verity"
+      },
+      {
+        "source": "thou hast been instructed 5 there was",
+        "scan": "thou hast been instruc ted 5 there was"
+      },
+      {
+        "source": "certain priest named zachary of the course",
+        "scan": "certain priest named zach ary of the course"
+      },
+      {
+        "source": "the commandments and justifications of the lord",
+        "scan": "the commandments and justi fications of the lord"
+      },
+      {
+        "source": "of the lord without blame 7 and",
+        "scan": "of the lord wdthout blame 7 and"
+      },
+      {
+        "source": "both were well advanced in years 8",
+        "scan": "both were well advan ced in years 8"
+      },
+      {
+        "source": "the priestly function in the order of",
+        "scan": "the priestly function m the order of"
+      },
+      {
+        "source": "side of the alter of incense 12",
+        "scan": "side of the altar of incense 12"
+      },
+      {
+        "source": "and zachary seeing him was troubled and",
+        "scan": "and zachary seeing liim was troubled and"
+      },
+      {
+        "source": "great before the lord and shall drink",
+        "scan": "great before the lprd and shall drink"
+      },
+      {
+        "source": "his mothers womb 16 and he shall",
+        "scan": "his mothers womb ig and he shall"
+      },
+      {
+        "source": "many of the children of israel to",
+        "scan": "many of the chil dren of israel to"
+      },
+      {
+        "source": "him in the spirit and power of",
+        "scan": "him in the spi rit and power of"
+      },
+      {
+        "source": "day wherein these things shall come to",
+        "scan": "day wherein these thmgs shall come to"
+      },
+      {
+        "source": "come to pass because thou hast not",
+        "scan": "come to pass be cause thou hast not"
+      },
+      {
+        "source": "and the people were waiting for zachary",
+        "scan": "and the people was waiting for zach"
+      },
+      {
+        "source": "were waiting for zachary and they wondered",
+        "scan": "was waiting for zach ary and they wondered"
+      },
+      {
+        "source": "reproach among men 26 and in the",
+        "scan": "reproach among men 2g and in the"
+      },
+      {
+        "source": "month the angel gabriel was sent from",
+        "scan": "month the angel ga briel was sent from"
+      },
+      {
+        "source": "a city of galilee called nazareth 27",
+        "scan": "a city of gali lee called nazareth 27"
+      },
+      {
+        "source": "with herself what manner of salutation this",
+        "scan": "with herself what man ner of salutation this"
+      },
+      {
+        "source": "how shall this be done because i",
+        "scan": "how shall this he done because i"
+      },
+      {
+        "source": "most high shall overshadow thee and therefore",
+        "scan": "most high shall over shadow thee and therefore"
+      },
+      {
+        "source": "that is called barren 37 because no",
+        "scan": "that is called baiten 37 because no"
+      },
+      {
+        "source": "the angel departed from her 39 and",
+        "scan": "the angel departed ftom her 39 and"
+      },
+      {
+        "source": "went into the hill country with haste",
+        "scan": "went into the hiu country with haste"
+      },
+      {
+        "source": "the house of zachary and saluted elizabeth",
+        "scan": "the house of za chary and saluted elizabeth"
+      },
+      {
+        "source": "it came to pass that when elizabeth",
+        "scan": "it came to ass that when eliza"
+      },
+      {
+        "source": "pass that when elizabeth heard the salutation",
+        "scan": "ass that when eliza beth heard the salutation"
+      },
+      {
+        "source": "me that the mother of my lord",
+        "scan": "me that the mo ther of my lord"
+      },
+      {
+        "source": "and mary said my soul doth magnify",
+        "scan": "and mary said imy soul doth magnify"
+      },
+      {
+        "source": "is his name 50 and his mercy",
+        "scan": "is his name 60 and his mercy"
+      },
+      {
+        "source": "them that fear him 51 he hath shewed",
+        "scan": "them that fear hun 61 he hath shewed"
+      },
+      {
+        "source": "of their heart 52 he hath put",
+        "scan": "of their heart 62 he hath put"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "9cb52ad0bf7051f109432a5ce3a9aa3c5ac23494c87908a40b38c6b78dd0b6b4",
+  "bytes": 137665,
+  "checked": "2026-12-19"
+}

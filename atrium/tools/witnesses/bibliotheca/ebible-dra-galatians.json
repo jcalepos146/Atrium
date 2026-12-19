@@ -1,0 +1,248 @@
+{
+  "id": "ebible-dra-galatians",
+  "kind": "public-domain-text",
+  "title": "The Epistle of St. Paul to the Galatians (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/GAL01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "Paul’s Letter to the Galatians\n\nGalatians 1\n\n1 Paul, an apostle, not of men, neither by man, but by Jesus Christ, and God the Father, who raised him from the dead,\n\n2 And all the brethren who are with me, to the churches of Galatia.\n\n3 Grace be to you, and peace from God the Father, and from our Lord Jesus Christ,\n\n4 Who gave himself for our sins, that he might deliver us from this present wicked world, according to the will of God and our Father:\n\n5 To whom is glory for ever and ever. Amen.\n\n6 I wonder that you are so soon removed from him that called you into the grace of Christ, unto another gospel.\n\n7 Which is not another, only there are some that trouble you, and would pervert the gospel of Christ.\n\n8 But though we, or an angel from heaven, preach a gospel to you besides that which we have preached to you, let him be anathema.\n\n9 As we said before, so now I say again: If any one preach to you a gospel, besides that which you have received, let him be anathema.\n\n10 For do I now persuade men, or God? Or do I seek to please men? If I yet pleased men, I should not be the servant of Christ.\n\n11 For I give you to understand, brethren, that the gospel which was preached by me is not according to man.\n\n12 For neither did I receive it of man, nor did I learn it; but by the revelation of Jesus Christ.\n\n13 For you have heard of my conversation in time past in the Jews’ religion: how that, beyond measure, I persecuted the church of God, and wasted it.\n\n14 And I made progress in the ",
+  "sourceFileSha256": "9b52bdabddcbb3efc665b087a6ab368f9aaa5b0ed145d3d4e49c4bf1a98047c0",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/GAL01.htm",
+      "sha256": "70a1bf91f4e2db3290ad56c7768d861f4ac8802c1352c464a04377db8fafbb7d",
+      "file": "data/sources/html-pages/ebible-dra-galatians/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GAL02.htm",
+      "sha256": "296c52fac40b3143c2b8d0ed7172f6cdad8b073a73116bad4d567d842d1630b2",
+      "file": "data/sources/html-pages/ebible-dra-galatians/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GAL03.htm",
+      "sha256": "b90b3a9906ffff0120eb45b57d531c17605399196b81b2ea7eed3bc0ea31925e",
+      "file": "data/sources/html-pages/ebible-dra-galatians/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GAL04.htm",
+      "sha256": "d326d3fdea63f824af3b0321b8f503de91118c7d3ef88712a604d95f297459ab",
+      "file": "data/sources/html-pages/ebible-dra-galatians/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GAL05.htm",
+      "sha256": "2deb20223f8502d9d36c60596c6e79fa3cb622a4d87f7cef3434f92f886bffd2",
+      "file": "data/sources/html-pages/ebible-dra-galatians/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/GAL06.htm",
+      "sha256": "f0a08345a32a380a6078fae6eb8773e81efc80a419f0fdc5c169aeb25df4ba4b",
+      "file": "data/sources/html-pages/ebible-dra-galatians/06.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 3087,
+    "unknown": 4,
+    "readRate": 0.9987,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Paul’s",
+    "another’s",
+    "man’s",
+    "mother’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00soui",
+    "url": "https://archive.org/details/holybibletransla00soui",
+    "year": 1912,
+    "publisher": "Souix City, IA : M. Fitzgibbon",
+    "ocr": "holybibletransla00soui_djvu.txt",
+    "ocrSha256": "28359cc1503b0268edac86480f048d5cea7fec62732aed1b145a4e9cf64b26e2",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "EPISTLE OF ST. PAUL TO THE GALATIANS",
+      "to": "EPISTLE OF ST. PAUL TO THE EPHESIANS",
+      "words": 4057,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 3242,
+    "scanWords": 4057,
+    "matchedWords": 3148,
+    "agreement": 0.971,
+    "sampleDifferences": [
+      {
+        "source": "pauls letter to the galatians",
+        "scan": "epistle of st paul to the galatians"
+      },
+      {
+        "source": "are so soon removed from him that",
+        "scan": "are so soon remov ed from him that"
+      },
+      {
+        "source": "an angel from heaven preach a gospel",
+        "scan": "an angel from hea ven preach a gospel"
+      },
+      {
+        "source": "you to understand brethren that the gospel",
+        "scan": "you to understand bre thren that the gospel"
+      },
+      {
+        "source": "heard of my conversation in time past",
+        "scan": "heard of my conversa tion in time past"
+      },
+      {
+        "source": "being more abundantly zealous for the traditions",
+        "scan": "being more abundantly zeal ous for the traditions"
+      },
+      {
+        "source": "pleased him who separated me from my",
+        "scan": "pleased him who sepa rated me from my"
+      },
+      {
+        "source": "i returned to damascus 18 then after",
+        "scan": "i returned to da mascus 18 then s"
+      },
+      {
+        "source": "days 19 but other of the apostles",
+        "scan": "days 19 but otlisr of the apostles"
+      },
+      {
+        "source": "god in me galatians 2 1 then",
+        "scan": "god in me chapter 2 the apostles"
+      },
+      {
+        "source": "up according to revelation and communicated to",
+        "scan": "up according to revela tion and communicated to"
+      },
+      {
+        "source": "preach among the gentiles but apart to",
+        "scan": "preach among the gen tiles but apart to"
+      },
+      {
+        "source": "but neither titus who was with me",
+        "scan": "but neither titus v ho was with me"
+      },
+      {
+        "source": "compelled to be circumcised 4 but because",
+        "scan": "compelled to be cir cumcised 4 but because"
+      },
+      {
+        "source": "of false brethren unawares brought in who",
+        "scan": "of false brethren una wares brought in who"
+      },
+      {
+        "source": "but of them who seemed to be",
+        "scan": "but of them vv ho seemed to be"
+      },
+      {
+        "source": "was come to antioch i withstood him",
+        "scan": "was come to an tioch i withstood him"
+      },
+      {
+        "source": "to the face because he was to",
+        "scan": "to the face be cause he was to"
+      },
+      {
+        "source": "that barnabas also was led by them",
+        "scan": "that barnabas also v as led by them"
+      },
+      {
+        "source": "them into that dissimulation 14 but when",
+        "scan": "them into that dissimula tion 14 but when"
+      },
+      {
+        "source": "also believe in christ jesus that we",
+        "scan": "also believe in clirist jesus that we"
+      },
+      {
+        "source": "for if justice be by the law",
+        "scan": "for if justice he by the law"
+      },
+      {
+        "source": "died in vain galatians 3 1 o",
+        "scan": "died in vain chapter 3 the spirit"
+      },
+      {
+        "source": "galatians who hath bewitched you that you",
+        "scan": "galatians who hath be witched you that you"
+      },
+      {
+        "source": "it is written abraham believed god and",
+        "scan": "it is written a braham believed god and"
+      },
+      {
+        "source": "was reputed to him unto justice 7",
+        "scan": "was reputed to hifn unto justice j"
+      },
+      {
+        "source": "every one that abideth not in all",
+        "scan": "every one that ahideth not in all"
+      },
+      {
+        "source": "no man is justified with god it",
+        "scan": "no man is justi fied with god it"
+      },
+      {
+        "source": "he made the promise being ordained by",
+        "scan": "he made the pro mise being ordained by"
+      },
+      {
+        "source": "then against the promises of god god",
+        "scan": "then against the pro mises of god god"
+      },
+      {
+        "source": "law was our pedagogue in christ that",
+        "scan": "law was our peda gogue in christ that"
+      },
+      {
+        "source": "we might be justified by faith 25",
+        "scan": "we might be justi fied by faith 25"
+      },
+      {
+        "source": "to the promise galatians 4 1 now",
+        "scan": "to the promise chapter 4 christ has"
+      },
+      {
+        "source": "tutors and governors until the time appointed",
+        "scan": "tutors and governors un til the time appointed"
+      },
+      {
+        "source": "made of a woman made under the",
+        "scan": "made of a wo man made under the"
+      },
+      {
+        "source": "know how through infirmity of the flesh",
+        "scan": "know how through infirm ity of the flesh"
+      },
+      {
+        "source": "angel of god even as christ jesus",
+        "scan": "angel of god eve7i as christ jesus"
+      },
+      {
+        "source": "is then your blessedness for i bear",
+        "scan": "is then your bles sedness for i bear"
+      },
+      {
+        "source": "be done you would have plucked out",
+        "scan": "be done you vx uld have plucked out"
+      },
+      {
+        "source": "i then become your enemy because i",
+        "scan": "i then become you enemy be cause"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "b54634f2d7ae84921daf683b939a7045e132350d931d274e4a0adeee1fdb66a2",
+  "bytes": 17596,
+  "checked": "2026-12-19"
+}

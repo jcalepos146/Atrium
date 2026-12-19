@@ -1,0 +1,245 @@
+{
+  "id": "ebible-dra-ephesians",
+  "kind": "public-domain-text",
+  "title": "The Epistle of St. Paul to the Ephesians (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/EPH01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "Paul’s Letter to the Ephesians\n\nEphesians 1\n\n1 Paul, an apostle of Jesus Christ, by the will of God, to all the saints who are at Ephesus, and to the faithful in Christ Jesus.\n\n2 Grace be to you, and peace from God the Father, and from the Lord Jesus Christ.\n\n3 Blessed be the God and Father of our Lord Jesus Christ, who hath blessed us with spiritual blessings in heavenly places, in Christ:\n\n4 As he chose us in him before the foundation of the world, that we should be holy and unspotted in his sight in charity.\n\n5 Who hath predestinated us unto the adoption of children through Jesus Christ unto himself: according to the purpose of his will:\n\n6 Unto the praise of the glory of his grace, in which he hath graced us in his beloved son.\n\n7 In whom we have redemption through his blood, the remission of sins, according to the riches of his grace,\n\n8 Which hath superabounded in us in all wisdom and prudence,\n\n9 That he might make known unto us the mystery of his will, according to his good pleasure, which he hath purposed in him,\n\n10 In the dispensation of the fulness of times, to re-establish all things in Christ, that are in heaven and on earth, in him.\n\n11 In whom we also are called by lot, being predestinated according to the purpose of him who worketh all things according to the counsel of his will.\n\n12 That we may be unto the praise of his glory, we who before hoped Christ:\n\n13 In whom you also, after you had heard the word of truth, (the gospel of your salvation;) in whom also",
+  "sourceFileSha256": "bfb7e85dfcd7b9e240726ffd4e62891ed7f51844aaa4612c66d36e36306ab4f8",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/EPH01.htm",
+      "sha256": "29e6e8b8f4ba9e98bf022b25e983e02d56bb17d105820e98e481974d5af683b4",
+      "file": "data/sources/html-pages/ebible-dra-ephesians/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EPH02.htm",
+      "sha256": "ed861c65844029acc3e9f3e7a0aa6e55463aabba4dad970ff16ff07d2e95a0d9",
+      "file": "data/sources/html-pages/ebible-dra-ephesians/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EPH03.htm",
+      "sha256": "50c7568861f40c4519e7a36657dfe56bed4fc9b37a8e465f69ab982fd115a9ef",
+      "file": "data/sources/html-pages/ebible-dra-ephesians/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EPH04.htm",
+      "sha256": "d97f9e87ab71ba80d8db808f708e62e33502bf5d727362379fc130c05fa3c45a",
+      "file": "data/sources/html-pages/ebible-dra-ephesians/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EPH05.htm",
+      "sha256": "2463f0c3ad5f5879b278df27b590565d48fa08a8a64909d147b021f2b519ac9a",
+      "file": "data/sources/html-pages/ebible-dra-ephesians/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EPH06.htm",
+      "sha256": "718ee7f7625eba1599fd0f101deaeaf5dc07ed3dcb51d34aa8a02d0112c638b4",
+      "file": "data/sources/html-pages/ebible-dra-ephesians/06.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 3056,
+    "unknown": 1,
+    "readRate": 0.9997,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Paul’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "EPISTLE OP ST, PAUL TO THE EPHESIANS.",
+      "to": "EPISTLE OF ST. PAUL TO THE PHILIPPIANS.",
+      "words": 4005,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    }
+  },
+  "collation": {
+    "sourceWords": 3217,
+    "scanWords": 4005,
+    "matchedWords": 3084,
+    "agreement": 0.9587,
+    "sampleDifferences": [
+      {
+        "source": "pauls letter to the ephesians",
+        "scan": "epistle op st paul to the ephesians"
+      },
+      {
+        "source": "ephesians ephesians 1 1 paul an apostle of",
+        "scan": "the church 1 aul an apostle of"
+      },
+      {
+        "source": "blessings in heavenly places in christ 4",
+        "scan": "blessings in heavenly p ace in christ 4"
+      },
+      {
+        "source": "him before the foundation of the world",
+        "scan": "him before the foun dation of the world"
+      },
+      {
+        "source": "in charity 5 who hath predestinated us",
+        "scan": "in charity 5 avho hath predestinated us"
+      },
+      {
+        "source": "we who before hoped christ 13 in",
+        "scan": "we who before lioped in christ 13 in"
+      },
+      {
+        "source": "gospel of your salvation in whom also",
+        "scan": "gospel of your salva tion in whom also"
+      },
+      {
+        "source": "of acquisition unto the praise of his",
+        "scan": "of acquisition unto tlie praise of his"
+      },
+      {
+        "source": "wherefore i also hearing of your faith",
+        "scan": "wherefore i also heaiing of your faith"
+      },
+      {
+        "source": "the god of our lord jesus christ",
+        "scan": "the god of oiir lord jesus christ"
+      },
+      {
+        "source": "jesus christ the father of glory may",
+        "scan": "jesus christ the fatiier of glory may"
+      },
+      {
+        "source": "and of revelation in the knowledge of",
+        "scan": "and of revelation tn the knowledge of"
+      },
+      {
+        "source": "knowledge of him 18 the eyes of",
+        "scan": "knowledge of him 38 the eyes of"
+      },
+      {
+        "source": "in the saints 19 and what is",
+        "scan": "in the saints id and what is"
+      },
+      {
+        "source": "which he wrought in christ raising him",
+        "scan": "which he wrought m christ raising him"
+      },
+      {
+        "source": "and virtue and dominion and every name",
+        "scan": "and virtue and dommionj and every name"
+      },
+      {
+        "source": "dead in your offences and sins 2",
+        "scan": "dead in your oftences and sins 2"
+      },
+      {
+        "source": "past you walked according to the course",
+        "scan": "past you walked ac cording to the course"
+      },
+      {
+        "source": "of this world according to the prince",
+        "scan": "of this world accord ing to the prince"
+      },
+      {
+        "source": "the heavenly places through christ jesus 7",
+        "scan": "the heavenly places thi ough christ jesus 7"
+      },
+      {
+        "source": "that not of yourselves for it is",
+        "scan": "that not of yoiuselves for it is"
+      },
+      {
+        "source": "which god hath prepared that we should",
+        "scan": "which god hath pi epared that we should"
+      },
+      {
+        "source": "who are called uncircumcision by that which",
+        "scan": "who are called un circumcision by that which"
+      },
+      {
+        "source": "in christ jesus you who some time",
+        "scan": "in christ jesus yon who some time"
+      },
+      {
+        "source": "time were afar off are made nigh",
+        "scan": "time were afar oft are made nigh"
+      },
+      {
+        "source": "nigh by the blood of christ 14",
+        "scan": "nigh by the hlood of christ 14"
+      },
+      {
+        "source": "the enmities in himself 17 and coming",
+        "scan": "the enmities in him self 17 and coming"
+      },
+      {
+        "source": "that were afar off and peace to",
+        "scan": "that were afar oft and peace to"
+      },
+      {
+        "source": "are no more strangers and foreigners but",
+        "scan": "are no more stran gers and foreigners but"
+      },
+      {
+        "source": "and the domestics of god 20 built",
+        "scan": "and the domestics oi god 20 built"
+      },
+      {
+        "source": "foundation of the apostles and prophets jesus",
+        "scan": "foundation of the apos tles and prophets jesus"
+      },
+      {
+        "source": "is given me towards you 3 how",
+        "scan": "is given me to wards you 3 how"
+      },
+      {
+        "source": "to me as i have written above",
+        "scan": "to me as 1 have written above"
+      },
+      {
+        "source": "it is now revealed to his holy",
+        "scan": "it is now re vealed to his holy"
+      },
+      {
+        "source": "prophets in the spirit 6 that the",
+        "scan": "prophets in the irit 6 that the"
+      },
+      {
+        "source": "made a minister according to the gift",
+        "scan": "made a minister accord ing to the gift"
+      },
+      {
+        "source": "preach among the gentiles the unsearchable riches",
+        "scan": "preach among the gen tiles the unsearchable riches"
+      },
+      {
+        "source": "strengthened by his spirit with might unto",
+        "scan": "strengthened by his spiiit with might unto"
+      },
+      {
+        "source": "man 17 that christ may dwell by",
+        "scan": "v 17 that cn kist may dwell by"
+      },
+      {
+        "source": "and founded in charity 18 you may",
+        "scan": "and founded in chari 18 you may"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "63dddfc7777d67aa9620da4bd7a5d5fb890cfdd2e97fb833b3314858e4c3ae20",
+  "bytes": 17809,
+  "checked": "2026-12-19"
+}

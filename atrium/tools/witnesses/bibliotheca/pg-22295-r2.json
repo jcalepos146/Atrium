@@ -1,0 +1,40 @@
+{
+  "id": "pg-22295-r2",
+  "kind": "public-domain-text",
+  "title": "On prayer and the contemplative life",
+  "author": "Thomas Aquinas",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/onprayercontempl00thomuoft",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-22295-r2",
+  "derivedFrom": {
+    "edition": "pg-22295",
+    "text": "data/texts/pg-22295.txt",
+    "sha256": "97039fc2a806568693df12797f12e0db2cf98f1213dfdddc7a0c8e9dd25c217b",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "97039fc2a806568693df12797f12e0db2cf98f1213dfdddc7a0c8e9dd25c217b",
+  "iaWitness": {
+    "identifier": "onprayercontempl00thomuoft",
+    "url": "https://archive.org/details/onprayercontempl00thomuoft",
+    "year": 1914,
+    "publisher": "London: R. & T. Washbourne, 1914",
+    "ocrSha256": "d42b81adb142a8bff2c8677f8aee4b0b718f892a76e57d33f932d248cc8091dc",
+    "titlePageLeaf": "n8",
+    "printingNote": "London: R. & T. Washbourne, Ltd., 1914. Translated by Hugh Pope, O.P., preface by Vincent McNabb, O.P."
+  },
+  "collation": {
+    "agreement": 0.9663,
+    "agreementHyphensJoined": null,
+    "sourceWords": 73552,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-22295.json"
+  },
+  "sourceNotice": "ON PRAYER AND THE CONTEMPLATIVE LIFE\n\nBY\n\nS. THOMAS AQUINAS\n\nBY THE\n\nVERY REV. HUGH POPE, O.P., S.T.M.\n\nAUTHOR OF \"THE CATHOLIC STUDENT'S 'AIDS' TO THE BIBLE,\" ETC.\n\nWITH A PREFACE BY\n\nVERY REV. VINCENT McNABB, O.P., S.T.L.\n\nR. & T. WASHBOURNE, LTD.\nPATERNOSTER ROW, LONDON\nAND AT MANCHESTER, BIRMINGHAM, AND GLASGOW\n\n1914 _All rights reserved_\n\n\nNihil Obstat.\n  J.P. ARENDZEN, D.D.,\n    Censor Deputatus.\n\nImprimatur.\n  EDM. CAN. SURMONT,\n    Vicarius Generalis.\n\nWestmonasterii,\n    _Die 20 Septembris, 1913._\n\n\n  \"Te Trina Deitas unaque poscimus\n  Sic nos Tu visita, sicut Te colimus:\n  Per Tuas semitas duc nos quo tendimus,\n  Ad lucem, quam inhabitas!\"\n\n  S. Thomas's Hymn for Matins on the\n  _Feast of Corpus Christi_.\n\n\n\n\nPREFACE\n\n\nThe present generation in the fervour of its repentance is like to cast\noff too much. So many false principles and hasty deductions have been\noffered to its parents and grandparents in the name of science that it\nis becoming unduly suspicious of the scientific method.\n\nA century ago men's minds were sick unto death from too much science and\ntoo little mysticism. To-day the danger is that even the drawing-rooms\nare scented with a mysticism that anathematizes science.\n\nAt no time since the days of S. Thomas was the saint's scientific method\nmore lacking. Everywhere there is need for a mystic doctrine, which in\nitself is neither hypnotism nor hysteria, and in its expression is\nneither superlative nor apostrophic, lest the hungered minds of men die\nof sur",
+  "removedFromBody": [
+    "Produced by Charlene Taylor, Ted Garvin, David King, and the Online Distributed Proofreading Team at http://www.pgdp.net"
+  ],
+  "sha256": "3f684bcf4bd64ec7228bf370516c2e958d09add871de3f84fa2940e4cc9c33d9",
+  "bytes": 422287,
+  "checked": "2026-12-17"
+}
