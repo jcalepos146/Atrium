@@ -17,7 +17,7 @@ Bibliotheca Catholica (bibliothecacatholica.com) contains several kinds of mater
 
 The HTML templates, JavaScript, CSS, Python tools, and tests in this repository are released under the [MIT License](LICENSE), except separately licensed applications. Copyright (c) 2026 Bibliotheca Catholica contributors.
 
-Atrium Reading Tools is a separate program under [AGPL-3.0-or-later](atrium/dist/reading-tools/LICENSE), incorporating attributed upstream search and citation logic. It uses the public catalog and text data only; it neither imports nor is imported by the legacy reading room or the native Atrium application. Its deployed Source and notices page links a corresponding Source archive with the application code and data staging script. Upstream name, logo and design are excluded.
+Atrium Reading Tools is a separate program under [AGPL-3.0-or-later](https://github.com/jcalepos146/Atrium/blob/main/atrium/dist/reading-tools/LICENSE), incorporating attributed upstream search and citation logic. It uses the public catalog and text data only; it neither imports nor is imported by the legacy reading room or the native Atrium application. Its deployed Source and notices page links a corresponding Source archive with the application code and data staging script. Upstream name, logo and design are excluded.
 
 The MIT License covers code only. It does not cover the data files the code reads, the writing it displays, the hosted texts, or any third-party material described below, even where those files sit in the same folders.
 
