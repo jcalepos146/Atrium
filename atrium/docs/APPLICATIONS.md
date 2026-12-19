@@ -23,3 +23,13 @@ Do not add the private archive or a source repository checkout to public staging
 For each future web import, inventory the public build's files and publication basis before adding it to the repository.
 Review service worker scope, relative URLs, runtime data, and licensing notices; reject private markers and source-only payloads.
 Add an actual launch link only after tests of meaningful workflows with the original origins blocked.
+
+## Public restoration wave 2
+
+- `lectionarium/`: original public runtime, all archived calendar/office/day/psalter/rite/service interfaces and rights notices. Original online synchronization and optional external citations are not promised offline. `LECTIONARIUM/` is a compatibility alias.
+- `denzinger/`: original Eodem Sensu reader, Source Library (51 rights-recorded pre-1931 full documents and 83 historical OCR records), Dogmatica, Research Atlas and Observatory. The original entry translations and unverified Latin edition are not republished. Sealed records are excluded. Editorial guides and document metadata are not substitutes for withheld text.
+- `bibliotheca/`: original Bibliotheca public build under its own mount. Uses the existing production publication allowlist; host configuration, unpublished drafts and build-only data stay outside the distribution.
+- `cantus/`: original synthesized chant player and educational chapel. Recorded music and external notation library omitted pending clearance; Solemnis remains independently accessible.
+- App library study shelf: original Repetitio, Disputatio and Chronicon, assessment flags and notes; Scientia searches the public full-text index; Scriptorium/Archivum opens local PDF/text files and exports local notes. Browser storage differs from desktop filesystem archives, private index, synchronization, and EPUB/import database. Further parity is not claimed.
+- The staged releases unpack reviewed archives from numbered 256 KiB parts, validating complete and per-file hashes. No original private archive is published. Generated HTML is staged, not tracked as standalone index files.
+- CI `services.smoke.cjs` tests direct runtime routes while blocking all external origins. Optional third-party sources, live sessions and other remote enhancements cannot be expected to work with the external origin blocked. Do not claim live parity until CI and Pages deployment pass.

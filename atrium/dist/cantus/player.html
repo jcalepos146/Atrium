@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lectionarium | Cantus</title>
+<link rel="stylesheet" href="cantus.css">
+<header><b>✠ &nbsp; LECTIONARIUM</b><a href="../lectionarium/">Full Lectionarium ↗</a><a id="simulation" href="chapel.html">Enter 3D chapel</a><a href="../solemnis/" style="padding:.45em .9em;border:1px solid currentColor">✠ Solemnis · High Mass</a></header>
+<main>
+<div class="hero"><small id="subtitle">DAILY LECTIONARY</small><h1 id="feast">Opening calendar…</h1><span id="rank"></span></div>
+<div class="bar">
+<button id="prev" aria-label="Previous day">‹</button><input type="date" id="date" aria-label="Date" min="2025-11-30" max="2030-11-30"><button id="next" aria-label="Next day">›</button><button id="today">Today</button>
+<select id="rite" aria-label="Calendar"><option value="m">1962 Missal</option><option value="n">Novus Ordo</option><option value="o">Ordinariate</option><option value="p">Pre-1955 Missal</option><option value="b">Byzantine Divine Liturgy</option><option value="h">Hybrid proposal</option></select>
+</div>
+<div class="panes"><section><small>LECTIO &nbsp; / &nbsp; DOUAY-RHEIMS</small><h2>Readings</h2><div id="readings"></div><p id="coverage"></p><a href="../lectionarium/">All rites, offices, and study tools</a></section>
+<section><small>CANTUS &nbsp; / &nbsp; SACRED MUSIC</small><h2 id="title">Chapel player</h2>
+<div class="bar"><select id="type" aria-label="Repertoire"><option value="day">Assigned chants</option><option value="all">All chants</option><option value="hymns">Hymns</option><option value="saved">Favorites</option></select><input type="search" placeholder="Find a piece" aria-label="Find a piece" id="search"></div>
+<select id="track" aria-label="Piece"></select>
+<div class="bar"><button id="play">Play</button><button id="stop">Stop</button><button id="skip">Next</button><button id="star">Save</button><label><input type="checkbox" id="sequence"> Continue</label></div>
+<progress id="progress" value="0" max="1"></progress>
+<div id="now" role="status"></div>
+<div class="mix"><label>Sound<select id="tone"><option value="auto">Score default</option><option value="choir">Schola</option><option value="organ">Pipe organ</option><option value="flute">Flute</option></select></label>
+<label>Pitch<select id="pitch"></select></label>
+<label>Volume<input id="level" type="range" min="0" max="1" step=".01"></label>
+<label>Chapel reverb<input id="space" type="range" min="0" max=".8" step=".01"></label>
+<label>Tempo <output id="speedLabel"></output><input id="speed" type="range" min=".6" max="1.4" step=".05"></label></div>
+<div id="score"></div>
+<details><summary>Sources and playback</summary><p id="credits"></p><p>Local synthesized instruments. Sound, pitch, and tempo apply on the next play. Volume and room ambience change live. Only the two historical Roman calendars have chant assignments in this player. Other pieces are available for personal listening.</p></details>
+</section></div></main>
+<script src="music.js"></script><script type="module" src="daily.js"></script></html>

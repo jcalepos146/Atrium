@@ -48,16 +48,16 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
 ### 2026-12-19, Codex | Implementation
+- Prepared native public Lectionarium, rights-filtered Eodem Sensu, Bibliotheca reading room, and web study tools; archive parts require SHA-256 verification.
+- Added off-origin service smoke tests; pending CI and Pages verification. See atrium/docs/APPLICATIONS.md for parity boundaries.
+
+### 2026-12-19, Codex | Implementation
 - Separated original application launch paths from catalog-only views; restored the approved Bossuet reader.
 - Desktop separates original Lectionarium from Cantus. See atrium/docs/APPLICATIONS.md for remaining public import gates.
 
 ### 2026-12-18, Codex | Implementation
 - Added 12 verified reading editions and a separate optional web scan collection. Existing source holds stay intact.
 - See atrium/docs/TEXT-PIPELINE.md for print checks and the web storage budget. Portable packages exclude PDF files.
-
-### 2026-12-18, Codex | Implementation
-- Added the Sardica canons in English with a second OCR pass for three damaged sections of the printed witness.
-- See atrium/docs/TEXT-PIPELINE.md for page ranges. No original source holds were changed.
 
 ## Open items
 
@@ -74,3 +74,4 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 - Rules: `docs/PROJECT-RULES.md` and `docs/ANALYTICS.md`. Technical reference: `docs/IMPLEMENTATION-NOTES.md`; history in `docs/archive/`; map in `docs/README.md`. Operations and approvals: `docs/OPERATIONS.md`.
 
 When resuming: fetch `main`, inspect open PRs, record the task here, and reconcile conflicts before editing. End with changed paths, the commit or PR, checks run, known failures, and the next action.
+

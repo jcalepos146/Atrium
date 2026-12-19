@@ -1,0 +1,25 @@
+.sa{margin-block:var(--space-5);overflow-wrap:anywhere}
+.sa-tools,.sa-pair{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-4)}
+.sa-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sa-tools a,.sa-sheet{padding:clamp(1rem,2vw,2rem);border:1px solid var(--rule);border-top:3px solid var(--gold);box-shadow:var(--shadow);background:var(--surface);color:var(--text);text-decoration:none}
+.sa-tools a:hover{border-color:var(--accent)}
+.sa-tools strong{display:block;font:normal var(--step-3)/1.15 var(--display);margin:.38em 0;color:var(--accent)}
+.sa small,.sa-meta,.sa label{font:var(--step--1)/1.5 var(--sans);color:var(--muted);display:block}
+.sa-tools small{text-transform:uppercase;letter-spacing:.14em}
+.sa-sheet{margin-block:1.25rem}
+.sa-sheet h2{line-height:1.35;font-weight:normal}
+.sa-bar,.sa-source{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.sa-bar select{max-width:min(30rem,100%)}
+.sa :is(input:not([type=checkbox]),textarea,select){box-sizing:border-box;padding:.68rem;background:var(--paper);border:1px solid var(--rule);color:var(--text);font:1rem/1.45 var(--sans);min-width:0;max-width:100%}
+.sa label :is(input:not([type=checkbox]),textarea,select){display:block;width:100%;margin:.35rem 0 1rem}
+.sa textarea{min-height:6rem;resize:vertical;font:var(--step-0)/1.55 var(--serif)}
+.sa #sa-question{min-height:4rem}
+.sa :is(#sa-objection,#sa-response){min-height:10rem}
+.sa #sa-back p{white-space:pre-wrap}
+.sa-source>*:not(button){flex:1 1 14rem}
+#sa-hits,#sa-years{list-style:none;padding:0}
+#sa-hits li,#sa-years li{padding:.85rem 0;border-top:1px solid var(--rule)}
+#sa-years li{display:grid;grid-template-columns:4em minmax(0,1fr) auto;align-items:start;gap:.75rem}
+#sa-years strong{font:var(--step-1) var(--serif);color:var(--accent);font-variant-numeric:tabular-nums}
+.sa [hidden]{display:none!important}
+@media(max-width:760px){.sa-tools,.sa-pair{grid-template-columns:1fr}.sa-tools strong{font-size:1.7rem}#sa-years li{grid-template-columns:3em 1fr}#sa-years li>.btn{grid-column:2;justify-self:start}}

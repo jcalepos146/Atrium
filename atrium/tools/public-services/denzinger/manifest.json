@@ -1,0 +1,22 @@
+{
+  "service": "denzinger",
+  "bytes": 3487805,
+  "sha256": "2d312a6c7348eaa164ec34737beaf9bdcad3c471b0f0169b18d43ceb4283930b",
+  "parts": [
+    "176507dfc13138a9083ff9111c1cadb9a6009ecd7b21ef9da8e6a10e5fd83e3f",
+    "b238566b510f26906ad7c14b0ec8a3639847aa81b36cfa9952f563ce71afe21b",
+    "b50f31e6c839eedeb518096f54467968ebe154b71e6944411e0c23ccd576915f",
+    "c9c0b82a62da4ec651aa93d008bff39c91f5c0056590c4e0327128c3c313d3e4",
+    "250d69e9164d6ae77f8c32628bffc1bc0931184bb68ac7972e0437d7dac608b8",
+    "ac7d0d4c1078f351e28ecc300f705a2206aed34e9ee9e8ca2f21eb1c2116a498",
+    "1ffac4b24f989fd7ec2038a2190bcbe85e362eebf31c44ab6084743c58d2f29f",
+    "4e67f49eceae6eee4134f9efef378eaee19ca528da4789de618fb2d2bdc4660c",
+    "3fccec1076399b119b628ca14ac94d6501c1bd87ac28587b5d1d2828b528d497",
+    "46f1e63e90bcd8a6b12b588ca277086acf50a53cec20f153253863b86be67f71",
+    "badf47cf7ddff33a24d8cc0857bfea053b1106d6f8950d388cfa9afee46caca5",
+    "ae8e158b42001ba5d46b41dfdebb009bcdd9caf21a27fc4cab3f23e49869efe4",
+    "535f25809e1a057f9f1d0deec018b2af431dd4ee736c8bbfe029b41bf3120c08",
+    "c02e6d9d6c0ef2b5f08c3ad9af980c92dee7cc99d635ef2bc35e67b46c485734"
+  ],
+  "review": "Original public runtime; reviewed public rights and exclusions; exact member checksums embedded."
+}

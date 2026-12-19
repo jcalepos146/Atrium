@@ -10,19 +10,20 @@ permissions:
 jobs:
   standalone:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-          sparse-checkout: |
-            /atrium/dist/
-            /atrium/tools/
-            /atrium/tests/
-            /data/texts/
-            /LICENSE
-            /LICENSING.md
-          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '22'
+      - name: Build the original public Bibliotheca reading room
+        run: |
+          npm ci
+          npm run build
+          python3 tools/build_static.py
+          npm run build:study
       - name: App library unit tests
         run: |
           node --test atrium/tests/*.unit.mjs
@@ -40,7 +41,7 @@ jobs:
           server=$!
           trap 'kill "$server"' EXIT
           export ATRIUM_URL=http://127.0.0.1:8766/index.html
-          for suite in independent apps.smoke sources.smoke smoke retro.smoke lounge.smoke scans.smoke; do
+          for suite in services.smoke independent apps.smoke sources.smoke smoke retro.smoke lounge.smoke scans.smoke; do
             echo "Testing $suite"
             if [ "$suite" = scans.smoke ]; then
               env -u PW_CHROME node "atrium/tests/$suite.cjs"
