@@ -2,7 +2,7 @@
 
 Read AGENTS.md and this file at session start. Read detailed references only for the task at hand. Update this file in place at handoff. Cap (owner rule change, November 14, 2026): handoff entries of at most 5 lines, the 3 newest only, and under 80 lines in all (`tests/test_central.py`). No separate dated report files for handoffs. No secrets, reader notes, or private account records here.
 
-Updated December 18, 2026 (America/Chicago). This is the shared site implementation handoff; the rules are in AGENTS.md (including what to do when an instruction file and the code disagree). Cross-channel routing, editorial coordination, and approval records are kept privately outside this repository.
+Updated December 19, 2026 (America/Chicago). This is the shared site implementation handoff; the rules are in AGENTS.md (including what to do when an instruction file and the code disagree). Cross-channel routing, editorial coordination, and approval records are kept privately outside this repository.
 
 ## Project and authority
 
@@ -47,6 +47,10 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-19, Codex | Implementation
+- Separated original application launch paths from catalog-only views; restored the approved Bossuet reader.
+- Desktop separates original Lectionarium from Cantus. See atrium/docs/APPLICATIONS.md for remaining public import gates.
+
 ### 2026-12-18, Codex | Implementation
 - Added 12 verified reading editions and a separate optional web scan collection. Existing source holds stay intact.
 - See atrium/docs/TEXT-PIPELINE.md for print checks and the web storage budget. Portable packages exclude PDF files.
@@ -54,10 +58,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 ### 2026-12-18, Codex | Implementation
 - Added the Sardica canons in English with a second OCR pass for three damaged sections of the printed witness.
 - See atrium/docs/TEXT-PIPELINE.md for page ranges. No original source holds were changed.
-
-### 2026-12-18, Codex | Implementation
-- Added 30 alternate historical reading editions across 29 works to standalone staging. All source records and holds stay intact.
-- Check the printed witnesses with atrium/tools/check_witness.py. See atrium/docs/TEXT-PIPELINE.md for scope and limitations.
 
 ## Open items
 

@@ -69,13 +69,21 @@ def stage(root, out):
     from build_search import build
     build(out, out)
     for alias,app in {"denzinger":"denz","LECTIONARIUM":"lect","lectionarium":"lect",
-                      "Bossuet-Rule-of-Faith-and-Grace":"bossuet","Definitive-Catholic-Theology-Quiz":"quiz",
+
                       "figueiredo":"fig","bibliotheca":"bc","prdl":"prdl","apps":""}.items():
         dest = out / alias
         dest.mkdir(exist_ok=True)
         route = "../#/apps" + ("/"+app if app else "")
         (dest/"index.html").write_text(f'<!doctype html><meta charset="utf-8"><title>Atrium</title>'
             f'<meta http-equiv="refresh" content="0;url={route}"><a href="{route}">Open Atrium</a>')
+    # Preserve the full Bossuet page and provide a full-window quiz legacy link.
+    if not (out/"Bossuet-Rule-of-Faith-and-Grace/reader.html").is_file():
+        raise ValueError("Original Bossuet reader missing")
+    shutil.copyfile(out/"Bossuet-Rule-of-Faith-and-Grace/reader.html", out/"Bossuet-Rule-of-Faith-and-Grace/index.html")
+    quiz = out/"Definitive-Catholic-Theology-Quiz"
+    quiz.mkdir(exist_ok=True)
+    (quiz/"index.html").write_text('<!doctype html><meta charset="utf-8"><title>Theology Quiz</title>'
+        '<meta http-equiv="refresh" content="0;url=../quiz.html"><a href="../quiz.html">Launch quiz</a>')
     print(len(checked),"distinct catalog texts staged with verified SHA-256")
 
 

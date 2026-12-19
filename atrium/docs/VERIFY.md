@@ -2,7 +2,7 @@
 
 Use the [local web build](../../README.md#run-atrium) from this branch. Open #/apps. Check the following on a wide screen and a phone.
 
-- [ ] Ten built-in cards appear with arched artwork, legible titles and working credit links. Save one and refresh. Test category, search, saved filter and recent list.
+- [ ] Ten built-in cards display their launch availability and appear with arched artwork, legible titles and working credit links. Save one and refresh. Test category, search, saved filter and recent list.
 - [ ] For each of the eight searchable directories, narrow the list, export results and open a URL from the JSON. The number of exported records should match the total including rows beyond Show more. Reset filters and check the full list returns.
 - [ ] Confirm these app-specific behaviors.
 
@@ -11,7 +11,7 @@ Use the [local web build](../../README.md#run-atrium) from this branch. Open #/a
 | Bibliotheca | Open Collections, return, select Authors and export a filtered list. |
 | Eodem Sensu | Search D 1, follow the entry, then open the Scripture shortcut. |
 | Scripture | Filter Bible books, search an alias and follow Doctrinal citations. |
-| Bibliotheca Authorum | Select an author and Read. Open #/apps/bossuet and check the prefilled search. Confirm Bossuet editions and sections open. Check a previously saved Bossuet app appears as Authorum. |
+| Bibliotheca Authorum | Select an author and Read. Open #/apps/bossuet and check the prefilled search. Confirm Bossuet editions and sections open. Launch the original reader, toggle theme, search a passage, and return to the app library. Check a previously saved Bossuet app appears as Authorum. |
 | PRDL | Search an author and open Collected works. |
 | Lectionarium | Filter Lectionary day, open a record and check the chapel shortcut. |
 | Theology Quiz | Filter Question, save one, export saved records and launch the full assessment. |

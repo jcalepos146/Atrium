@@ -29,7 +29,7 @@ export function lounge(page){
     ['dashboard','Progress','Archive and development','hall']
   ];
   const studies=[['denz','Denzinger'],['fig','Scripture'],['lect','Lectionarium'],['authors','Collected works'],
-    ['prdl','PRDL'],['bc','Bibliotheca'],['quiz','Quiz prompts']].map(([id,name])=>['apps/'+id,name,'Open app','book']);
+    ['prdl','PRDL'],['bc','Bibliotheca'],['quiz','Quiz prompts']].map(([id,name])=>['apps/'+id,name,'Details and records','book']);
   const row=(name,items)=>`<h2>${name}</h2><div class="tv-row">${items.map(tile).join('')}</div>`;
   page('Lounge',`<section class="tv">
     <div class="tv-head"><b>${icon('hall')} ATRIUM</b>

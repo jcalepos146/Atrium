@@ -57,6 +57,7 @@ def personal(kit, target):
             dest.parent.mkdir(exist_ok=True, parents=True)
             shutil.copy2(DIST/name, dest)
         shutil.copytree(DIST/'app-art', target/'client/app-art', dirs_exist_ok=True)
+        shutil.copytree(DIST/'Bossuet-Rule-of-Faith-and-Grace', target/'client/Bossuet-Rule-of-Faith-and-Grace', dirs_exist_ok=True)
         shutil.copy2(HERE/'Install.cmd', target)
         shutil.copy2(exe, target/'Atrium.exe')
 

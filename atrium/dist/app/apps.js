@@ -35,7 +35,7 @@ function card(a){
   return `<article class="app-card">
     <a class="app-card-art" href="${appPath(a.id)}" aria-label="About ${esc(a.name)}"><img src="${esc(image(a))}" alt="" loading="lazy" decoding="async"></a>
     <div class="app-card-body"><span class="app-category">${esc(a.category)}</span><h3><a href="${appPath(a.id)}">${esc(a.name)}</a></h3>
-      <p>${esc(a.description)}</p><div class="app-card-actions"><a class="btn" href="${esc(launch(a))}">Open</a>${pin(a)}</div></div>
+      <p>${esc(a.description)}</p><p class="small">${esc(a.availability)}</p><div class="app-card-actions"><a class="btn primary" href="${esc(launch(a))}">${esc(a.launchLabel)}</a>${a.launch!==appPath(a.id)?`<a class="btn" href="${appPath(a.id)}">Details and records</a>`:""}${pin(a)}</div></div>
     <details class="app-credit"><summary>Artwork credit</summary>${credit(a)}</details>
   </article>`;
 }
@@ -43,7 +43,7 @@ function card(a){
 function storefront(page){
   const initial=store.get('apps:storefront',{});
   page('App library',`<section class="app-store">
-    <div class="app-store-head"><div><p class="eyebrow">Atrium software library</p><h1 class="title">Applications</h1><p class="lede">Explore Christian theology, Scripture, liturgy, and the history of the Church.</p></div><div class="acts"><a class="btn" href="#/lounge">Lounge</a><a class="btn" href="https://github.com/jcalepos146/Atrium/blob/main/atrium/docs/CONTRIBUTING-APPS.md">Submit an app</a></div></div>
+    <div class="app-store-head"><div><p class="eyebrow">Atrium software library</p><h1 class="title">Applications</h1><p class="lede">Launch bundled applications or browse their indexed records. Catalog-only entries do not contain the original application.</p></div><div class="acts"><a class="btn" href="#/lounge">Lounge</a><a class="btn" href="https://github.com/jcalepos146/Atrium/blob/main/atrium/docs/CONTRIBUTING-APPS.md">Submit an app</a></div></div>
     <div class="app-feature"><div class="app-feature-copy"><p class="eyebrow">Featured library</p><h2>Bibliotheca</h2><p>Discover the Catholic tradition through its authors, works, and editions.</p><a class="btn primary" href="#/apps/bc">Explore library</a></div><img src="${esc(image({art:'bc'}))}" alt="Historic reading room of the Biblioteca Casanatense, Rome"></div>
     <p class="app-feature-credit">${credit({art:'bc'})}</p>
     <div class="app-toolbar"><label>Find an application<input type="search" id="app-search" placeholder="Search applications"></label><label>Category<select id="app-category" aria-label="Category"><option value="">All categories</option>${categories.map(c=>`<option>${esc(c)}</option>`).join('')}</select></label><label class="app-toggle"><input type="checkbox" id="app-saved"> My applications</label></div>
@@ -75,7 +75,7 @@ const actions={
   denz:[['Source explorer','#/sources/denz'],['Scripture','#/apps/fig'],['Research desk','#/desk']],
   fig:[['Bible references','#/sources/fig'],['Doctrinal citations','#/sources/denz'],['Research desk','#/desk']],
   lect:[['Calendar records','#/sources/lect/East%20Syrian%201894'],['Solemnis chapel','solemnis/'],['Traditions','#/sources/lect']],
-  authors:[['Bossuet editions','#/work/'+enc('bossuet:work/rule-of-faith-and-grace')],['Bossuet sections','#/sources/bossuet'],['Research desk','#/desk']],
+  authors:[['Launch original Bossuet reader','Bossuet-Rule-of-Faith-and-Grace/reader.html'],['Bossuet editions','#/work/'+enc('bossuet:work/rule-of-faith-and-grace')],['Bossuet sections','#/sources/bossuet'],['Research desk','#/desk']],
   prdl:[['Collected works','#/apps/authors'],['All authors','#/people'],['Source explorer','#/sources/prdl']],
   quiz:[['Start full assessment','#/assessment'],['Full window','quiz.html'],['Source question index','#/sources/quiz']],
   vault:[['My library','#/mine'],['Rights and credits','#/credits']],
@@ -86,7 +86,7 @@ const sourceNames={bc:'Bibliotheca',denz:'Eodem Sensu',lect:'Lectionarium',fig:'
 const direct=new Set(['hall','solemnis']);
 function appHeader(a){
   return `<p class="trail"><a href="#/apps">App library</a> / ${esc(a.name)}</p>
-  <div class="app-detail"><img src="${esc(image(a))}" alt=""><div><p class="eyebrow">${esc(a.category)} · Public web edition</p><h1 class="title">${esc(a.name)}</h1><p class="lede">${esc(a.description)}</p><p>${esc(a.hint)}</p>
+  <div class="app-detail"><img src="${esc(image(a))}" alt=""><div><p class="eyebrow">${esc(a.category)} · Public web edition</p><h1 class="title">${esc(a.name)}</h1><p class="lede">${esc(a.description)}</p><p>${esc(a.hint)}</p><p class="small">${esc(a.availability)}</p>
     <div class="acts">${(actions[a.id]||[]).map(([label,path],i)=>`<a class="btn${!i?' primary':''}" href="${esc(path.startsWith('#')?path:here(path))}">${esc(label)}</a>`).join('')}${pin(a)}</div>
     <details class="app-credit"><summary>Artwork credit</summary>${credit(a)}</details></div></div>`;
 }

@@ -253,10 +253,13 @@ func handler(w http.ResponseWriter, r *http.Request) {
 	folder := "client"
 	appID := ""
 	name := strings.TrimPrefix(path, "/")
-	for id, dir := range map[string]string{"denz/": "projects/denzinger-main/dist", "lect/": "projects/LECTIONARIUM-main", "quiz/": "projects/Definitive-Catholic-Theology-Quiz-main"} {
+	for id, dir := range map[string]string{"denz/": "projects/denzinger-main/dist", "lect/": "projects/LECTIONARIUM-main", "lect-original/": "projects/LECTIONARIUM-main", "quiz/": "projects/Definitive-Catholic-Theology-Quiz-main"} {
 		if strings.HasPrefix(name, id) {
 			folder = dir
 			appID = strings.TrimSuffix(id, "/")
+			if appID == "lect-original" {
+				appID = "lect"
+			}
 			name = strings.TrimPrefix(name, id)
 			break
 		}
@@ -271,7 +274,7 @@ func handler(w http.ResponseWriter, r *http.Request) {
 	if appID != "" && appFile(w, r, appID, name) {
 		return
 	}
-	if appID == "lect" {
+	if appID == "lect" && !strings.HasPrefix(path, "/lect-original/") {
 		if name == "service.js" {
 			folder = "client/cantus"
 		}
