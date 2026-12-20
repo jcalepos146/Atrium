@@ -31,6 +31,7 @@ jobs:
           python3 atrium/tests/text_pipeline_test.py
           python3 atrium/tests/test_desktop_snapshot.py
           python3 atrium/tests/test_bibliotheca_sync.py
+          python3 atrium/tests/test_magisterial_links.py
           python3 atrium/tests/facsimiles_test.py
       - run: python3 atrium/tools/stage_public.py public
       - run: python3 atrium/tools/compact_site.py public compact

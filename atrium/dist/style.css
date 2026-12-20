@@ -181,6 +181,7 @@ mark { background: rgba(176, 138, 62, .32); color: inherit; padding: 0 1px; }
 .source-list span,.source-list small {font:.84rem/1.5 var(--sans);color:var(--muted)}
 .source-list b {font:var(--step-1)/1.2 var(--display);display:block;margin:.6rem 0}
 .source-record {max-width:var(--measure);margin:auto;overflow-wrap:anywhere}
+.magisterial-source {overflow-wrap:anywhere}
 .source-record .btn {line-height:1.4}
 .source-body {white-space:pre-line;line-height:1.7}
 #more-sources[hidden] {display:none}

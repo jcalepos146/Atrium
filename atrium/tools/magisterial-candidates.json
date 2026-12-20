@@ -1,0 +1,206 @@
+{
+  "schema": "atrium-magisterial-links/1",
+  "existing": [
+    {
+      "id": "clement-corinthians",
+      "file": "clement-corinthians.en",
+      "sha256": "62017830a13dd809806065954a01d5da40de8d805d7f5e2f3a9bd6bab45fc367",
+      "paragraphs": 131,
+      "publication": 1896
+    },
+    {
+      "id": "cornelius-to-cyprian-251",
+      "file": "cornelius-to-cyprian-251.en",
+      "sha256": "6b135a18aff0f1bb39a4f2d8a71fdd59935094a686af46b08b59fbfd169560d9",
+      "paragraphs": 5,
+      "publication": 1886
+    },
+    {
+      "id": "elvira",
+      "file": "elvira.la",
+      "sha256": "3d298dbcb42087336cc32c5f16ddf050ef9edd2568091373ac2a29bfabcb3141",
+      "paragraphs": 83,
+      "publication": 1850
+    },
+    {
+      "id": "arles-314",
+      "file": "arles-314.la",
+      "sha256": "c4cdcc9b28315e16d4ad61269e43fa3177fbbb75f44ab606ebfce78d42c39c8a",
+      "paragraphs": 24,
+      "publication": 1850
+    },
+    {
+      "id": "nicaea-i-325",
+      "file": "nicaea-i-325.en",
+      "sha256": "12dd7939b03d2608dd2bdcce0d38fc567b32c0a79a36cba8f5a28525feb23d53",
+      "paragraphs": 52,
+      "publication": 1900
+    },
+    {
+      "id": "julius-to-eusebians-341",
+      "file": "julius-to-eusebians-341.en",
+      "sha256": "1ee832ba97a46ee6244f074bb868fd950d3306a8dad2161e290c5205a6eb7ebb",
+      "paragraphs": 30,
+      "publication": 1892
+    },
+    {
+      "id": "sardica-343",
+      "file": "sardica-343.en",
+      "sha256": "23bb69dd1e8cfee4fa46d3058924915b259a5fc527d1f82464204d5eb1bf749b",
+      "paragraphs": 147,
+      "publication": 1900
+    },
+    {
+      "id": "constantinople-i-381",
+      "file": "constantinople-i-381.en",
+      "sha256": "46d668380c38d4ccea98c89f05c7723aefecb1233df595e5598fdb9a15221822",
+      "paragraphs": 24,
+      "publication": 1900
+    },
+    {
+      "id": "tome-of-damasus",
+      "file": "tome-of-damasus.la",
+      "sha256": "2bc5a29c6a43170183c8935a7e47bc274003b730300d11c9355c8583307c5085",
+      "paragraphs": 26,
+      "publication": 1850
+    },
+    {
+      "id": "siricius-to-himerius-385",
+      "file": "siricius-to-himerius-385.la",
+      "sha256": "d92dab77943ceca0c64c5390ae3ec1fa618a1bc4dba1957f5b1f08654550a75a",
+      "paragraphs": 19,
+      "publication": 1850
+    },
+    {
+      "id": "innocent-to-victricius-404",
+      "file": "innocent-to-victricius-404.la",
+      "sha256": "ee89f42a0dae8363c99fdc44c6593b02790b562226ed6da65882de4165dfe319",
+      "paragraphs": 18,
+      "publication": 1850
+    },
+    {
+      "id": "innocent-to-exuperius-405",
+      "file": "innocent-to-exuperius-405.la",
+      "sha256": "307cd88bde5c024a8db9d23a47e122cfcca6906f21c7ced599aef7997d5a2cf4",
+      "paragraphs": 11,
+      "publication": 1850
+    },
+    {
+      "id": "innocent-to-decentius-416",
+      "file": "innocent-to-decentius-416.la",
+      "sha256": "bbade6e29dffb9168a827bb385e78c0892c9ba0ad3e88dd7b1944e136a864331",
+      "paragraphs": 12,
+      "publication": 1850
+    },
+    {
+      "id": "innocent-in-requirendis-417",
+      "file": "innocent-in-requirendis-417.la",
+      "sha256": "86f44158650d338a6c1dedd782a260c7ce14cad51a6441b2ae0e3188b631acc0",
+      "paragraphs": 11,
+      "publication": 1845
+    },
+    {
+      "id": "zosimus-quamvis-patrum-418",
+      "file": "zosimus-quamvis-patrum-418.la",
+      "sha256": "0cbb2c62fb85b585a5534de1addaf888727889d2bc5742b7aec8afcec4bcdf45",
+      "paragraphs": 4,
+      "publication": 1845
+    },
+    {
+      "id": "boniface-retro-maioribus-422",
+      "file": "boniface-retro-maioribus-422.la",
+      "sha256": "cfd4ce91d336a30936cf27293d9200c2678fddca82593f2490a74385ea6f8225",
+      "paragraphs": 7,
+      "publication": 1845
+    },
+    {
+      "id": "celestine-cuperemus-428",
+      "file": "celestine-cuperemus-428.la",
+      "sha256": "9393b96ee99621983a46759ba091683fbbbbf1146b2efb6d44a917804cab7a73",
+      "paragraphs": 13,
+      "publication": 1846
+    },
+    {
+      "id": "hormisdas-sicut-rationi-520",
+      "file": "hormisdas-sicut-rationi-520.la",
+      "sha256": "4720ad47456646d6802abdf0366abea5e978372fb92a619d583579b2468301a8",
+      "paragraphs": 9,
+      "publication": 1762
+    },
+    {
+      "id": "orange-ii-529",
+      "file": "orange-ii-529.la",
+      "sha256": "1650123b104b51ddf9e228149c624876909dd97ebdd598805d1dce748e8ab7b6",
+      "paragraphs": 58,
+      "publication": 1762
+    },
+    {
+      "id": "boniface-ii-per-filium-531",
+      "file": "boniface-ii-per-filium-531.la",
+      "sha256": "49067f2098a8aa9936750d8f72c88167af00b9f50a1bb8edc6846e43e7e137a5",
+      "paragraphs": 6,
+      "publication": 1762
+    }
+  ],
+  "candidates": [
+    {
+      "id": "lateran-649",
+      "checked": "2026-12-20",
+      "rights": "link-only",
+      "source": "https://archive.org/details/ahistoryofthecou05hefeuoft/page/109/mode/2up",
+      "edition": "Karl Joseph von Hefele, A History of the Councils of the Church, vol. V, trans. William R. Clark (Edinburgh: T. & T. Clark, 1896), pp. 109 to 114, Latin canons 1 to 20",
+      "publication": 1896,
+      "coverage": "All twenty canons present in the printed volume OCR, not the full synod acts.",
+      "witnessSha256": "a97c17cff35e1da46eaaef10d7a21608ebdba7309868177bcc315582cb6e0006",
+      "hold": "Print is public domain by date; independent Latin transcription and read-gate verification remain pending. No text imported."
+    },
+    {
+      "checked": "2026-12-20",
+      "rights": "link-only",
+      "source": "https://la.wikisource.org/w/index.php?title=Epistolae_(Agatho)&oldid=227580",
+      "edition": "J. P. Migne, Patrologia Latina 87 (Paris, 1851); Corpus Corporum encoding (2013), Latin Wikisource revision 227580",
+      "publication": 1851,
+      "sourceSha256": "7f5d4b5d57b61c0c2d55086d6bda870518336752d8f2a688010ae6ebc2ac6440",
+      "witnessSha256": "c9c79d120e615af44c2e748846c943a4ff52b19593a2088267d3217886115024",
+      "id": "agatho-roman-synod",
+      "witness": "https://archive.org/details/patrologiaecursu0087mign/page/n613/mode/2up",
+      "coverage": "Epistola III, Latin letter and its subscriptions; candidate transcription, completeness not certified.",
+      "hold": "Print is public domain by date; Wikisource attributes Corpus Corporum. Preliminary same-volume OCR correspondence 1969/2493 words (letter) and 1859/2440 (subscriptions), below the required collation threshold. Confirm transcription terms and obtain cleaner comparison."
+    },
+    {
+      "checked": "2026-12-20",
+      "rights": "link-only",
+      "source": "https://la.wikisource.org/w/index.php?title=Epistolae_(Agatho)&oldid=227580",
+      "edition": "J. P. Migne, Patrologia Latina 87 (Paris, 1851); Corpus Corporum encoding (2013), Latin Wikisource revision 227580",
+      "publication": 1851,
+      "sourceSha256": "7f5d4b5d57b61c0c2d55086d6bda870518336752d8f2a688010ae6ebc2ac6440",
+      "witnessSha256": "c9c79d120e615af44c2e748846c943a4ff52b19593a2088267d3217886115024",
+      "id": "agatho-tome",
+      "witness": "https://archive.org/details/patrologiaecursu0087mign/page/n586/mode/2up",
+      "coverage": "Epistola prima, Latin letter including florilegium; candidate transcription, completeness not certified.",
+      "hold": "Print is public domain by date; Wikisource attributes Corpus Corporum. Preliminary same-volume OCR correspondence 8313/10098 words, below the required collation threshold. Confirm transcription terms and obtain cleaner comparison."
+    },
+    {
+      "id": "multa-et-admirabilia",
+      "checked": "2026-12-20",
+      "rights": "link-only",
+      "source": "https://www.papalencyclicals.net/councils/ecum17.htm",
+      "edition": "Norman P. Tanner, ed., Decrees of the Ecumenical Councils (1990), session 13, 30 November 1444",
+      "publication": 1990,
+      "coverage": "Bull of union with the Syrians; English session text present on linked page.",
+      "sourceSha256": "e22d07adb3f9adaeae2cda730e25cdd8943fb2892d9ff665cf11ba9221eaf4ad",
+      "hold": "Modern English translation; no affirmative redistribution permission established. Locate a dated Latin edition and independent transcription."
+    },
+    {
+      "id": "benedictus-sit-deus",
+      "checked": "2026-12-20",
+      "rights": "link-only",
+      "source": "https://www.papalencyclicals.net/councils/ecum17.htm",
+      "edition": "Norman P. Tanner, ed., Decrees of the Ecumenical Councils (1990), session 14, 7 August 1445",
+      "publication": 1990,
+      "coverage": "Bull of union with the Chaldeans and the Maronites of Cyprus; English session text present on linked page.",
+      "sourceSha256": "e22d07adb3f9adaeae2cda730e25cdd8943fb2892d9ff665cf11ba9221eaf4ad",
+      "hold": "Modern English translation; no affirmative redistribution permission established. Locate a dated Latin edition and independent transcription."
+    }
+  ]
+}

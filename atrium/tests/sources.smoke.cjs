@@ -28,6 +28,15 @@ const base = process.env.ATRIUM_URL || 'http://127.0.0.1:8766/atrium.html';
     await p.locator('a[href="#/reference/denz%3Aentry%2F1839"]').click();
     await p.waitForSelector('.source-record');
     assert.match(await p.locator('.source-record').innerText(),/DS 3074/);
+    await go('reference/denz%3Aentry%2F53');
+    const localSource = p.locator('a[href*="denzinger/sources/#/full/arles-314/arles-314.la"]');
+    await localSource.waitFor();
+    await localSource.click();
+    await p.waitForSelector('article.ent');
+    assert.match(await p.locator('article.ent').first().innerText(),/Concilium Arelatense/);
+    await go('reference/denz%3Aentry%2F254');
+    await p.getByText('External source (link only)',{exact:true}).waitFor();
+    assert.equal(await p.locator('a[href*="denzinger/sources/#/full/lateran-649"]').count(),0);
     await go('reference/denz%3Aentry%2F160');
     await p.getByText('Matthew 16:18',{exact:true}).first().click();
     await p.waitForSelector('a[href="#/reference/denz%3Aentry%2F160"]');
@@ -59,6 +68,11 @@ const base = process.env.ATRIUM_URL || 'http://127.0.0.1:8766/atrium.html';
     await p.getByText('Read this section').click();
     await p.waitForFunction(()=>document.querySelector('.badge')?.innerText.toLowerCase().includes('matches'));
     await p.setViewportSize({width:390,height:840});
+    for (const route of ['work/denz%3Adoc%2Farles-314','passage/denz%3Aentry%2F53','reference/denz%3Aentry%2F53']) {
+      await go(route);
+      await p.waitForSelector('.magisterial-source');
+      assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),route);
+    }
     for (const group of ['bc','lect','quiz','denz','prdl','bossuet','fig']) {
       await go('sources/'+group);
       await p.waitForSelector(`.source-tabs a[aria-current][href="#/sources/${group}"]`);

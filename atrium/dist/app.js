@@ -10,6 +10,7 @@ import {scan, scanLinks, facsimileLinks} from './app/scans.js';
 //   #/hall  #/dashboard  #/credits  #/assessment
 // Old prototype addresses (#w-confessions, #a-thomas-aquinas, #d-1839, #app0 …) are redirected through data/legacy.json.
 import { sources } from './app/sources.js';
+import { magisterialSources } from './app/magisterial.js';
 import { D, esc, enc, fold, here, load, loadLegacy, loadStatus, mine, personGroup, resolveLegacy, search, store, worksOfPerson } from './app/data.js';
 import { downloadText, citation, findEdition, notesBlocks, notesMarkdown, renderReader } from './app/reader.js';
 import { docx } from './app/docx.js';
@@ -190,6 +191,7 @@ function viewWork(id) {
     ${facsimileLinks(w.facsimiles)}
     ${scanLinks(w.id)}
     <h2 class="rule">Editions and translations</h2>${w.editions.length ? `<ul class="editions">${w.editions.map(ed).join('')}</ul>` : '<p class="empty">No edition is recorded for this work yet.</p>'}
+    ${magisterialSources([w])}
     ${entries.length ? `<h2 class="rule">Denzinger passages</h2><ul class="recs">${entries.map(p => `<li class="rec"><a href="#/passage/${enc(p[0])}"><span class="t">${esc(p[1])}</span><span class="m">${esc(p[0].split('/')[1])}</span></a></li>`).join('')}</ul>` : ''}
     ${cases.length ? `<h2 class="rule">Continuity research</h2><ul class="recs">${cases.map(c => `<li class="rec"><a href="#/case/${enc(c.id)}"><span class="t">${esc(c.id)}. ${esc(c.title)}</span><span class="m">${c.sealed ? 'sealed research' : esc((c.verdict || '').replace(/_/g, ' '))}</span></a></li>`).join('')}</ul>` : ''}
     ${same.length ? `<h2 class="rule">The same text in another project</h2><ul class="recs">${same.map(workRow).join('')}</ul>` : ''}
@@ -372,7 +374,8 @@ function viewPassage(id) {
   const read = here ? '#/read/' + enc(here.slice(5, here.lastIndexOf('/'))) + '/0/' + here.slice(here.lastIndexOf('/') + 1) : null;
   page(title, `<p class="eyebrow">${esc(SOURCE[src])} passage</p><h1 class="title">${esc(title)}</h1>
     <p class="byline"><code>${esc(id)}</code>${extra ? ' · ' + esc(extra) : ''} ${mark(id)}</p>
-    <p>${read ? `<a class="btn primary" href="${read}">Read it here</a>` : `<a class="btn primary" href="#/reference/${enc(id)}">Explore references</a>`}</p>`);
+    <p>${read ? `<a class="btn primary" href="${read}">Read it here</a>` : `<a class="btn primary" href="#/reference/${enc(id)}">Explore references</a>`}</p>
+    ${src === 'denz' ? magisterialSources(D.cat.works.filter(w => w.entryIds?.includes(id.split('/')[1]))) : ''}`);
 }
 
 function viewTradition(id) {
