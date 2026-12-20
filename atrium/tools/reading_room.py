@@ -33,7 +33,7 @@ def install(root, out):
             if str(rel)=='index.html':
                 # The legacy renderer and current native corpus are separate. Link the latter explicitly.
                 native=prefix.removesuffix('bibliotheca/')+'#/apps/bc'
-                banner='<p style="padding:0.8rem;text-align:center"><a href="'+native+'">Browse the refreshed Bibliotheca corpus in Atrium</a></p>'
+                banner='<p style="padding:0.8rem;text-align:center"><a href="'+native+'">Browse the refreshed Bibliotheca corpus in Atrium</a> · <a href="'+prefix.removesuffix('bibliotheca/')+'reading-tools/">English and Latin reading tools</a></p>'
                 s,n=re.subn(r'(<body(?:\s[^>]*)?>)',lambda m:m.group(1)+banner,s,count=1)
                 if n!=1:raise ValueError('Missing reading-room body')
             if rel.name=='app.js' and len(rel.parts)==1:

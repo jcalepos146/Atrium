@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atrium Reading Tools</title>
+<link rel="stylesheet" href="styles.css">
+<script src="upstream-search.js" defer></script>
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header><a href="../#/apps/bc">Atrium library</a><a href="../#/find/">Search inside texts</a><a href="../#/mine">Notes and reading history</a></header>
+<main>
+<h1>Reading tools</h1>
+<section aria-labelledby="catalog-heading">
+<h2 id="catalog-heading">Find a work or author</h2>
+<form id="search"><label for="query">Title or author</label><input id="query" type="search" maxlength="120" required><button>Search</button></form>
+<p id="search-status" role="status"></p>
+<ul id="results"></ul>
+</section>
+<section aria-labelledby="contents-heading">
+<h2 id="contents-heading">Chapter and section index</h2>
+<form id="contents-form"><label for="contents-book">Edition</label><select id="contents-book" required disabled></select><button id="contents-open" disabled>Show contents</button></form>
+<p id="contents-status" role="status"></p><ol id="contents-list"></ol>
+</section>
+<section id="parallel-section" aria-labelledby="parallel-heading">
+<h2 id="parallel-heading">English and Latin scripture</h2>
+<p>Read aligned passages from the Douay-Rheims and Clementine Vulgate. Both texts are checked against their catalog SHA-256 before they appear.</p>
+<form id="parallel"><label for="book">Book</label><select id="book" required disabled></select><label for="chapter">Chapter</label><select id="chapter" required disabled></select><button id="open" disabled>Read</button></form>
+<p id="status" role="status" aria-live="polite">Loading the catalog…</p>
+<div id="editions"></div>
+<div id="chapter-actions" hidden><button type="button" id="print">Print aligned chapter</button> <button type="button" id="listen" disabled>Read English aloud</button> <button type="button" id="stop">Stop speech</button><p id="speech-status" role="status">Speech uses an available on-device English voice only.</p></div>
+<div id="verses"></div>
+</section>
+</main>
+<footer><p>Search logic adapted from <a href="https://github.com/BibliothecaCatholica/bibliotheca-catholica/tree/3f653836c45c9f40b4fe837b81e5d805a79f3048">Bibliotheca Catholica contributors</a>. This independent Atrium application is not affiliated with that project.</p><p><a href="LICENSE">GNU AGPL v3 or later</a> · <a href="SOURCE.html">Corresponding source and notices</a></p></footer>
+</body>
+</html>

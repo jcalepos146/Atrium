@@ -74,7 +74,7 @@ function storefront(page){
 }
 
 const actions={
-  bc:[['Launch original reading room','bibliotheca/'],['Authors','#/people'],['Collections','#/collections'],['Library search','#/find/'],['My library','#/mine']],
+  bc:[['English and Latin reading tools','reading-tools/'],['Launch original reading room','bibliotheca/'],['Authors','#/people'],['Collections','#/collections'],['Library search','#/find/'],['My library','#/mine']],
   denz:[['Launch Eodem Sensu','denzinger/'],['Source Library','denzinger/sources/'],['Dogmatica','denzinger/dogmatica/'],['Research Atlas','denzinger/research/'],['Observatory','denzinger/progress/'],['Source explorer','#/sources/denz'],['Scripture','#/apps/fig'],['Research desk','#/desk']],
   fig:[['Bible references','#/sources/fig'],['Doctrinal citations','#/sources/denz'],['Research desk','#/desk']],
   lect:[['Launch Lectionarium','lectionarium/'],['Cantus chant player','cantus/'],['Calendar records','#/sources/lect/East%20Syrian%201894'],['Solemnis chapel','solemnis/'],['Traditions','#/sources/lect']],

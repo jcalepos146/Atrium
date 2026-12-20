@@ -4,7 +4,8 @@ Bibliotheca Catholica (bibliothecacatholica.com) contains several kinds of mater
 
 | Material | Where | Terms |
 |---|---|---|
-| Code | HTML templates, `app.js`, `scripts/`, `styles*`, `tools/`, `tests/` | MIT License (`LICENSE`) |
+| Original code | HTML templates, `app.js`, `scripts/`, `styles*`, `tools/`, `tests/`, except separately identified applications | MIT License (`LICENSE`) |
+| Atrium Reading Tools | `atrium/dist/reading-tools/` | GNU AGPL 3.0 or later (license and corresponding source in the application) |
 | Open data | `data/open/`, and the reading catalog metadata in `data/library.json` | CC0 1.0 public domain dedication |
 | Site writing | text written for this site | CC BY 4.0 |
 | Hosted texts | `data/texts/` and texts.bibliothecacatholica.com | public domain in the US; no license from us; source notices apply |
@@ -14,7 +15,9 @@ Bibliotheca Catholica (bibliothecacatholica.com) contains several kinds of mater
 
 ## 1. Code
 
-The HTML templates, JavaScript, CSS, Python tools, and tests in this repository are released under the [MIT License](LICENSE). Copyright (c) 2026 Bibliotheca Catholica contributors.
+The HTML templates, JavaScript, CSS, Python tools, and tests in this repository are released under the [MIT License](LICENSE), except separately licensed applications. Copyright (c) 2026 Bibliotheca Catholica contributors.
+
+Atrium Reading Tools is a separate program under [AGPL-3.0-or-later](https://github.com/jcalepos146/Atrium/blob/main/atrium/dist/reading-tools/LICENSE), incorporating attributed upstream search and citation logic. It uses the public catalog and text data only; it neither imports nor is imported by the legacy reading room or the native Atrium application. Its deployed Source and notices page links a corresponding Source archive with the application code and data staging script. Upstream name, logo and design are excluded.
 
 The MIT License covers code only. It does not cover the data files the code reads, the writing it displays, the hosted texts, or any third-party material described below, even where those files sit in the same folders.
 

@@ -48,16 +48,16 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
 ### 2026-12-19, Codex | Implementation
+- Added separately licensed Atrium Reading Tools with 73 checked scripture alignments, ranked catalog search, and citations.
+- Corresponding source, license, and attribution are offered at the app; no upstream design or uncleared media copied.
+
+### 2026-12-19, Codex | Implementation
 - Prepared 162 public-domain Bibliotheca editions from pinned upstream evidence; 79 new works.
 - Existing reader remains intact; refreshed native catalog and original-source records stay separate from upstream code and art.
 
 ### 2026-12-19, Codex | Implementation
 - Added optional desktop packaging refresh from a checked public staging tree, with hash checks and catalog activation last.
 - Tests cover missing, damaged, linked, and conflicting payloads; private kit files remain separate.
-
-### 2026-12-19, Codex | Implementation
-- Prepared native public Lectionarium, rights-filtered Eodem Sensu, Bibliotheca reading room, and web study tools; archive parts require SHA-256 verification.
-- Added off-origin service smoke tests; pending CI and Pages verification. See atrium/docs/APPLICATIONS.md for parity boundaries.
 
 ## Open items
 

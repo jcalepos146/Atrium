@@ -3,6 +3,7 @@ import hashlib
 import json
 from pathlib import Path
 import shutil
+import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -58,6 +59,7 @@ def stage(root, out):
             dest.parent.mkdir(parents=True,exist_ok=True)
             dest.write_bytes(data)
             checked[str(path)] = digest
+    subprocess.run([sys.executable, str(dist/"reading-tools/build_alignment.py"), str(root), str(out)], check=True)
     for name in ("LICENSE","LICENSING.md"):
         shutil.copy(root/name,out/name)
     (out/"checksums.json").write_text(json.dumps(checked,sort_keys=True,indent=2)+"\n")
