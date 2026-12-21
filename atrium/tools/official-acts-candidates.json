@@ -1,0 +1,119 @@
+{
+  "schema": "atrium-official-acts-candidates/1",
+  "checked": "2026-12-21",
+  "scope": {
+    "assIndex": "https://www.vatican.va/archive/ass/index_en.htm",
+    "aasIndex": "https://www.vatican.va/archive/aas/index_it.htm",
+    "assVolumeParts": 41,
+    "aasVolumePartsThrough1930": 23,
+    "note": "The AAS index lists volumes 1 to 22 through 1930, but volume 9 has two parts. This is a three-record pilot, not the complete 64-part inventory."
+  },
+  "records": [
+    {
+      "id": "ass-001",
+      "series": "ASS",
+      "volume": 1,
+      "part": null,
+      "coverageYears": [1865, 1866],
+      "label": "ASS 01 [1865-66]",
+      "title": "Acta",
+      "editor": "Pietro Avanzini",
+      "publication": {
+        "place": "Romae",
+        "publisher": "Officina S. C. de Propaganda Fide",
+        "year": 1872,
+        "edition": "Editio V. estereotypa",
+        "reprintYear": 1968,
+        "reprintPublisher": "Johnson Reprint Corporation"
+      },
+      "source": {
+        "index": "https://www.vatican.va/archive/ass/index_en.htm",
+        "pdf": "https://www.vatican.va/archive/ass/documents/ASS-01-1865-66-ocr.pdf",
+        "pdfPages": 767,
+        "titlePage": 1,
+        "titlePageChecked": true,
+        "witnessNote": "The Vatican PDF title page names a fifth stereotype edition dated 1872 and acknowledges reprinting with permission of Libreria Editrice Vaticana. Its front matter identifies the first Johnson reprinting in 1968. The archive label 1865-66 describes chronological coverage, not the date of this witness."
+      },
+      "access": "link-only",
+      "hosted": false,
+      "rightsBasis": null,
+      "rightsStatus": "reprint-witness-hold",
+      "rightsNote": "Find a dated historical printing or establish the exact reprint scope and acquisition rights. Do not assume a modern reprint or the complete PDF is redistributable from the original issue dates.",
+      "ocrStatus": "unverified",
+      "readGate": null,
+      "sha256": null,
+      "documentCount": null,
+      "nextStep": "Identify an original dated scan, confirm its imprint and completeness, and record the rights and OCR evidence before preparing a shared edition."
+    },
+    {
+      "id": "aas-001",
+      "series": "AAS",
+      "volume": 1,
+      "part": null,
+      "coverageYears": [1909],
+      "label": "AAS 01 [1909]",
+      "title": "Acta Apostolicae Sedis: Commentarium Officiale",
+      "publication": {
+        "place": "Romae",
+        "publisher": "Typis Polyglottis Vaticanis",
+        "year": 1909,
+        "edition": "Annus I. Volumen I.",
+        "reprintYear": null,
+        "reprintPublisher": null
+      },
+      "source": {
+        "index": "https://www.vatican.va/archive/aas/index_it.htm",
+        "pdf": "https://www.vatican.va/archive/aas/documents/AAS-01-1909-ocr.pdf",
+        "pdfPages": 908,
+        "titlePage": 1,
+        "titlePageChecked": true,
+        "witnessNote": "The Vatican PDF title page gives the Rome imprint and MDCCCCIX. Its first issue opens on PDF page 5, with the apostolic constitution on promulgation of laws and publication of acts."
+      },
+      "access": "link-only",
+      "hosted": false,
+      "rightsBasis": null,
+      "rightsStatus": "historical-date-candidate",
+      "rightsNote": "The title-page year makes the historical edition a candidate for date-based eligibility under the repository rule. The digital file has not been acquired or cleared for redistribution, and rights evidence is not yet complete.",
+      "ocrStatus": "unverified",
+      "readGate": null,
+      "sha256": null,
+      "documentCount": null,
+      "nextStep": "Check the full dated scan and source terms, obtain an approved OCR reading with a reproducible read gate, and segment individual documents against printed pages."
+    },
+    {
+      "id": "aas-002",
+      "series": "AAS",
+      "volume": 2,
+      "part": null,
+      "coverageYears": [1910],
+      "label": "AAS 02 [1910]",
+      "title": "Acta Apostolicae Sedis: Commentarium Officiale",
+      "publication": {
+        "place": "Romae",
+        "publisher": "Typis Polyglottis Vaticanis",
+        "year": 1910,
+        "edition": "Annus II. Volumen II.",
+        "reprintYear": null,
+        "reprintPublisher": null
+      },
+      "source": {
+        "index": "https://www.vatican.va/archive/aas/index_it.htm",
+        "pdf": "https://www.vatican.va/archive/aas/documents/AAS-02-1910-ocr.pdf",
+        "pdfPages": 1046,
+        "titlePage": 1,
+        "titlePageChecked": true,
+        "witnessNote": "The Vatican PDF title page gives the Rome imprint and MDCCCCX. Its first issue is dated 20 January 1910."
+      },
+      "access": "link-only",
+      "hosted": false,
+      "rightsBasis": null,
+      "rightsStatus": "historical-date-candidate",
+      "rightsNote": "The title-page year makes the historical edition a candidate for date-based eligibility under the repository rule. The digital file has not been acquired or cleared for redistribution, and rights evidence is not yet complete.",
+      "ocrStatus": "unverified",
+      "readGate": null,
+      "sha256": null,
+      "documentCount": null,
+      "nextStep": "Check the full dated scan and source terms, obtain an approved OCR reading with a reproducible read gate, and segment individual documents against printed pages."
+    }
+  ]
+}
