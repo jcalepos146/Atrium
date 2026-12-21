@@ -38,7 +38,7 @@ const base=process.env.ATRIUM_URL||'http://127.0.0.1:8766/index.html';
   await elvira.click();
   await p.waitForSelector('.text p');
   assert.match(await p.innerText('.badge'),/matches/i);
-  await open('atlas/');
+  await open('atlas/readings.html');
   await p.locator('#results article').first().waitFor();
   await p.locator('#type').selectOption('entries');
   await p.locator('#results a[href*="#graph?node="]').first().waitFor();

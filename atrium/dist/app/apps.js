@@ -75,7 +75,7 @@ function storefront(page){
 
 const actions={
   bc:[['English and Latin reading tools','reading-tools/'],['Launch original reading room','bibliotheca/'],['Authors','#/people'],['Collections','#/collections'],['Library search','#/find/'],['My library','#/mine']],
-  denz:[['Launch Eodem Sensu','denzinger/'],['Source Library','denzinger/sources/'],['Dogmatica','denzinger/dogmatica/'],['Research Atlas','denzinger/research/'],['Atlas readings','atlas/'],['Observatory','denzinger/progress/'],['Source explorer','#/sources/denz'],['Scripture','#/apps/fig'],['Research desk','#/desk']],
+  denz:[['Launch Eodem Sensu','denzinger/'],['Source Library','denzinger/sources/'],['Dogmatica','denzinger/dogmatica/'],['Research Atlas','denzinger/research/'],['Atlas readings','atlas/readings.html'],['Observatory','denzinger/progress/'],['Source explorer','#/sources/denz'],['Scripture','#/apps/fig'],['Research desk','#/desk']],
   fig:[['Bible references','#/sources/fig'],['Doctrinal citations','#/sources/denz'],['Research desk','#/desk']],
   lect:[['Launch Lectionarium','lectionarium/'],['Cantus chant player','cantus/'],['Calendar records','#/sources/lect/East%20Syrian%201894'],['Solemnis chapel','solemnis/'],['Traditions','#/sources/lect']],
   authors:[['Launch original Bossuet reader','Bossuet-Rule-of-Faith-and-Grace/reader.html'],['Bossuet editions','#/work/'+enc('bossuet:work/rule-of-faith-and-grace')],['Bossuet sections','#/sources/bossuet'],['Research desk','#/desk']],
