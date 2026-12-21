@@ -1,0 +1,488 @@
+{
+  "id": "ia-catechismofsumma00pegu-nb3",
+  "kind": "ocr-transcription",
+  "title": "CATECHISM OF THE SUMMA THEOLOGICA",
+  "author": "Thomas Pègues, O.P.",
+  "rights": "Public domain in the USA. First published 1922; the scanned printing is of 1922.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "catechismofsumma00pegu",
+      "url": "https://archive.org/details/catechismofsumma00pegu",
+      "year": 1922,
+      "publisher": "London : Burns, Oates and Washbourne",
+      "ocr": "catechismofsumma00pegu_djvu.xml",
+      "ocrSha256": "74cb2b7e169803f278bad2000b4c34047784ca955236fa6b9b6916508047ca44",
+      "leaves": [
+        4,
+        345
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 11557,
+          "tesseract": 195
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 16 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (195 of 11752 lines).",
+  "words": 91762,
+  "unknownWords": 37,
+  "readRate": 0.9996,
+  "flaggedBlocks": 34,
+  "flagged": [
+    {
+      "block": 15,
+      "words": [
+        "Deriventur"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "Pegues"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "insistency"
+      ]
+    },
+    {
+      "block": 554,
+      "words": [
+        "denaturalize"
+      ]
+    },
+    {
+      "block": 732,
+      "words": [
+        "ascen"
+      ]
+    },
+    {
+      "block": 1027,
+      "words": [
+        "inscrutability"
+      ]
+    },
+    {
+      "block": 1695,
+      "words": [
+        "divinize"
+      ]
+    },
+    {
+      "block": 1878,
+      "words": [
+        "hebetude"
+      ]
+    },
+    {
+      "block": 2032,
+      "words": [
+        "divinizes"
+      ]
+    },
+    {
+      "block": 2061,
+      "words": [
+        "outbalances"
+      ]
+    },
+    {
+      "block": 2393,
+      "words": [
+        "torpidity"
+      ]
+    },
+    {
+      "block": 2713,
+      "words": [
+        "acquittance"
+      ]
+    },
+    {
+      "block": 2800,
+      "words": [
+        "genuflexion,"
+      ]
+    },
+    {
+      "block": 2818,
+      "words": [
+        "utilize"
+      ]
+    },
+    {
+      "block": 2954,
+      "words": [
+        "acquittance"
+      ]
+    },
+    {
+      "block": 3090,
+      "words": [
+        "begrudge"
+      ]
+    },
+    {
+      "block": 3240,
+      "words": [
+        "avengement,",
+        "avengement"
+      ]
+    },
+    {
+      "block": 3459,
+      "words": [
+        "transcendency"
+      ]
+    },
+    {
+      "block": 3596,
+      "words": [
+        "superexalted"
+      ]
+    },
+    {
+      "block": 3946,
+      "words": [
+        "permanency"
+      ]
+    },
+    {
+      "block": 4015,
+      "words": [
+        "defrocked"
+      ]
+    },
+    {
+      "block": 4028,
+      "words": [
+        "confected"
+      ]
+    },
+    {
+      "block": 4265,
+      "words": [
+        "prohibitory",
+        "diriment"
+      ]
+    },
+    {
+      "block": 4266,
+      "words": [
+        "prohibitory"
+      ]
+    },
+    {
+      "block": 4272,
+      "words": [
+        "diriment"
+      ]
+    },
+    {
+      "block": 4273,
+      "words": [
+        "impotency",
+        "diriment"
+      ]
+    },
+    {
+      "block": 4275,
+      "words": [
+        "diriment"
+      ]
+    },
+    {
+      "block": 4276,
+      "words": [
+        "diriment"
+      ]
+    },
+    {
+      "block": 4277,
+      "words": [
+        "diriment"
+      ]
+    },
+    {
+      "block": 4278,
+      "words": [
+        "clandestinity."
+      ]
+    },
+    {
+      "block": 4279,
+      "words": [
+        "clandestinity?"
+      ]
+    },
+    {
+      "block": 4454,
+      "words": [
+        "spiritualise"
+      ]
+    },
+    {
+      "block": 4465,
+      "words": [
+        "aeriform,"
+      ]
+    },
+    {
+      "block": 4573,
+      "words": [
+        "perpetuum"
+      ]
+    }
+  ],
+  "corrections": 16,
+  "correctionList": [
+    {
+      "ocr": "Tuomas",
+      "reading": "Thomas"
+    },
+    {
+      "ocr": "Siimma",
+      "reading": "Summa"
+    },
+    {
+      "ocr": "ihid",
+      "reading": "ibid"
+    },
+    {
+      "ocr": "ahle",
+      "reading": "able"
+    },
+    {
+      "ocr": "hetween",
+      "reading": "between"
+    },
+    {
+      "ocr": "maft",
+      "reading": "matt"
+    },
+    {
+      "ocr": "ihid",
+      "reading": "ibid"
+    },
+    {
+      "ocr": "infalhble",
+      "reading": "infallible"
+    },
+    {
+      "ocr": "feehng",
+      "reading": "feeling"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Chrisfs",
+      "reading": "Christs"
+    },
+    {
+      "ocr": "reahze",
+      "reading": "realize"
+    },
+    {
+      "ocr": "hsten",
+      "reading": "listen"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "oftering",
+      "reading": "offering"
+    },
+    {
+      "ocr": "humihty",
+      "reading": "humility"
+    }
+  ],
+  "text": "data/texts/ia-catechismofsumma00pegu-nb3.txt",
+  "sha256": "f008be8c04e219672d27ffe2a2dc360a6c203d646b0d4f94a88039157921d0a8",
+  "checked": "2026-12-21",
+  "handFixes": [
+    {
+      "leaf": 15,
+      "page": null,
+      "ocr": "usury ------ i5o",
+      "reading": "usury ------ 160"
+    },
+    {
+      "leaf": 16,
+      "page": null,
+      "ocr": "OF GLUTTONY ----- ig2",
+      "reading": "OF GLUTTONY ----- 192"
+    },
+    {
+      "leaf": 26,
+      "page": null,
+      "ocr": "He lives in His knowledge and inHis love(XIV.-XXVI.),",
+      "reading": "He lives in His knowledge and in His love(XIV.-XXVI.),"
+    },
+    {
+      "leaf": 37,
+      "page": null,
+      "ocr": "The^_life as pure spirits consists injaioidedge and",
+      "reading": "The^_life as pure spirits consists knowledge and"
+    },
+    {
+      "leaf": 37,
+      "page": null,
+      "ocr": "to thejtruth j)f a _thing_ at a^single -glance withoiit_need_Qf",
+      "reading": "to the truth j)f a _thing_ at a^single -glance withoiit_need_Qf"
+    },
+    {
+      "leaf": 39,
+      "page": null,
+      "ocr": "Because they _w£re_-4M:Qmpted Jthrough p.nde.._.and^",
+      "reading": "Because they _w£re_-4M:Qmpted through p.nde.._.and^"
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "above the rest oLiirgaturea that^are devoid of reason; it",
+      "reading": "above the rest of creatures that^are devoid of reason; it"
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "(Xn.4, 0^7. 3,5,8, 10, 13).",
+      "reading": "(XII. 4, 0^7. 3,5,8, 10, 13)."
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "of grace, alth^gh in the^rder of naturehe always remains",
+      "reading": "of grace, alth^gh in the^rder of nature he always remains"
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "inferigrjolhem (CVI^^ ~",
+      "reading": "inferior to them (CVI^^ ~"
+    },
+    {
+      "leaf": 80,
+      "page": null,
+      "ocr": "\"■^'■■MlW^ -",
+      "reading": "-"
+    },
+    {
+      "leaf": 84,
+      "page": null,
+      "ocr": "rule(XXV. orXXIV. 1-4).",
+      "reading": "rule(XXV. or XXIV. 1-4)."
+    },
+    {
+      "leaf": 239,
+      "page": null,
+      "ocr": "refute adversaries (I. -I I., CXI., Ohj. 4).",
+      "reading": "refute adversaries (I. -I I., CXI., Obj. 4)."
+    },
+    {
+      "leaf": 325,
+      "page": null,
+      "ocr": "spirituaHse them (LXXIX.-LXXXL).",
+      "reading": "spiritualise them (LXXIX.-LXXXL)."
+    },
+    {
+      "leaf": 341,
+      "page": null,
+      "ocr": "HfK27 f*B — I •■■'•II",
+      "reading": "— I •■■'•II"
+    },
+    {
+      "leaf": 341,
+      "page": null,
+      "ocr": "NOVTol",
+      "reading": ""
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 91762,
+    "unknown": 37,
+    "readRate": 0.9996,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 11557,
+      "tesseract": 195
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 12
+      },
+      "completeness": {
+        "ocr2Words": 98658,
+        "shortLeaves": [
+          335
+        ],
+        "leavesLostText": [
+          335
+        ],
+        "outputWords": 91762,
+        "ratio": 0.9301,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 91762,
+        "unread": 37,
+        "readRate": 0.9996
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 91762,
+        "unread": 37,
+        "readByList": 0,
+        "readRate": 0.9996
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      4,
+      345
+    ],
+    "omitted": [],
+    "handFixes": 16,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-21"
+  },
+  "note": "wave 3 #15: London: Burns Oates, 1922; confirm title page"
+}

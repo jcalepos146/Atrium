@@ -1,0 +1,722 @@
+{
+  "id": "ia-collectedpoemsof0000ches-c1",
+  "kind": "ocr-transcription",
+  "title": "The Collected Poems of G. K. Chesterton",
+  "author": "G. K. Chesterton",
+  "rights": "Public domain in the USA. First published 1927; the scanned printing is of 1927.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "collectedpoemsof0000ches",
+      "url": "https://archive.org/details/collectedpoemsof0000ches",
+      "year": 1927,
+      "publisher": "[London] : C. Palmer",
+      "ocr": "collectedpoemsof0000ches_djvu.xml",
+      "ocrSha256": "8c280d00061eb7fcc05aadaf2b414727ad519c2935ab52b9d0aa4da341e890d8",
+      "leaves": [
+        6,
+        379
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 12096,
+          "tesseract": 311
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 16 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng) was run on the scan's page images and its reading taken for a line only where it read more words (311 of 12407 lines).",
+  "words": 70027,
+  "unknownWords": 69,
+  "readRate": 0.999,
+  "flaggedBlocks": 60,
+  "flagged": [
+    {
+      "block": 41,
+      "words": [
+        "Grassland",
+        "grainland"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "herbless"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "watchfire"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "unvenerably"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "lolls"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "pandar,"
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "Vangelt"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "Ardahan."
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "Dardanelles."
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "Kossovo"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "befouls"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "Fatty",
+        "Arbuckle,"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "pringlish,"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "Bishopsgate"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "arbelast."
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "Monkeyville"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "Firmamentalist."
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "Unscaleable,"
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "funky,"
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "Malvoisie"
+      ]
+    },
+    {
+      "block": 341,
+      "words": [
+        "Oporto"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "Hugginburg"
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "Glum"
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "Jix,"
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "Jix"
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "handily"
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "Scheherazade"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "buckshot,"
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "Maenads"
+      ]
+    },
+    {
+      "block": 439,
+      "words": [
+        "gambol"
+      ]
+    },
+    {
+      "block": 443,
+      "words": [
+        "Bettany)"
+      ]
+    },
+    {
+      "block": 474,
+      "words": [
+        "Lovelace"
+      ]
+    },
+    {
+      "block": 476,
+      "words": [
+        "Emathian"
+      ]
+    },
+    {
+      "block": 480,
+      "words": [
+        "Grrrr"
+      ]
+    },
+    {
+      "block": 486,
+      "words": [
+        "zi;",
+        "Grrrr"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "Priapean"
+      ]
+    },
+    {
+      "block": 519,
+      "words": [
+        "slangiest"
+      ]
+    },
+    {
+      "block": 530,
+      "words": [
+        "wassail"
+      ]
+    },
+    {
+      "block": 535,
+      "words": [
+        "Stradivarii",
+        "Cremonæ;"
+      ]
+    },
+    {
+      "block": 536,
+      "words": [
+        "stockfish"
+      ]
+    },
+    {
+      "block": 538,
+      "words": [
+        "bawl"
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "clairvoyant,",
+        "camarado,",
+        "lorgnette,",
+        "myopic"
+      ]
+    },
+    {
+      "block": 564,
+      "words": [
+        "loiter",
+        "malinger,"
+      ]
+    },
+    {
+      "block": 569,
+      "words": [
+        "nattier",
+        "Dreiser"
+      ]
+    },
+    {
+      "block": 577,
+      "words": [
+        "spank."
+      ]
+    },
+    {
+      "block": 600,
+      "words": [
+        "slick,"
+      ]
+    },
+    {
+      "block": 1870,
+      "words": [
+        "Comyn"
+      ]
+    },
+    {
+      "block": 2119,
+      "words": [
+        "Albeura"
+      ]
+    },
+    {
+      "block": 2178,
+      "words": [
+        "Papef;"
+      ]
+    },
+    {
+      "block": 3439,
+      "words": [
+        "Arcuum,"
+      ]
+    },
+    {
+      "block": 3784,
+      "words": [
+        "pagants"
+      ]
+    },
+    {
+      "block": 4408,
+      "words": [
+        "Pharoah"
+      ]
+    },
+    {
+      "block": 4437,
+      "words": [
+        "droppd"
+      ]
+    },
+    {
+      "block": 4700,
+      "words": [
+        "zz"
+      ]
+    },
+    {
+      "block": 4769,
+      "words": [
+        "rm."
+      ]
+    },
+    {
+      "block": 4770,
+      "words": [
+        "\"\"^•I't."
+      ]
+    },
+    {
+      "block": 4771,
+      "words": [
+        "•-‘'if'u.'■■"
+      ]
+    },
+    {
+      "block": 4779,
+      "words": [
+        "Verminous"
+      ]
+    },
+    {
+      "block": 4784,
+      "words": [
+        "Desecrators,"
+      ]
+    },
+    {
+      "block": 4824,
+      "words": [
+        "Creche"
+      ]
+    }
+  ],
+  "corrections": 35,
+  "correctionList": [
+    {
+      "ocr": "Eise",
+      "reading": "Else"
+    },
+    {
+      "ocr": "bnde",
+      "reading": "bride"
+    },
+    {
+      "ocr": "Eugeuic",
+      "reading": "Eugenic"
+    },
+    {
+      "ocr": "killcth",
+      "reading": "killeth"
+    },
+    {
+      "ocr": "stiU",
+      "reading": "still"
+    },
+    {
+      "ocr": "sfand",
+      "reading": "stand"
+    },
+    {
+      "ocr": "harderi",
+      "reading": "harden"
+    },
+    {
+      "ocr": "erawled",
+      "reading": "crawled"
+    },
+    {
+      "ocr": "faiiy",
+      "reading": "fairy"
+    },
+    {
+      "ocr": "Saered",
+      "reading": "Sacred"
+    },
+    {
+      "ocr": "cataraets",
+      "reading": "cataracts"
+    },
+    {
+      "ocr": "liike",
+      "reading": "luke"
+    },
+    {
+      "ocr": "Guthrnm",
+      "reading": "Guthrum"
+    },
+    {
+      "ocr": "foenien",
+      "reading": "foemen"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tanght",
+      "reading": "taught"
+    },
+    {
+      "ocr": "nnconquered",
+      "reading": "unconquered"
+    },
+    {
+      "ocr": "stitf",
+      "reading": "stiff"
+    },
+    {
+      "ocr": "gibhet",
+      "reading": "gibbet"
+    },
+    {
+      "ocr": "snddenly",
+      "reading": "suddenly"
+    },
+    {
+      "ocr": "hreath",
+      "reading": "breath"
+    },
+    {
+      "ocr": "hlood",
+      "reading": "blood"
+    },
+    {
+      "ocr": "Eaised",
+      "reading": "Eased"
+    },
+    {
+      "ocr": "hliss",
+      "reading": "bliss"
+    },
+    {
+      "ocr": "cydopean",
+      "reading": "cyclopean"
+    },
+    {
+      "ocr": "gibhet",
+      "reading": "gibbet"
+    },
+    {
+      "ocr": "Giheon",
+      "reading": "Gibeon"
+    },
+    {
+      "ocr": "Giheon",
+      "reading": "Gibeon"
+    },
+    {
+      "ocr": "Giheon",
+      "reading": "Gibeon"
+    },
+    {
+      "ocr": "Giheon",
+      "reading": "Gibeon"
+    },
+    {
+      "ocr": "Giheon",
+      "reading": "Gibeon"
+    },
+    {
+      "ocr": "Gibcon",
+      "reading": "Gibeon"
+    },
+    {
+      "ocr": "qiiietly",
+      "reading": "quietly"
+    },
+    {
+      "ocr": "thoii",
+      "reading": "thou"
+    },
+    {
+      "ocr": "gloiy",
+      "reading": "glory"
+    }
+  ],
+  "text": "data/texts/ia-collectedpoemsof0000ches-c1.txt",
+  "sha256": "213addcd9670a5912bdc41bafe2dd73de04c68052c838042e33918f68b8d8f01",
+  "checked": "2026-12-21",
+  "handFixes": [
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "Digitized by the Internet Archive",
+      "reading": "by the Internet Archive"
+    },
+    {
+      "leaf": 34,
+      "page": null,
+      "ocr": "Where J ohnson growled for Tea ;",
+      "reading": "Where J Johnson growled for Tea ;"
+    },
+    {
+      "leaf": 35,
+      "page": null,
+      "ocr": "In that green-turreted ]\\Ionkeyville",
+      "reading": "In that green-turreted Monkeyville"
+    },
+    {
+      "leaf": 47,
+      "page": null,
+      "ocr": "***** -Jf",
+      "reading": "*****"
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "Vicina Cremonw; that’s a bit too near.)",
+      "reading": "Vicina Cremonæ; that’s a bit too near.)"
+    },
+    {
+      "leaf": 133,
+      "page": null,
+      "ocr": "Grow she at Gotham — die at Kome,",
+      "reading": "Grow she at Gotham — die at Rome,"
+    },
+    {
+      "leaf": 370,
+      "page": null,
+      "ocr": "Tmh V",
+      "reading": "V"
+    },
+    {
+      "leaf": 370,
+      "page": null,
+      "ocr": "»1 t'y T' ■* *' ' t' »■",
+      "reading": "»1 T' ■* *' ' t' »■"
+    },
+    {
+      "leaf": 371,
+      "page": null,
+      "ocr": "Rif* • * • ' *",
+      "reading": "• * • ' *"
+    },
+    {
+      "leaf": 371,
+      "page": null,
+      "ocr": "i?^ :■ f \" ' ^|L BBaFS!^",
+      "reading": "i?^ :■ f \" ' ^|L"
+    },
+    {
+      "leaf": 374,
+      "page": null,
+      "ocr": "March of the Blgck Mountain -",
+      "reading": "March of the Black Mountain -"
+    },
+    {
+      "leaf": 376,
+      "page": null,
+      "ocr": "“ Saracen’s Head, I'he ” -",
+      "reading": "“ Saracen’s Head, The ” -"
+    },
+    {
+      "leaf": 377,
+      "page": null,
+      "ocr": "\"I'o Edmund Clerihew Bentley",
+      "reading": "To Edmund Clerihew Bentley"
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "in 2019 with funding from",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "Kahle/Austin Foundation",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "https ;//archive.org/details/collectedpoemsofOOOOches",
+      "reading": ""
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 70027,
+    "unknown": 69,
+    "readRate": 0.999,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 12096,
+      "tesseract": 311
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 29
+      },
+      "completeness": {
+        "ocr2Words": 69642,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "outputWords": 70027,
+        "ratio": 1.0055,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 70027,
+        "unread": 69,
+        "readRate": 0.999
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 70027,
+        "unread": 69,
+        "readByList": 0,
+        "readRate": 0.999
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      6,
+      379
+    ],
+    "omitted": [],
+    "handFixes": 16,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-21"
+  },
+  "note": "C1 measure: OCR-2 read of the whole scan; front and back matter ranges set after the title and copyright pages are read."
+}

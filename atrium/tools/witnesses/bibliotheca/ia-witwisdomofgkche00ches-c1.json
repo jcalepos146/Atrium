@@ -1,0 +1,149 @@
+{
+  "id": "ia-witwisdomofgkche00ches-c1",
+  "kind": "ocr-transcription",
+  "title": "The Wit and Wisdom of G. K. Chesterton",
+  "author": "G. K. Chesterton",
+  "rights": "Public domain in the USA. First published 1911; the scanned printing is of 1911.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "witwisdomofgkche00ches",
+      "url": "https://archive.org/details/witwisdomofgkche00ches",
+      "year": 1911,
+      "publisher": "New York, Dodd, Mead and company",
+      "ocr": "witwisdomofgkche00ches_djvu.xml",
+      "ocrSha256": "c2a928953bbe1f08e857a6750dba7a9c38fce878b92bb2dae9fe2cf52570f306",
+      "leaves": [
+        2,
+        131
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2757,
+          "tesseract": 17
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng) was run on the scan's page images and its reading taken for a line only where it read more words (17 of 2774 lines).",
+  "words": 18463,
+  "unknownWords": 3,
+  "readRate": 0.9998,
+  "flaggedBlocks": 3,
+  "flagged": [
+    {
+      "block": 89,
+      "words": [
+        "tween"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "[lOl]"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "taneously,"
+      ]
+    }
+  ],
+  "corrections": 4,
+  "correctionList": [
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "mingies",
+      "reading": "mingles"
+    },
+    {
+      "ocr": "medizvals",
+      "reading": "mediævals"
+    }
+  ],
+  "text": "data/texts/ia-witwisdomofgkche00ches-c1.txt",
+  "sha256": "6b454410f5056a4701a4880392846681d70540b5034f3f9b2224a429b8d2d3b1",
+  "checked": "2026-12-21",
+  "readGate": {
+    "gate": 0.995,
+    "words": 18463,
+    "unknown": 3,
+    "readRate": 0.9998,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2757,
+      "tesseract": 17
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 6
+      },
+      "completeness": {
+        "ocr2Words": 18926,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "outputWords": 18463,
+        "ratio": 0.9755,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 18463,
+        "unread": 3,
+        "readRate": 0.9998
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 18463,
+        "unread": 3,
+        "readByList": 0,
+        "readRate": 0.9998
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      2,
+      131
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-21"
+  },
+  "note": "C1 measure: OCR-2 read of the whole scan; front and back matter ranges set after the title and copyright pages are read."
+}
