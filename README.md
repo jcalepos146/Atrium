@@ -4,11 +4,27 @@
 
 [Open the web edition](https://jcalepos146.github.io/Atrium/) · [App library](https://jcalepos146.github.io/Atrium/#/apps) · [Lounge](https://jcalepos146.github.io/Atrium/#/lounge) · [Run locally](#run-atrium) · [Submit an app](atrium/docs/CONTRIBUTING-APPS.md) · [Verify this update](atrium/docs/VERIFY.md)
 
+## Windows x64
+
+Download [install.ps1](https://github.com/jcalepos146/Atrium/releases/latest/download/install.ps1) from the [latest stable release](https://github.com/jcalepos146/Atrium/releases/latest). Review the unsigned script and follow your local PowerShell policy. In its download directory, run:
+
+```powershell
+.\install.ps1
+& "$env:LOCALAPPDATA\Atrium\Atrium.cmd" launch
+```
+
+This per-user edition serves the bundled public library at http://127.0.0.1:8765/ in your browser. Keep the terminal open during use. Press Ctrl+C to stop. Browser notes are tied to that address and profile. No personal kit, Python, Git or administrator access is required to run the app.
+
+Use `update` instead of `launch` for a manual update. Use `auto-on` to check at launch up to once daily, `auto-off` to stop, `rollback` to switch to the previous installed version, or `uninstall` with the app closed to remove managed files. Reopen after updating. Updates keep prior versions on disk. For offline installation, save the ZIP, its .sha256 file and the installer together, then run `.\install.ps1 -ArchivePath .\Atrium-Windows-x64.zip`.
+
+The [collection downloader](atrium/desktop/collections_sync.py) is an optional Python 3.10+ tool included in the ZIP under `tools/`. Use `python tools/collections_sync.py --list` and `python tools/collections_sync.py --source denz --cache ../AtriumBooks` from an extracted ZIP. This creates a separate cache on a volume supporting hard links. The full installation already includes the public texts.
+
 ## Choose an edition
 
 | Edition | How to use it | Where data lives |
 | --- | --- | --- |
 | Web | Open GitHub Pages or serve the standalone build. Search applications, save favorites and export filtered records. | Approved editions ship with the site. Your notes, progress and optional external indexes stay in browser storage. |
+| Windows public | Install the tested ZIP using PowerShell. | Public books are bundled. Notes stay in your browser profile. |
 | [Personal Windows software](atrium/desktop/README.md) | Build the launcher with your personal kit. Find installed tools, import snapshots and manage trusted packages. | Your private collections and installed projects stay on your device. |
 
 ## Community library
