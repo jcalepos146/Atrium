@@ -1,0 +1,312 @@
+{
+  "schema": "atrium-historical-collection-candidates/1",
+  "checked": "2026-12-21",
+  "purpose": "Research-only Phase 4 intake. These are volume-level leads, not reader editions or publication authorization. No payloads included. Collection entries must remain link-only until the stated gates are met. This file does not change public or desktop catalogs.",
+  "dedupScope": {
+    "baseCommit": "30987a3a2eaecd3cff5e0d0a3bbfedc1f2ac2aff",
+    "catalog": "atrium/dist/data/catalog.json (tracked base catalog, not complete deployed overlay)",
+    "comparedAgainst": [
+      "open pull request #28 description and changed files"
+    ],
+    "limitation": "Repeat deduplication against staged current public and desktop edition manifests before ingestion. No whole-volume title matching these five found in tracked base catalog; passage-level and separate translated editions exist."
+  },
+  "remainingGates": [
+    "Confirm exact physical imprint and all included leaves and columns for selected witness, compare against edition-specific catalog record, and resolve any missing, clipped, duplicated, or replaced pages.",
+    "Record edition-specific affirmative redistribution basis for the print text, not merely a rights badge or the age of the original document. Check the selected digital source's reuse terms and preserve all source and OCR/transcription notices. Unknown rights remain link-only.",
+    "For import, collate against the same dated Internet Archive printing with at least 95% agreement (or obtain the exact approved scanException under PROJECT-RULES). For new scan transcription, reproduce the 99.5% overall and per-script read gate with recorded OCR and page evidence. Never use a hosted frontier model to supply transcription text.",
+    "Record source URL(s), printed year, languages, coverage, witness and text SHA-256, collation/read-gate records, and complete source record. Mark coverage conservatively; do not drop body, front matter, or footnotes.",
+    "For a hosted increment assign stable edition IDs, map to existing Denzinger work/entry and Scientia references rather than duplicate them, regenerate maintained/staged catalog and search data, compare Web and desktop manifests, verify offline reader integrity and all applicable CI, drift, rights and review gates. No direct push or publication before required checks."
+  ],
+  "candidates": [
+    {
+      "id": "phase4-mansi-027-1784",
+      "collection": "Mansi, Sacrorum conciliorum nova et amplissima collectio",
+      "volume": "27",
+      "imprint": {
+        "place": "Venetiis",
+        "publisher": "Antonio Zatta",
+        "year": 1784
+      },
+      "coverage": "1409 to 1418; Council of Constance era",
+      "languages": [
+        "la"
+      ],
+      "status": "link-only",
+      "hosted": false,
+      "rightsBasisCandidate": "pd-date",
+      "rightsStatus": "candidate-print-date-only",
+      "witnesses": [
+        {
+          "kind": "institutional-volume-image-viewer",
+          "url": "https://mansi.fscire.it/immagine/34442",
+          "evidence": "FSCIRE volume 027 viewer linked by its dated edition index; leaves and image reuse terms not verified."
+        },
+        {
+          "kind": "dated-free-ebook-record",
+          "url": "https://play.google.com/store/books/details/Giovanni_Domenico_Mansi_Sacrorum_Conciliorum_Nova?id=CeNVAAAAcAAJ",
+          "evidence": "Record identifies volume 27, years 1409 to 1418, 1784, Zatta, 646 pages, free ebook."
+        },
+        {
+          "kind": "alternate-witness-index",
+          "url": "https://patristica.net/mansi",
+          "evidence": "Lists vol. 27 HathiTrust umn.31951002384697f and Gallica bpt6k51611j; Gallica image not accessible in current research tool."
+        }
+      ],
+      "existingRelated": [
+        {
+          "workId": "denz:work/stephen-prague-sermon",
+          "note": "Separate English translation is link-only; verify precise volume and columns before any mapping."
+        },
+        {
+          "workId": "denz:work/gerson-sermon-purification",
+          "note": "Separate English translation is link-only; not volume duplication."
+        },
+        {
+          "workId": "denz:work/dailly-auctoritate",
+          "note": "Separate English translation is link-only; not volume duplication."
+        }
+      ],
+      "focus": "Council session and document mapping should distinguish text, debate, juridical acts, and reception; no automatic doctrinal authority assignment."
+    },
+    {
+      "id": "phase4-mansi-030-1792",
+      "collection": "Mansi, Sacrorum conciliorum nova et amplissima collectio",
+      "volume": "30",
+      "imprint": {
+        "place": "Venetiis",
+        "publisher": "Antonio Zatta",
+        "year": 1792
+      },
+      "coverage": "1431 to 1439; Basel-era and Ferrara/Florence-era materials",
+      "languages": [
+        "la"
+      ],
+      "status": "link-only",
+      "hosted": false,
+      "rightsBasisCandidate": "pd-date",
+      "rightsStatus": "candidate-print-date-only",
+      "witnesses": [
+        {
+          "kind": "institutional-volume-image-viewer",
+          "url": "https://mansi.fscire.it/immagine/15122",
+          "evidence": "FSCIRE volume 030 viewer linked from its dated edition index."
+        },
+        {
+          "kind": "dated-free-ebook-record",
+          "url": "https://play.google.com/store/books/details/Giovanni_Domenico_Mansi_Sacrorum_Conciliorum_Nova?id=cd9VAAAAcAAJ",
+          "evidence": "Record identifies volume 30, period 1431 to 1439, 1792, Zatta."
+        },
+        {
+          "kind": "alternate-witness-index",
+          "url": "https://patristica.net/mansi",
+          "evidence": "Lists vol. 30 HathiTrust njp.32101078252291 and umn.31951002384700g; Gallica bpt6k51614k; Gallica image not accessible in current research tool."
+        }
+      ],
+      "existingRelated": [
+        {
+          "workId": "denz:doc/moyses-vir-dei",
+          "note": "Separate Holy See page is link-only; verify exact volume columns before connecting."
+        },
+        {
+          "workId": "denz:work/palomar-quaestio",
+          "note": "Separate source links exist; do not assign a volume/column or duplicate text before comparison."
+        }
+      ],
+      "focus": "Retain distinct Basel reception, Ferrara/Florence materials, dates and act types. This period label is not a claim of complete coverage of the Council of Florence."
+    },
+    {
+      "id": "phase4-mansi-052-1927",
+      "collection": "Mansi, Sacrorum conciliorum nova et amplissima collectio (continuation, Petit and Martin)",
+      "volume": "52",
+      "imprint": {
+        "place": "Arnhem and Leipzig",
+        "publisher": "Petit-Martin continuation of the H. Welter collection; exact volume title-page publisher to verify",
+        "year": 1927
+      },
+      "coverage": "First Vatican Council, part II, section 3, general congregations 50 to 86",
+      "languages": [
+        "la"
+      ],
+      "status": "link-only",
+      "hosted": false,
+      "rightsBasisCandidate": "pd-date",
+      "rightsStatus": "candidate-print-date-only",
+      "witnesses": [
+        {
+          "kind": "institutional-volume-image-viewer",
+          "url": "https://mansi.fscire.it/immagine/28294",
+          "evidence": "FSCIRE volume 052 viewer linked by dated 1927 Arnhem-Leipzig edition index."
+        },
+        {
+          "kind": "alternate-witness-index",
+          "url": "https://patristica.net/mansi",
+          "evidence": "Lists vol. 52 Gallica bpt6k51639x; Gallica image not accessible in current research tool. Part II, section 3."
+        },
+        {
+          "kind": "secondary-column-reference",
+          "url": "https://www.jstor.org/stable/44411812",
+          "evidence": "Jérôme Hamer (1961) references Bishop Zinelli's official report in volume 52, including col. 1100 and cols. 1108 to 1110. Locator only; article not authorized for reproduction."
+        }
+      ],
+      "existingRelated": [
+        {
+          "workId": "denz:work/zinelli-relatio",
+          "note": "Existing English translation is link-only. Compare original col. ranges and date; link original separately without reproducing unverified translation."
+        }
+      ],
+      "focus": "Prioritize Zinelli relatio, council debates and vota. Separate council acta from final decrees and dogmatic authority labels."
+    },
+    {
+      "id": "phase4-bullarium-taurinensis-005-1860",
+      "collection": "Bullarum diplomatum et privilegiorum sanctorum Romanorum pontificum, Taurinensis editio",
+      "volume": "5",
+      "imprint": {
+        "place": "Augusta Taurinorum (Turin)",
+        "publisher": "Seb. Franco et Henrico Dalmazzo",
+        "year": 1860
+      },
+      "coverage": "Eugenius IV (1431) to Leo X (1521); papal documents and decrees",
+      "languages": [
+        "la",
+        "it"
+      ],
+      "status": "link-only",
+      "hosted": false,
+      "rightsBasisCandidate": "pd-date",
+      "rightsStatus": "candidate-print-date-only",
+      "witnesses": [
+        {
+          "kind": "dated-government-title-page",
+          "url": "https://icar.cultura.gov.it/fileadmin/risorse/Bullarium_Taurinensis/Tomo_V_1860.pdf#page=2",
+          "evidence": "ICAR scanned title page lists Tomus V, ab Eugenio IV (1431) ad Leonem X (1521), Turin, Franco and Dalmazzo, MDCCCLX."
+        },
+        {
+          "kind": "internet-archive-volume",
+          "url": "https://archive.org/details/bullarumdiplomat05cath",
+          "evidence": "University of Toronto digitization; volume series note specifies t. 5, 1431-1521, 1860. Collection overview date may display 1857; use physical t. 5 imprint."
+        },
+        {
+          "kind": "theological-library-record",
+          "url": "https://commons.ptsem.edu/id/bullarumdiplomat05cath",
+          "evidence": "Theological Commons volume 5, 1860, 846 scan pages, Toronto contributor, No Known Copyright."
+        }
+      ],
+      "existingRelated": [
+        {
+          "workId": "denz:doc/moyses-vir-dei",
+          "note": "Potential cross-reference within Eugene IV papacy; verify page/contents before mapping."
+        }
+      ],
+      "focus": "Compare individual papal bull dates and incipits with existing Eodem Sensu entries. Distinguish volume archive from individual magisterial documents."
+    },
+    {
+      "id": "phase4-patrologia-latina-084-1850",
+      "collection": "Migne, Patrologiae cursus completus, Series Latina",
+      "volume": "84",
+      "imprint": {
+        "place": "Parisiis",
+        "publisher": "Jacques Paul Migne",
+        "year": 1850
+      },
+      "coverage": "Liber canonum; Greek, African, Gallican and Hispanic council text collections and Epistolae decretales",
+      "languages": [
+        "la"
+      ],
+      "status": "link-only",
+      "hosted": false,
+      "rightsBasisCandidate": "pd-date",
+      "rightsStatus": "candidate-print-date-only",
+      "witnesses": [
+        {
+          "kind": "frontispiece-record",
+          "url": "https://la.wikisource.org/wiki/Fasciculus:Patrologia_Latina_084.djvu",
+          "evidence": "Wikimedia frontispiece record labels volume 84, 1850. Frontispiece only, not a complete scan."
+        },
+        {
+          "kind": "existing-catalog-internet-archive-volume",
+          "url": "https://archive.org/details/patrologiaecursu0084mign",
+          "evidence": "Volume 84 record and existing linked Denzinger anchors; collection date 1844 is not exact volume imprint; scan notes mention cropped/skewed text, verify completeness."
+        },
+        {
+          "kind": "alternate-volume-scan",
+          "url": "https://archive.org/details/patrologiaecurs13saingoog",
+          "evidence": "Harvard/Google volume 84 record has series date 1844 and separate year 1862; do not conflate with 1850 printing without collation."
+        },
+        {
+          "kind": "text-index",
+          "url": "https://la.wikisource.org/wiki/Patrologia_Latina/84",
+          "evidence": "Lists section column ranges, but linked archive PDF is mistakenly volume 83. Use only index for leads; copied text/CC-BY-SA notices and exact printing require separate review."
+        }
+      ],
+      "existingRelated": [
+        {
+          "workId": "denz:doc/elvira",
+          "editionId": "denz:edition/elvira-0",
+          "source": "https://archive.org/details/patrologiaecursu0084mign/page/n158",
+          "existingHosting": "link"
+        },
+        {
+          "workId": "denz:doc/toledo-xi-675",
+          "editionId": "denz:edition/toledo-xi-675-0",
+          "source": "https://archive.org/details/patrologiaecursu0084mign/page/n233",
+          "existingHosting": "link"
+        },
+        {
+          "workId": "denz:doc/toledo-xv-688",
+          "editionId": "denz:edition/toledo-xv-688-0",
+          "source": "https://archive.org/details/patrologiaecursu0084mign/page/n262",
+          "existingHosting": "link"
+        },
+        {
+          "workId": "denz:doc/arles-314",
+          "editionId": "denz:edition/arles-314-0",
+          "source": "https://archive.org/details/patrologiaecursu0084mign/page/n126",
+          "existingHosting": "link"
+        },
+        {
+          "workId": "denz:doc/braga-i-561",
+          "editionId": "denz:edition/braga-i-561-0",
+          "source": "https://archive.org/details/patrologiaecursu0084mign/page/n288",
+          "existingHosting": "link"
+        },
+        {
+          "workId": "denz:doc/innocent-to-decentius-416",
+          "editionId": "denz:edition/innocent-to-decentius-416-0",
+          "source": "https://archive.org/details/patrologiaecursu0084mign/page/n327",
+          "existingHosting": "link"
+        },
+        {
+          "workId": "denz:doc/innocent-to-exuperius-405",
+          "editionId": "denz:edition/innocent-to-exuperius-405-0",
+          "source": "https://archive.org/details/patrologiaecursu0084mign/page/n331",
+          "existingHosting": "link"
+        },
+        {
+          "workId": "denz:doc/innocent-to-victricius-404",
+          "editionId": "denz:edition/innocent-to-victricius-404-0",
+          "source": "https://archive.org/details/patrologiaecursu0084mign/page/n329",
+          "existingHosting": "link"
+        },
+        {
+          "workId": "denz:doc/siricius-to-himerius-385",
+          "editionId": "denz:edition/siricius-to-himerius-385-0",
+          "source": "https://archive.org/details/patrologiaecursu0084mign/page/n322",
+          "existingHosting": "link"
+        },
+        {
+          "workId": "denz:doc/toledo-xvi-693",
+          "editionId": "denz:edition/toledo-xvi-693-0",
+          "source": "https://archive.org/details/patrologiaecursu0084mign/page/n271",
+          "existingHosting": "link"
+        },
+        {
+          "workId": "denz:doc/tome-of-damasus",
+          "editionId": "denz:edition/tome-of-damasus-0",
+          "source": "https://archive.org/details/patrologiaecursu0084mign/page/n321",
+          "existingHosting": "link"
+        }
+      ],
+      "focus": "Reuse eleven base-catalog link-only edition IDs when mapping verified sections. Verify page and column ranges (especially clipped scans). No new whole-volume hosting until all gates pass."
+    }
+  ]
+}
