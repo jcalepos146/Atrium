@@ -30,6 +30,18 @@ const base=process.env.ATRIUM_URL||'http://127.0.0.1:8766/index.html';
    await open('denzinger/'+path);
    await p.waitForFunction(()=>document.body.innerText.length>500);
   }
+  await p.goto(base+'#/apps/denz');
+  await p.getByRole('link',{name:'Atlas readings',exact:true}).click();
+  await p.locator('#results article').first().waitFor();
+  await p.locator('#query').fill('patrologiaecursu0084mign');
+  const elvira=p.locator('#results a[href="../#/read/denz%3Aedition%2Felvira-0"]');
+  await elvira.click();
+  await p.waitForSelector('.text p');
+  assert.match(await p.innerText('.badge'),/matches/i);
+  await open('atlas/');
+  await p.locator('#results article').first().waitFor();
+  await p.locator('#type').selectOption('entries');
+  await p.locator('#results a[href*="#graph?node="]').first().waitFor();
   await open('bibliotheca/');
   await p.waitForFunction(()=>document.body.innerText.length>300);
   assert.match(await p.title(),/Bibliotheca/i);
