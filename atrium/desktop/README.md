@@ -65,6 +65,23 @@ notes, and other books are not modified. A conflicting local book stops the
 refresh rather than being overwritten. Use normal staging, not a compact
 gzip tree. The desktop online sync remains available.
 
+To audit central public corpus parity after staging or a packaging refresh,
+run the read-only verifier from the repository root:
+
+```sh
+python3 atrium/desktop/corpus_parity.py ../AtriumPublic ../Atrium-new
+```
+
+It validates the web staging checksum inventory, matches stable work and
+edition IDs and their metadata (including source, rights, and text hashes),
+and verifies the corresponding content-addressed desktop books. The JSON
+report shows source-level coverage and discrepancies by public ID or hash.
+Extra desktop-only records are reported by count, not ID; unrelated private
+books and files are not scanned. Exit 0 means central public corpus parity,
+exit 1 means a mismatch, and exit 2 means validation could not complete.
+This is not a check of desktop service interfaces, native Windows launch,
+live Pages deployment, or new hosting rights. No files are changed.
+
 Go 1.24.5 or newer is required. On Windows, exit the earlier launcher and run
 Atrium.exe in the new folder. The unsigned loopback launcher uses port 8711.
 Only use trusted local app packages. They run in the same origin as the client.
