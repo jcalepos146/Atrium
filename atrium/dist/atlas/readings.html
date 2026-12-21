@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas readings · Atrium</title>
+<link rel="stylesheet" href="../denzinger/research/style.css">
+</head>
+<body>
+<header class="mast"><a href="../#/apps/denz">Eodem Sensu</a><a href="../denzinger/research/">Research Atlas</a></header>
+<main>
+<h1>Atlas readings</h1>
+<p class="lede">Find local readings by archive volume or Denzinger entry. A reading may cover only part of the cited volume or document. Check the edition before quoting.</p>
+<div class="controls">
+<label>Search titles, volumes, or entry numbers<input type="search" id="query"></label>
+<label>Reference type<select id="type"><option value="volumes">Archive volumes</option><option value="entries">Denzinger entries</option></select></label>
+<label>Availability<select id="availability"><option value="linked">With local readings</option><option value="missing">Without a match</option><option value="all">All references</option></select></label>
+</div>
+<p id="stats" role="status">Loading local references…</p>
+<section id="results" aria-label="Atlas references"></section>
+<button type="button" id="more" hidden>Show more</button>
+<noscript>Enable JavaScript to match references with local editions.</noscript>
+</main>
+<script type="module" src="browse.js"></script>
+</body>
+</html>
