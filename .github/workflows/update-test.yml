@@ -1,0 +1,20 @@
+name: Windows update tests
+on:
+  pull_request:
+    paths:
+      - 'atrium/portable/update.ps1'
+      - 'atrium/portable/test-update.ps1'
+      - '.github/workflows/update-test.yml'
+permissions:
+  contents: read
+jobs:
+  update:
+    runs-on: windows-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Exercise opt-in, verification, and rollback without the network
+        shell: powershell
+        run: .\atrium\portable\test-update.ps1
