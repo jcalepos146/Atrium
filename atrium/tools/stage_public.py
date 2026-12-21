@@ -74,6 +74,8 @@ def stage(root, out):
     build(out, out)
     from public_services import install as install_services
     install_services(root, out)
+    from magisterial_links import reconcile
+    reconcile(root, out)
     from reading_room import install as install_reading_room
     install_reading_room(root, out)
     for alias,app in {"figueiredo":"fig","prdl":"prdl","apps":""}.items():

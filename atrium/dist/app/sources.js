@@ -1,4 +1,5 @@
 import { archived, D, enc, esc, fold, here } from './data.js';
+import { magisterialSources } from './magisterial.js';
 
 const groups = {
   all: 'All sources', denz: 'Denzinger', lect: 'Lectionarium', fig: 'Bible',
@@ -111,12 +112,15 @@ function detail(r, db, page, mark) {
     const w=D.works.get(id);
     actions=button(work(id),'Open record')+w.hosted.map(e=>button('#/read/'+enc(e.id),'Read '+e.label)).join('');
     html=`<p>${esc(w.description||'')}</p>`+(w.entryIds||[]).filter(k=>db.rows.has('denz:entry/'+k)).map(k=>link('denz:entry/'+k,'D '+k)).join(' · ');
+    html+=magisterialSources([w]);
     if (key==='eastsyriac-1894') actions+=button('#/sources/lect/East%20Syrian%201894','Browse the calendar');
   } else if (kind==='Entry') {
     const [ds,how,weight,refs]=db.data.entries[key];
     html=`<p>Source classification · ${esc(weight || 'Unspecified')}</p>`+
       (ds.length?`<p>DS concordance · ${ds.map(esc).join(', ')} (${esc(how || 'method unspecified')})</p>`:'');
-    for (const w of db.parents.get(key)||[]) actions+=button(work(w.id), w.title);
+    const parents = db.parents.get(key)||[];
+    for (const w of parents) actions+=button(work(w.id), w.title);
+    html+=magisterialSources(parents);
     if (refs.length) html+='<h2 class="rule">Scripture references</h2><div class="acts">'+refs.map(([n,c,v])=>{
       const [slug,name]=db.data.books[n];
       return button(ref('fig:book/'+slug),`${name} ${c}:${v}`);
@@ -152,7 +156,8 @@ function detail(r, db, page, mark) {
     <p class="small">${esc(id)} · <a href="#/credits">Sources and rights</a></p></article>`,
     `<a href="#/sources">Sources</a> / <a href="#/sources/${source}">${groups[source]}</a>`);
   if (!db.files[id] && ['Entry','Bible book'].includes(kind)) {
-    document.getElementById('source-text').textContent='Reference index only. This build does not include the source text.';
+    const linked = kind==='Entry' && (db.parents.get(key)||[]).some(w=>w.sourceLibrary?.length);
+    document.getElementById('source-text').textContent=linked ? 'Reference entry. The source edition is available below in the local Source Library.' : 'Reference index only. This build does not include the entry text here.';
   }
   if (db.files[id]) privateReader(document.getElementById('source-text'),db.files[id]);
 }
