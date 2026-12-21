@@ -63,7 +63,7 @@ REQUIRED_DIST_FILES = (
 
 
 # Never published: repository-only paths (assemble() fails if one reaches dist/).
-REPO_ONLY = ('tools', 'tests', 'src', '.github', 'docs/static-pages.txt', 'docs/PROJECT-RULES.md', 'data/sources',
+REPO_ONLY = ('install.ps1', 'tools', 'tests', 'src', '.github', 'docs/static-pages.txt', 'docs/PROJECT-RULES.md', 'data/sources',
              'data/structured', 'data/rites-src', 'AGENTS.md', 'CLAUDE.md', 'CENTRAL.md', 'HOLDS.md', 'README.md', 'CONTRIBUTING.md',
              'SECURITY.md', 'LICENSING.md', 'LICENSE', 'package.json', 'package-lock.json', '.gitattributes', '.gitignore')
 # Root files that ship: the site shell, crawl files, and host and verification files.
