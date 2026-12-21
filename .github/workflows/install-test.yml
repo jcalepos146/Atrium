@@ -1,0 +1,23 @@
+name: Windows installer
+on:
+  pull_request:
+    paths:
+      - install.ps1
+      - atrium/tests/install-smoke.ps1
+      - .github/workflows/install-test.yml
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            install.ps1
+            atrium/tests/install-smoke.ps1
+          sparse-checkout-cone-mode: false
+      - shell: powershell
+        run: ./atrium/tests/install-smoke.ps1
