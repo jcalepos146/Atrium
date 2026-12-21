@@ -29,7 +29,9 @@ jobs:
       - name: Stage only the public research library
         env:
           ATRIUM_SITE_PREFIX: /Atrium/
-        run: python3 atrium/tools/stage_public.py public
+        run: |
+          python3 atrium/tools/stage_public.py public
+          python3 atrium/tools/content_manifest.py public
       - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830
         with:
           path: .scan-cache

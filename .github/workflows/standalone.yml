@@ -1,9 +1,10 @@
 name: Standalone library
 on:
   push:
-    branches: [codex/independent-library, codex/library-apps]
+    branches: [main, codex/independent-library, codex/library-apps]
+    paths: ['atrium/portable/**', 'atrium/desktop/collections_sync.py', 'atrium/desktop/public_snapshot.py', 'install.ps1', '.github/workflows/standalone.yml', 'atrium/dist/**', 'atrium/tools/**', 'data/texts/**']
   pull_request:
-    paths: ['atrium/dist/**','atrium/desktop/**','atrium/tests/**','atrium/tools/**','.github/workflows/atrium-pages.yml','.github/workflows/standalone.yml','data/texts/**']
+    paths: ['atrium/portable/**','install.ps1','atrium/dist/**','atrium/desktop/**','atrium/tests/**','atrium/tools/**','.github/workflows/atrium-pages.yml','.github/workflows/standalone.yml','data/texts/**']
   workflow_dispatch:
 permissions:
   contents: read
@@ -34,6 +35,8 @@ jobs:
           python3 atrium/tests/test_magisterial_links.py
           python3 atrium/tests/facsimiles_test.py
       - run: python3 atrium/tools/stage_public.py public
+      - run: python3 atrium/tools/content_manifest.py public
+      - run: python3 atrium/desktop/collections_sync.py --site public --list
       - run: python3 atrium/tools/compact_site.py public compact
       - name: Test packaged site against blocked origins
         run: |
@@ -73,5 +76,82 @@ jobs:
           path: public/
           retention-days: 14
           if-no-files-found: error
+      - name: Test launcher and package only the staged public application
+        run: |
+          (cd atrium/portable && go test ./... && go vet ./... && GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -trimpath -buildvcs=false -ldflags="-s -w" -o ../../Atrium.exe .)
+          python3 atrium/portable/package.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: Atrium-Windows
+          path: release/
+          compression-level: 0
+          retention-days: 7
+          if-no-files-found: error
       - name: Check web facsimile staging and size after packaging the portable builds
         run: python3 atrium/tools/facsimiles.py public .scan-cache
+
+  windows:
+    needs: standalone
+    runs-on: windows-latest
+    timeout-minutes: 20
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - name: Retrieve the archive from this run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh run download $env:GITHUB_RUN_ID --repo $env:GITHUB_REPOSITORY --name Atrium-Windows --dir release
+      - name: Install the full archive and exercise the public launcher
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $env:LOCALAPPDATA = Join-Path $env:RUNNER_TEMP 'atrium-ci'
+          .\release\install.ps1 -ArchivePath .\release\Atrium-Windows-x64.zip
+          $root = Join-Path $env:LOCALAPPDATA 'Atrium'
+          $active = (Get-Content "$root\current.txt" -Raw).Trim()
+          $exe = "$root\versions\$active\Atrium.exe"
+          $process = Start-Process $exe -ArgumentList 'launch','--no-browser' -PassThru
+          try {
+            Start-Sleep -Seconds 3
+            if ($process.HasExited) { throw 'Launcher exited' }
+            foreach ($path in '/', '/app.js', '/data/content-manifest.json', '/denzinger/', '/lectionarium/', '/reading-tools/', '/atlas/readings.html') {
+              $response = Invoke-WebRequest -UseBasicParsing -Uri "http://127.0.0.1:8765$path" -TimeoutSec 15
+              if ($response.StatusCode -ne 200 -or !$response.RawContentLength) { throw "Missing $path" }
+            }
+          } finally {
+            if (!$process.HasExited) { Stop-Process -Id $process.Id -Force }
+          }
+
+  publish:
+    if: github.repository == 'jcalepos146/Atrium' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: windows
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    concurrency: atrium-windows-publication
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - name: Publish the tested archive after validation on main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          for i in {1..100}; do
+            result=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/validate.yml/runs?head_sha=$GITHUB_SHA&event=push" --jq '.workflow_runs[0].conclusion // "waiting"')
+            case "$result" in
+              success) break ;;
+              waiting) sleep 10 ;;
+              *) echo "Validation: $result"; exit 1 ;;
+            esac
+          done
+          test "$result" = success
+          gh run download "$GITHUB_RUN_ID" -R "$GITHUB_REPOSITORY" -n Atrium-Windows -D release
+          (cd release && sha256sum -c Atrium-Windows-x64.zip.sha256)
+          test "$(gh api "repos/$GITHUB_REPOSITORY/branches/main" --jq .commit.sha)" = "$GITHUB_SHA" || { echo "Newer main, skipping stale release"; exit 0; }
+          tag="windows-$GITHUB_RUN_NUMBER-${GITHUB_SHA:0:8}"
+          gh release create "$tag" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest \
+            --title "Atrium for Windows x64, build $GITHUB_RUN_NUMBER" \
+            --notes "Public library and loopback launcher. Download install.ps1 for per-user installation. No personal kit required. SHA-256 included. Unsigned build." \
+            release/Atrium-Windows-x64.zip release/Atrium-Windows-x64.zip.sha256 release/install.ps1
