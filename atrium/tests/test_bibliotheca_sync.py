@@ -1,5 +1,6 @@
 """Verify the real pinned corpus against a disposable public catalog."""
 import json
+import re
 from pathlib import Path
 import shutil
 import sys
