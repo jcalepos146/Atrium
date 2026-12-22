@@ -1,0 +1,39 @@
+{
+  "id": "pg-1718-r2",
+  "kind": "public-domain-text",
+  "title": "Manalive",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1912",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/manalive00chesiala",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-1718-r2",
+  "derivedFrom": {
+    "edition": "pg-1718",
+    "text": "data/texts/pg-1718.txt",
+    "sha256": "3ef6b2f2a709012770dfa64e60a8342c456d24194076a3d7d64ef5debca69f90",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "3ef6b2f2a709012770dfa64e60a8342c456d24194076a3d7d64ef5debca69f90",
+  "iaWitness": {
+    "identifier": "manalive00chesiala",
+    "url": "https://archive.org/details/manalive00chesiala",
+    "year": 1912,
+    "publisher": "London; Edinburgh; Dublin; Leeds; New York: Thomas Nelson and Sons, 1912",
+    "ocrSha256": "bb551549b41fa95668befe414251c9e9422ede63e63e265557ac77820d1f0f25",
+    "titlePageLeaf": null,
+    "printingNote": "London; Edinburgh; Dublin; Leeds; New York: Thomas Nelson and Sons, 1912. The title page reads \"First published in 1912\"."
+  },
+  "collation": {
+    "agreement": 0.9842,
+    "agreementHyphensJoined": null,
+    "sourceWords": 58308,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-1718.json"
+  },
+  "sourceNotice": "MANALIVE\n\nBy G. K. Chesterton  \n\n\n\n\nTHOMAS NELSON AND SONS\n1912\n\n\nCONTENTS\n\n Part I — THE ENIGMAS OF INNOCENT SMITH\n Chapter I — How the Great Wind Came to Beacon House\n Chapter II — The Luggage of an Optimist\n Chapter III — The Banner of Beacon\n Chapter IV — The Garden of the God\n Chapter V — The Allegorical Practical Joker\n\n Part II — THE EXPLANATIONS OF INNOCENT SMITH\n Chapter I — The Eye of Death; or, the Murder Charge\n Chapter II — The Two Curates; or, the Burglary Charge\n Chapter III — The Round Road; or, the Desertion Charge\n Chapter IV — The Wild Weddings; or, the Polygamy Charge\n Chapter V — How the Great Wind Went from Beacon House\n\n\n\n\nPART I\nTHE ENIGMAS OF INNOCENT SMITH\n\n\n\n\nChapter I\nHow the Great Wind Came to Beacon House\n\n\nA wind sprang high in the west, like a wave of unreasonable happiness,\nand tore eastward across England, trailing with it the frosty scent of\nforests and the cold intoxication of the sea. In a million holes and\ncorners it refreshed a man like a flagon, and astonished him like a\nblow. In the inmost chambers of intricate and embowered houses it woke\nlike a domestic explosion, littering the floor with some professor’s\npapers till they seemed as precious as fugitive, or blowing out the\ncandle by which a boy read “Treasure Island” and wrapping him in\nroaring dark. But everywhere it bore drama into undramatic lives, and\ncarried the trump of crisis across the world. Many a harassed mother in\na mean backyard had looked at five dwarfish shirts on the c",
+  "removedFromBody": [],
+  "sha256": "6126bb4ad06237328302f87fc50d4cf76a791f733a5f8582a86d212721783df7",
+  "bytes": 331815,
+  "checked": "2026-12-20"
+}

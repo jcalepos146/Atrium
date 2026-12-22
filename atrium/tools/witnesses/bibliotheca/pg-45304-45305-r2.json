@@ -1,0 +1,92 @@
+{
+ "id": "pg-45304-45305-r2",
+ "kind": "public-domain-text",
+ "title": "The City of God",
+ "author": "Augustine of Hippo",
+ "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+ "rightsBasis": "pd-date",
+ "sourceName": "Bibliotheca Catholica edition",
+ "sourceUrl": "https://archive.org/details/cityofgodtransla01auguuoft",
+ "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-45304-45305-r2",
+ "sourceFileSha256": "d27b44df83ede56a6b464d253defe1c9cce9718817efdb420fc60930d7256fb7",
+ "sourceFileNote": "sourceFileSha256 is the SHA-256 of the volumes' text checksums joined in order; each volume is pinned in `volumes`.",
+ "joinedFrom": "tools/join_volumes.py: the text of each volume between its START and END markers, byte for byte and in order.",
+ "volumes": [
+  {
+   "edition": "pg-45304-r2",
+   "text": "data/texts/pg-45304-r2.txt",
+   "sha256": "b2a9719643be8f95040f7e31350a0ee88c4869da768abc66529073d2e40863a6",
+   "bodySha256": "ca6eb23fec2acb4e626c942ae2453b05842d94c94ef66d7c21ca8648fd929164",
+   "words": 231157,
+   "printing": "Edinburgh: T. & T. Clark, 1913",
+   "iaWitness": {
+    "identifier": "cityofgodtransla01auguuoft",
+    "url": "https://archive.org/details/cityofgodtransla01auguuoft",
+    "year": 1913,
+    "publisher": "Edinburgh: T. & T. Clark, 1913",
+    "ocrSha256": "e42367e5a6cea551d44e5fd493ef969385ed692fff867115acb4f17a38566ec7",
+    "titlePageLeaf": "n4",
+    "printingNote": "Edinburgh: T. & T. Clark, 1913. Volume I."
+   },
+   "collation": {
+    "agreement": 0.9512,
+    "agreementHyphensJoined": 0.9569,
+    "sourceWords": 232800,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-45304.json"
+   },
+   "derivedFrom": {
+    "edition": "pg-45304",
+    "text": "data/texts/pg-45304.txt",
+    "sha256": "3bbc1ec72bb2629fb8f787f786c39e05571ce7bedadcdfd8963b348068a70391",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+   }
+  },
+  {
+   "edition": "pg-45305-r2",
+   "text": "data/texts/pg-45305-r2.txt",
+   "sha256": "5695ce81a5de887e59412f8b0918acbc7349ab9b887ccd8f7ca6e1224f9c80a3",
+   "bodySha256": "388c4be66a2f9be92f24b00a425f7dadb99164b69b9bd3119d354782915d6ff3",
+   "words": 243869,
+   "printing": "Edinburgh: T. & T. Clark, 1871",
+   "iaWitness": {
+    "identifier": "worksofaureli02augu",
+    "url": "https://archive.org/details/worksofaureli02augu",
+    "year": 1871,
+    "publisher": "Edinburgh: T. & T. Clark, 1871",
+    "ocrSha256": "981000b4c4bfa36bcd302464c9a3f376d86c2f0065d8c21e51fddd12dc613f41",
+    "titlePageLeaf": "n8",
+    "printingNote": "Edinburgh: T. & T. Clark, 1871. Volume II."
+   },
+   "collation": {
+    "agreement": 0.9624,
+    "agreementHyphensJoined": 0.9625,
+    "sourceWords": 246183,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-45305.json"
+   },
+   "derivedFrom": {
+    "edition": "pg-45305",
+    "text": "data/texts/pg-45305.txt",
+    "sha256": "612d851c4be99c3684110c67e796af572d7bd75503b8e87d94004ddc76310e5f",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+   }
+  }
+ ],
+ "collation": {
+  "agreement": 0.9569,
+  "sourceWords": 478983,
+  "note": "Word-weighted mean of the volumes' own comparisons; each volume's figures and scan are in `volumes`."
+ },
+ "iaWitness": {
+  "identifier": "cityofgodtransla01auguuoft",
+  "url": "https://archive.org/details/cityofgodtransla01auguuoft",
+  "year": 1913,
+  "publisher": "Edinburgh: T. & T. Clark, 1913",
+  "ocrSha256": "e42367e5a6cea551d44e5fd493ef969385ed692fff867115acb4f17a38566ec7",
+  "titlePageLeaf": "n4",
+  "printingNote": "Edinburgh: T. & T. Clark, 1913. Volume I."
+ },
+ "sourceNotice": "                               THE WORKS\n\n                                  OF\n\n                          AURELIUS AUGUSTINE,\n\n                           BISHOP OF HIPPO.\n\n                         _A NEW TRANSLATION._\n\n                            =Edited by the=\n\n                        REV. MARCUS DODS, M.A.\n\n\n                                VOL. I.\n\n                           THE CITY OF GOD,\n\n                               VOLUME I.\n\n\n                              EDINBURGH:\n                   T. & T. CLARK, 38, GEORGE STREET.\n\n                              MDCCCLXXI.\n\n\n\n\n                      PRINTED BY MURRAY AND GIBB,\n\n                                  FOR\n\n                       T. & T. CLARK, EDINBURGH.\n\n                LONDON,         HAMILTON, ADAMS, AND CO.\n                DUBLIN,         JOHN ROBERTSON AND CO.\n                NEW YORK,       C. SCRIBNER AND CO.\n\n\n\n\n                                  THE\n\n                             CITY OF GOD.\n\n                          =Translated by the=\n\n                        REV. MARCUS DODS, M.A.\n\n                               VOLUME I.\n\n\n                              EDINBURGH:\n                   T. & T. CLARK, 38, GEORGE STREET.\n\n                              MDCCCLXXI.\n\n\nOf the following Work, Books IV. XVII. and XVIII. have been\ntranslated by the Rev. GEORGE WILSON, Glenluce; Books V. VI. VII. and\nVIII. by the Rev. J. J. SMITH.\n\n\n\n\n                               CONTENTS.\n\n\n                                BOOK I.\n\n   ",
+ "sha256": "194899fdff5b9de2a39ad285d8110d8731e059684c08622abfbaf3d92617c433",
+ "bytes": 2703646,
+ "checked": "2026-12-20"
+}
