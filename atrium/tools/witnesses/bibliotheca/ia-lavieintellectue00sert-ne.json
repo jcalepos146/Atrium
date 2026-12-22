@@ -1,0 +1,3512 @@
+{
+  "id": "ia-lavieintellectue00sert-ne",
+  "kind": "ocr-transcription",
+  "title": "LA VIE INTELLECTUELLE",
+  "author": "Sertillanges",
+  "rights": "Public domain in the USA. First published 1921; the scanned printing is of 1921.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "lavieintellectue00sert",
+      "url": "https://archive.org/details/lavieintellectue00sert",
+      "year": 1921,
+      "publisher": "Paris, Éditions de la Revue des jeunes",
+      "ocr": "lavieintellectue00sert_djvu.xml",
+      "ocrSha256": "b7a71a96a6c2f4fd7fc4e709e8b0a8241c6dc3496398b956949520c71ca762a0",
+      "leaves": [
+        10,
+        255
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "fra+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6716,
+          "tesseract": 379
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 521 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 59 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, fra+lat) was run on the scan's page images and its reading taken for a line only where it read more words (379 of 7095 lines).",
+  "words": 59960,
+  "unknownWords": 13,
+  "readRate": 0.9998,
+  "flaggedBlocks": 12,
+  "flagged": [
+    {
+      "block": 21,
+      "words": [
+        "Disraëli:"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "rière"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "poir,"
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "[ché"
+      ]
+    },
+    {
+      "block": 515,
+      "words": [
+        "-bilité"
+      ]
+    },
+    {
+      "block": 603,
+      "words": [
+        "Philosophica."
+      ]
+    },
+    {
+      "block": 607,
+      "words": [
+        "ticipant"
+      ]
+    },
+    {
+      "block": 684,
+      "words": [
+        "perà"
+      ]
+    },
+    {
+      "block": 771,
+      "words": [
+        "réand",
+        "rri0mi^"
+      ]
+    },
+    {
+      "block": 780,
+      "words": [
+        "enti:•"
+      ]
+    },
+    {
+      "block": 825,
+      "words": [
+        "iir-.^.'/"
+      ]
+    },
+    {
+      "block": 836,
+      "words": [
+        "nière"
+      ]
+    }
+  ],
+  "corrections": 25,
+  "correctionList": [
+    {
+      "ocr": "lecl",
+      "reading": "led"
+    },
+    {
+      "ocr": "n*est",
+      "reading": "nest"
+    },
+    {
+      "ocr": "d*une",
+      "reading": "durie"
+    },
+    {
+      "ocr": "d*une",
+      "reading": "durie"
+    },
+    {
+      "ocr": "d*amour",
+      "reading": "clamour"
+    },
+    {
+      "ocr": "d*une",
+      "reading": "durie"
+    },
+    {
+      "ocr": "d*une",
+      "reading": "durie"
+    },
+    {
+      "ocr": "n*est",
+      "reading": "nest"
+    },
+    {
+      "ocr": "d*une",
+      "reading": "durie"
+    },
+    {
+      "ocr": "n*est",
+      "reading": "nest"
+    },
+    {
+      "ocr": "n*est",
+      "reading": "nest"
+    },
+    {
+      "ocr": "d*une",
+      "reading": "durie"
+    },
+    {
+      "ocr": "d*une",
+      "reading": "durie"
+    },
+    {
+      "ocr": "d*une",
+      "reading": "durie"
+    },
+    {
+      "ocr": "n*est",
+      "reading": "nest"
+    },
+    {
+      "ocr": "n*est",
+      "reading": "nest"
+    },
+    {
+      "ocr": "n*est",
+      "reading": "nest"
+    },
+    {
+      "ocr": "daiis",
+      "reading": "dais"
+    },
+    {
+      "ocr": "n*est",
+      "reading": "nest"
+    },
+    {
+      "ocr": "d*une",
+      "reading": "durie"
+    },
+    {
+      "ocr": "n*est",
+      "reading": "nest"
+    },
+    {
+      "ocr": "travaiil",
+      "reading": "travail"
+    },
+    {
+      "ocr": "d*une",
+      "reading": "durie"
+    },
+    {
+      "ocr": "saiint",
+      "reading": "saint"
+    },
+    {
+      "ocr": "n*est",
+      "reading": "nest"
+    }
+  ],
+  "text": "data/texts/ia-lavieintellectue00sert-ne.txt",
+  "sha256": "9b72971742c53986db46b8d2cf134c50d7dad43e16227c0737977ff66ee188b3",
+  "checked": "2026-12-22",
+  "handFixes": [
+    {
+      "leaf": 219,
+      "page": null,
+      "ocr": "teur 5*échaufïe, la route fuit. Apprenez la constance",
+      "reading": "teur s’échauffe, la route fuit. Apprenez la constance"
+    },
+    {
+      "leaf": 168,
+      "page": null,
+      "ocr": "puis suffire. « Par la doctrine, écrivait Boéce, l'esprit",
+      "reading": "puis suffire. « Par la doctrine, écrivait Boèce, l'esprit"
+    },
+    {
+      "leaf": 207,
+      "page": null,
+      "ocr": "Déikes de l’eau de source, non des drogues acides.",
+      "reading": "Donnez de l’eau de source, non des drogues acides."
+    },
+    {
+      "leaf": 93,
+      "page": null,
+      "ocr": "pleinement, plus que dans Finquiétude d'un lendemain",
+      "reading": "pleinement, plus que dans l’inquiétude d'un lendemain"
+    },
+    {
+      "leaf": 57,
+      "page": null,
+      "ocr": "L'auteur de I'Imitation disait: « Je ne suis jamais",
+      "reading": "L'auteur de l’IMITATION disait: « Je ne suis jamais"
+    },
+    {
+      "leaf": 59,
+      "page": null,
+      "ocr": "Si la parole de I'Imitation est vraie, loin des",
+      "reading": "Si la parole de l’ImITATION est vraie, loin des"
+    },
+    {
+      "leaf": 156,
+      "page": null,
+      "ocr": "de I'Imitation ou à; telle parabole. Que chacun s'ob-",
+      "reading": "de l’IMITATION ou à; telle parabole. Que chacun s'ob-"
+    },
+    {
+      "leaf": 158,
+      "page": null,
+      "ocr": "nard, saint Bonaventure, l'auteur de I'ImitatïON, sainte",
+      "reading": "nard, saint Bonaventure, l'auteur de l’IMITATION, sainte"
+    },
+    {
+      "leaf": 118,
+      "page": null,
+      "ocr": "tions vous renvoient; consultez I'Index TERTIUS, ce",
+      "reading": "tions vous renvoient; consultez l’Index TERTIUS, ce"
+    },
+    {
+      "leaf": 119,
+      "page": null,
+      "ocr": "J*arnve par là tout naturellement à exposer ma pen-",
+      "reading": "J’arrive par là tout naturellement à exposer ma pen-"
+    },
+    {
+      "leaf": 133,
+      "page": null,
+      "ocr": "et bien décidés à ce qu'elle seule suffise. L'intelhgence",
+      "reading": "et bien décidés à ce qu'elle seule suffise. L’intelligence"
+    },
+    {
+      "leaf": 71,
+      "page": null,
+      "ocr": "L*klée, en nous, privée de ses éléments d'expériencd",
+      "reading": "L’idée, en nous, privée de ses éléments d’expérience"
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "saint Bernard, c'est Tabri secret de la vérité, dont l'odeur",
+      "reading": "saint Bernard, c'est l’abri secret de la vérité, dont l'odeur"
+    },
+    {
+      "leaf": 11,
+      "page": null,
+      "ocr": "Tun des moyens de Tacquisition, nous ne pouvons dou-",
+      "reading": "Tun des moyens de l’acquisition, nous ne pouvons dou-"
+    },
+    {
+      "leaf": 147,
+      "page": null,
+      "ocr": "trouve dans le voisinage l'initiation, Taide, le contrôle,",
+      "reading": "trouve dans le voisinage l'initiation, l’aide, le contrôle,"
+    },
+    {
+      "leaf": 242,
+      "page": null,
+      "ocr": "nous avons dit Taisance et les bénéfices.",
+      "reading": "nous avons dit l’aisance et les bénéfices."
+    },
+    {
+      "leaf": 87,
+      "page": null,
+      "ocr": "comme le jeu l'enfance, comme Tamour la femme —",
+      "reading": "comme le jeu l'enfance, comme l’amour la femme —"
+    },
+    {
+      "leaf": 212,
+      "page": null,
+      "ocr": "Cherchez Tapprobation de Dieu; ne méditez que le",
+      "reading": "Cherchez l’approbation de Dieu; ne méditez que le"
+    },
+    {
+      "leaf": 204,
+      "page": null,
+      "ocr": "Tarbre se forme de la sève (1) » : quel idéal!",
+      "reading": "l’arbre se forme de la sève (1) » : quel idéal!"
+    },
+    {
+      "leaf": 69,
+      "page": null,
+      "ocr": "médecin a sa clinique, son hôpital ; Tartiste a ses expo-",
+      "reading": "médecin a sa clinique, son hôpital ; l’artiste a ses expo-"
+    },
+    {
+      "leaf": 17,
+      "page": null,
+      "ocr": "Taventure! (( Le génie est une longue patience )), mais",
+      "reading": "l’aventure! (( Le génie est une longue patience )), mais"
+    },
+    {
+      "leaf": 95,
+      "page": null,
+      "ocr": "Tel sera Teffort combiné du premier réveil, de la",
+      "reading": "Tel sera l’effort combiné du premier réveil, de la"
+    },
+    {
+      "leaf": 93,
+      "page": null,
+      "ocr": "meule; je puis surseoir à Tefîort : les cieux roulent, et",
+      "reading": "meule; je puis surseoir à l’effort : les cieux roulent, et"
+    },
+    {
+      "leaf": 128,
+      "page": null,
+      "ocr": "L'habitude de Tefîort rapproche ces étapes et fait pas-",
+      "reading": "L'habitude de l’effort rapproche ces étapes et fait pas-"
+    },
+    {
+      "leaf": 217,
+      "page": null,
+      "ocr": "sibles. Après cela, revenez à Tefîort.",
+      "reading": "sibles. Après cela, revenez à l’effort."
+    },
+    {
+      "leaf": 171,
+      "page": null,
+      "ocr": "Temprunt dans son unité vivante, on est en cela original",
+      "reading": "l’emprunt dans son unité vivante, on est en cela original"
+    },
+    {
+      "leaf": 147,
+      "page": null,
+      "ocr": "le renseignement, Tencouragement qu'il lui faut.",
+      "reading": "le renseignement, l’encouragement qu'il lui faut."
+    },
+    {
+      "leaf": 72,
+      "page": null,
+      "ocr": "celles du dedans, Tenquête active servira le recueille-",
+      "reading": "celles du dedans, l’enquête active servira le recueille-"
+    },
+    {
+      "leaf": 11,
+      "page": null,
+      "ocr": "reil qui procure Tenrichissement et qui procède à une",
+      "reading": "reil qui procure l’enrichissement et qui procède à une"
+    },
+    {
+      "leaf": 120,
+      "page": null,
+      "ocr": "Tensemble est-il un prodige.",
+      "reading": "l’ensemble est-il un prodige."
+    },
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "sens universel peut nous échapper ? à Tenvie, qui refuse",
+      "reading": "sens universel peut nous échapper ? à l’envie, qui refuse"
+    },
+    {
+      "leaf": 222,
+      "page": null,
+      "ocr": "vous prend, Tesclavage spirituel vous guette, la liberté",
+      "reading": "vous prend, l’esclavage spirituel vous guette, la liberté"
+    },
+    {
+      "leaf": 255,
+      "page": null,
+      "ocr": "prescriptions retenons Tessentiel, l'habituel, c'est de ce",
+      "reading": "prescriptions retenons l’essentiel, l'habituel, c'est de ce"
+    },
+    {
+      "leaf": 204,
+      "page": null,
+      "ocr": "de les exprimer à Texclusion de tout balbutiement ac-",
+      "reading": "de les exprimer à l’exclusion de tout balbutiement ac-"
+    },
+    {
+      "leaf": 233,
+      "page": null,
+      "ocr": "une ample intuition où toute Texistence se range;",
+      "reading": "une ample intuition où toute l’existence se range;"
+    },
+    {
+      "leaf": 208,
+      "page": null,
+      "ocr": "prit de vérité Thabite, non une préoccupation misérable.",
+      "reading": "prit de vérité l’habite, non une préoccupation misérable."
+    },
+    {
+      "leaf": 80,
+      "page": null,
+      "ocr": "Prenez donc Thabitude d'être présent à ce jeu de",
+      "reading": "Prenez donc l’habitude d'être présent à ce jeu de"
+    },
+    {
+      "leaf": 196,
+      "page": null,
+      "ocr": "donné tout à Theure.",
+      "reading": "donné tout à l’heure."
+    },
+    {
+      "leaf": 235,
+      "page": null,
+      "ocr": "tumés et lui procurera tout à Theure une séance labo-",
+      "reading": "tumés et lui procurera tout à l’heure une séance labo-"
+    },
+    {
+      "leaf": 59,
+      "page": null,
+      "ocr": "hommes. Pour connaître Thumanité et pour la servir, il",
+      "reading": "hommes. Pour connaître l’humanité et pour la servir, il"
+    },
+    {
+      "leaf": 47,
+      "page": null,
+      "ocr": "demeurent, comment pratiquera-t-on Thygiène dont",
+      "reading": "demeurent, comment pratiquera-t-on l’hygiène dont"
+    },
+    {
+      "leaf": 18,
+      "page": null,
+      "ocr": "Tidéal, où Ton jouit de la détente dans l'action de choix",
+      "reading": "l’idéal, où Ton jouit de la détente dans l'action de choix"
+    },
+    {
+      "leaf": 44,
+      "page": null,
+      "ocr": "c'est bien toujours Tidéal. L'homme de pensée a une",
+      "reading": "c'est bien toujours l’idéal. L'homme de pensée a une"
+    },
+    {
+      "leaf": 72,
+      "page": null,
+      "ocr": "de Tidéal, fortifiée par une volonté aguerrie, éclairée",
+      "reading": "de l’idéal, fortifiée par une volonté aguerrie, éclairée"
+    },
+    {
+      "leaf": 94,
+      "page": null,
+      "ocr": "De là Timportance extrême, pour le travailleur",
+      "reading": "De là l’importance extrême, pour le travailleur"
+    },
+    {
+      "leaf": 132,
+      "page": null,
+      "ocr": "vrai et de Timportance d'en maintenir sous nos yeux",
+      "reading": "vrai et de l’importance d'en maintenir sous nos yeux"
+    },
+    {
+      "leaf": 13,
+      "page": null,
+      "ocr": "à Tindigence première; mais autre chose est le paisible",
+      "reading": "à l’indigence première; mais autre chose est le paisible"
+    },
+    {
+      "leaf": 132,
+      "page": null,
+      "ocr": "Tinfini; tenant à toutes les autres, elle peut sans cesse",
+      "reading": "l’infini; tenant à toutes les autres, elle peut sans cesse"
+    },
+    {
+      "leaf": 135,
+      "page": null,
+      "ocr": "l'esprit et à celle de Tinspiration. Nous savons mal com-",
+      "reading": "l'esprit et à celle de l’inspiration. Nous savons mal com-"
+    },
+    {
+      "leaf": 65,
+      "page": null,
+      "ocr": "quement à travers la moralité que Tintellectualité attein-",
+      "reading": "quement à travers la moralité que l’intellectualité attein-"
+    },
+    {
+      "leaf": 231,
+      "page": null,
+      "ocr": "nière fois vers Tintellectuel et de lui dire : Gardez une",
+      "reading": "nière fois vers l’intellectuel et de lui dire : Gardez une"
+    },
+    {
+      "leaf": 235,
+      "page": null,
+      "ocr": "La musique a ceci de précieux pour Tintellectuel",
+      "reading": "La musique a ceci de précieux pour l’intellectuel"
+    },
+    {
+      "leaf": 134,
+      "page": null,
+      "ocr": "règne de Tintelligence ; car les vertus ont toutes pour",
+      "reading": "règne de l’intelligence ; car les vertus ont toutes pour"
+    },
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "obstinément une clarté voisine ? à Tirritation qui re-",
+      "reading": "obstinément une clarté voisine ? à l’irritation qui re-"
+    },
+    {
+      "leaf": 38,
+      "page": null,
+      "ocr": "vrai se détache sur Tlnfini comme sur son fond de pers-",
+      "reading": "vrai se détache sur l’Infini comme sur son fond de pers-"
+    },
+    {
+      "leaf": 38,
+      "page": null,
+      "ocr": "est Tobjet de la révélation, le héros du témoignage. Tout",
+      "reading": "est l’objet de la révélation, le héros du témoignage. Tout"
+    },
+    {
+      "leaf": 136,
+      "page": null,
+      "ocr": "VOUS transporte au dehors, vers Tobjet de vos rêves :",
+      "reading": "VOUS transporte au dehors, vers l’objet de vos rêves :"
+    },
+    {
+      "leaf": 77,
+      "page": null,
+      "ocr": "ceci de particulier que le désir de savoir Tobsède:",
+      "reading": "ceci de particulier que le désir de savoir l’obsède:"
+    },
+    {
+      "leaf": 171,
+      "page": null,
+      "ocr": "pour ainsi dire à Tégal du maître. En donnant gloire à",
+      "reading": "pour ainsi dire à l’égal du maître. En donnant gloire à"
+    },
+    {
+      "leaf": 120,
+      "page": null,
+      "ocr": "comme force attractive à Tégard du tout, que nulle",
+      "reading": "comme force attractive à l’égard du tout, que nulle"
+    },
+    {
+      "leaf": 108,
+      "page": null,
+      "ocr": "dons Télargissement des spécialités par le rapproche-",
+      "reading": "dons l’élargissement des spécialités par le rapproche-"
+    },
+    {
+      "leaf": 151,
+      "page": null,
+      "ocr": "fréquenter que Télite des penseurs. Ce qui ne se peut",
+      "reading": "fréquenter que l’élite des penseurs. Ce qui ne se peut"
+    },
+    {
+      "leaf": 55,
+      "page": null,
+      "ocr": "sées ne lui venaient que dans Téloignement des bruits",
+      "reading": "sées ne lui venaient que dans l’éloignement des bruits"
+    },
+    {
+      "leaf": 217,
+      "page": null,
+      "ocr": "difier Tétat organique et par suite, plus ou moins, délier",
+      "reading": "difier l’état organique et par suite, plus ou moins, délier"
+    },
+    {
+      "leaf": 40,
+      "page": null,
+      "ocr": "Téternité qu'elle porte oriente vers celle dont elle est la",
+      "reading": "l’éternité qu'elle porte oriente vers celle dont elle est la"
+    },
+    {
+      "leaf": 201,
+      "page": null,
+      "ocr": "trois mots : Vérjté, individualité, simplicité, à moins qu'on",
+      "reading": "trois mots : Vérité, individualité, simplicité, à moins qu'on"
+    },
+    {
+      "leaf": 197,
+      "page": null,
+      "ocr": "plus en réserve, non extraites encore, les notes anciermes",
+      "reading": "plus en réserve, non extraites encore, les notes anciennes"
+    },
+    {
+      "leaf": 91,
+      "page": null,
+      "ocr": "connaissances en apparehce de nul intérêt s'étaient",
+      "reading": "connaissances en apparence de nul intérêt s'étaient"
+    },
+    {
+      "leaf": 62,
+      "page": null,
+      "ocr": "reuses anime et active pourtant chaque ascéte; ces",
+      "reading": "reuses anime et active pourtant chaque ascète; ces"
+    },
+    {
+      "leaf": 194,
+      "page": null,
+      "ocr": "tes. Ils veulent remplir leur cahier ou leur cLsseur; ils",
+      "reading": "tes. Ils veulent remplir leur cahier ou leur classeur; ils"
+    },
+    {
+      "leaf": 220,
+      "page": null,
+      "ocr": "Quand vous sentez que vous êtes desarmé, vaincu ;",
+      "reading": "Quand vous sentez que vous êtes désarmé, vaincu ;"
+    },
+    {
+      "leaf": 120,
+      "page": null,
+      "ocr": "fécondité de leur généalogie descendente, l'ouverture",
+      "reading": "fécondité de leur généalogie descendante, l'ouverture"
+    },
+    {
+      "leaf": 221,
+      "page": null,
+      "ocr": "de paix qu'est le rangement des idées, la déhcate élabo-",
+      "reading": "de paix qu'est le rangement des idées, la délicate élabo-"
+    },
+    {
+      "leaf": 58,
+      "page": null,
+      "ocr": "en eflet, et quelle force de coopération à son influence,",
+      "reading": "en effet, et quelle force de coopération à son influence,"
+    },
+    {
+      "leaf": 100,
+      "page": null,
+      "ocr": "se eriper, ce ne pent pas être s 'agiter; c 'est comme se",
+      "reading": "se retremper, ce ne pent pas être s 'agiter; c 'est comme se"
+    },
+    {
+      "leaf": 127,
+      "page": null,
+      "ocr": "sans solution aucun des problèmes qui se fHDsent à nous",
+      "reading": "sans solution aucun des problèmes qui se posent à nous"
+    },
+    {
+      "leaf": 192,
+      "page": null,
+      "ocr": "- gez un passage entier, non dans l’idée de l'achever,",
+      "reading": "- passage un passage entier, non dans l’idée de l'achever,"
+    },
+    {
+      "leaf": 238,
+      "page": null,
+      "ocr": "» qu'à l'égard des grossiéres joies; les plus subtils, les",
+      "reading": "» qu'à l'égard des grossières joies; les plus subtils, les"
+    },
+    {
+      "leaf": 85,
+      "page": null,
+      "ocr": "heisard.",
+      "reading": "hasard."
+    },
+    {
+      "leaf": 136,
+      "page": null,
+      "ocr": "soit la cire, non le cachet, afin que la hgne de la vérité",
+      "reading": "soit la cire, non le cachet, afin que la ligne de la vérité"
+    },
+    {
+      "leaf": 34,
+      "page": null,
+      "ocr": "point leur génie intérieur ; ils rendent honmiage à ce",
+      "reading": "point leur génie intérieur ; ils rendent hommage à ce"
+    },
+    {
+      "leaf": 81,
+      "page": null,
+      "ocr": "entend toujours un discours divin, quand un honmie",
+      "reading": "entend toujours un discours divin, quand un homme"
+    },
+    {
+      "leaf": 95,
+      "page": null,
+      "ocr": "hturgiques sont des chefs-d'œuvre ; celles-ci sont amples",
+      "reading": "liturgiques sont des chefs-d'œuvre ; celles-ci sont amples"
+    },
+    {
+      "leaf": 235,
+      "page": null,
+      "ocr": "gramme, griffonner hátivement le schéme d'un chapitre",
+      "reading": "gramme, griffonner hâtivement le schème d'un chapitre"
+    },
+    {
+      "leaf": 18,
+      "page": null,
+      "ocr": "obligé à tout tirer de ce fonds inaKénable.",
+      "reading": "obligé à tout tirer de ce fonds inaliénable."
+    },
+    {
+      "leaf": 252,
+      "page": null,
+      "ocr": "elle donnerait à penser que sainteté et inteîlectualité sont",
+      "reading": "elle donnerait à penser que sainteté et intellectualité sont"
+    },
+    {
+      "leaf": 206,
+      "page": null,
+      "ocr": "“iorgeron ne s 'amuse pas à tourner complaisamment des",
+      "reading": "“forgeron ne s 'amuse pas à tourner complaisamment des"
+    },
+    {
+      "leaf": 60,
+      "page": null,
+      "ocr": "UN MENTEUR, dit l'apótre; ce n'est qu'un faux mystique",
+      "reading": "UN MENTEUR, dit l’apôtre; ce n'est qu'un faux mystique"
+    },
+    {
+      "leaf": 97,
+      "page": null,
+      "ocr": "esprit d'Eglise universelle, et dans l'iTE MISSA EST,",
+      "reading": "esprit d'Eglise universelle, et dans l’ITE MISSA EST,"
+    },
+    {
+      "leaf": 90,
+      "page": null,
+      "ocr": "cieux de l'inteHigence n'ont plus le même aspect; des",
+      "reading": "cieux de l’intelligence n'ont plus le même aspect; des"
+    },
+    {
+      "leaf": 25,
+      "page": null,
+      "ocr": "l'harmonie, de l'unité, de l'étre même à l'égard de la",
+      "reading": "l'harmonie, de l'unité, de l’être même à l'égard de la"
+    },
+    {
+      "leaf": 59,
+      "page": null,
+      "ocr": "Le prochain, pour vous, intellectuel, c'est l'étre qui",
+      "reading": "Le prochain, pour vous, intellectuel, c'est l’être qui"
+    },
+    {
+      "leaf": 223,
+      "page": null,
+      "ocr": "ne veut pas, il projette. Celui qui láche n'a jamais tenu;",
+      "reading": "ne veut pas, il projette. Celui qui lâche n'a jamais tenu;"
+    },
+    {
+      "leaf": 244,
+      "page": null,
+      "ocr": "p aissent ébranler, vous suspectent et vous láchent ;",
+      "reading": "p aissent ébranler, vous suspectent et vous lâchent ;"
+    },
+    {
+      "leaf": 172,
+      "page": null,
+      "ocr": "la nature. J'obéis à mon Maître en m'afîranchissant.",
+      "reading": "la nature. J'obéis à mon Maître en m’affranchissant."
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "A mamtes reprises, on obtiendra de cette façon",
+      "reading": "A maintes reprises, on obtiendra de cette façon"
+    },
+    {
+      "leaf": 244,
+      "page": null,
+      "ocr": "le sentiment. En matiére de science comme en toute",
+      "reading": "le sentiment. En matière de science comme en toute"
+    },
+    {
+      "leaf": 246,
+      "page": null,
+      "ocr": "mblier et dérober aux regards, ne pouvant les vaincre,",
+      "reading": "oublier et dérober aux regards, ne pouvant les vaincre,"
+    },
+    {
+      "leaf": 251,
+      "page": null,
+      "ocr": "retrouve en secret la magnifique possession. S'il oubhe",
+      "reading": "retrouve en secret la magnifique possession. S'il oublie"
+    },
+    {
+      "leaf": 209,
+      "page": null,
+      "ocr": "Une forme de personnalité particuHèrement hostile",
+      "reading": "Une forme de personnalité particulièrement hostile"
+    },
+    {
+      "leaf": 168,
+      "page": null,
+      "ocr": "(1) BoÈCE. De Consolatione philosophica. V. pro?a 5.",
+      "reading": "(1) BoÈCE. De Consolatione Philosophica. V. pro?a 5."
+    },
+    {
+      "leaf": 79,
+      "page": null,
+      "ocr": "les ponmies tombent comme les univers ? Les lois de",
+      "reading": "les pommes tombent comme les univers ? Les lois de"
+    },
+    {
+      "leaf": 142,
+      "page": null,
+      "ocr": "ppartient pas, mais est commun à eux et à d' autres, à à",
+      "reading": "appartient pas, mais est commun à eux et à d' autres, à à"
+    },
+    {
+      "leaf": 210,
+      "page": null,
+      "ocr": "leur sans qu'on le recherche; elle la preind d'autant",
+      "reading": "leur sans qu'on le recherche; elle la prend d'autant"
+    },
+    {
+      "leaf": 154,
+      "page": null,
+      "ocr": "nombre à peu prés égal pour chaque probléme qui se",
+      "reading": "nombre à peu prés égal pour chaque problème qui se"
+    },
+    {
+      "leaf": 92,
+      "page": null,
+      "ocr": "poussera plus promptemenl au soleil de la réflexion et",
+      "reading": "poussera plus promptement au soleil de la réflexion et"
+    },
+    {
+      "leaf": 96,
+      "page": null,
+      "ocr": "... próné L'ESPRIT D'ORAISON : où se nourrira-t-il mieux",
+      "reading": "... prôné L'ESPRIT D'ORAISON : où se nourrira-t-il mieux"
+    },
+    {
+      "leaf": 10,
+      "page": null,
+      "ocr": "chrétien. Nous venons de la pubher une fois de plus à",
+      "reading": "chrétien. Nous venons de la publier une fois de plus à"
+    },
+    {
+      "leaf": 142,
+      "page": null,
+      "ocr": "mune de pensées qui se pénétreraieïit et n'en feraient",
+      "reading": "mune de pensées qui se pénétreraient et n'en feraient"
+    },
+    {
+      "leaf": 128,
+      "page": null,
+      "ocr": "ser de la conception à rachèvement par une pente ra-",
+      "reading": "ser de la conception à l’achèvement par une pente ra-"
+    },
+    {
+      "leaf": 172,
+      "page": null,
+      "ocr": "Je vis, je ne suis pas un refleî, et je veux une vie",
+      "reading": "Je vis, je ne suis pas un reflet, et je veux une vie"
+    },
+    {
+      "leaf": 150,
+      "page": null,
+      "ocr": "que rheure du travail.",
+      "reading": "que l’heure du travail."
+    },
+    {
+      "leaf": 36,
+      "page": null,
+      "ocr": "ou rhumanité ; mais elle doit le céder, en son temps,",
+      "reading": "ou l’humanité ; mais elle doit le céder, en son temps,"
+    },
+    {
+      "leaf": 134,
+      "page": null,
+      "ocr": "Cette soumission suppose rhumilité, et nous aurions",
+      "reading": "Cette soumission suppose l’humilité, et nous aurions"
+    },
+    {
+      "leaf": 135,
+      "page": null,
+      "ocr": "Outre rhumilité, il faut recommander au penseur une",
+      "reading": "Outre l’humilité, il faut recommander au penseur une"
+    },
+    {
+      "leaf": 252,
+      "page": null,
+      "ocr": "lement aigri ou gâté lorsque réternité le recueille.",
+      "reading": "lement aigri ou gâté lorsque l’éternité le recueille."
+    },
+    {
+      "leaf": 90,
+      "page": null,
+      "ocr": "ou une boîte de fiches. Notez sans trop vous réveillerj^",
+      "reading": "ou une boîte de fiches. Notez sans trop vous réveiller^"
+    },
+    {
+      "leaf": 121,
+      "page": null,
+      "ocr": "découvertes qui ont-déconcerté tant de réveries ancien-",
+      "reading": "découvertes qui ont-déconcerté tant de rêveries ancien-"
+    },
+    {
+      "leaf": 36,
+      "page": null,
+      "ocr": "qu'on s'oubHe, soi, et que, tout concentré sur les objets",
+      "reading": "qu'on s’oublie, soi, et que, tout concentré sur les objets"
+    },
+    {
+      "leaf": 61,
+      "page": null,
+      "ocr": "périorité reconnue qui serciit précieuse au groupe. Loin",
+      "reading": "périorité reconnue qui serait précieuse au groupe. Loin"
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "est le sj'mbole.",
+      "reading": "est le symbole."
+    },
+    {
+      "leaf": 115,
+      "page": null,
+      "ocr": "logie sonmiaire, mais profonde.",
+      "reading": "logie sommaire, mais profonde."
+    },
+    {
+      "leaf": 68,
+      "page": null,
+      "ocr": "au partage des tâiches, content chacun, de louer ce qu'on",
+      "reading": "au partage des tâches, content chacun, de louer ce qu'on"
+    },
+    {
+      "leaf": 152,
+      "page": null,
+      "ocr": "valoir. Leibniz utiHsait tout; saint Thomas a dérobé",
+      "reading": "valoir. Leibniz utilisait tout; saint Thomas a dérobé"
+    },
+    {
+      "leaf": 127,
+      "page": null,
+      "ocr": "comme un vrai martyre. Un martyre, peut-être ! é'tant",
+      "reading": "comme un vrai martyre. Un martyre, peut-être ! étant"
+    },
+    {
+      "leaf": 131,
+      "page": null,
+      "ocr": "ci est en question, il faut exclure celle-là, étabHr un",
+      "reading": "ci est en question, il faut exclure celle-là, établir un"
+    },
+    {
+      "leaf": 68,
+      "page": null,
+      "ocr": "A parler en général, on doit évldenunent se résigner",
+      "reading": "A parler en général, on doit évidemment se résigner"
+    },
+    {
+      "leaf": 153,
+      "page": null,
+      "ocr": "saint Thomas, répétant Arîstote. Lui-même a cru et s'en",
+      "reading": "saint Thomas, répétant Aristote. Lui-même a cru et s'en"
+    },
+    {
+      "leaf": 222,
+      "page": null,
+      "ocr": "Chrctiennement, vous avez à respecter Dieu dans sa",
+      "reading": "Chrétiennement, vous avez à respecter Dieu dans sa"
+    },
+    {
+      "leaf": 149,
+      "page": null,
+      "ocr": "livrer à un automaüsme qui n'a d'intellectuel que sa",
+      "reading": "livrer à un automatisme qui n'a d'intellectuel que sa"
+    },
+    {
+      "leaf": 135,
+      "page": null,
+      "ocr": "avancons à travers les difficultés comme un cavalier dans",
+      "reading": "avançons à travers les difficultés comme un cavalier dans"
+    },
+    {
+      "leaf": 18,
+      "page": null,
+      "ocr": "chose; être déià, par *<:* désir <e quelqu'un qualifié par",
+      "reading": "chose; être déjà, par *<:* désir <e quelqu'un qualifié par"
+    },
+    {
+      "leaf": 226,
+      "page": null,
+      "ocr": "ces. S'il vous déplait alors, recommencez. S'il est |",
+      "reading": "ces. S'il vous déplaît alors, recommencez. S'il est |"
+    },
+    {
+      "leaf": 108,
+      "page": null,
+      "ocr": "is'égare. --^v^5{V^",
+      "reading": "s’égare. --^v^5{V^"
+    },
+    {
+      "leaf": 200,
+      "page": null,
+      "ocr": "tude du vol. L*oiseau sait bien quand il peut affronter",
+      "reading": "tude du vol. L’oiseau sait bien quand il peut affronter"
+    },
+    {
+      "leaf": 53,
+      "page": null,
+      "ocr": "riant de Lacordaire à propos d*Ozanam: <( Il y a un",
+      "reading": "riant de Lacordaire à propos d’Ozanam: <( Il y a un"
+    },
+    {
+      "leaf": 75,
+      "page": null,
+      "ocr": "près ses diverses conditions et tout d*abord le temps que",
+      "reading": "près ses diverses conditions et tout d’abord le temps que"
+    },
+    {
+      "leaf": 211,
+      "page": null,
+      "ocr": "tion. Cela est vrai, et Vauvenargues en est d*accord,",
+      "reading": "tion. Cela est vrai, et Vauvenargues en est d’accord,"
+    },
+    {
+      "leaf": 120,
+      "page": null,
+      "ocr": "d*angle, ou pour mieux dire la capacité vitale de chaque",
+      "reading": "d’angle, ou pour mieux dire la capacité vitale de chaque"
+    },
+    {
+      "leaf": 79,
+      "page": null,
+      "ocr": "OÙ sur quatre boutiques il en est une d*antiquaire, vous",
+      "reading": "OÙ sur quatre boutiques il en est une d’antiquaire, vous"
+    },
+    {
+      "leaf": 73,
+      "page": null,
+      "ocr": "elle vous introduit vous sera d*autant plus doux que",
+      "reading": "elle vous introduit vous sera d’autant plus doux que"
+    },
+    {
+      "leaf": 111,
+      "page": null,
+      "ocr": "tout facile, et quel meilleur moyen d*avoir accès au",
+      "reading": "tout facile, et quel meilleur moyen d’avoir accès au"
+    },
+    {
+      "leaf": 139,
+      "page": null,
+      "ocr": "gieusement et d*utiliser avec diligence. Là où le semeur i",
+      "reading": "gieusement et d’utiliser avec diligence. Là où le semeur i"
+    },
+    {
+      "leaf": 235,
+      "page": null,
+      "ocr": "Elle ne fournit que des états d*âme, dont l'application",
+      "reading": "Elle ne fournit que des états d’âme, dont l'application"
+    },
+    {
+      "leaf": 82,
+      "page": null,
+      "ocr": "d*élite si peu utiles à leur entourage! Pratiquement, on",
+      "reading": "d’élite si peu utiles à leur entourage! Pratiquement, on"
+    },
+    {
+      "leaf": 42,
+      "page": null,
+      "ocr": "des états de sensibilité et d'imagination, d*émotion, de",
+      "reading": "des états de sensibilité et d'imagination, d’émotion, de"
+    },
+    {
+      "leaf": 102,
+      "page": null,
+      "ocr": "d*étude, s'appliquent à ce qui en est le centre.",
+      "reading": "d’étude, s'appliquent à ce qui en est le centre."
+    },
+    {
+      "leaf": 91,
+      "page": null,
+      "ocr": "lumière après une longue et pénible série d*études en-",
+      "reading": "lumière après une longue et pénible série d’études en-"
+    },
+    {
+      "leaf": 13,
+      "page": null,
+      "ocr": "n*agit sagement s'il laisse retomber peu à peu son esprit",
+      "reading": "n’agit sagement s'il laisse retomber peu à peu son esprit"
+    },
+    {
+      "leaf": 180,
+      "page": null,
+      "ocr": "n*en sont pour ainsi dire qu'un seul. L'inutile, qui trouve",
+      "reading": "n’en sont pour ainsi dire qu'un seul. L'inutile, qui trouve"
+    },
+    {
+      "leaf": 196,
+      "page": null,
+      "ocr": "une fiche, ou, si vous n*en avez pas sous la main, sur un",
+      "reading": "une fiche, ou, si vous n’en avez pas sous la main, sur un"
+    },
+    {
+      "leaf": 20,
+      "page": null,
+      "ocr": "liberté de votre âme. Délaissé, vous n'en serez qu*avec",
+      "reading": "liberté de votre âme. Délaissé, vous n'en serez qu’avec"
+    },
+    {
+      "leaf": 214,
+      "page": null,
+      "ocr": "forte raison cela se verra-t-il s'il s*agit de fidélité au",
+      "reading": "forte raison cela se verra-t-il s'il s’agit de fidélité au"
+    },
+    {
+      "leaf": 65,
+      "page": null,
+      "ocr": "est tout de même fait pour s*allier à la vertu, il faut",
+      "reading": "est tout de même fait pour s’allier à la vertu, il faut"
+    },
+    {
+      "leaf": 35,
+      "page": null,
+      "ocr": "s*effondre.",
+      "reading": "s’effondre."
+    },
+    {
+      "leaf": 28,
+      "page": null,
+      "ocr": "il s*inquiète de votre santé générale, de votre dentition,",
+      "reading": "il s’inquiète de votre santé générale, de votre dentition,"
+    },
+    {
+      "leaf": 59,
+      "page": null,
+      "ocr": "On ne peut s*unir à quoi que ce soit que dans la",
+      "reading": "On ne peut s’unir à quoi que ce soit que dans la"
+    },
+    {
+      "leaf": 61,
+      "page": null,
+      "ocr": "s*unir ou s'entr'aider! Si au nombre de six ou sept,",
+      "reading": "s’unir ou s'entr'aider! Si au nombre de six ou sept,"
+    },
+    {
+      "leaf": 215,
+      "page": null,
+      "ocr": "(( ce n*est pas la peine de s*y mettre », parce que",
+      "reading": "(( ce n*est pas la peine de s’y mettre », parce que"
+    },
+    {
+      "leaf": 10,
+      "page": null,
+      "ocr": "| NR ui n'a pas T prétention de remplacer les",
+      "reading": "| Cet opuscule n'a pas la prétention de remplacer les"
+    },
+    {
+      "leaf": 11,
+      "page": null,
+      "ocr": "Ions souvent les conditions qui permettent d'acquérir la",
+      "reading": "lons souvent les conditions qui permettent d'acquérir la"
+    },
+    {
+      "leaf": 11,
+      "page": null,
+      "ocr": "Tun des moyens de l’acquisition, nous ne pouvons dou-",
+      "reading": "l'un des moyens de l’acquisition, nous ne pouvons dou-"
+    },
+    {
+      "leaf": 13,
+      "page": null,
+      "ocr": "visoire, que Ion considère uniquement comme un point",
+      "reading": "visoire, que l'on considère uniquement comme un point"
+    },
+    {
+      "leaf": 13,
+      "page": null,
+      "ocr": "11 implique une résolution grave. La vie d'étude est",
+      "reading": "Il implique une résolution grave. La vie d'étude est"
+    },
+    {
+      "leaf": 13,
+      "page": null,
+      "ocr": "Ainsi compris, le mot de Disraeli: « Faites ce qui",
+      "reading": "Ainsi compris, le mot de Disraëli: « Faites ce qui"
+    },
+    {
+      "leaf": 13,
+      "page": null,
+      "ocr": "vous plait, pourvu que cela vous plaise pour de bon » …",
+      "reading": "vous plaît, pourvu que cela vous plaise pour de bon » …"
+    },
+    {
+      "leaf": 14,
+      "page": null,
+      "ocr": "LA VOCATiON INTELLECTUELLE U",
+      "reading": ""
+    },
+    {
+      "leaf": 14,
+      "page": null,
+      "ocr": "la maison du Père de famille. Aimez la vérité et ies",
+      "reading": "la maison du Père de famille. Aimez la vérité et ses"
+    },
+    {
+      "leaf": 16,
+      "page": null,
+      "ocr": "PAR LES CAUSES. II faut connaître et adopter les cau-",
+      "reading": "PAR LES CAUSES. Il faut connaître et adopter les cau-"
+    },
+    {
+      "leaf": 17,
+      "page": null,
+      "ocr": "mieux, celle-ci a ses piéges que de rigoureuses obliga-",
+      "reading": "mieux, celle-ci a ses pièges que de rigoureuses obliga-"
+    },
+    {
+      "leaf": 17,
+      "page": null,
+      "ocr": "loisirs. Contrat, on se concentrera davantage, on ap-",
+      "reading": "loisirs. Contraint, on se concentrera davantage, on ap-"
+    },
+    {
+      "leaf": 18,
+      "page": null,
+      "ocr": "LA VOCATïON INTELLECTUELLE 15",
+      "reading": "LA VOCATION INTELLECTUELLE 15"
+    },
+    {
+      "leaf": 18,
+      "page": null,
+      "ocr": "l’idéal, où Ton jouit de la détente dans l'action de choix",
+      "reading": "l’idéal, où l'on jouit de la détente dans l'action de choix"
+    },
+    {
+      "leaf": 19,
+      "page": null,
+      "ocr": "regle.",
+      "reading": "règle."
+    },
+    {
+      "leaf": 21,
+      "page": null,
+      "ocr": "trouverez place dans rassemblée des nobles esprits.",
+      "reading": "trouverez place dans l'assemblée des nobles esprits."
+    },
+    {
+      "leaf": 22,
+      "page": null,
+      "ocr": "que 1^ vérités rédemptrices, et n'est-ce pas en vue de",
+      "reading": "que les^ vérités rédemptrices, et n'est-ce pas en vue de"
+    },
+    {
+      "leaf": 23,
+      "page": null,
+      "ocr": "tous ies points de la circonférence du temps viennent à",
+      "reading": "tous les points de la circonférence du temps viennent à"
+    },
+    {
+      "leaf": 27,
+      "page": null,
+      "ocr": "Serrons de plus prés cette doctrine si importante, tel-",
+      "reading": "Serrons de plus près cette doctrine si importante, tel-"
+    },
+    {
+      "leaf": 28,
+      "page": null,
+      "ocr": "surer la courbure du cristallin et à choisir des besicles,",
+      "reading": "surer la courbure du cristallin et à choisir des bésicles,"
+    },
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "pousse les critiques et s'enferre dans Terreur ?",
+      "reading": "pousse les critiques et s'enferre dans l'erreur ?"
+    },
+    {
+      "leaf": 32,
+      "page": null,
+      "ocr": "(1) Cf. Sant THomas, SOMME THÉOLOGIQUE, Ila Ile, Q. CLXVII.",
+      "reading": "(1) Cf. SAINT THomas, SOMME THÉOLOGIQUE, IIa IIe, Q. CLXVII."
+    },
+    {
+      "leaf": 34,
+      "page": null,
+      "ocr": "en matière d'étude les visent : « ALTÏORA TE NE QU'^-",
+      "reading": "en matière d'étude les visent : « ALTIORA TE NE QU'^-"
+    },
+    {
+      "leaf": 36,
+      "page": null,
+      "ocr": "— (D Cf. infra. LE CHaMP pu TRAVAIL : La SCIENCE COMPARÉE.",
+      "reading": "— (1 Cf. infra. LE CHaMP DU TRAVAIL : La SCIENCE COMPARÉE."
+    },
+    {
+      "leaf": 41,
+      "page": null,
+      "ocr": "oeuvres de l'âme tiennent aux diverses dispositions de",
+      "reading": "œuvres de l'âme tiennent aux diverses dispositions de"
+    },
+    {
+      "leaf": 41,
+      "page": null,
+      "ocr": "Cela n'a rien de surprenant. La pensée nait en nous",
+      "reading": "Cela n'a rien de surprenant. La pensée naît en nous"
+    },
+    {
+      "leaf": 44,
+      "page": null,
+      "ocr": "santé générale, on sait que 1 abondance d'oxygène est",
+      "reading": "santé générale, on sait que l'abondance d'oxygène est"
+    },
+    {
+      "leaf": 44,
+      "page": null,
+      "ocr": "(1) Cf. RÉVEILLÉ PaRIS.E : PHYSIOLOGIE ET HYGIENE DES HOMMES",
+      "reading": "(1) Cf. RÉVEILLÉ PaRIS.E : PHYSIOLOGIE ET HYGIÈNE DES HOMMES"
+    },
+    {
+      "leaf": 45,
+      "page": null,
+      "ocr": "Soignez votre alimentation. Une nourriture [PAPE",
+      "reading": "Soignez votre alimentation. Une nourriture [légère"
+    },
+    {
+      "leaf": 47,
+      "page": null,
+      "ocr": "vin, de l'alcool, du tabac; si Ton s'oublie dans des",
+      "reading": "vin, de l'alcool, du tabac; si l'on s'oublie dans des"
+    },
+    {
+      "leaf": 47,
+      "page": null,
+      "ocr": "pardonnes périodiquement, mais dont les effets",
+      "reading": "pardonnés périodiquement, mais dont les effets"
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "I. SIMPLIFIER. — IL GARDER LA SOLITUDE. —",
+      "reading": "I. SIMPLIFIER. — II GARDER LA SOLITUDE. —"
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "IIÎ. COOPÉRER AVEC SES PAREILS. — IV. CULTIVER",
+      "reading": "III. COOPÉRER AVEC SES PAREILS. — IV. CULTIVER"
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "LES RELATIONS NECESSAIRES. — V. CONSERVER LA",
+      "reading": "LES RELATIONS NÉCESSAIRES. — V. CONSERVER LA"
+    },
+    {
+      "leaf": 49,
+      "page": null,
+      "ocr": "pense au génie, on ne se le représente pas à diner.",
+      "reading": "pense au génie, on ne se le représente pas à dîner."
+    },
+    {
+      "leaf": 50,
+      "page": null,
+      "ocr": "L'ORGANISATION DE LA VI£ 47",
+      "reading": "L'ORGANISATION DE LA VIE£ 47"
+    },
+    {
+      "leaf": 50,
+      "page": null,
+      "ocr": "Ce qui favorise votre oeuvre est toujours opportun;",
+      "reading": "Ce qui favorise votre œuvre est toujours opportun;"
+    },
+    {
+      "leaf": 50,
+      "page": null,
+      "ocr": "outre les inconvénients immédiats, vous êtez ainsi poussé",
+      "reading": "outre les inconvénients immédiats, vous êtes ainsi poussé"
+    },
+    {
+      "leaf": 53,
+      "page": null,
+      "ocr": "Le cellier î vin dont il est ici parlé, par allusion au",
+      "reading": "Le cellier à vin dont il est ici parlé, par allusion au"
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "L'ORGANISATION DE LA VIE 5Î",
+      "reading": ""
+    },
+    {
+      "leaf": 55,
+      "page": null,
+      "ocr": "C’est dans la nuit astrale et de sa vacuité solen-",
+      "reading": "C’est dans la nuit astrale et dans sa vacuité solen-"
+    },
+    {
+      "leaf": 57,
+      "page": null,
+      "ocr": "de tout prés, dans la solitude.",
+      "reading": "de tout près, dans la solitude."
+    },
+    {
+      "leaf": 58,
+      "page": null,
+      "ocr": "l'ame sur l'objet, comme un outil de serrage; il ren-",
+      "reading": "l'âme sur l'objet, comme un outil de serrage; il ren-"
+    },
+    {
+      "leaf": 58,
+      "page": null,
+      "ocr": "(1) SOMME THÉOLOGIQUE la Ile, q. III, art, 2, ad 4\",",
+      "reading": "(1) SOMME THÉOLOGIQUE la IIe, q. III, art, 2, ad 4\","
+    },
+    {
+      "leaf": 59,
+      "page": null,
+      "ocr": "Loin des yeux, prés du cœur.",
+      "reading": "Loin des yeux, près du cœur."
+    },
+    {
+      "leaf": 61,
+      "page": null,
+      "ocr": "de peine on pourrait s'épargner, disait-il, si Ton savait",
+      "reading": "de peine on pourrait s'épargner, disait-il, si l'on savait"
+    },
+    {
+      "leaf": 71,
+      "page": null,
+      "ocr": "sont riches, la pensée est ample et forte. Or, Faction",
+      "reading": "sont riches, la pensée est ample et forte. Or, l'action"
+    },
+    {
+      "leaf": 72,
+      "page": null,
+      "ocr": "L'ORGANISATION DE LA VIE W",
+      "reading": ""
+    },
+    {
+      "leaf": 72,
+      "page": null,
+      "ocr": "et avertie par les RAISONS DU CŒUR que Faction met",
+      "reading": "et avertie par les RAISONS DU CŒUR que l'action met"
+    },
+    {
+      "leaf": 72,
+      "page": null,
+      "ocr": "TÉCHELLE DE PORPHYRE.",
+      "reading": "l'ÉCHELLE DE PORPHYRE."
+    },
+    {
+      "leaf": 72,
+      "page": null,
+      "ocr": "complet. A cela donnez-vous aux heures où l'inspii»-",
+      "reading": "complet. A cela donnez-vous aux heures où l'inspira»-"
+    },
+    {
+      "leaf": 73,
+      "page": null,
+      "ocr": "que Faction et les fréquentations sont admises, et c'est",
+      "reading": "que l'action et les fréquentations sont admises, et c'est"
+    },
+    {
+      "leaf": 73,
+      "page": null,
+      "ocr": "L'esprit de silence sera donc es partout. C'est",
+      "reading": "L'esprit de silence sera donc réclamé partout. C'est"
+    },
+    {
+      "leaf": 75,
+      "page": null,
+      "ocr": "L LE TRAVAIL PERMANENT. — H. LE TRAVAIL DE LA",
+      "reading": "I LE TRAVAIL PERMANENT. — II. LE TRAVAIL DE LA"
+    },
+    {
+      "leaf": 75,
+      "page": null,
+      "ocr": "NUIT. — m. LES MATINS ET LES SOIRS. — IV. LES",
+      "reading": "NUIT. — III. LES MATINS ET LES SOIRS. — IV. LES"
+    },
+    {
+      "leaf": 81,
+      "page": null,
+      "ocr": "aussi, c'est-aKlire dans la vie courante, on peut appren-",
+      "reading": "aussi, c'est-à dire dans la vie courante, on peut appren-"
+    },
+    {
+      "leaf": 81,
+      "page": null,
+      "ocr": "partes, le plus petit à la Sorbonne ou dans les salons.",
+      "reading": "portes, le plus petit à la Sorbonne ou dans les salons."
+    },
+    {
+      "leaf": 82,
+      "page": null,
+      "ocr": "mais le sachant, on en recoit une instruction et une im-",
+      "reading": "mais le sachant, on en reçoit une instruction et une im-"
+    },
+    {
+      "leaf": 82,
+      "page": null,
+      "ocr": "Tel qui peut-être vaut Descartes est assis prés de vous,",
+      "reading": "Tel qui peut-être vaut Descartes est assis près de vous,"
+    },
+    {
+      "leaf": 83,
+      "page": null,
+      "ocr": "60 LA VIE INTELLECTUEU.£",
+      "reading": ""
+    },
+    {
+      "leaf": 84,
+      "page": null,
+      "ocr": "LE TEMPS DU TRAVAIL SI",
+      "reading": ""
+    },
+    {
+      "leaf": 92,
+      "page": null,
+      "ocr": "faut donc lui préparer sa besogne. Compter sur liii,",
+      "reading": "faut donc lui préparer sa besogne. Compter sur lui,"
+    },
+    {
+      "leaf": 93,
+      "page": null,
+      "ocr": "On ne préconise donc pas Je surmenage, la confu-",
+      "reading": "On ne préconise donc pas le surmenage, la confu-"
+    },
+    {
+      "leaf": 94,
+      "page": null,
+      "ocr": "attentive les heures de repos, si Ton abandonne au",
+      "reading": "attentive les heures de repos, si l'on abandonne au"
+    },
+    {
+      "leaf": 96,
+      "page": null,
+      "ocr": "b. renouvelle, l'humanité se sue autour de vous, cette",
+      "reading": "b. renouvelle, l'humanité se ranger autour de vous, cette"
+    },
+    {
+      "leaf": 97,
+      "page": null,
+      "ocr": "l'esprit à la dissipation qui soi-disant délasse, dinant,",
+      "reading": "l'esprit à la dissipation qui soi-disant délasse, dînant,"
+    },
+    {
+      "leaf": 98,
+      "page": null,
+      "ocr": "Un intellectuel, s'il n'a pas boris de cette compen-",
+      "reading": "Un intellectuel, s'il n'a pas besoin de cette compen-"
+    },
+    {
+      "leaf": 99,
+      "page": null,
+      "ocr": "r épuisement. Le repos ne peut pas consister dans la",
+      "reading": "l'épuisement. Le repos ne peut pas consister dans la"
+    },
+    {
+      "leaf": 100,
+      "page": null,
+      "ocr": "se retremper, ce ne pent pas être s 'agiter; c 'est comme se",
+      "reading": "se retremper, ce ne peut pas être s 'agiter; c 'est comme se"
+    },
+    {
+      "leaf": 101,
+      "page": null,
+      "ocr": "met, à ce qu'elle favorise où interdit, à ce qu'elle vous",
+      "reading": "met, à ce qu'elle favorise ou interdit, à ce qu'elle vous"
+    },
+    {
+      "leaf": 102,
+      "page": null,
+      "ocr": "De par-dessus tout le demi-travail. N'imitez pas",
+      "reading": "Fuyez par-dessus tout le demi-travail. N'imitez pas"
+    },
+    {
+      "leaf": 103,
+      "page": null,
+      "ocr": "que les soi-Jisant quinze heures dont tant de hâbleurs",
+      "reading": "que les soi-disant quinze heures dont tant de hâbleurs"
+    },
+    {
+      "leaf": 104,
+      "page": null,
+      "ocr": "Gad fermez-leur gracieusement votre huis.",
+      "reading": "sollicitent fermez-leur gracieusement votre huis."
+    },
+    {
+      "leaf": 105,
+      "page": null,
+      "ocr": "]02 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 108,
+      "page": null,
+      "ocr": "4 pest. C'est se poser des œillères. Nulle science ne",
+      "reading": "aussitôt. C'est se poser des œillères. Nulle science ne"
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "chaque chercheur est pour vous une obhgation qui se",
+      "reading": "chaque chercheur est pour vous une obligation qui se"
+    },
+    {
+      "leaf": 111,
+      "page": null,
+      "ocr": "nait beaucoup d'autres. D'un coup d'oeil il saisit l'es-",
+      "reading": "nait beaucoup d'autres. D'un coup d'œil il saisit l'es-"
+    },
+    {
+      "leaf": 111,
+      "page": null,
+      "ocr": "Un rabbin à qui Ton reprochait de surcharger la loi",
+      "reading": "Un rabbin à qui l'on reprochait de surcharger la loi"
+    },
+    {
+      "leaf": 114,
+      "page": null,
+      "ocr": "au-dessus, et il n'est pas étonnant qu'il l'éclairé.",
+      "reading": "au-dessus, et il n'est pas étonnant qu'il l'éclaire."
+    },
+    {
+      "leaf": 118,
+      "page": null,
+      "ocr": "l'a peu près, ampleur, et, en même temps, accumulation",
+      "reading": "l'à peu près, ampleur, et, en même temps, accumulation"
+    },
+    {
+      "leaf": 123,
+      "page": null,
+      "ocr": "donner désormais de tout son coeur.",
+      "reading": "donner désormais de tout son cœur."
+    },
+    {
+      "leaf": 124,
+      "page": null,
+      "ocr": "deurs. Cela fait, si Ton ne pense plus qu'à creuser au",
+      "reading": "deurs. Cela fait, si l'on ne pense plus qu'à creuser au"
+    },
+    {
+      "leaf": 124,
+      "page": null,
+      "ocr": "le fond du trou montre tout le ciel. Dès que Ton sait à",
+      "reading": "le fond du trou montre tout le ciel. Dès que l'on sait à"
+    },
+    {
+      "leaf": 124,
+      "page": null,
+      "ocr": "fond quelque chose, pour peu que Ton ne soit pas igno-",
+      "reading": "fond quelque chose, pour peu que l'on ne soit pas igno-"
+    },
+    {
+      "leaf": 124,
+      "page": null,
+      "ocr": "Chacun, dans la vie, a son oeuvre ; il doit s'y appli-",
+      "reading": "Chacun, dans la vie, a son œuvre ; il doit s'y appli-"
+    },
+    {
+      "leaf": 130,
+      "page": null,
+      "ocr": "— cn de notre force.",
+      "reading": "— l'évanouissement de notre force."
+    },
+    {
+      "leaf": 130,
+      "page": null,
+      "ocr": "E idée absorbante. Sériez les travaux, afin de pouvoir",
+      "reading": "d'idée absorbante. Sériez les travaux, afin de pouvoir"
+    },
+    {
+      "leaf": 131,
+      "page": null,
+      "ocr": "qu'on Ta menée à bien, passer paisiblement à une autre.",
+      "reading": "qu'on l'a menée à bien, passer paisiblement à une autre."
+    },
+    {
+      "leaf": 133,
+      "page": null,
+      "ocr": "leurs travaux, ce fut tout Tart des grands ; c'est ce qu'à",
+      "reading": "leurs travaux, ce fut tout l'art des grands ; c'est ce qu'à"
+    },
+    {
+      "leaf": 133,
+      "page": null,
+      "ocr": "et nous 1 exprimant du mieux que nous pouvons, mais",
+      "reading": "et nous l'exprimant du mieux que nous pouvons, mais"
+    },
+    {
+      "leaf": 134,
+      "page": null,
+      "ocr": "prend en nous conscience de son oeuvre. Ainsi que toute",
+      "reading": "prend en nous conscience de son œuvre. Ainsi que toute"
+    },
+    {
+      "leaf": 135,
+      "page": null,
+      "ocr": "penser que l'on pense, ni que Ton soit, ni que rien au",
+      "reading": "penser que l'on pense, ni que l'on soit, ni que rien au"
+    },
+    {
+      "leaf": 137,
+      "page": null,
+      "ocr": "Harvey toute l'humanité au-<Jessus de quarante ans.",
+      "reading": "Harvey toute l'humanité au-<dessus de quarante ans."
+    },
+    {
+      "leaf": 138,
+      "page": null,
+      "ocr": "L'ESPRIT DU TRAVAIL IS5",
+      "reading": ""
+    },
+    {
+      "leaf": 139,
+      "page": null,
+      "ocr": "tient à un ensemble où il agit et recoit de l'action, subit.",
+      "reading": "tient à un ensemble où il agit et reçoit de l'action, subit."
+    },
+    {
+      "leaf": 140,
+      "page": null,
+      "ocr": "1 p pour arriver à une synthèse compréhensive; perdre",
+      "reading": "détails pour arriver à une synthèse compréhensive; perdre"
+    },
+    {
+      "leaf": 141,
+      "page": null,
+      "ocr": "de rêverie universelle; l'écrivain, le philosophe, l’orateut,”",
+      "reading": "de rêverie universelle; l'écrivain, le philosophe, l’orateur,”"
+    },
+    {
+      "leaf": 144,
+      "page": null,
+      "ocr": "L'ESPRIT DU TRAVAIL HI",
+      "reading": ""
+    },
+    {
+      "leaf": 146,
+      "page": null,
+      "ocr": "- À. LA LECTURE. — B. L'ORGANISATION DE LA MÉ-",
+      "reading": "- A. LA LECTURE. — B. L'ORGANISATION DE LA MÉ-"
+    },
+    {
+      "leaf": 146,
+      "page": null,
+      "ocr": "L LIRE PEU. — II. CHOISIR. — IIÏ. QUATRE ESPÈCES",
+      "reading": "I LIRE PEU. — II. CHOISIR. — III. QUATRE ESPÈCES"
+    },
+    {
+      "leaf": 146,
+      "page": null,
+      "ocr": "ï",
+      "reading": "I"
+    },
+    {
+      "leaf": 146,
+      "page": null,
+      "ocr": "facile: « par les ruisseaux, non de suite, i] faut",
+      "reading": "facile: « par les ruisseaux, non de suite, il] faut"
+    },
+    {
+      "leaf": 147,
+      "page": null,
+      "ocr": "Ce que Ton proscrit, c'est la passion de lire, l'entraî-",
+      "reading": "Ce que l'on proscrit, c'est la passion de lire, l'entraî-"
+    },
+    {
+      "leaf": 147,
+      "page": null,
+      "ocr": "qui accaparent l'âme, y entretiennent le trouble, v lan-",
+      "reading": "qui accaparent l'âme, y entretiennent le trouble, y lan-"
+    },
+    {
+      "leaf": 151,
+      "page": null,
+      "ocr": "une autre facon de se répéter. À y regarder de prés,",
+      "reading": "une autre façon de se répéter. À y regarder de près,"
+    },
+    {
+      "leaf": 152,
+      "page": null,
+      "ocr": "livres se ressentent de ces deux défauts » (I). Filtrer,",
+      "reading": "livres se ressentent de ces deux défauts » (1). Filtrer,"
+    },
+    {
+      "leaf": 154,
+      "page": null,
+      "ocr": "noble esprit ne s'enchaîne pas; mais comme Tari du",
+      "reading": "noble esprit ne s'enchaîne pas; mais comme l'art du"
+    },
+    {
+      "leaf": 154,
+      "page": null,
+      "ocr": "nombre à peu prés égal pour chaque problème qui se",
+      "reading": "nombre à peu près égal pour chaque problème qui se"
+    },
+    {
+      "leaf": 155,
+      "page": null,
+      "ocr": "de pure réceptivité, il a son idée à lui, son plan ; l'oeuvre",
+      "reading": "de pure réceptivité, il a son idée à lui, son plan ; l'œuvre"
+    },
+    {
+      "leaf": 156,
+      "page": null,
+      "ocr": "serve, note ses réussites, classe tout prés de lui ses",
+      "reading": "serve, note ses réussites, classe tout près de lui ses"
+    },
+    {
+      "leaf": 156,
+      "page": null,
+      "ocr": "dans l'HlSTOIRE DE LA PHILOSOPHIE GRECQUE, de",
+      "reading": "dans l'HISTOIRE DE LA PHILOSOPHIE GRECQUE, de"
+    },
+    {
+      "leaf": 165,
+      "page": null,
+      "ocr": "Averroes un DÉPRAVATEUR du péripatétisme, ne l'ap- |",
+      "reading": "Averroès un DÉPRAVATEUR du péripatétisme, ne l'ap- |"
+    },
+    {
+      "leaf": 166,
+      "page": null,
+      "ocr": "ceaux l’un vers l’autre et, par de nombreuses nervures,",
+      "reading": "arceaux l’un vers l’autre et, par de nombreuses nervures,"
+    },
+    {
+      "leaf": 170,
+      "page": null,
+      "ocr": "ne fait pour nous le voyage de la venté. Ce que dit un",
+      "reading": "ne fait pour nous le voyage de la vérité. Ce que dit un"
+    },
+    {
+      "leaf": 170,
+      "page": null,
+      "ocr": "celle des grandes oeuvres, n'est d'ailleurs pas l'acqui-",
+      "reading": "celle des grandes œuvres, n'est d'ailleurs pas l'acqui-"
+    },
+    {
+      "leaf": 171,
+      "page": null,
+      "ocr": "autrui, on en recoit une pareille. La citation est à vous",
+      "reading": "autrui, on en reçoit une pareille. La citation est à vous"
+    },
+    {
+      "leaf": 171,
+      "page": null,
+      "ocr": "croit, nous comptons bien faire oeuvre originale au",
+      "reading": "croit, nous comptons bien faire œuvre originale au"
+    },
+    {
+      "leaf": 174,
+      "page": null,
+      "ocr": "notre oeuvre et le travail de l'esprit.",
+      "reading": "notre œuvre et le travail de l'esprit."
+    },
+    {
+      "leaf": 174,
+      "page": null,
+      "ocr": "qu’ a égalité, une mémoire ample et tenace est une pré- d",
+      "reading": "qu’ à égalité, une mémoire ample et tenace est une pré- d"
+    },
+    {
+      "leaf": 175,
+      "page": null,
+      "ocr": "votre oeuvre. Quant au reste, livrez-le à l'oubli. Et s'il",
+      "reading": "votre œuvre. Quant au reste, livrez-le à l'oubli. Et s'il"
+    },
+    {
+      "leaf": 178,
+      "page": null,
+      "ocr": "cette action au maximum à regard de ce qui anime sa",
+      "reading": "cette action au maximum à l'égard de ce qui anime sa"
+    },
+    {
+      "leaf": 178,
+      "page": null,
+      "ocr": "foi. II lui serait si bon de pouvoir de temps à autre, au",
+      "reading": "foi. Il lui serait si bon de pouvoir de temps à autre, au"
+    },
+    {
+      "leaf": 179,
+      "page": null,
+      "ocr": "!76 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 180,
+      "page": null,
+      "ocr": "presque automatiquement contre la surcharge, et Ton",
+      "reading": "presque automatiquement contre la surcharge, et l'on"
+    },
+    {
+      "leaf": 180,
+      "page": null,
+      "ocr": "vaillait aux sources mêmes de la vi^, il comprit, et il",
+      "reading": "vaillait aux sources mêmes de la vie^, il comprit, et il"
+    },
+    {
+      "leaf": 180,
+      "page": null,
+      "ocr": "célébrait plus tard cette simplicité D",
+      "reading": "célébrait plus tard cette simplicité géniale"
+    },
+    {
+      "leaf": 182,
+      "page": null,
+      "ocr": "10 Ibid. lect. 2.",
+      "reading": "2 Ibid. lect. 2."
+    },
+    {
+      "leaf": 184,
+      "page": null,
+      "ocr": "seille de nous appuyer une foi& de plus sur ce fait des",
+      "reading": "seille de nous appuyer une fois& de plus sur ce fait des"
+    },
+    {
+      "leaf": 187,
+      "page": null,
+      "ocr": "les casiers nous secourront II faut organiser nos ré-",
+      "reading": "les casiers nous secourront Il faut organiser nos ré-"
+    },
+    {
+      "leaf": 188,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL Î85",
+      "reading": ""
+    },
+    {
+      "leaf": 188,
+      "page": null,
+      "ocr": "notes se définissent aussi, elles serrent de prés le sujet",
+      "reading": "notes se définissent aussi, elles serrent de près le sujet"
+    },
+    {
+      "leaf": 189,
+      "page": null,
+      "ocr": "vraient se tenir aussi prés de l'intellectuel, de ce qu'il",
+      "reading": "vraient se tenir aussi près de l'intellectuel, de ce qu'il"
+    },
+    {
+      "leaf": 190,
+      "page": null,
+      "ocr": "des notes qu' on prend RR non seulement adaptées à",
+      "reading": "les notes qu' on prend fussent non seulement adaptées à"
+    },
+    {
+      "leaf": 193,
+      "page": null,
+      "ocr": "veine et ne travailler que d'un travail EUR: sans con-",
+      "reading": "veine et ne travailler que d'un travail frais: sans con-"
+    },
+    {
+      "leaf": 194,
+      "page": null,
+      "ocr": "E compte, est celui qu'on a expérimenté, confronté",
+      "reading": "de compte, est celui qu'on a expérimenté, confronté"
+    },
+    {
+      "leaf": 195,
+      "page": null,
+      "ocr": "un titre, et où Ton enfermera les notes d'une catégorie.",
+      "reading": "un titre, et où l'on enfermera les notes d'une catégorie."
+    },
+    {
+      "leaf": 196,
+      "page": null,
+      "ocr": "Comm fiche.",
+      "reading": "chaque fiche."
+    },
+    {
+      "leaf": 196,
+      "page": null,
+      "ocr": "Si Ton craint la complication, qui est en effet un très",
+      "reading": "Si l'on craint la complication, qui est en effet un très"
+    },
+    {
+      "leaf": 197,
+      "page": null,
+      "ocr": "Î94 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 198,
+      "page": null,
+      "ocr": "m E Parcourez-les en vous rendant compte de leurs",
+      "reading": "disposez Parcourez-les en vous rendant compte de leurs"
+    },
+    {
+      "leaf": 202,
+      "page": null,
+      "ocr": "je, là où 1! s'agit d'un. échange entre la vérité qui",
+      "reading": "je, là où il! s'agit d'un. échange entre la vérité qui"
+    },
+    {
+      "leaf": 204,
+      "page": null,
+      "ocr": "NU EMERSON. AUTOBIOGRAPHIE. Edit. Régis Michaud, p. 640. Colin,",
+      "reading": "1 EMERSON. AUTOBIOGRAPHIE. Edit. Régis Michaud, p. 640. Colin,"
+    },
+    {
+      "leaf": 205,
+      "page": null,
+      "ocr": "Rien EN PLUS, rien A COTÉ, tout dans la courbe purd",
+      "reading": "Rien EN PLUS, rien A COTÉ, tout dans la courbe pure"
+    },
+    {
+      "leaf": 206,
+      "page": null,
+      "ocr": "é argne ici par des arrangements habiles et prodigue là",
+      "reading": "épargne ici par des arrangements habiles et prodigue là"
+    },
+    {
+      "leaf": 206,
+      "page": null,
+      "ocr": "Ne EROS pas la mode; votre temps vous influen- . um",
+      "reading": "Ne courtisez pas la mode; votre temps vous influen- . um"
+    },
+    {
+      "leaf": 208,
+      "page": null,
+      "ocr": "tourne au « m'as-tu vu ». II va de soi que l'esprit",
+      "reading": "tourne au « m'as-tu vu ». Il va de soi que l'esprit"
+    },
+    {
+      "leaf": 210,
+      "page": null,
+      "ocr": "Ge sublime désintéressement est la marque du grand",
+      "reading": "Ce sublime désintéressement est la marque du grand"
+    },
+    {
+      "leaf": 211,
+      "page": null,
+      "ocr": "en exemple; la comparaison du PETIT CARÉME et des |",
+      "reading": "en exemple; la comparaison du PETIT CARÊME et des |"
+    },
+    {
+      "leaf": 213,
+      "page": null,
+      "ocr": "Devant votre écritoire et dans la Ae où Dieu",
+      "reading": "Devant votre écritoire et dans la solitude où Dieu"
+    },
+    {
+      "leaf": 214,
+      "page": null,
+      "ocr": "and la aie et le dégoût dans toutes les ac-",
+      "reading": "and la langueur et le dégoût dans toutes les ac-"
+    },
+    {
+      "leaf": 217,
+      "page": null,
+      "ocr": "votre esprit, une séance de respiration à Tair frais, quel-",
+      "reading": "votre esprit, une séance de respiration à l'air frais, quel-"
+    },
+    {
+      "leaf": 218,
+      "page": null,
+      "ocr": "s'élargit et Ton goûte la joie de l'action. Il en est de",
+      "reading": "s'élargit et l'on goûte la joie de l'action. Il en est de"
+    },
+    {
+      "leaf": 221,
+      "page": null,
+      "ocr": "tience a là de quoi s'exercer à Taise. A respecter les",
+      "reading": "tience a là de quoi s'exercer à l'aise. A respecter les"
+    },
+    {
+      "leaf": 222,
+      "page": null,
+      "ocr": "3 E Dieu trouve en Dieu sa demeure. Qu'importe que",
+      "reading": "selon Dieu trouve en Dieu sa demeure. Qu'importe que"
+    },
+    {
+      "leaf": 222,
+      "page": null,
+      "ocr": "le temps coule, quand on est installé dams l'éternité ?",
+      "reading": "le temps coule, quand on est installé dans l'éternité ?"
+    },
+    {
+      "leaf": 226,
+      "page": null,
+      "ocr": "ser reposer, vous rafraîchir l'oeil et prendre vos dis-",
+      "reading": "laisser reposer, vous rafraîchir l'œil et prendre vos dis-"
+    },
+    {
+      "leaf": 226,
+      "page": null,
+      "ocr": "« QUOD POTUI FECI : VENÎAM DA MïHI, POSTERI-",
+      "reading": "« QUOD POTUI FECI : VENIAM DA MïHI, POSTERI-"
+    },
+    {
+      "leaf": 227,
+      "page": null,
+      "ocr": "La vocation intellectuelle n'est pas un à peu prés ;",
+      "reading": "La vocation intellectuelle n'est pas un à peu près ;"
+    },
+    {
+      "leaf": 228,
+      "page": null,
+      "ocr": "B effort était fait ; il s'agissait de surcroît.",
+      "reading": "L effort était fait ; il s'agissait de surcroît."
+    },
+    {
+      "leaf": 230,
+      "page": null,
+      "ocr": "que si Ton sait, ne pas se forcer à penser ce qu'on ne",
+      "reading": "que si l'on sait, ne pas se forcer à penser ce qu'on ne"
+    },
+    {
+      "leaf": 230,
+      "page": null,
+      "ocr": "succombe à son oeuvre, se ridiculise et annihile sa force.",
+      "reading": "succombe à son œuvre, se ridiculise et annihile sa force."
+    },
+    {
+      "leaf": 231,
+      "page": null,
+      "ocr": "I. GARDER LE CONTACT AVEC LA VIE. — H. SAVOIR",
+      "reading": "I. GARDER LE CONTACT AVEC LA VIE. — II. SAVOIR"
+    },
+    {
+      "leaf": 231,
+      "page": null,
+      "ocr": "IV. GOUTER LÇIS JOIES. — V. ESCOMPTER LES FRUITS.",
+      "reading": "IV. GOUTER LES JOIES. — V. ESCOMPTER LES FRUITS."
+    },
+    {
+      "leaf": 231,
+      "page": null,
+      "ocr": "tant de chaines, sera-ce une ironie de se tourner, une der- …",
+      "reading": "tant de chaînes, sera-ce une ironie de se tourner, une der- …"
+    },
+    {
+      "leaf": 232,
+      "page": null,
+      "ocr": "le souci de sa maison, les arts, les asembléos, une dose",
+      "reading": "le souci de sa maison, les arts, les assemblées, une dose"
+    },
+    {
+      "leaf": 234,
+      "page": null,
+      "ocr": "les courants d'eau.",
+      "reading": "des courants d'eau."
+    },
+    {
+      "leaf": 235,
+      "page": null,
+      "ocr": "troupe en marche, Ta entraîné dans des routes nou-",
+      "reading": "troupe en marche, l'a entraîné dans des routes nou-"
+    },
+    {
+      "leaf": 238,
+      "page": null,
+      "ocr": "p les avantages de vanité, d'orgueil, d'ambition E",
+      "reading": "prend les avantages de vanité, d'orgueil, d'ambition E"
+    },
+    {
+      "leaf": 238,
+      "page": null,
+      "ocr": "on",
+      "reading": "objet"
+    },
+    {
+      "leaf": 239,
+      "page": null,
+      "ocr": "256 . LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 243,
+      "page": null,
+      "ocr": "rassemblée des arbres ou des nuées, aux betes qui pas-",
+      "reading": "l'assemblée des arbres ou des nuées, aux bêtes qui pas-"
+    },
+    {
+      "leaf": 244,
+      "page": null,
+      "ocr": "p aissent ébranler, vous suspectent et vous lâchent ;",
+      "reading": "laissent ébranler, vous suspectent et vous lâchent ;"
+    },
+    {
+      "leaf": 245,
+      "page": null,
+      "ocr": "vent un allégement. L’élan qu'il communique, l'orien-",
+      "reading": "vent un allègement. L’élan qu'il communique, l'orien-"
+    },
+    {
+      "leaf": 246,
+      "page": null,
+      "ocr": ": victoire que le travail fait naitre combat cette dépres-",
+      "reading": ": victoire que le travail fait naître combat cette dépres-"
+    },
+    {
+      "leaf": 246,
+      "page": null,
+      "ocr": "tue lorsqu'il était attaqué, ce qui arrivait beaucoup plus",
+      "reading": "que lorsqu'il était attaqué, ce qui arrivait beaucoup plus"
+    },
+    {
+      "leaf": 247,
+      "page": null,
+      "ocr": "lémée et Copernic. La vérité est; les oeuvres de vérité",
+      "reading": "lémée et Copernic. La vérité est; les œuvres de vérité"
+    },
+    {
+      "leaf": 248,
+      "page": null,
+      "ocr": "E », dit Schiller.",
+      "reading": "silencieusement », dit Schiller."
+    },
+    {
+      "leaf": 248,
+      "page": null,
+      "ocr": "[exempt d'affaiblissement et de rancoeur, ensuite grandi,",
+      "reading": "[exempt d'affaiblissement et de rancœur, ensuite grandi,"
+    },
+    {
+      "leaf": 249,
+      "page": null,
+      "ocr": "et cela plait à qui aime, parce que l'amour se prouve",
+      "reading": "et cela plaît à qui aime, parce que l'amour se prouve"
+    },
+    {
+      "leaf": 250,
+      "page": null,
+      "ocr": "saint Thomas d' Aquin ( I ) .",
+      "reading": "saint Thomas d' Aquin ( 1 ) ."
+    },
+    {
+      "leaf": 251,
+      "page": null,
+      "ocr": "La récompense d'une oeuvre, c'est de l'avoir faite;",
+      "reading": "La récompense d'une œuvre, c'est de l'avoir faite;"
+    },
+    {
+      "leaf": 222,
+      "page": null,
+      "ocr": "Ed autre loi que le salut total. « CELUI QUI MET LA MAIN",
+      "reading": "d'autre loi que le salut total. « CELUI QUI MET LA MAIN"
+    },
+    {
+      "leaf": 11,
+      "page": null,
+      "ocr": "LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 13,
+      "page": null,
+      "ocr": "10 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 15,
+      "page": null,
+      "ocr": "12 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 16,
+      "page": null,
+      "ocr": "LA VOCATION INTELLECTUELLE 13",
+      "reading": ""
+    },
+    {
+      "leaf": 17,
+      "page": null,
+      "ocr": "14 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 19,
+      "page": null,
+      "ocr": "16 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 20,
+      "page": null,
+      "ocr": "LA VOCATION INTELLECTUELLE 17",
+      "reading": ""
+    },
+    {
+      "leaf": 21,
+      "page": null,
+      "ocr": "18 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 22,
+      "page": null,
+      "ocr": "LA VOCATION INTELLECTUELLE 19",
+      "reading": ""
+    },
+    {
+      "leaf": 23,
+      "page": null,
+      "ocr": "20 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 24,
+      "page": null,
+      "ocr": "LA VOCATION INTELLECTUELLE 21",
+      "reading": ""
+    },
+    {
+      "leaf": 27,
+      "page": null,
+      "ocr": "24 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 29,
+      "page": null,
+      "ocr": "26 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 31,
+      "page": null,
+      "ocr": "28 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 33,
+      "page": null,
+      "ocr": "30 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 35,
+      "page": null,
+      "ocr": "32 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 37,
+      "page": null,
+      "ocr": "34 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 39,
+      "page": null,
+      "ocr": "36 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 41,
+      "page": null,
+      "ocr": "38 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 43,
+      "page": null,
+      "ocr": "40 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 45,
+      "page": null,
+      "ocr": "42 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 47,
+      "page": null,
+      "ocr": "44 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 49,
+      "page": null,
+      "ocr": "46 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 51,
+      "page": null,
+      "ocr": "48 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "L'ORGANISATION DE LA VIE 49",
+      "reading": ""
+    },
+    {
+      "leaf": 53,
+      "page": null,
+      "ocr": "50 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 55,
+      "page": null,
+      "ocr": "52 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 56,
+      "page": null,
+      "ocr": "L'ORGANISATION DE LA VIE 53",
+      "reading": ""
+    },
+    {
+      "leaf": 57,
+      "page": null,
+      "ocr": "54 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 58,
+      "page": null,
+      "ocr": "L'ORGANISATION DE LA VIE 55",
+      "reading": ""
+    },
+    {
+      "leaf": 59,
+      "page": null,
+      "ocr": "56 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 60,
+      "page": null,
+      "ocr": "L'ORGANISATION DE LA VIE 57",
+      "reading": ""
+    },
+    {
+      "leaf": 61,
+      "page": null,
+      "ocr": "58 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 62,
+      "page": null,
+      "ocr": "L'ORGANISATION DE LA VIE 59",
+      "reading": ""
+    },
+    {
+      "leaf": 63,
+      "page": null,
+      "ocr": "60 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 64,
+      "page": null,
+      "ocr": "L'ORGANISATION DE LA VIE 61",
+      "reading": ""
+    },
+    {
+      "leaf": 65,
+      "page": null,
+      "ocr": "62 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 66,
+      "page": null,
+      "ocr": "L'ORGANISATION DE LA VIE 63",
+      "reading": ""
+    },
+    {
+      "leaf": 67,
+      "page": null,
+      "ocr": "64 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 68,
+      "page": null,
+      "ocr": "L'ORGANISATION DE LA VIE 65",
+      "reading": ""
+    },
+    {
+      "leaf": 69,
+      "page": null,
+      "ocr": "66 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 70,
+      "page": null,
+      "ocr": "L'ORGANISATION DE LA VIE 67",
+      "reading": ""
+    },
+    {
+      "leaf": 71,
+      "page": null,
+      "ocr": "68 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 73,
+      "page": null,
+      "ocr": "70 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 74,
+      "page": null,
+      "ocr": "L'ORGANISATION DE LA VIE 71",
+      "reading": ""
+    },
+    {
+      "leaf": 76,
+      "page": null,
+      "ocr": "LE TEMPS DU TRAVAIL 73",
+      "reading": ""
+    },
+    {
+      "leaf": 77,
+      "page": null,
+      "ocr": "74 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 78,
+      "page": null,
+      "ocr": "\" LE TEMPS DU TRAVAIL 75",
+      "reading": ""
+    },
+    {
+      "leaf": 79,
+      "page": null,
+      "ocr": "76 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 80,
+      "page": null,
+      "ocr": "LE TEMPS DU TRAVAIL 77",
+      "reading": ""
+    },
+    {
+      "leaf": 81,
+      "page": null,
+      "ocr": "78 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 82,
+      "page": null,
+      "ocr": "LE TEMPS DU TRAVAIL 79",
+      "reading": ""
+    },
+    {
+      "leaf": 85,
+      "page": null,
+      "ocr": "82 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "LE TEMPS DU TRAVAIL 83",
+      "reading": ""
+    },
+    {
+      "leaf": 87,
+      "page": null,
+      "ocr": "84 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 88,
+      "page": null,
+      "ocr": "LE TEMPS DU TRAVAIL 85",
+      "reading": ""
+    },
+    {
+      "leaf": 90,
+      "page": null,
+      "ocr": "LE TEMPS DU TRAVAIL 87",
+      "reading": ""
+    },
+    {
+      "leaf": 91,
+      "page": null,
+      "ocr": "88 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 92,
+      "page": null,
+      "ocr": "LE TEMPS DU TRAVAIL 89",
+      "reading": ""
+    },
+    {
+      "leaf": 93,
+      "page": null,
+      "ocr": "90 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 94,
+      "page": null,
+      "ocr": "LE TEMPS DU TRAVAIL 91",
+      "reading": ""
+    },
+    {
+      "leaf": 95,
+      "page": null,
+      "ocr": "92 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 96,
+      "page": null,
+      "ocr": "LE TEMPS DU TRAVAIL 9»",
+      "reading": ""
+    },
+    {
+      "leaf": 97,
+      "page": null,
+      "ocr": "94 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 98,
+      "page": null,
+      "ocr": "LE TEMPS DU TRAVAIL 95",
+      "reading": ""
+    },
+    {
+      "leaf": 100,
+      "page": null,
+      "ocr": "LE TEMPS DU TRAVAIL 97",
+      "reading": ""
+    },
+    {
+      "leaf": 101,
+      "page": null,
+      "ocr": "98 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 102,
+      "page": null,
+      "ocr": "LE TEMPS DU TRAVAIL 99",
+      "reading": ""
+    },
+    {
+      "leaf": 103,
+      "page": null,
+      "ocr": "100 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 104,
+      "page": null,
+      "ocr": "LE TEMPS DU TRAVAIL 101",
+      "reading": ""
+    },
+    {
+      "leaf": 106,
+      "page": null,
+      "ocr": "' LE TEMPS DU TRAVAIL 103",
+      "reading": ""
+    },
+    {
+      "leaf": 108,
+      "page": null,
+      "ocr": "LE CHAMP DU TRAVAIL 105",
+      "reading": ""
+    },
+    {
+      "leaf": 109,
+      "page": null,
+      "ocr": "106 - LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "LE CHAMP DU TRAVAIL",
+      "reading": ""
+    },
+    {
+      "leaf": 111,
+      "page": null,
+      "ocr": "108 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 112,
+      "page": null,
+      "ocr": "LE CHAMP DU TRAVAIL 109",
+      "reading": ""
+    },
+    {
+      "leaf": 113,
+      "page": null,
+      "ocr": "110 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 114,
+      "page": null,
+      "ocr": "LE CHAMP DU TRAVAIL 1 1 1",
+      "reading": ""
+    },
+    {
+      "leaf": 115,
+      "page": null,
+      "ocr": "112 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 116,
+      "page": null,
+      "ocr": "LE CHAMP DU TRAVAIL 113",
+      "reading": ""
+    },
+    {
+      "leaf": 117,
+      "page": null,
+      "ocr": "114 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 118,
+      "page": null,
+      "ocr": "LE CHAMP DU TRAVAIL 115",
+      "reading": ""
+    },
+    {
+      "leaf": 119,
+      "page": null,
+      "ocr": "116 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 120,
+      "page": null,
+      "ocr": "LE CHAMP DU TRAVAIL 117",
+      "reading": ""
+    },
+    {
+      "leaf": 121,
+      "page": null,
+      "ocr": "118 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 122,
+      "page": null,
+      "ocr": "LE CHAMP DU TRAVAIL",
+      "reading": ""
+    },
+    {
+      "leaf": 123,
+      "page": null,
+      "ocr": "120 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 124,
+      "page": null,
+      "ocr": "LE CHAMP DU TRAVAIL 121",
+      "reading": ""
+    },
+    {
+      "leaf": 125,
+      "page": null,
+      "ocr": "122 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 127,
+      "page": null,
+      "ocr": "124 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 128,
+      "page": null,
+      "ocr": "L'ESPRIT DU TRAVAIL",
+      "reading": ""
+    },
+    {
+      "leaf": 129,
+      "page": null,
+      "ocr": "126 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 130,
+      "page": null,
+      "ocr": "L'ESPRIT DU TRAVAIL 127",
+      "reading": ""
+    },
+    {
+      "leaf": 131,
+      "page": null,
+      "ocr": "138 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 132,
+      "page": null,
+      "ocr": "L'ESPRIT DU TRAVAIL 129",
+      "reading": ""
+    },
+    {
+      "leaf": 133,
+      "page": null,
+      "ocr": "130 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 134,
+      "page": null,
+      "ocr": "L'ESPRIT DU TRAVAIL 131",
+      "reading": ""
+    },
+    {
+      "leaf": 135,
+      "page": null,
+      "ocr": "Î32 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 136,
+      "page": null,
+      "ocr": "L'ESPRIT DU TRAVAIL 133",
+      "reading": ""
+    },
+    {
+      "leaf": 137,
+      "page": null,
+      "ocr": "134 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 139,
+      "page": null,
+      "ocr": "136 LA VIE INTELLECTUELLE '.",
+      "reading": ""
+    },
+    {
+      "leaf": 140,
+      "page": null,
+      "ocr": "r L'ESPRIT DU TRAVAIL 137",
+      "reading": ""
+    },
+    {
+      "leaf": 142,
+      "page": null,
+      "ocr": "L'ESPRIT DU TRAVAIL 139",
+      "reading": ""
+    },
+    {
+      "leaf": 143,
+      "page": null,
+      "ocr": "140 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 145,
+      "page": null,
+      "ocr": "142 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 147,
+      "page": null,
+      "ocr": "144 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 148,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL 145",
+      "reading": ""
+    },
+    {
+      "leaf": 149,
+      "page": null,
+      "ocr": "146 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 150,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL 147",
+      "reading": ""
+    },
+    {
+      "leaf": 151,
+      "page": null,
+      "ocr": "148 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 152,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL ^ 149",
+      "reading": ""
+    },
+    {
+      "leaf": 153,
+      "page": null,
+      "ocr": "150 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 154,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL 151",
+      "reading": ""
+    },
+    {
+      "leaf": 155,
+      "page": null,
+      "ocr": "152 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 156,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL 153",
+      "reading": ""
+    },
+    {
+      "leaf": 157,
+      "page": null,
+      "ocr": "154 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 158,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL 155",
+      "reading": ""
+    },
+    {
+      "leaf": 159,
+      "page": null,
+      "ocr": "156 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 160,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL 157",
+      "reading": ""
+    },
+    {
+      "leaf": 161,
+      "page": null,
+      "ocr": "158 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 162,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL 159",
+      "reading": ""
+    },
+    {
+      "leaf": 163,
+      "page": null,
+      "ocr": "160 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 164,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL 16»",
+      "reading": ""
+    },
+    {
+      "leaf": 165,
+      "page": null,
+      "ocr": "162 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 166,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL 163",
+      "reading": ""
+    },
+    {
+      "leaf": 167,
+      "page": null,
+      "ocr": "164 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 168,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL 165",
+      "reading": ""
+    },
+    {
+      "leaf": 169,
+      "page": null,
+      "ocr": "166 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 170,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL 167",
+      "reading": ""
+    },
+    {
+      "leaf": 171,
+      "page": null,
+      "ocr": "168 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 172,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL 169",
+      "reading": ""
+    },
+    {
+      "leaf": 173,
+      "page": null,
+      "ocr": "170 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 174,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL 171",
+      "reading": ""
+    },
+    {
+      "leaf": 175,
+      "page": null,
+      "ocr": "172 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 176,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL ' 173",
+      "reading": ""
+    },
+    {
+      "leaf": 177,
+      "page": null,
+      "ocr": "174 * LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 178,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL 175",
+      "reading": ""
+    },
+    {
+      "leaf": 180,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL 177",
+      "reading": ""
+    },
+    {
+      "leaf": 181,
+      "page": null,
+      "ocr": "178 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 182,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL 179",
+      "reading": ""
+    },
+    {
+      "leaf": 183,
+      "page": null,
+      "ocr": "180 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 184,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL 181",
+      "reading": ""
+    },
+    {
+      "leaf": 185,
+      "page": null,
+      "ocr": "182 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 186,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL 183",
+      "reading": ""
+    },
+    {
+      "leaf": 187,
+      "page": null,
+      "ocr": "184 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 189,
+      "page": null,
+      "ocr": "186 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 190,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL 187",
+      "reading": ""
+    },
+    {
+      "leaf": 191,
+      "page": null,
+      "ocr": "188 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 192,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL 189",
+      "reading": ""
+    },
+    {
+      "leaf": 193,
+      "page": null,
+      "ocr": "190 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 194,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL 191",
+      "reading": ""
+    },
+    {
+      "leaf": 195,
+      "page": null,
+      "ocr": "192 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 196,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL 193",
+      "reading": ""
+    },
+    {
+      "leaf": 198,
+      "page": null,
+      "ocr": "LA PREPARATION DU TRAVAIL 195",
+      "reading": ""
+    },
+    {
+      "leaf": 201,
+      "page": null,
+      "ocr": "198 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 203,
+      "page": null,
+      "ocr": "200 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 205,
+      "page": null,
+      "ocr": "202 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 207,
+      "page": null,
+      "ocr": "204 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 209,
+      "page": null,
+      "ocr": "206 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 211,
+      "page": null,
+      "ocr": "208 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 213,
+      "page": null,
+      "ocr": "210 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 215,
+      "page": null,
+      "ocr": "212 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 217,
+      "page": null,
+      "ocr": "214 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 219,
+      "page": null,
+      "ocr": "216 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 221,
+      "page": null,
+      "ocr": "218 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 223,
+      "page": null,
+      "ocr": "220 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 225,
+      "page": null,
+      "ocr": "222 | LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 227,
+      "page": null,
+      "ocr": "224 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 229,
+      "page": null,
+      "ocr": "226 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 235,
+      "page": null,
+      "ocr": "232 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 237,
+      "page": null,
+      "ocr": "234 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 241,
+      "page": null,
+      "ocr": "238 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 243,
+      "page": null,
+      "ocr": "240 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 245,
+      "page": null,
+      "ocr": "242 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 247,
+      "page": null,
+      "ocr": "244 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 249,
+      "page": null,
+      "ocr": "246 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 251,
+      "page": null,
+      "ocr": "24ê LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 253,
+      "page": null,
+      "ocr": "250 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 255,
+      "page": null,
+      "ocr": "2§2 LA VIE INTELLECTUELLE",
+      "reading": ""
+    },
+    {
+      "leaf": 89,
+      "page": null,
+      "ocr": "86 LA VIE INTELLECTUELLE",
+      "reading": ""
+    }
+  ],
+  "verifiedWords": [
+    "Borgeaud",
+    "Delagrave",
+    "Etablissez",
+    "Eutichès",
+    "Guynemer",
+    "Henner",
+    "Jumiège",
+    "L'intellectua",
+    "Lafitte",
+    "Laënnec",
+    "Léopardi",
+    "Ménines",
+    "Pouchet",
+    "Roty",
+    "Réginald",
+    "Téqui",
+    "appar",
+    "ciplines",
+    "cire",
+    "complexus",
+    "concenterer",
+    "consi",
+    "d'ENTRAINEMENT",
+    "d'ap",
+    "d'es",
+    "d'hu",
+    "d'ordinnaire",
+    "dessé",
+    "difficulés",
+    "dépres",
+    "détentent",
+    "embrousaille",
+    "influen",
+    "intelligemment",
+    "iné",
+    "l'Epouse",
+    "l'Hermon",
+    "l'ap",
+    "l'immo",
+    "mathémati",
+    "nou",
+    "nouriture",
+    "octoyées",
+    "oganisez",
+    "paganisants",
+    "prélibation",
+    "réaccorder",
+    "rédi",
+    "réflé",
+    "s'intercalle",
+    "scien",
+    "sentiel",
+    "studiosité",
+    "surnaturalisé",
+    "thologie",
+    "volon",
+    "vrier",
+    "éta",
+    "êtez"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 59960,
+    "unknown": 13,
+    "readRate": 0.9998,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (fra+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6716,
+      "tesseract": 379
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 56
+      },
+      "completeness": {
+        "ocr2Words": 58916,
+        "shortLeaves": [],
+        "leavesLostText": [
+          169
+        ],
+        "outputWords": 59960,
+        "ratio": 1.0177,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 59960,
+        "unread": 13,
+        "readRate": 0.9998
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "fr": {
+        "name": "French",
+        "words": 59952,
+        "unread": 13,
+        "readByList": 12759,
+        "readRate": 0.9998
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 14,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "it": {
+        "name": "Italian",
+        "words": 9,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 6,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "ocrHints": {
+      "lang": "fra",
+      "year": 1920
+    },
+    "leavesScored": [
+      10,
+      255
+    ],
+    "omitted": [],
+    "handFixes": 521,
+    "verifiedWords": 64,
+    "foreignWords": {},
+    "measured": "2026-12-22"
+  },
+  "note": "title page checked on the scan (leaf 8): A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses méthodes, Éditions de la Revue des Jeunes, Paris; no date on the title page; leaf 9 gives the imprimatur of 9 March 1921 and \"Copyright by Revue des Jeunes 1921\". Body is leaves 10-255; advertisements, front matter and the table of contents are left out.",
+  "verifiedWordsNotInText": [
+    "Elargissements",
+    "Epuisé",
+    "Gabalda",
+    "Gigord",
+    "asembléos"
+  ],
+  "notes": "Five words the home PC listed as verified (Elargissements, Epuisé, Gabalda, Gigord, asembléos) are not in the final text (changed by later hand fixes); they were removed from verifiedWords on December 22, 2026 and kept in verifiedWordsNotInText."
+}

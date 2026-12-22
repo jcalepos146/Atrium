@@ -1,0 +1,42 @@
+{
+  "id": "pg-25308-r2",
+  "kind": "public-domain-text",
+  "title": "Eugenics and Other Evils",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1922",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/eugenics00chesuoft",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-25308-r2",
+  "derivedFrom": {
+    "edition": "pg-25308",
+    "text": "data/texts/pg-25308.txt",
+    "sha256": "7114c613bc952f7e03e20a15f04202ecd1cd2386138eea98f603406a08e45524",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "7114c613bc952f7e03e20a15f04202ecd1cd2386138eea98f603406a08e45524",
+  "iaWitness": {
+    "identifier": "eugenics00chesuoft",
+    "url": "https://archive.org/details/eugenics00chesuoft",
+    "year": 1922,
+    "publisher": "London; New York; Toronto; Melbourne: Cassell and Company, 1922",
+    "ocrSha256": "a425c597ea248249bccc24298cca4a5d7c71e5e39eb2239553cbd218524d7997",
+    "titlePageLeaf": null,
+    "printingNote": "London; New York; Toronto; Melbourne: Cassell and Company, 1922."
+  },
+  "collation": {
+    "agreement": 0.9885,
+    "agreementHyphensJoined": null,
+    "sourceWords": 49283,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-25308.json"
+  },
+  "sourceNotice": "       *       *       *       *       *\n\n    +-----------------------------------------------------------+\n    | Transcriber's Note:                                       |\n    |                                                           |\n    | Inconsistent hyphenation in the original document has     |\n    | been preserved.                                           |\n    |                                                           |\n    | Obvious typographical errors have been corrected. For     |\n    | a complete list, please see the end of this document.     |\n    |                                                           |\n    +-----------------------------------------------------------+\n\n       *       *       *       *       *\n\n\n\n\nEUGENICS AND OTHER EVILS\n\n\n\n\nEugenics and\nOther Evils\n\n\nBy\n\nG.K. Chesterton\n\n\nCassell and Company, Limited\nLondon, New York, Toronto & Melbourne\n1922\n\n\n\n\nTO THE READER\n\n\nI publish these essays at the present time for a particular reason\nconnected with the present situation; a reason which I should like\nbriefly to emphasise and make clear.\n\nThough most of the conclusions, especially towards the end, are\nconceived with reference to recent events, the actual bulk of\npreliminary notes about the science of Eugenics were written before\nthe war. It was a time when this theme was the topic of the hour; when\neugenic babies (not visibly very distinguishable from other babies)\nsprawled all over the illustrated papers; when the evolutionary fancy\nof Niet",
+  "removedFromBody": [
+    "Produced by Irma Spehar, Jeannie Howse and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries)",
+    "End of Project Gutenberg's Eugenics and Other Evils, by G. K. Chesterton"
+  ],
+  "sha256": "24ecb8f851c25437c0b39f53786dde5f34f014a277aa8ab9495d1801896d59c9",
+  "bytes": 275311,
+  "checked": "2026-12-20"
+}

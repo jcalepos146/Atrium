@@ -1,0 +1,316 @@
+{
+  "id": "ia-collectedpoemsof00meyniala-nb2",
+  "kind": "ocr-transcription",
+  "title": "COLLECTED POEMS OF ALICE MEYNELL",
+  "author": "Alice Meynell",
+  "rights": "Public domain in the USA. First published 1914; the scanned printing is of 1914.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "collectedpoemsof00meyniala",
+      "url": "https://archive.org/details/collectedpoemsof00meyniala",
+      "year": 1914,
+      "publisher": "New York: Charles Scribner's Sons",
+      "ocr": "collectedpoemsof00meyniala_djvu.xml",
+      "ocrSha256": "560c6e76184d111a63ef853c2d1c54323c4e47db976d24c260341209f68625ea",
+      "leaves": [
+        14,
+        128
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2104,
+          "tesseract": 7
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, verse lines and stanza breaks kept as printed, words not rejoined across line breaks, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (7 of 2111 lines).",
+  "words": 11021,
+  "unknownWords": 37,
+  "readRate": 0.9966,
+  "flaggedBlocks": 31,
+  "flagged": [
+    {
+      "block": 8,
+      "words": [
+        "Monique"
+      ]
+    },
+    {
+      "block": 16,
+      "words": [
+        "chastest"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "slattern!"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "ladyhood?"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "Unheaven'd"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "Catulle",
+        "Mendis"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "unpurchasable"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "benison"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "Strephon,"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "modish"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "chasse"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "deepmost"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "deepmost"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "imageries"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "enskyed,"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "housemate,"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "shamefast,"
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "dovecote"
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "awakeneth;"
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "footfall"
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "benison"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "Rondeau",
+        "Couperin",
+        "Monique.”"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "Monique,"
+      ]
+    },
+    {
+      "block": 239,
+      "words": [
+        "Monique,"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "forgone"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "chidden"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "cupful"
+      ]
+    },
+    {
+      "block": 355,
+      "words": [
+        "pluantjustum.",
+        "Aperiatur",
+        "germinet",
+        "Salvatorem."
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "marrest"
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "entreatest,"
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "forgone"
+      ]
+    }
+  ],
+  "corrections": 2,
+  "correctionList": [
+    {
+      "ocr": "eyne",
+      "reading": "eyrie"
+    },
+    {
+      "ocr": "Cceli",
+      "reading": "Cccli"
+    }
+  ],
+  "text": "data/texts/ia-collectedpoemsof00meyniala-nb2.txt",
+  "sha256": "6c24a528061ed7e1345238fefa112ce120b7d86fb26f1336ceaf8d0758d3245a",
+  "checked": "2026-12-22",
+  "readGate": {
+    "gate": 0.995,
+    "words": 11021,
+    "unknown": 37,
+    "readRate": 0.9966,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2104,
+      "tesseract": 7
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 3
+      },
+      "completeness": {
+        "ocr2Words": 11253,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "outputWords": 11021,
+        "ratio": 0.9794,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 11021,
+        "unread": 37,
+        "readRate": 0.9966
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 11021,
+        "unread": 37,
+        "readByList": 0,
+        "readRate": 0.9966
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      14,
+      128
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-22"
+  },
+  "layout": "verse",
+  "note": "Title page: New York, Charles Scribner's Sons, 1914. The verso reads 'First Impression, 1913. Ninth Thousand, 1914,' and the book was printed in England."
+}

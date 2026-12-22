@@ -1,0 +1,761 @@
+{
+  "id": "ia-sevenwordsspoken00bell",
+  "kind": "ocr-transcription",
+  "title": "The Seven Words Spoken by Christ on the Cross",
+  "author": "Robert Bellarmine",
+  "rights": "Public domain in the USA. First published 1877; the scanned printing is of 1877.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "sevenwordsspoken00bell",
+      "url": "https://archive.org/details/sevenwordsspoken00bell",
+      "year": 1877,
+      "publisher": "London: Burns and Oates (printed by James Stanley, Roehampton)",
+      "ocr": "sevenwordsspoken00bell_djvu.xml",
+      "ocrSha256": "7f0405da718d0e994a9e51baa66825fd107e66c6c372da3b4e5809c5ce01d3da",
+      "leaves": [
+        6,
+        190
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "tesseract": 183,
+          "archive.org": 6081
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 32 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (183 of 6264 lines).",
+  "words": 59126,
+  "unknownWords": 85,
+  "readRate": 0.9986,
+  "flaggedBlocks": 50,
+  "flagged": [
+    {
+      "block": 16,
+      "words": [
+        "Thyphon,",
+        "Ressur."
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "askedst",
+        "eet."
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "phemers,"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "tT"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "Engelbert,"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "cS",
+        "ee"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "MOko"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "conso-"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "lation"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "Arnulp,"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "Mh",
+        "globules,"
+      ]
+    },
+    {
+      "block": 111,
+      "words": [
+        "\"Pe",
+        "xed."
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "mrots,"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "Tsaias"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "cotemporary"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "Garinus,"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "ee",
+        "ee",
+        "ee",
+        "ee",
+        "ee"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "iatiseke"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "(ee,"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "Apologeticon,"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "ee",
+        "ee",
+        "eee",
+        "ee"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "nee",
+        "ee"
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "sufferedest,"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "ownself,’",
+        "Tet"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "absorpt"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "overspead"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "Ixviii."
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "Peomans:"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "vinery"
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "Elizearius"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "oeelames:"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "accom-",
+        "-plishing"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "Pitaal."
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "Summated,",
+        "ee"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "Ixxi.",
+        "“Pelsaias,"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "ee]"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "Tsaias"
+      ]
+    },
+    {
+      "block": 297,
+      "words": [
+        "tt",
+        "tt",
+        "ee",
+        "ee",
+        "ee",
+        "ee"
+      ]
+    },
+    {
+      "block": 302,
+      "words": [
+        "edificare"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "iuobMatt,"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "ren-",
+        "*Potelatt:",
+        "2iot,"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "Ixxxiy."
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "ee",
+        "Pn"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "ee",
+        "eee",
+        "Nc",
+        "ee"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "ane"
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "pe",
+        "Corsiv."
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "Eee",
+        "eee",
+        "ee",
+        "ee",
+        "Ee"
+      ]
+    },
+    {
+      "block": 387,
+      "words": [
+        "Popul.",
+        "Hepat:"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "Sadsaias",
+        "“ht"
+      ]
+    },
+    {
+      "block": 401,
+      "words": [
+        "Jonna"
+      ]
+    }
+  ],
+  "corrections": 26,
+  "correctionList": [
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "liil",
+      "reading": "liii"
+    },
+    {
+      "ocr": "xxvil",
+      "reading": "xxvii"
+    },
+    {
+      "ocr": "xxvil",
+      "reading": "xxvii"
+    },
+    {
+      "ocr": "Ishmaclites",
+      "reading": "Ishmaelites"
+    },
+    {
+      "ocr": "xxiil",
+      "reading": "xxiii"
+    },
+    {
+      "ocr": "xxiil",
+      "reading": "xxiii"
+    },
+    {
+      "ocr": "Angustine",
+      "reading": "Augustine"
+    },
+    {
+      "ocr": "cyes",
+      "reading": "eyes"
+    },
+    {
+      "ocr": "cyes",
+      "reading": "eyes"
+    },
+    {
+      "ocr": "viil",
+      "reading": "viii"
+    },
+    {
+      "ocr": "consequentiy",
+      "reading": "consequently"
+    },
+    {
+      "ocr": "frust",
+      "reading": "trust"
+    },
+    {
+      "ocr": "meck",
+      "reading": "meek"
+    },
+    {
+      "ocr": "Judza",
+      "reading": "Judæa"
+    },
+    {
+      "ocr": "uuless",
+      "reading": "unless"
+    },
+    {
+      "ocr": "xxxili",
+      "reading": "xxxiii"
+    },
+    {
+      "ocr": "Judza",
+      "reading": "Judæa"
+    },
+    {
+      "ocr": "meck",
+      "reading": "meek"
+    },
+    {
+      "ocr": "acconiplished",
+      "reading": "accomplished"
+    },
+    {
+      "ocr": "viil",
+      "reading": "viii"
+    },
+    {
+      "ocr": "anes",
+      "reading": "aries"
+    },
+    {
+      "ocr": "meck",
+      "reading": "meek"
+    },
+    {
+      "ocr": "compieted",
+      "reading": "completed"
+    },
+    {
+      "ocr": "xxili",
+      "reading": "xxiii"
+    },
+    {
+      "ocr": "Cate",
+      "reading": "Cafe"
+    }
+  ],
+  "text": "data/texts/ia-sevenwordsspoken00bell.txt",
+  "sha256": "40ac7843eef6075864d94039eeb1b65ccfd4580b04c710d6d38e5fdd18b588ed",
+  "checked": "2026-12-22",
+  "handFixes": [
+    {
+      "leaf": 6,
+      "page": null,
+      "ocr": "\"rd",
+      "reading": ""
+    },
+    {
+      "leaf": 6,
+      "page": null,
+      "ocr": "QUbe Seven Words",
+      "reading": "The Seven Words"
+    },
+    {
+      "leaf": 6,
+      "page": null,
+      "ocr": "SPOKEN BY CHRIST ON ‘TREC ROSS,",
+      "reading": "SPOKEN BY CHRIST ON THE CROSS."
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "ees et. > PRINTED BY JAMES STANLEY.",
+      "reading": "ROEHAMPTON : PRINTED BY JAMES STANLEY."
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "J,",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "~*4",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "'",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "€ &",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "‘ae ph",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "vi % enc",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "; , I",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "cw",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "AM! He)",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "at",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "“ ¥",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "‘ i",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "“",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "ae",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": ", :",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "Ate ‘ : :\"",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "o i ied",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": ":",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "Rs via Me deat",
+      "reading": ""
+    },
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "PADD 28.04",
+      "reading": ""
+    },
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "PROPERTY op",
+      "reading": ""
+    },
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "if OF",
+      "reading": ""
+    },
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "PRINCHTON",
+      "reading": ""
+    },
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "REC, APR 1882",
+      "reading": ""
+    },
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "TMEOLOGICKL",
+      "reading": ""
+    },
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "SUMINKE. aa",
+      "reading": ""
+    },
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "me",
+      "reading": ""
+    },
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "et",
+      "reading": ""
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 59126,
+    "unknown": 85,
+    "readRate": 0.9986,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "tesseract": 183,
+      "archive.org": 6081
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 242
+      },
+      "completeness": {
+        "ocr2Words": 58842,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "outputWords": 59126,
+        "ratio": 1.0048,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 59125,
+        "unread": 85,
+        "readRate": 0.9986
+      },
+      "grc": {
+        "words": 1,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 59120,
+        "unread": 85,
+        "readByList": 0,
+        "readRate": 0.9986
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 5,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      6,
+      190
+    ],
+    "omitted": [],
+    "handFixes": 32,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-22"
+  },
+  "note": "Translated from the Latin; reprinted from the Messenger of the Sacred Heart. Title page: London, Burns and Oates, 1877."
+}

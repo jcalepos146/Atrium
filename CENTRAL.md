@@ -47,19 +47,16 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
-### 2026-12-21, Codex | Implementation
-- Reviewed Bibliotheca `b9de2755` to `4e20f2f0`: 142 commits, complete tree walk, no divergence.
-- Adds ten `pd-date` OCR editions with exact evidence and nine new works; Catholic Controversy and On Christian Doctrine use corrected bytes, 55 candidates remain pending or held, and upstream features stay excluded.
+### 2026-12-22, Codex | Implementation
+- Reviewed Bibliotheca `37716c5a` to `14959790`: 11 commits, complete pinned comparison, no divergence.
+- Add both 1921 French *La vie intellectuelle* reads and nine verified `pd-date` transcriptions; hold the unreviewed machine translation link-only. Exclude upstream code, generated media, and operations changes.
 
 ### 2026-12-21, Codex | Implementation
-- Package only the staged public library for Windows x64 with a loopback launcher, per-user installer, optional updates, and rollback.
-- Generate a verified content manifest for Pages and desktop. Optional collections share cached text files by digest.
-- Atlas readings links exact references to existing local editions. Historical PDF intake and searchable OCR remain local and unreviewed.
-- Release publication requires a successful public build, Windows installation smoke test, and validation of the same main commit.
+- Reviewed `b9de2755` to `4e20f2f0`; add ten `pd-date` editions and nine works, with 55 candidates pending or held.
 
-### 2026-12-20, Codex | Implementation
-- Phase 2 reconciles 20 dated, existing Eodem Sensu editions to central entries; checks archive member hashes and preserves their notices and scope.
-- Five priority acquisition candidates remain linked only, with edition evidence and holds in atrium/tools/magisterial-candidates.json; no new text published.
+### 2026-12-21, Codex | Implementation
+- Package the verified public library for Windows x64 with a loopback launcher, optional updates, rollback, and shared digest cache.
+- Release requires a successful public build, Windows installation smoke test, and validation of the same main commit.
 
 ## Open items
 

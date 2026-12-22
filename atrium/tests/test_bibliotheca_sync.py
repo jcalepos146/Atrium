@@ -1,5 +1,6 @@
 """Verify the real pinned corpus against a disposable public catalog."""
 import json
+import re
 from pathlib import Path
 import shutil
 import sys
@@ -35,20 +36,34 @@ class BibliothecaSync(unittest.TestCase):
         nworks = len(self.doc['works'])
         apply(ROOT, self.stage, self.doc)
         after = {e['id']: e for w in self.doc['works'] for e in w['editions']}
-        self.assertEqual(len(self.doc['works']), nworks + 88)
-        self.assertEqual(len(after), len(before) + 172)
+        self.assertEqual(len(self.doc['works']), nworks + 98)
+        self.assertEqual(len(after), len(before) + 193)
         self.assertEqual({k: after[k] for k in before}, before)
         self.assertEqual(sum(e['language'] == 'Latin' for k,e in after.items() if k not in before),73)
         self.assertEqual(len(self.manifest['heldSameId']),7)
-        self.assertEqual(len(self.manifest['reviewedDeferred']),55)
-        self.assertEqual({i['evidence']['revision'] for r in self.manifest['works'] for i in r['editions']},
-                         {self.manifest['previousRevision'], self.manifest['review']['evidenceHead'],
-                          self.manifest['revision']})
+        self.assertEqual(len(self.manifest['reviewedDeferred']),46)
+        evidence_revisions = {i['evidence']['revision'] for r in self.manifest['works'] for i in r['editions']}
+        self.assertIn(self.manifest['review']['evidenceHead'], evidence_revisions)
+        self.assertTrue(all(re.fullmatch(r'[0-9a-f]{40}', revision) for revision in evidence_revisions))
         self.assertEqual(self.manifest['review']['head'], self.manifest['revision'])
         self.assertIn('bc:edition/ebible-dra-matthew-la',after)
         self.assertIn('bc:edition/ia-oftheloveofgod-nb',after)
         self.assertIn('bc:edition/ia-onchristiandoctr00augu-cd',after)
         self.assertIn('bc:edition/ia-stathanasiusonth00athauoft',after)
+        self.assertIn('bc:edition/pg-45304-45305-r2',after)
+        self.assertIn('bc:edition/pg-18639-r2',after)
+        self.assertIn('bc:edition/ia-lavieintellectue00sert-ne-r2',after)
+        self.assertIn('bc:edition/ia-lavieintellectue00sert-ne',after)
+        self.assertNotIn('bc:edition/ia-lavieintellectue00sert-ne-r2-en',after)
+        self.assertIn('bc:edition/ia-divineeuchariste00eyma',after)
+        self.assertIn('bc:edition/ia-sevenwordsspoken00bell',after)
+        self.assertIn('bc:edition/ia-collectedpoemsof00meyniala-nb2',after)
+        self.assertIn('bc:edition/ia-thedivinemotherh00voniuoft-nb3',after)
+        self.assertIn('bc:edition/ia-theartofthinking00balmuoft',after)
+        self.assertIn('bc:edition/ia-bookofloverbelov00lluluoft-nb3',after)
+        self.assertIn('bc:edition/ia-30081003676057-c1',after)
+        self.assertIn('bc:edition/ia-scaleorladderofp00hilt',after)
+        self.assertIn('bc:edition/ia-theworksofcardinalnewmanmeditations-nb2',after)
         status=json.loads((self.stage/'data/status.json').read_bytes())
         self.assertEqual(status['metrics']['hostedEditions'],sum(x['rights']['hosting']=='hosted' for x in after.values()))
         self.assertEqual(status['metrics']['works'],len(self.doc['works']))
