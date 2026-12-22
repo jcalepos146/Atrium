@@ -1,0 +1,2223 @@
+{
+  "id": "ia-libraryofstfranc03fran_0",
+  "kind": "ocr-transcription",
+  "title": "Library of St. Francis de Sales : Works of this doctor of the church translated into English (Vol. 3: The Catholic Controversy)",
+  "author": "Francis de Sales",
+  "rights": "Public domain in the USA. First published 1672; the scanned printing is of 1909.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "libraryofstfranc03fran_0",
+      "url": "https://archive.org/details/libraryofstfranc03fran_0",
+      "year": 1909,
+      "publisher": "Burns & Oates",
+      "ocr": "libraryofstfranc03fran_0_djvu.xml",
+      "ocrSha256": "b88618d1536418633dd9573ae41306299f235d3964e8a50c87b86a3f58bdbdb8",
+      "leaves": [
+        4,
+        434
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 13810,
+          "tesseract": 391
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 80 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 1 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (391 of 14201 lines).",
+  "words": 124154,
+  "unknownWords": 375,
+  "readRate": 0.997,
+  "flaggedBlocks": 209,
+  "flagged": [
+    {
+      "block": 22,
+      "words": [
+        "Controverses,”"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "Doctorate",
+        "Alibrandi,",
+        "Chaugy,"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "Zacchetti,"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "Doctorate"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "Chaugy,",
+        "Minim,"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Chaugy,",
+        "Chaugy,",
+        "Minim,"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "Lullin,",
+        "Ripaille;",
+        "Jannus,",
+        "Brens",
+        "Fauvre,"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "Castagnery",
+        "Blancheville"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "Rofavier,"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "Marot)"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "(inédite).”",
+        "Vivès",
+        "Baudry,"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "Fucher;”"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Carvaranée.",
+        "Etendard",
+        "Camarane.]"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "Doctorate,",
+        "irresolues."
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "fecond”",
+        "tailleurs”",
+        "Staphyl”",
+        "“Sedenegue",
+        "Stapsit,”",
+        "“Seneque",
+        "Staphul”",
+        "“Staphu,”"
+      ],
+      "n": 19
+    },
+    {
+      "block": 66,
+      "words": [
+        "Archada,”",
+        "“Heshushius,”",
+        "Zosime,”",
+        "Zuingle,”",
+        "“Ochin.”",
+        "patriarche,”",
+        "“paterneche,”",
+        "“Cochin”"
+      ],
+      "n": 11
+    },
+    {
+      "block": 68,
+      "words": [
+        "forme",
+        "Vivès",
+        "fermeté.",
+        "Fabrian"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "Virne",
+        "Cecine.",
+        "Cochin.]"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "charisma"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "atan:"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "UVic:;;:"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "autog.]"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "intrinseco.",
+        "receptum,"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "peccavi,"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "intrinseco,"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "sanctijication."
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "extraordinaries,",
+        "extraordinaries"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "(sarbacane)"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "Gicolampadius,",
+        "Aerius"
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "Extraordinaries"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "Paciomontanus",
+        "Brandratus,",
+        "Brentius,",
+        "Brentius"
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "Buzi."
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "Querela",
+        "Lutherii,"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "Zwingle",
+        "Carlostadt,",
+        "scelestos"
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "aternum"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "Zwingle,",
+        "Musculus"
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "Arnobii",
+        "(Junioris),"
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "spiritualise"
+      ]
+    },
+    {
+      "block": 310,
+      "words": [
+        "Cyp."
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "resuscitator"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "porportion;"
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "Giddaba."
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "lealty",
+        "Brentius,",
+        "Pacimontanus?"
+      ]
+    },
+    {
+      "block": 350,
+      "words": [
+        "Castalio:*"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "Pepusians,"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "Feuardent",
+        "Controv."
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "Wicliff"
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "sch."
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "Gangra"
+      ]
+    },
+    {
+      "block": 360,
+      "words": [
+        "Aerius,"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "eundem."
+      ]
+    },
+    {
+      "block": 362,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "Antidoto,"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "Xenaias"
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "Impatibilis.",
+        "Burdigalenses"
+      ]
+    },
+    {
+      "block": 385,
+      "words": [
+        "ministeriel."
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "Sibolleth,",
+        "scin",
+        "janin",
+        "semol,"
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "Quinisext),",
+        "Alibrandi"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "Neufchastel,",
+        "Olivetanus,"
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "Olivetanus."
+      ]
+    },
+    {
+      "block": 424,
+      "words": [
+        "Synopsi,"
+      ]
+    },
+    {
+      "block": 447,
+      "words": [
+        "Castalio"
+      ]
+    },
+    {
+      "block": 448,
+      "words": [
+        "sera",
+        "respandue"
+      ]
+    },
+    {
+      "block": 462,
+      "words": [
+        "Prisc.),"
+      ]
+    },
+    {
+      "block": 465,
+      "words": [
+        "prologis",
+        "sera",
+        "respandue"
+      ]
+    },
+    {
+      "block": 472,
+      "words": [
+        "Mercerus,",
+        "Castalio,"
+      ]
+    },
+    {
+      "block": 473,
+      "words": [
+        "Titelman,",
+        "Bellarminus"
+      ]
+    },
+    {
+      "block": 474,
+      "words": [
+        "Euch."
+      ]
+    },
+    {
+      "block": 476,
+      "words": [
+        "cecy",
+        "cy"
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "Pontificali",
+        "Damasi.",
+        "hosianna",
+        "Syraic,"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "houppé",
+        "ferré),"
+      ]
+    },
+    {
+      "block": 492,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 493,
+      "words": [
+        "dogmata:”"
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "Marot",
+        "witling"
+      ]
+    },
+    {
+      "block": 507,
+      "words": [
+        "Marot",
+        "Questionless",
+        "Marot.",
+        "eversions"
+      ]
+    },
+    {
+      "block": 509,
+      "words": [
+        "Marot",
+        "(cantiques)"
+      ]
+    },
+    {
+      "block": 518,
+      "words": [
+        "Ennequin,"
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "(confessionem)"
+      ]
+    },
+    {
+      "block": 534,
+      "words": [
+        "Querelle",
+        "Allemand,"
+      ]
+    },
+    {
+      "block": 543,
+      "words": [
+        "evangelise"
+      ]
+    },
+    {
+      "block": 544,
+      "words": [
+        "Chytreum,",
+        "Eugraphium"
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "trusteeship?"
+      ]
+    },
+    {
+      "block": 561,
+      "words": [
+        "Eckius,"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "Zuing."
+      ]
+    },
+    {
+      "block": 603,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 604,
+      "words": [
+        "concordid",
+        "Preau,"
+      ]
+    },
+    {
+      "block": 606,
+      "words": [
+        "Malbron,",
+        "Montbeliard,",
+        "Heshusius",
+        "Brenz",
+        "Bullinger.",
+        "Ratisbonne,",
+        "Wicliff,",
+        "Gicolampadius,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 623,
+      "words": [
+        "Heng."
+      ]
+    },
+    {
+      "block": 631,
+      "words": [
+        "Albukerque,"
+      ]
+    },
+    {
+      "block": 632,
+      "words": [
+        "Berzée,"
+      ]
+    },
+    {
+      "block": 634,
+      "words": [
+        "Meliapor",
+        "Cochin"
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "Belmont,",
+        "bailiwick",
+        "Baulme",
+        "Mondovi,"
+      ]
+    },
+    {
+      "block": 638,
+      "words": [
+        "Baalites"
+      ]
+    },
+    {
+      "block": 641,
+      "words": [
+        "Bolsec."
+      ]
+    },
+    {
+      "block": 642,
+      "words": [
+        "Præsc."
+      ]
+    },
+    {
+      "block": 655,
+      "words": [
+        "Berzée"
+      ]
+    },
+    {
+      "block": 667,
+      "words": [
+        "Jessenes,",
+        "Jessenes",
+        "Tolosians,"
+      ]
+    },
+    {
+      "block": 668,
+      "words": [
+        "Contemplativa",
+        "supplicium"
+      ]
+    },
+    {
+      "block": 669,
+      "words": [
+        "Politian,"
+      ]
+    },
+    {
+      "block": 676,
+      "words": [
+        "Chartreux,",
+        "Malays,"
+      ]
+    },
+    {
+      "block": 683,
+      "words": [
+        "Ubiquitarians,"
+      ]
+    },
+    {
+      "block": 686,
+      "words": [
+        "Consubstantiators",
+        "Chymists,"
+      ]
+    },
+    {
+      "block": 693,
+      "words": [
+        "Preese,"
+      ]
+    },
+    {
+      "block": 697,
+      "words": [
+        "Zwingle"
+      ]
+    },
+    {
+      "block": 703,
+      "words": [
+        "Magdebourg,"
+      ]
+    },
+    {
+      "block": 704,
+      "words": [
+        "Hermog.,"
+      ]
+    },
+    {
+      "block": 713,
+      "words": [
+        "Transylvania,"
+      ]
+    },
+    {
+      "block": 717,
+      "words": [
+        "Brentians,"
+      ]
+    },
+    {
+      "block": 725,
+      "words": [
+        "Capistran;"
+      ]
+    },
+    {
+      "block": 727,
+      "words": [
+        "Henrye"
+      ]
+    },
+    {
+      "block": 736,
+      "words": [
+        "irrefragably"
+      ]
+    },
+    {
+      "block": 738,
+      "words": [
+        "Lucentius,"
+      ]
+    },
+    {
+      "block": 742,
+      "words": [
+        "Solit."
+      ]
+    },
+    {
+      "block": 750,
+      "words": [
+        "Paschasinus",
+        "Lucentius,"
+      ]
+    },
+    {
+      "block": 760,
+      "words": [
+        "cccy"
+      ]
+    },
+    {
+      "block": 768,
+      "words": [
+        "debebit",
+        "intolerabilem",
+        "ardorem",
+        "æstum",
+        "liberare?"
+      ]
+    },
+    {
+      "block": 772,
+      "words": [
+        "Zwingle",
+        "Brentius"
+      ]
+    },
+    {
+      "block": 774,
+      "words": [
+        "(consubstantialem)",
+        "Ochin"
+      ]
+    },
+    {
+      "block": 805,
+      "words": [
+        "saxum,",
+        "saxum;"
+      ]
+    },
+    {
+      "block": 829,
+      "words": [
+        "ak"
+      ]
+    },
+    {
+      "block": 830,
+      "words": [
+        "primacie."
+      ]
+    },
+    {
+      "block": 836,
+      "words": [
+        "inl"
+      ]
+    },
+    {
+      "block": 840,
+      "words": [
+        "ws"
+      ]
+    },
+    {
+      "block": 841,
+      "words": [
+        "Jubaianum."
+      ]
+    },
+    {
+      "block": 847,
+      "words": [
+        "Joannah);"
+      ]
+    },
+    {
+      "block": 851,
+      "words": [
+        "ao]"
+      ]
+    },
+    {
+      "block": 860,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 865,
+      "words": [
+        "Chananeus,"
+      ]
+    },
+    {
+      "block": 869,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 871,
+      "words": [
+        "eee",
+        "ee"
+      ]
+    },
+    {
+      "block": 895,
+      "words": [
+        "farmstead"
+      ]
+    },
+    {
+      "block": 908,
+      "words": [
+        "Anat."
+      ]
+    },
+    {
+      "block": 912,
+      "words": [
+        "Peen.",
+        "Judic.",
+        "Eugen.)."
+      ]
+    },
+    {
+      "block": 920,
+      "words": [
+        "(forme)"
+      ]
+    },
+    {
+      "block": 940,
+      "words": [
+        "Sch"
+      ]
+    },
+    {
+      "block": 946,
+      "words": [
+        "vicarship:"
+      ]
+    },
+    {
+      "block": 952,
+      "words": [
+        "Chronico."
+      ]
+    },
+    {
+      "block": 953,
+      "words": [
+        "Thraseas,"
+      ]
+    },
+    {
+      "block": 970,
+      "words": [
+        "Cyp."
+      ]
+    },
+    {
+      "block": 971,
+      "words": [
+        "Ghivches",
+        "mh:"
+      ]
+    },
+    {
+      "block": 972,
+      "words": [
+        "[lin."
+      ]
+    },
+    {
+      "block": 973,
+      "words": [
+        "Voc.",
+        "ee",
+        "Chal.;"
+      ]
+    },
+    {
+      "block": 974,
+      "words": [
+        "Teen",
+        "gs",
+        "Justinianus"
+      ]
+    },
+    {
+      "block": 976,
+      "words": [
+        "Gelasio."
+      ]
+    },
+    {
+      "block": 977,
+      "words": [
+        "inscriptione.",
+        "noone",
+        "Sinuessana"
+      ]
+    },
+    {
+      "block": 978,
+      "words": [
+        "Milev."
+      ]
+    },
+    {
+      "block": 980,
+      "words": [
+        "Cyp.",
+        "iifeseed",
+        "GonidiChatet"
+      ]
+    },
+    {
+      "block": 983,
+      "words": [
+        "Theodos."
+      ]
+    },
+    {
+      "block": 987,
+      "words": [
+        "Oy."
+      ]
+    },
+    {
+      "block": 997,
+      "words": [
+        "Fabrian"
+      ]
+    },
+    {
+      "block": 998,
+      "words": [
+        "Papos",
+        "aviasque",
+        "trementes",
+        "anteferunt"
+      ]
+    },
+    {
+      "block": 1000,
+      "words": [
+        "nep."
+      ]
+    },
+    {
+      "block": 1001,
+      "words": [
+        "Zarbensem."
+      ]
+    },
+    {
+      "block": 1013,
+      "words": [
+        "Urim",
+        "Thummim,",
+        "Urim",
+        "Thummim"
+      ]
+    },
+    {
+      "block": 1014,
+      "words": [
+        "Vatablus",
+        "Eugubium,",
+        "Urim",
+        "Thummim"
+      ]
+    },
+    {
+      "block": 1016,
+      "words": [
+        "(principalem)"
+      ]
+    },
+    {
+      "block": 1017,
+      "words": [
+        "ft"
+      ]
+    },
+    {
+      "block": 1018,
+      "words": [
+        "Busæus."
+      ]
+    },
+    {
+      "block": 1019,
+      "words": [
+        "excessu"
+      ]
+    },
+    {
+      "block": 1020,
+      "words": [
+        "Cochlæus:"
+      ]
+    },
+    {
+      "block": 1026,
+      "words": [
+        "Urim",
+        "Thummim,",
+        "ee",
+        "ee",
+        "ee",
+        "cathedram,"
+      ]
+    },
+    {
+      "block": 1029,
+      "words": [
+        "Urim",
+        "Thummim"
+      ]
+    },
+    {
+      "block": 1032,
+      "words": [
+        "Sadolet,",
+        "bullæ",
+        "sepulturam",
+        "compulsari",
+        "crepitibus"
+      ]
+    },
+    {
+      "block": 1033,
+      "words": [
+        "Zwingle,",
+        "Apostlic"
+      ]
+    },
+    {
+      "block": 1034,
+      "words": [
+        "cathedram,"
+      ]
+    },
+    {
+      "block": 1044,
+      "words": [
+        "scholastiques."
+      ]
+    },
+    {
+      "block": 1057,
+      "words": [
+        "ee",
+        "ee"
+      ]
+    },
+    {
+      "block": 1060,
+      "words": [
+        "Nozianzen,"
+      ]
+    },
+    {
+      "block": 1062,
+      "words": [
+        "Fussale,"
+      ]
+    },
+    {
+      "block": 1067,
+      "words": [
+        "Gerv."
+      ]
+    },
+    {
+      "block": 1068,
+      "words": [
+        "ampulla"
+      ]
+    },
+    {
+      "block": 1073,
+      "words": [
+        "Protase,"
+      ]
+    },
+    {
+      "block": 1075,
+      "words": [
+        "Bouchet",
+        "Protase"
+      ]
+    },
+    {
+      "block": 1076,
+      "words": [
+        "Hilarii"
+      ]
+    },
+    {
+      "block": 1096,
+      "words": [
+        "Wittenberg"
+      ]
+    },
+    {
+      "block": 1097,
+      "words": [
+        "Zwingle,"
+      ]
+    },
+    {
+      "block": 1098,
+      "words": [
+        "arbitr.",
+        "Operat"
+      ]
+    },
+    {
+      "block": 1099,
+      "words": [
+        "Cochl.,"
+      ]
+    },
+    {
+      "block": 1102,
+      "words": [
+        "Zwingle,",
+        "(ministrot),"
+      ]
+    },
+    {
+      "block": 1103,
+      "words": [
+        "Zw.",
+        "Calv.",
+        "Calv."
+      ]
+    },
+    {
+      "block": 1109,
+      "words": [
+        "metonymies?"
+      ]
+    },
+    {
+      "block": 1111,
+      "words": [
+        "illimitability"
+      ]
+    },
+    {
+      "block": 1114,
+      "words": [
+        "anomologyt"
+      ]
+    },
+    {
+      "block": 1116,
+      "words": [
+        "Avouwodoyia,"
+      ]
+    },
+    {
+      "block": 1119,
+      "words": [
+        "Ecclesiastique)"
+      ]
+    },
+    {
+      "block": 1128,
+      "words": [
+        "(connivence)"
+      ]
+    },
+    {
+      "block": 1131,
+      "words": [
+        "farinaceous"
+      ]
+    },
+    {
+      "block": 1140,
+      "words": [
+        "ageee."
+      ]
+    },
+    {
+      "block": 1148,
+      "words": [
+        "Zwingle"
+      ]
+    },
+    {
+      "block": 1152,
+      "words": [
+        "consecratory"
+      ]
+    },
+    {
+      "block": 1153,
+      "words": [
+        "Calv."
+      ]
+    },
+    {
+      "block": 1163,
+      "words": [
+        "anabaptism."
+      ]
+    },
+    {
+      "block": 1165,
+      "words": [
+        "consecratory",
+        "Mek:"
+      ]
+    },
+    {
+      "block": 1167,
+      "words": [
+        "eucharista"
+      ]
+    },
+    {
+      "block": 1178,
+      "words": [
+        "Calv."
+      ]
+    },
+    {
+      "block": 1180,
+      "words": [
+        "Questionless"
+      ]
+    },
+    {
+      "block": 1182,
+      "words": [
+        "Resalutatis",
+        "manuque",
+        "benedicens."
+      ]
+    },
+    {
+      "block": 1183,
+      "words": [
+        "rogabo",
+        "impetrabo"
+      ]
+    },
+    {
+      "block": 1184,
+      "words": [
+        "Cochleus",
+        "prosterno",
+        "humillime."
+      ]
+    },
+    {
+      "block": 1197,
+      "words": [
+        "Aerius,",
+        "Petrobusians,",
+        "Petrobusians",
+        "Guidon",
+        "Zwingle,",
+        "disputatione",
+        "Lipsicd,",
+        "Abrogandd"
+      ]
+    },
+    {
+      "block": 1210,
+      "words": [
+        "gation,"
+      ]
+    },
+    {
+      "block": 1215,
+      "words": [
+        "Corripi;"
+      ]
+    },
+    {
+      "block": 1216,
+      "words": [
+        "Ecumenius"
+      ]
+    },
+    {
+      "block": 1224,
+      "words": [
+        "Machabeeus"
+      ]
+    },
+    {
+      "block": 1228,
+      "words": [
+        "questionless,",
+        "Petrobusians."
+      ]
+    },
+    {
+      "block": 1234,
+      "words": [
+        "Petrobusians,"
+      ]
+    },
+    {
+      "block": 1235,
+      "words": [
+        "Humberti)."
+      ]
+    },
+    {
+      "block": 1252,
+      "words": [
+        "Buzæus.",
+        "Aerius,",
+        "Mortins"
+      ]
+    },
+    {
+      "block": 1256,
+      "words": [
+        "(gehenne",
+        "gehenna"
+      ]
+    }
+  ],
+  "corrections": 49,
+  "correctionList": [
+    {
+      "ocr": "shght",
+      "reading": "slight"
+    },
+    {
+      "ocr": "chiet",
+      "reading": "chief"
+    },
+    {
+      "ocr": "fantaisies",
+      "reading": "fantasies"
+    },
+    {
+      "ocr": "iAST",
+      "reading": "lAST"
+    },
+    {
+      "ocr": "Seripture",
+      "reading": "Scripture"
+    },
+    {
+      "ocr": "Chureh",
+      "reading": "Church"
+    },
+    {
+      "ocr": "anthority",
+      "reading": "authority"
+    },
+    {
+      "ocr": "anes",
+      "reading": "aries"
+    },
+    {
+      "ocr": "whieh",
+      "reading": "which"
+    },
+    {
+      "ocr": "recelve",
+      "reading": "receive"
+    },
+    {
+      "ocr": "xiil",
+      "reading": "xiii"
+    },
+    {
+      "ocr": "exviii",
+      "reading": "cxviii"
+    },
+    {
+      "ocr": "xlvu",
+      "reading": "xlvii"
+    },
+    {
+      "ocr": "Ecel",
+      "reading": "Eccl"
+    },
+    {
+      "ocr": "Jnstit",
+      "reading": "Justit"
+    },
+    {
+      "ocr": "apphed",
+      "reading": "applied"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "interlor",
+      "reading": "interior"
+    },
+    {
+      "ocr": "recelve",
+      "reading": "receive"
+    },
+    {
+      "ocr": "exeept",
+      "reading": "except"
+    },
+    {
+      "ocr": "Seripture",
+      "reading": "Scripture"
+    },
+    {
+      "ocr": "Seripture",
+      "reading": "Scripture"
+    },
+    {
+      "ocr": "Johu",
+      "reading": "John"
+    },
+    {
+      "ocr": "Deeem",
+      "reading": "Decem"
+    },
+    {
+      "ocr": "lawtul",
+      "reading": "lawful"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "beginuing",
+      "reading": "beginning"
+    },
+    {
+      "ocr": "inhahitants",
+      "reading": "inhabitants"
+    },
+    {
+      "ocr": "lxxvili",
+      "reading": "lxxviii"
+    },
+    {
+      "ocr": "vili",
+      "reading": "viii"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "Lerius",
+      "reading": "Lerins"
+    },
+    {
+      "ocr": "ilie",
+      "reading": "ille"
+    },
+    {
+      "ocr": "Epise",
+      "reading": "Episc"
+    },
+    {
+      "ocr": "Epise",
+      "reading": "Episc"
+    },
+    {
+      "ocr": "Epise",
+      "reading": "Episc"
+    },
+    {
+      "ocr": "Viear",
+      "reading": "Vicar"
+    },
+    {
+      "ocr": "xxvili",
+      "reading": "xxviii"
+    },
+    {
+      "ocr": "heutenant",
+      "reading": "lieutenant"
+    },
+    {
+      "ocr": "xvili",
+      "reading": "xviii"
+    },
+    {
+      "ocr": "Prot",
+      "reading": "Prof"
+    },
+    {
+      "ocr": "Seripture",
+      "reading": "Scripture"
+    },
+    {
+      "ocr": "Paut",
+      "reading": "Pant"
+    },
+    {
+      "ocr": "wiil",
+      "reading": "will"
+    },
+    {
+      "ocr": "exviii",
+      "reading": "cxviii"
+    },
+    {
+      "ocr": "hving",
+      "reading": "living"
+    },
+    {
+      "ocr": "tull",
+      "reading": "full"
+    },
+    {
+      "ocr": "uuder",
+      "reading": "under"
+    },
+    {
+      "ocr": "piayers",
+      "reading": "players"
+    }
+  ],
+  "text": "data/texts/ia-libraryofstfranc03fran_0.txt",
+  "sha256": "f9f17a2113251cb9bccdf472d6935ff165968b8d1937fc85735e551254fec9b0",
+  "checked": "2026-12-21",
+  "handFixes": [
+    {
+      "leaf": 4,
+      "page": null,
+      "ocr": "“ouRY CF PRINC OES",
+      "reading": "CF PRINC OES"
+    },
+    {
+      "leaf": 16,
+      "page": null,
+      "ocr": "version, for the whole. Vivés in 1858 and Migne in",
+      "reading": "version, for the whole. Vivès in 1858 and Migne in"
+    },
+    {
+      "leaf": 26,
+      "page": null,
+      "ocr": "edition of this part in 1833, but Vivés and Migne have",
+      "reading": "edition of this part in 1833, but Vivès and Migne have"
+    },
+    {
+      "leaf": 34,
+      "page": null,
+      "ocr": "V.—That the invisible einiteh han which the ene atan:",
+      "reading": "V.—That the invisible church from which the ene atan:"
+    },
+    {
+      "leaf": 34,
+      "page": null,
+      "ocr": "VIII.—Answer to the objections of those hn w foul Wm",
+      "reading": "VIII.—Answer to the objections of those w foul Wm"
+    },
+    {
+      "leaf": 38,
+      "page": null,
+      "ocr": "XLY.] ; : marae SEa Raab Lee",
+      "reading": "XLY.] ; : SEa Raab Lee"
+    },
+    {
+      "leaf": 46,
+      "page": null,
+      "ocr": "passive scandals ab extrinseco, others ab wntrinseco. For",
+      "reading": "passive scandals ab extrinseco, others ab intrinseco. For"
+    },
+    {
+      "leaf": 47,
+      "page": null,
+      "ocr": "acceptum, taken, the third receptwm, received. The",
+      "reading": "acceptum, taken, the third receptum, received. The"
+    },
+    {
+      "leaf": 70,
+      "page": null,
+      "ocr": "book entitled Querela Lutherw, or the prediction he",
+      "reading": "book entitled Querela Lutherii, or the prediction he"
+    },
+    {
+      "leaf": 100,
+      "page": null,
+      "ocr": "Sin PCL, Sii2 + S. 79 m Cant.",
+      "reading": "Sin PCL, S. 2. + S. 79 m Cant."
+    },
+    {
+      "leaf": 120,
+      "page": null,
+      "ocr": "§ Apud Theodoret. Dial. 3, called Jmpatebilis.",
+      "reading": "§ Apud Theodoret. Dial. 3, called Impatibilis."
+    },
+    {
+      "leaf": 135,
+      "page": null,
+      "ocr": "The Saint’s. words are well defended by Alibrandiin the processus,",
+      "reading": "The Saint’s. words are well defended by Alibrandi in the processus,"
+    },
+    {
+      "leaf": 151,
+      "page": null,
+      "ocr": "* Contra Ep. Fund, v. _ + Serm. de Temp. exci.",
+      "reading": "* Contra Ep. Fund, v. _ + Serm. de Temp. cxci."
+    },
+    {
+      "leaf": 162,
+      "page": null,
+      "ocr": "def. de Huch. p. 3°, p. 692) cites 1 Cor. x. 3, and",
+      "reading": "def. de Euch. p. 3°, p. 692) cites 1 Cor. x. 3, and"
+    },
+    {
+      "leaf": 177,
+      "page": null,
+      "ocr": "understood of hymns (cantigues) as much as of the",
+      "reading": "understood of hymns (cantiques) as much as of the"
+    },
+    {
+      "leaf": 187,
+      "page": null,
+      "ocr": "Christian doctrine is not called Hugraphium [good writings], but",
+      "reading": "Christian doctrine is not called Eugraphium [good writings], but"
+    },
+    {
+      "leaf": 190,
+      "page": null,
+      "ocr": "the kung to hear thee... O that they would make me",
+      "reading": "the king to hear thee... O that they would make me"
+    },
+    {
+      "leaf": 208,
+      "page": null,
+      "ocr": "* Note the pronoun hane. + Geneva, [Tr.]",
+      "reading": "* Note the pronoun hanc. + Geneva, [Tr.]"
+    },
+    {
+      "leaf": 220,
+      "page": null,
+      "ocr": "*. gCor. Heng.",
+      "reading": "*. 1 Cor. Heng."
+    },
+    {
+      "leaf": 226,
+      "page": null,
+      "ocr": "* De Preesc, xxx.",
+      "reading": "* De Præsc. xxx."
+    },
+    {
+      "leaf": 234,
+      "page": null,
+      "ocr": "is not come to be ministered unto but to mimster.... I",
+      "reading": "is not come to be ministered unto but to minister. . . . I"
+    },
+    {
+      "leaf": 249,
+      "page": null,
+      "ocr": "* Adv. Hermog,, c. i.",
+      "reading": "* Adv. Hermog., c. i."
+    },
+    {
+      "leaf": 266,
+      "page": null,
+      "ocr": "cccy Lad Ipc at RM A + Acts xx. 28. + Eph. iv. 14.",
+      "reading": "cccy Lad Tim. at RM A + Acts xx. 28. + Eph. iv. 14."
+    },
+    {
+      "leaf": 269,
+      "page": null,
+      "ocr": "intolerabilem ardorem et estum amoris illiciti sustinere,",
+      "reading": "intolerabilem ardorem et æstum amoris illiciti sustinere,"
+    },
+    {
+      "leaf": 278,
+      "page": null,
+      "ocr": "* Gen. xvii. 5. Telbs xxi. 28.",
+      "reading": "* Gen. xvii. 5. Ib. xxi. 28."
+    },
+    {
+      "leaf": 332,
+      "page": null,
+      "ocr": "Erasmij.",
+      "reading": "Erasmi]."
+    },
+    {
+      "leaf": 332,
+      "page": null,
+      "ocr": "Head of the pastoral honour . . Prosper de Zngratis [lin. 40].",
+      "reading": "Head of the pastoral honour . . Prosper de Ingratis [lin. 40]."
+    },
+    {
+      "leaf": 335,
+      "page": null,
+      "ocr": "xa",
+      "reading": ""
+    },
+    {
+      "leaf": 344,
+      "page": null,
+      "ocr": "which they have been given in full by Buszus,",
+      "reading": "which they have been given in full by Busæus."
+    },
+    {
+      "leaf": 345,
+      "page": null,
+      "ocr": "tion in this your father. Look at him in Cochleus:",
+      "reading": "tion in this your father. Look at him in Cochlæus:"
+    },
+    {
+      "leaf": 347,
+      "page": null,
+      "ocr": "the Urim and Zhummim, doctrine and truth. And",
+      "reading": "the Urim and Thummim, doctrine and truth. And"
+    },
+    {
+      "leaf": 349,
+      "page": null,
+      "ocr": "decessors, considers the Urim and Thuwmmim of the",
+      "reading": "decessors, considers the Urim and Thummim of the"
+    },
+    {
+      "leaf": 351,
+      "page": null,
+      "ocr": "bulle hujus minas, istud: qui pre mins moritur ad",
+      "reading": "bullæ hujus minas, istud: qui pre mins moritur ad"
+    },
+    {
+      "leaf": 381,
+      "page": null,
+      "ocr": "the Church (sentiment Eeclesiastique) rule of our faith.",
+      "reading": "the Church (sentiment Ecclesiastique) rule of our faith."
+    },
+    {
+      "leaf": 394,
+      "page": null,
+      "ocr": "Sage: Bie y dias to TA OOP, xiy 23.",
+      "reading": "Sage: ii. y dias to TA OOP, xi. 23."
+    },
+    {
+      "leaf": 404,
+      "page": null,
+      "ocr": "possum humaillome.",
+      "reading": "possum humillime."
+    },
+    {
+      "leaf": 432,
+      "page": null,
+      "ocr": "Buzeus. Certainly, however, Calvin spares us this",
+      "reading": "Buzæus. Certainly, however, Calvin spares us this"
+    },
+    {
+      "leaf": 159,
+      "page": null,
+      "ocr": "the Greek text (To Urep vuov éexxuvopuevov) clearly",
+      "reading": "the Greek text (το ὑπερ ὑμῶν, ἐκχυνόμενον) clearly"
+    },
+    {
+      "leaf": 202,
+      "page": null,
+      "ocr": "Ataxdnows. Whence the word Church belongs pro-",
+      "reading": "Διακλήσις. Whence the word Church belongs pro-"
+    },
+    {
+      "leaf": 238,
+      "page": null,
+      "ocr": "* Movdxor from udvos, one or single. [Tr.]",
+      "reading": "* Μονάχοι from μόνος, one or single. [Tr.]"
+    },
+    {
+      "leaf": 271,
+      "page": null,
+      "ocr": "how is it that that word opoovcvoy (consubstantialem)",
+      "reading": "how is it that that word ὁμοούσιον (consubstantialem)"
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "PART I.",
+      "reading": "PART I."
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "Mission",
+      "reading": "Mission"
+    },
+    {
+      "leaf": 123,
+      "page": null,
+      "ocr": "PART AR",
+      "reading": "PART II."
+    },
+    {
+      "leaf": 123,
+      "page": null,
+      "ocr": "The Rule of Faith.",
+      "reading": "The Rule of Faith."
+    },
+    {
+      "leaf": 386,
+      "page": null,
+      "ocr": "Jeo datl id Ee",
+      "reading": "PART III."
+    },
+    {
+      "leaf": 386,
+      "page": null,
+      "ocr": "Church Doctrines and institutions,",
+      "reading": "Church Doctrines and Institutions."
+    },
+    {
+      "leaf": 128,
+      "page": null,
+      "ocr": "ARTICLE I.",
+      "reading": "ARTICLE I."
+    },
+    {
+      "leaf": 128,
+      "page": null,
+      "ocr": "HOLY SCRIPTURE: FIRST RULE OF FAITH.",
+      "reading": "HOLY SCRIPTURE: FIRST RULE OF FAITH. THAT THE PRETENDED REFORMERS HAVE VIOLATED HOLY SCRIPTURE, THE FIRST RULE OF OUR FAITH."
+    },
+    {
+      "leaf": 128,
+      "page": null,
+      "ocr": "THAT THE PRETENDED REFORMERS HAVE VIOLATED",
+      "reading": ""
+    },
+    {
+      "leaf": 183,
+      "page": null,
+      "ocr": "ARTICLE II.",
+      "reading": "ARTICLE II."
+    },
+    {
+      "leaf": 183,
+      "page": null,
+      "ocr": "THAT THE CHURCH OF THE PRETENDERS HAS",
+      "reading": "THAT THE CHURCH OF THE PRETENDERS HAS VIOLATED THE APOSTOLIC TRADITIONS, THE SECOND RULE OF OUR FAITH."
+    },
+    {
+      "leaf": 183,
+      "page": null,
+      "ocr": "VIOLATED THE APOSTOLIC TRADITIONS, THE",
+      "reading": ""
+    },
+    {
+      "leaf": 183,
+      "page": null,
+      "ocr": "SECOND RULE OF OUR FAITH.",
+      "reading": ""
+    },
+    {
+      "leaf": 190,
+      "page": null,
+      "ocr": "ARTICLE III.",
+      "reading": "ARTICLE III."
+    },
+    {
+      "leaf": 190,
+      "page": null,
+      "ocr": "THE CHURCH: THIRD RULE OF FAITH. HOW THE",
+      "reading": "THE CHURCH: THIRD RULE OF FAITH. HOW THE MINISTERS HAVE VIOLATED THE AUTHORITY OF THE CHURCH, THE THIRD RULE OF OUR FAITH."
+    },
+    {
+      "leaf": 190,
+      "page": null,
+      "ocr": "MINISTERS HAVE VIOLATED THE AUTHORITY",
+      "reading": ""
+    },
+    {
+      "leaf": 190,
+      "page": null,
+      "ocr": "OF THE CHURCH, THE THIRD RULE OF OUR",
+      "reading": ""
+    },
+    {
+      "leaf": 190,
+      "page": null,
+      "ocr": "FAITH.",
+      "reading": ""
+    },
+    {
+      "leaf": 258,
+      "page": null,
+      "ocr": "ARTICLE IV.",
+      "reading": "ARTICLE IV."
+    },
+    {
+      "leaf": 258,
+      "page": null,
+      "ocr": "THAT THE MINISTERS HAVE VIOLATED THE",
+      "reading": "THAT THE MINISTERS HAVE VIOLATED THE AUTHORITY OF COUNCILS, THE FOURTH RULE OF OUR FAITH."
+    },
+    {
+      "leaf": 258,
+      "page": null,
+      "ocr": "AUTHORITY OF COUNCILS, THE FOURTH RULE",
+      "reading": ""
+    },
+    {
+      "leaf": 258,
+      "page": null,
+      "ocr": "OF OUR FAITH.",
+      "reading": ""
+    },
+    {
+      "leaf": 275,
+      "page": null,
+      "ocr": "ARTICLE V.",
+      "reading": "ARTICLE V."
+    },
+    {
+      "leaf": 275,
+      "page": null,
+      "ocr": "THAT THE MINISTERS HAVE VIOLATED THE",
+      "reading": "THAT THE MINISTERS HAVE VIOLATED THE AUTHORITY OF THE ANCIENT FATHERS OF THE CHURCH, FIFTH RULE OF OUR FAITH."
+    },
+    {
+      "leaf": 275,
+      "page": null,
+      "ocr": "AUTHORITY OF THE ANCIENT FATHERS OF",
+      "reading": ""
+    },
+    {
+      "leaf": 275,
+      "page": null,
+      "ocr": "THE CHURCH, FIFTH RULE OF OUR FAITH.",
+      "reading": ""
+    },
+    {
+      "leaf": 278,
+      "page": null,
+      "ocr": "ARTICLE VI.",
+      "reading": "ARTICLE VI."
+    },
+    {
+      "leaf": 278,
+      "page": null,
+      "ocr": "THE AUTHORITY OF THE POPE, THE SIXTH",
+      "reading": "THE AUTHORITY OF THE POPE, THE SIXTH RULE OF OUR FAITH."
+    },
+    {
+      "leaf": 278,
+      "page": null,
+      "ocr": "RULE OF OUR FAITH.",
+      "reading": ""
+    },
+    {
+      "leaf": 353,
+      "page": null,
+      "ocr": "ARTICLE VII.",
+      "reading": "ARTICLE VII."
+    },
+    {
+      "leaf": 353,
+      "page": null,
+      "ocr": "MIRACLES: THE SEVENTH RULE OF FAITH.\"",
+      "reading": "MIRACLES: THE SEVENTH RULE OF FAITH.\""
+    },
+    {
+      "leaf": 367,
+      "page": null,
+      "ocr": "ARTICLE VIII.",
+      "reading": "ARTICLE VIII."
+    },
+    {
+      "leaf": 367,
+      "page": null,
+      "ocr": "HARMONY OF FAITH AND REASON, HIGHTH",
+      "reading": "HARMONY OF FAITH AND REASON, HIGHTH RULE OF FAITH."
+    },
+    {
+      "leaf": 367,
+      "page": null,
+      "ocr": "RULE OF FAITH.",
+      "reading": ""
+    },
+    {
+      "leaf": 390,
+      "page": null,
+      "ocr": "ARTICLE I.",
+      "reading": "ARTICLE I."
+    },
+    {
+      "leaf": 390,
+      "page": null,
+      "ocr": "OF THE SACRAMENTS.",
+      "reading": "OF THE SACRAMENTS."
+    },
+    {
+      "leaf": 128,
+      "page": null,
+      "ocr": "HOLY SCRIPTURE, THE FIRST RULE OF OUR FAITH.",
+      "reading": ""
+    },
+    {
+      "leaf": 404,
+      "page": null,
+      "ocr": "ARLE EBLE,",
+      "reading": "ARTICLE II."
+    },
+    {
+      "leaf": 404,
+      "page": null,
+      "ocr": "PURGATORY.",
+      "reading": "PURGATORY."
+    }
+  ],
+  "verifiedWords": [
+    "πετρος"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 124154,
+    "unknown": 375,
+    "readRate": 0.997,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 13810,
+      "tesseract": 391
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 192
+      },
+      "completeness": {
+        "ocr2Words": 123416,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "outputWords": 124154,
+        "ratio": 1.006,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 124138,
+        "unread": 375,
+        "readRate": 0.997
+      },
+      "grc": {
+        "words": 16,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 124063,
+        "unread": 374,
+        "readByList": 0,
+        "readRate": 0.997
+      },
+      "la": {
+        "name": "Latin",
+        "words": 48,
+        "unread": 1,
+        "readByList": 3,
+        "readRate": 0.9792
+      },
+      "fr": {
+        "name": "French",
+        "words": 27,
+        "unread": 0,
+        "readByList": 5,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      4,
+      434
+    ],
+    "omitted": [],
+    "handFixes": 80,
+    "verifiedWords": 1,
+    "foreignWords": {},
+    "measured": "2026-12-21"
+  }
+}

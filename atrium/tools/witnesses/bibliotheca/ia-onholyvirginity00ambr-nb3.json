@@ -1,0 +1,511 @@
+{
+  "id": "ia-onholyvirginity00ambr-nb3",
+  "kind": "ocr-transcription",
+  "title": "ON HOLY VIRGINITY",
+  "author": "Ambrose of Milan",
+  "rights": "Public domain in the USA. First published 1843; the scanned printing is of 1843.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "onholyvirginity00ambr",
+      "url": "https://archive.org/details/onholyvirginity00ambr",
+      "year": 1843,
+      "publisher": "[n.p.]",
+      "ocr": "onholyvirginity00ambr_djvu.xml",
+      "ocrSha256": "98e3eefdbf159ae2b9213127b7560d7239042b81bec03964d1bddea5bc53c10f",
+      "leaves": [
+        8,
+        119
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2861,
+          "tesseract": 146
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 18 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (146 of 3007 lines).",
+  "words": 24463,
+  "unknownWords": 68,
+  "readRate": 0.9972,
+  "flaggedBlocks": 39,
+  "flagged": [
+    {
+      "block": 25,
+      "words": [
+        "Tingitana.)"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "Syagrius"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "Excessu"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "Casul.]"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "Dongalus,",
+        "Aneminius,"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "Excessu"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "(ineunt.)",
+        "Didym.",
+        "Theodos."
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "Ascholius,"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "Saragoza",
+        "Aquil.",
+        "Athanas."
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "Mansi"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "Portian,"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Bishopf.",
+        "Portian",
+        "Portian",
+        "Portian"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "Cortina."
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "responsorial",
+        "Portian"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "tradendis.",
+        "Thdt.",
+        "Mansi's"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "Botheric,",
+        "Agricolat:",
+        "Fritigil,",
+        "lostf.",
+        "Ambrosiana"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "Mansi",
+        "Thdt."
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "Thdt."
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "Theodos.",
+        "Ponderibus,",
+        "Valentiniani,"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "Theodosii,"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "Vercellae"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "Horontianus."
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "Maffellus",
+        "(faultily)",
+        "Egesippus",
+        "Gallandi.",
+        "Gallandi",
+        "initiandos",
+        "Hieronymum."
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "wombb,"
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "Bolo"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "Y'itainítp."
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "ceeded"
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "laverP"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "penetrateth"
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "resemblest"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "slumberest;"
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "allayeth",
+        "cooleth",
+        "fresheneth",
+        "parch;"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "offf;"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "openedst"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "LifeK"
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "Isaacf;"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "Amminadab",
+        "Amminadab",
+        "Amminadab"
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "fection,"
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "Haseley"
+      ]
+    }
+  ],
+  "corrections": 4,
+  "correctionList": [
+    {
+      "ocr": "herh",
+      "reading": "herb"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "hrought",
+      "reading": "brought"
+    },
+    {
+      "ocr": "curied",
+      "reading": "curled"
+    }
+  ],
+  "text": "data/texts/ia-onholyvirginity00ambr-nb3.txt",
+  "sha256": "61e524a81399fdfa9fb0e61161dfd333d69144896428c7fc9ebd0e07003ffe91",
+  "checked": "2026-12-21",
+  "handFixes": [
+    {
+      "leaf": 41,
+      "page": null,
+      "ocr": "Bolo Virginity neither 1. blamemorthp, nor 2. unscriptural.",
+      "reading": "Bolo Virginity neither 1. blameworthy, nor 2. unscriptural."
+    },
+    {
+      "leaf": 50,
+      "page": null,
+      "ocr": "Borily Chastity without faith and inward purity unprofitable.",
+      "reading": "bodily Chastity without faith and inward purity unprofitable."
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "Holy Virginity neither 1. blamemorthy, nor 2. unscriptural.",
+      "reading": "Holy Virginity neither 1. blameworthy, nor 2. unscriptural."
+    },
+    {
+      "leaf": 63,
+      "page": null,
+      "ocr": "20 ©n %ol2 3?trgmttg.",
+      "reading": "20 ©n %ol2 Virginity."
+    },
+    {
+      "leaf": 88,
+      "page": null,
+      "ocr": "HUoNesiy and confidence needful for the Virgin.",
+      "reading": "Modesty and confidence needful for the Virgin."
+    },
+    {
+      "leaf": 89,
+      "page": null,
+      "ocr": "thou Heaven, He is the way?; füest thou darkness,",
+      "reading": "thou Heaven, He is the way?; Feast thou darkness,"
+    },
+    {
+      "leaf": 115,
+      "page": null,
+      "ocr": "Deacidified using the Bookkeeper process.",
+      "reading": "using the Bookkeeper process."
+    },
+    {
+      "leaf": 115,
+      "page": null,
+      "ocr": "Neutralizing agent: Magnesium Oxide",
+      "reading": "Neutralizing agent: Magnesium"
+    },
+    {
+      "leaf": 115,
+      "page": null,
+      "ocr": "PreservationTechnologies",
+      "reading": ""
+    },
+    {
+      "leaf": 115,
+      "page": null,
+      "ocr": "Cranberry Township, PA 16066",
+      "reading": "Township, PA 16066"
+    },
+    {
+      "leaf": 63,
+      "page": null,
+      "ocr": "CHAP. IX.",
+      "reading": "CHAP. IX."
+    },
+    {
+      "leaf": 63,
+      "page": null,
+      "ocr": "From whom the Virgin must seek Christ—mbat she must",
+      "reading": "From whom the Virgin must seek Christ—what she must be that He may seek her."
+    },
+    {
+      "leaf": 63,
+      "page": null,
+      "ocr": "be that Be map seek Der.",
+      "reading": ""
+    },
+    {
+      "leaf": 65,
+      "page": null,
+      "ocr": "CHAP. X.",
+      "reading": "CHAP. X."
+    },
+    {
+      "leaf": 65,
+      "page": null,
+      "ocr": "Che Virgin must put off the flesh, that Be man seek Der.",
+      "reading": "The Virgin must put off the flesh, that He may seek her."
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "CHAP. XV.",
+      "reading": "CHAP. XV."
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "Her Lord shall guide the affections of the Virgin's soul.",
+      "reading": "Her Lord shall guide the affections of the Virgin's soul."
+    },
+    {
+      "leaf": 88,
+      "page": null,
+      "ocr": "CHAP. XVI.",
+      "reading": "CHAP. XVI."
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 24463,
+    "unknown": 68,
+    "readRate": 0.9972,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2861,
+      "tesseract": 146
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 40
+      },
+      "completeness": {
+        "ocr2Words": 24479,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "outputWords": 24463,
+        "ratio": 0.9993,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 24463,
+        "unread": 68,
+        "readRate": 0.9972
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 24446,
+        "unread": 68,
+        "readByList": 0,
+        "readRate": 0.9972
+      },
+      "la": {
+        "name": "Latin",
+        "words": 17,
+        "unread": 0,
+        "readByList": 2,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      8,
+      119
+    ],
+    "omitted": [],
+    "handFixes": 18,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-21"
+  },
+  "note": "wave 3 #4: 1843 Oxford Library of the Fathers printing; confirm title page"
+}

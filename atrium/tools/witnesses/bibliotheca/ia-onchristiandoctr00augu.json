@@ -1,0 +1,933 @@
+{
+  "id": "ia-onchristiandoctr00augu",
+  "kind": "ocr-transcription",
+  "title": "On Christian doctrine ; The enchiridion",
+  "author": "Augustine of Hippo",
+  "rights": "Public domain in the USA. First published 420; the scanned printing is of 1873.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "onchristiandoctr00augu",
+      "url": "https://archive.org/details/onchristiandoctr00augu",
+      "year": 1873,
+      "publisher": "T. & T. Clark",
+      "ocr": "onchristiandoctr00augu_djvu.xml",
+      "ocrSha256": "3a6d3c0d903504a62a8e9b24912c66beab9371b1f72e8bd66bff91b2d36623f2",
+      "leaves": [
+        186,
+        273
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3095,
+          "tesseract": 305
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 14 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (305 of 3400 lines).",
+  "words": 35699,
+  "unknownWords": 13,
+  "readRate": 0.9996,
+  "flaggedBlocks": 10,
+  "flagged": [
+    {
+      "block": 19,
+      "words": [
+        "evai-",
+        "/3eta,"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "physici;"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "suspectest"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "louse"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "Uterumque",
+        "armato",
+        "milite"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "paratively"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "fructified?"
+      ]
+    },
+    {
+      "block": 297,
+      "words": [
+        "unrighteouness"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "(stipendium)"
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "Ixxvii."
+      ]
+    }
+  ],
+  "corrections": 167,
+  "correctionList": [
+    {
+      "ocr": "wliere",
+      "reading": "where"
+    },
+    {
+      "ocr": "worsliipping",
+      "reading": "worshipping"
+    },
+    {
+      "ocr": "Cuap",
+      "reading": "Chap"
+    },
+    {
+      "ocr": "sliall",
+      "reading": "shall"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "faitli",
+      "reading": "faith"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "faitli",
+      "reading": "faith"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "sliould",
+      "reading": "should"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "mucli",
+      "reading": "much"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "Tliere",
+      "reading": "There"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliese",
+      "reading": "these"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Cuap",
+      "reading": "Chap"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "otlier",
+      "reading": "other"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "miud",
+      "reading": "mind"
+    },
+    {
+      "ocr": "Cuap",
+      "reading": "Chap"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "tlien",
+      "reading": "then"
+    },
+    {
+      "ocr": "tlieft",
+      "reading": "theft"
+    },
+    {
+      "ocr": "ricli",
+      "reading": "rich"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "CuAP",
+      "reading": "ChAP"
+    },
+    {
+      "ocr": "rehellious",
+      "reading": "rebellious"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "cither",
+      "reading": "either"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "cliildren",
+      "reading": "children"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Cuap",
+      "reading": "Chap"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "wiUeth",
+      "reading": "willeth"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlirough",
+      "reading": "through"
+    },
+    {
+      "ocr": "botli",
+      "reading": "both"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "Wliat",
+      "reading": "What"
+    },
+    {
+      "ocr": "motlier",
+      "reading": "mother"
+    },
+    {
+      "ocr": "speakiug",
+      "reading": "speaking"
+    },
+    {
+      "ocr": "Cuap",
+      "reading": "Chap"
+    },
+    {
+      "ocr": "fatlier",
+      "reading": "father"
+    },
+    {
+      "ocr": "fatlier",
+      "reading": "father"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "hirth",
+      "reading": "birth"
+    },
+    {
+      "ocr": "Wlierefore",
+      "reading": "Wherefore"
+    },
+    {
+      "ocr": "rigliteousness",
+      "reading": "righteousness"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "Doet",
+      "reading": "Doct"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "tliough",
+      "reading": "though"
+    },
+    {
+      "ocr": "CuAP",
+      "reading": "ChAP"
+    },
+    {
+      "ocr": "liom",
+      "reading": "hom"
+    },
+    {
+      "ocr": "Clirist",
+      "reading": "Christ"
+    },
+    {
+      "ocr": "miglit",
+      "reading": "might"
+    },
+    {
+      "ocr": "notliing",
+      "reading": "nothing"
+    },
+    {
+      "ocr": "punisli",
+      "reading": "punish"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "CuAP",
+      "reading": "ChAP"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "eartli",
+      "reading": "earth"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Clirist",
+      "reading": "Christ"
+    },
+    {
+      "ocr": "Clirist",
+      "reading": "Christ"
+    },
+    {
+      "ocr": "Gliost",
+      "reading": "Ghost"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "ouglit",
+      "reading": "ought"
+    },
+    {
+      "ocr": "stiU",
+      "reading": "still"
+    },
+    {
+      "ocr": "fellowsliip",
+      "reading": "fellowship"
+    },
+    {
+      "ocr": "dwclleth",
+      "reading": "dwelleth"
+    },
+    {
+      "ocr": "Fatlier",
+      "reading": "Father"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "riglit",
+      "reading": "right"
+    },
+    {
+      "ocr": "liosts",
+      "reading": "hosts"
+    },
+    {
+      "ocr": "tliese",
+      "reading": "these"
+    },
+    {
+      "ocr": "witliin",
+      "reading": "within"
+    },
+    {
+      "ocr": "Tliis",
+      "reading": "This"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "toundation",
+      "reading": "foundation"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "Eccliis",
+      "reading": "Ecclus"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "Cuap",
+      "reading": "Chap"
+    },
+    {
+      "ocr": "alnis",
+      "reading": "alms"
+    },
+    {
+      "ocr": "mucli",
+      "reading": "much"
+    },
+    {
+      "ocr": "Tlius",
+      "reading": "Thus"
+    },
+    {
+      "ocr": "Tlierefore",
+      "reading": "Therefore"
+    },
+    {
+      "ocr": "tliy",
+      "reading": "thy"
+    },
+    {
+      "ocr": "tlian",
+      "reading": "than"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliough",
+      "reading": "though"
+    },
+    {
+      "ocr": "LXxxvil",
+      "reading": "LXxxvii"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Cuap",
+      "reading": "Chap"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "Cuap",
+      "reading": "Chap"
+    },
+    {
+      "ocr": "ratlier",
+      "reading": "rather"
+    },
+    {
+      "ocr": "wliile",
+      "reading": "while"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "miglity",
+      "reading": "mighty"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "cliildren",
+      "reading": "children"
+    },
+    {
+      "ocr": "lium",
+      "reading": "hum"
+    },
+    {
+      "ocr": "tliink",
+      "reading": "think"
+    },
+    {
+      "ocr": "weiglit",
+      "reading": "weight"
+    },
+    {
+      "ocr": "liom",
+      "reading": "hom"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "tlint",
+      "reading": "flint"
+    },
+    {
+      "ocr": "CuAP",
+      "reading": "ChAP"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "fasliion",
+      "reading": "fashion"
+    },
+    {
+      "ocr": "Tlien",
+      "reading": "Then"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Pliarisees",
+      "reading": "Pharisees"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlien",
+      "reading": "then"
+    },
+    {
+      "ocr": "tlirough",
+      "reading": "through"
+    },
+    {
+      "ocr": "liimself",
+      "reading": "himself"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlirough",
+      "reading": "through"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "Adani",
+      "reading": "Adam"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "wliere",
+      "reading": "where"
+    },
+    {
+      "ocr": "liere",
+      "reading": "here"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "Cuap",
+      "reading": "Chap"
+    },
+    {
+      "ocr": "constaut",
+      "reading": "constant"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "nian",
+      "reading": "man"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliichever",
+      "reading": "whichever"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "Johu",
+      "reading": "John"
+    }
+  ],
+  "text": "data/texts/ia-onchristiandoctr00augu.txt",
+  "sha256": "63ad0b5c3037a058d6eed260a278bc04f2259991efd6788994380e77551fe7e7",
+  "checked": "2026-12-21",
+  "handFixes": [
+    {
+      "leaf": 190,
+      "page": null,
+      "ocr": "Chap. v. — Brief ansivers to these questions.",
+      "reading": "Chap. v. — Brief answers to these questions."
+    },
+    {
+      "leaf": 203,
+      "page": null,
+      "ocr": "^ AcU xii. 9. ' Virgil, .£n. x. 392.",
+      "reading": "^ Acts xii. 9. ' Virgil, .£n. x. 392."
+    },
+    {
+      "leaf": 204,
+      "page": null,
+      "ocr": "iRom. i. 17. ^Gal. V. 6.",
+      "reading": "Rom. i. 17. ^Gal. V. 6."
+    },
+    {
+      "leaf": 210,
+      "page": null,
+      "ocr": ". their own will, hut hy the grace of God th'oiigh faith. l 1",
+      "reading": ". their own will, hut hy the grace of God through faith. l 1"
+    },
+    {
+      "leaf": 213,
+      "page": null,
+      "ocr": "• Ps. xc. 9. '.Tobxiv. 1.",
+      "reading": "• Ps. xc. 9. Job xiv. 1."
+    },
+    {
+      "leaf": 226,
+      "page": null,
+      "ocr": "^ Eom. vi. 1-11. 2 Gal. v. 24. 3 p^on^. ^i 4,",
+      "reading": "^ Rom. vi. 1-11. 2 Gal. v. 24. 3 p^on^. ^i 4,"
+    },
+    {
+      "leaf": 226,
+      "page": null,
+      "ocr": "* Rom. vi. 5. 5 Co]. ili. 1-3.",
+      "reading": "* Rom. vi. 5. 5 Co]. LVI. 1-3."
+    },
+    {
+      "leaf": 231,
+      "page": null,
+      "ocr": "'2 Cor. xi. 11. 'Kom. viii. Gl.",
+      "reading": "'2 Cor. xi. 11. Rom. viii. Gl."
+    },
+    {
+      "leaf": 238,
+      "page": null,
+      "ocr": "/^ Chap. lxxi. — The daily prayer of the believer malces satisfaction for the",
+      "reading": "/^ Chap. lxxi. — The daily prayer of the believer makes satisfaction for the"
+    },
+    {
+      "leaf": 247,
+      "page": null,
+      "ocr": "» 2 Tim. ii. 25. = Luko x.\\ii. CI.",
+      "reading": "» 2 Tim. ii. 25. = Luke x.\\ii. CI."
+    },
+    {
+      "leaf": 252,
+      "page": null,
+      "ocr": "Chap. xcii. — The 7'esurrection of the lost.",
+      "reading": "Chap. xcii. — The resurrection of the lost."
+    },
+    {
+      "leaf": 253,
+      "page": null,
+      "ocr": "CiiAP. xcv. — Ood's judgments shall then be explained.",
+      "reading": "CHAP. xcv. — Ood's judgments shall then be explained."
+    },
+    {
+      "leaf": 260,
+      "page": null,
+      "ocr": "1 1 Tim. ii. 4. 2 joi^ i^ 9.",
+      "reading": "1 1 Tim. ii. 4. 2 John i^ 9."
+    },
+    {
+      "leaf": 273,
+      "page": null,
+      "ocr": "CiiAP. CXXII. — Conclusion.",
+      "reading": "CHAP. CXXII. — Conclusion."
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 35699,
+    "unknown": 13,
+    "readRate": 0.9996,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3095,
+      "tesseract": 305
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 41
+      },
+      "completeness": {
+        "ocr2Words": 35572,
+        "shortLeaves": [],
+        "leavesLostText": [
+          229
+        ],
+        "outputWords": 35699,
+        "ratio": 1.0036,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 35699,
+        "unread": 13,
+        "readRate": 0.9996
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 35699,
+        "unread": 13,
+        "readByList": 0,
+        "readRate": 0.9996
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      186,
+      273
+    ],
+    "omitted": [],
+    "handFixes": 14,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-21"
+  }
+}

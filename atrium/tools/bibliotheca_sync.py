@@ -11,9 +11,9 @@ import re
 
 HEX = re.compile(r'[0-9a-f]{64}')
 SHA = re.compile(r'[0-9a-f]{40}')
-EID = re.compile(r'bc:edition/[a-z0-9-]+')
+EID = re.compile(r'bc:edition/[A-Za-z0-9_-]+')
 WID = re.compile(r'bc:work/[a-z0-9-]+')
-PROOF = re.compile(r'atrium/tools/witnesses/bibliotheca/[a-zA-Z0-9-]+\.json')
+PROOF = re.compile(r'atrium/tools/witnesses/bibliotheca/[A-Za-z0-9_-]+\.json')
 SOURCE = 'https://github.com/BibliothecaCatholica/bibliotheca-catholica'
 
 
@@ -21,8 +21,12 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def verify(root, out, row, prefix):
+def verify(root, out, row, manifest_revision):
     e, ev = row['edition'], row['evidence']
+    revision = ev.get('revision', manifest_revision)
+    if not SHA.fullmatch(revision):
+        raise ValueError('Invalid evidence revision ' + e['id'])
+    prefix = SOURCE + '/blob/' + revision + '/'
     if not EID.fullmatch(e['id']) or e['rights']['basis'] != 'pd-date' or e['rights']['hosting'] != 'hosted':
         raise ValueError('Unapproved edition ' + e['id'])
     if not e['rights']['statement'].startswith('Public domain in the USA') or e['rights']['decidedBy'] != 'bc':
@@ -81,7 +85,6 @@ def apply(root, out, doc):
     if (manifest['schema'] != 'atrium-bibliotheca-sync/1' or manifest['source'] != SOURCE
             or not SHA.fullmatch(revision) or manifest['catalogLicence'] != 'CC0 1.0'):
         raise ValueError('Invalid Bibliotheca supplement')
-    prefix = SOURCE + '/blob/' + revision + '/'
     works = {w['id']: w for w in doc['works']}
     ids = {e['id'] for w in doc['works'] for e in w['editions']}
     people = {p['id'] for p in doc['persons']}
@@ -103,7 +106,7 @@ def apply(root, out, doc):
                 raise ValueError('Invalid new work ' + wid)
         entries = []
         for item in row['editions']:
-            e = verify(root, out, item, prefix)
+            e = verify(root, out, item, revision)
             if e['id'] in ids:
                 raise ValueError('Cannot replace existing edition ' + e['id'])
             ids.add(e['id'])

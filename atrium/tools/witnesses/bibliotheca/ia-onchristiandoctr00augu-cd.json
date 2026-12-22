@@ -1,0 +1,2993 @@
+{
+  "id": "ia-onchristiandoctr00augu-cd",
+  "kind": "ocr-transcription",
+  "title": "On Christian doctrine ; The enchiridion",
+  "author": "Augustine of Hippo",
+  "rights": "Public domain in the USA. First published 397; the scanned printing is of 1873.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "onchristiandoctr00augu",
+      "url": "https://archive.org/details/onchristiandoctr00augu",
+      "year": 1873,
+      "publisher": "T. & T. Clark",
+      "ocr": "onchristiandoctr00augu_djvu.xml",
+      "ocrSha256": "3a6d3c0d903504a62a8e9b24912c66beab9371b1f72e8bd66bff91b2d36623f2",
+      "leaves": [
+        14,
+        184
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6108,
+          "tesseract": 561
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 207 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 1 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (561 of 6669 lines).",
+  "words": 69370,
+  "unknownWords": 21,
+  "readRate": 0.9997,
+  "flaggedBlocks": 17,
+  "flagged": [
+    {
+      "block": 57,
+      "words": [
+        "wholesomg"
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "Adulterine"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "iyyarrpiuvées."
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "gmctliliaci,"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "Xo"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "[prcedixi],",
+        "[gue",
+        "prcedixi],'*",
+        "jprcedicavi,",
+        "jprcedixi."
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "juro"
+      ]
+    },
+    {
+      "block": 411,
+      "words": [
+        "^Kev."
+      ]
+    },
+    {
+      "block": 439,
+      "words": [
+        "Eoin."
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "Bev."
+      ]
+    },
+    {
+      "block": 500,
+      "words": [
+        "irepioho^;^"
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "{cccsum)"
+      ]
+    },
+    {
+      "block": 507,
+      "words": [
+        "casum."
+      ]
+    },
+    {
+      "block": 514,
+      "words": [
+        "tliiixl"
+      ]
+    },
+    {
+      "block": 533,
+      "words": [
+        "victoriae.”"
+      ]
+    },
+    {
+      "block": 581,
+      "words": [
+        "Caecilium,"
+      ]
+    },
+    {
+      "block": 616,
+      "words": [
+        "Jcr."
+      ]
+    }
+  ],
+  "corrections": 374,
+  "correctionList": [
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliese",
+      "reading": "these"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "ohject",
+      "reading": "object"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "otlier",
+      "reading": "other"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "ohjects",
+      "reading": "objects"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "unchaugeableness",
+      "reading": "unchangeableness"
+    },
+    {
+      "ocr": "Fatlier",
+      "reading": "Father"
+    },
+    {
+      "ocr": "eitlier",
+      "reading": "either"
+    },
+    {
+      "ocr": "ahove",
+      "reading": "above"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "imwise",
+      "reading": "unwise"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "foolislily",
+      "reading": "foolishly"
+    },
+    {
+      "ocr": "liere",
+      "reading": "here"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "througli",
+      "reading": "through"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "liope",
+      "reading": "hope"
+    },
+    {
+      "ocr": "npon",
+      "reading": "upon"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "sucli",
+      "reading": "such"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "beneatli",
+      "reading": "beneath"
+    },
+    {
+      "ocr": "fourtli",
+      "reading": "fourth"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "ratlier",
+      "reading": "rather"
+    },
+    {
+      "ocr": "uncorriipted",
+      "reading": "uncorrupted"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "liabit",
+      "reading": "habit"
+    },
+    {
+      "ocr": "liate",
+      "reading": "hate"
+    },
+    {
+      "ocr": "siglit",
+      "reading": "sight"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "liimself",
+      "reading": "himself"
+    },
+    {
+      "ocr": "Epli",
+      "reading": "Eph"
+    },
+    {
+      "ocr": "tliy",
+      "reading": "thy"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "bour",
+      "reading": "hour"
+    },
+    {
+      "ocr": "Seripture",
+      "reading": "Scripture"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "liope",
+      "reading": "hope"
+    },
+    {
+      "ocr": "tliee",
+      "reading": "thee"
+    },
+    {
+      "ocr": "althougli",
+      "reading": "although"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliere",
+      "reading": "there"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "neiglibour",
+      "reading": "neighbour"
+    },
+    {
+      "ocr": "imderstand",
+      "reading": "understand"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "otlier",
+      "reading": "other"
+    },
+    {
+      "ocr": "thougli",
+      "reading": "though"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "wortliless",
+      "reading": "worthless"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliese",
+      "reading": "these"
+    },
+    {
+      "ocr": "whetlier",
+      "reading": "whether"
+    },
+    {
+      "ocr": "wlien",
+      "reading": "when"
+    },
+    {
+      "ocr": "wliose",
+      "reading": "whose"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliether",
+      "reading": "whether"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "touclied",
+      "reading": "touched"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "wlien",
+      "reading": "when"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "difticulty",
+      "reading": "difficulty"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "cither",
+      "reading": "either"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "ancl",
+      "reading": "and"
+    },
+    {
+      "ocr": "Gocl",
+      "reading": "God"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "autlioritative",
+      "reading": "authoritative"
+    },
+    {
+      "ocr": "liaving",
+      "reading": "having"
+    },
+    {
+      "ocr": "autliority",
+      "reading": "authority"
+    },
+    {
+      "ocr": "Pliilippians",
+      "reading": "Philippians"
+    },
+    {
+      "ocr": "bilt",
+      "reading": "hilt"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "cither",
+      "reading": "either"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "Quocl",
+      "reading": "Quod"
+    },
+    {
+      "ocr": "iipon",
+      "reading": "upon"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "numher",
+      "reading": "number"
+    },
+    {
+      "ocr": "witliout",
+      "reading": "without"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "jtself",
+      "reading": "itself"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "eacli",
+      "reading": "each"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliree",
+      "reading": "three"
+    },
+    {
+      "ocr": "tliree",
+      "reading": "three"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "tliere",
+      "reading": "there"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "liold",
+      "reading": "hold"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "lieel",
+      "reading": "heel"
+    },
+    {
+      "ocr": "hini",
+      "reading": "him"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "selfisli",
+      "reading": "selfish"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "Eeclus",
+      "reading": "Ecclus"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "anotlier",
+      "reading": "another"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "disli",
+      "reading": "dish"
+    },
+    {
+      "ocr": "tliere",
+      "reading": "there"
+    },
+    {
+      "ocr": "otlier",
+      "reading": "other"
+    },
+    {
+      "ocr": "Tliere",
+      "reading": "There"
+    },
+    {
+      "ocr": "wlien",
+      "reading": "when"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "preacliing",
+      "reading": "preaching"
+    },
+    {
+      "ocr": "Clirist",
+      "reading": "Christ"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "liappy",
+      "reading": "happy"
+    },
+    {
+      "ocr": "unchangeahleness",
+      "reading": "unchangeableness"
+    },
+    {
+      "ocr": "changeahle",
+      "reading": "changeable"
+    },
+    {
+      "ocr": "hetween",
+      "reading": "between"
+    },
+    {
+      "ocr": "unchangeahle",
+      "reading": "unchangeable"
+    },
+    {
+      "ocr": "ahove",
+      "reading": "above"
+    },
+    {
+      "ocr": "changeahle",
+      "reading": "changeable"
+    },
+    {
+      "ocr": "heneath",
+      "reading": "beneath"
+    },
+    {
+      "ocr": "heing",
+      "reading": "being"
+    },
+    {
+      "ocr": "ahle",
+      "reading": "able"
+    },
+    {
+      "ocr": "hranches",
+      "reading": "branches"
+    },
+    {
+      "ocr": "seciire",
+      "reading": "secure"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "viil",
+      "reading": "viii"
+    },
+    {
+      "ocr": "iind",
+      "reading": "und"
+    },
+    {
+      "ocr": "tare",
+      "reading": "fare"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "tlius",
+      "reading": "thus"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "liaving",
+      "reading": "having"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "heginning",
+      "reading": "beginning"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "filtliiness",
+      "reading": "filthiness"
+    },
+    {
+      "ocr": "filtliiness",
+      "reading": "filthiness"
+    },
+    {
+      "ocr": "jiistifieth",
+      "reading": "justifieth"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlian",
+      "reading": "than"
+    },
+    {
+      "ocr": "speecli",
+      "reading": "speech"
+    },
+    {
+      "ocr": "tlian",
+      "reading": "than"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "thougli",
+      "reading": "though"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "snch",
+      "reading": "such"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "lience",
+      "reading": "hence"
+    },
+    {
+      "ocr": "liusk",
+      "reading": "husk"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "tliese",
+      "reading": "these"
+    },
+    {
+      "ocr": "otlier",
+      "reading": "other"
+    },
+    {
+      "ocr": "liand",
+      "reading": "hand"
+    },
+    {
+      "ocr": "liappens",
+      "reading": "happens"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "Ilis",
+      "reading": "Ills"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "tliose",
+      "reading": "those"
+    },
+    {
+      "ocr": "wliile",
+      "reading": "while"
+    },
+    {
+      "ocr": "Clirist",
+      "reading": "Christ"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "propliecy",
+      "reading": "prophecy"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "Conip",
+      "reading": "Comp"
+    },
+    {
+      "ocr": "througli",
+      "reading": "through"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "wlien",
+      "reading": "when"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "seekiug",
+      "reading": "seeking"
+    },
+    {
+      "ocr": "whetlier",
+      "reading": "whether"
+    },
+    {
+      "ocr": "stiU",
+      "reading": "still"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "sucli",
+      "reading": "such"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "lierself",
+      "reading": "herself"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "straiglit",
+      "reading": "straight"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliese",
+      "reading": "these"
+    },
+    {
+      "ocr": "tliere",
+      "reading": "there"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "Pliil",
+      "reading": "Phil"
+    },
+    {
+      "ocr": "tliese",
+      "reading": "these"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "appreliension",
+      "reading": "apprehension"
+    },
+    {
+      "ocr": "pliysician",
+      "reading": "physician"
+    },
+    {
+      "ocr": "Ezck",
+      "reading": "Ezek"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliile",
+      "reading": "while"
+    },
+    {
+      "ocr": "autlior",
+      "reading": "author"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "altogetlier",
+      "reading": "altogether"
+    },
+    {
+      "ocr": "liimself",
+      "reading": "himself"
+    },
+    {
+      "ocr": "shoiild",
+      "reading": "should"
+    },
+    {
+      "ocr": "wliere",
+      "reading": "where"
+    },
+    {
+      "ocr": "diseussed",
+      "reading": "discussed"
+    },
+    {
+      "ocr": "tliought",
+      "reading": "thought"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "natious",
+      "reading": "nations"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "wliole",
+      "reading": "whole"
+    },
+    {
+      "ocr": "notliing",
+      "reading": "nothing"
+    },
+    {
+      "ocr": "otlier",
+      "reading": "other"
+    },
+    {
+      "ocr": "tliough",
+      "reading": "though"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "tauglit",
+      "reading": "taught"
+    },
+    {
+      "ocr": "soimd",
+      "reading": "sound"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "metapliorical",
+      "reading": "metaphorical"
+    },
+    {
+      "ocr": "tliemselves",
+      "reading": "themselves"
+    },
+    {
+      "ocr": "thorouglily",
+      "reading": "thoroughly"
+    },
+    {
+      "ocr": "Phihstines",
+      "reading": "Philistines"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "tliink",
+      "reading": "think"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "Whetlier",
+      "reading": "Whether"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "trutli",
+      "reading": "truth"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "wliether",
+      "reading": "whether"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "deliglited",
+      "reading": "delighted"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "tliere",
+      "reading": "there"
+    },
+    {
+      "ocr": "shaU",
+      "reading": "shall"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "spcaketh",
+      "reading": "speaketh"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "Wliat",
+      "reading": "What"
+    },
+    {
+      "ocr": "liimself",
+      "reading": "himself"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "whetlier",
+      "reading": "whether"
+    },
+    {
+      "ocr": "wliether",
+      "reading": "whether"
+    },
+    {
+      "ocr": "liut",
+      "reading": "hut"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "motliers",
+      "reading": "mothers"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "veiy",
+      "reading": "very"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "wliile",
+      "reading": "while"
+    },
+    {
+      "ocr": "propliets",
+      "reading": "prophets"
+    },
+    {
+      "ocr": "notliing",
+      "reading": "nothing"
+    },
+    {
+      "ocr": "lieart",
+      "reading": "heart"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "deptli",
+      "reading": "depth"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Saucto",
+      "reading": "Sancto"
+    },
+    {
+      "ocr": "lioliness",
+      "reading": "holiness"
+    },
+    {
+      "ocr": "tliou",
+      "reading": "thou"
+    },
+    {
+      "ocr": "tliy",
+      "reading": "thy"
+    },
+    {
+      "ocr": "tliou",
+      "reading": "thou"
+    },
+    {
+      "ocr": "npon",
+      "reading": "upon"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "eftect",
+      "reading": "effect"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "eftecting",
+      "reading": "effecting"
+    },
+    {
+      "ocr": "xciil",
+      "reading": "xciii"
+    },
+    {
+      "ocr": "weiglit",
+      "reading": "weight"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "sliould",
+      "reading": "should"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "witliout",
+      "reading": "without"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "Eeclus",
+      "reading": "Ecclus"
+    },
+    {
+      "ocr": "anotlier",
+      "reading": "another"
+    },
+    {
+      "ocr": "Wliy",
+      "reading": "Why"
+    },
+    {
+      "ocr": "Wlierefore",
+      "reading": "Wherefore"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "eftect",
+      "reading": "effect"
+    },
+    {
+      "ocr": "Timotliy",
+      "reading": "Timothy"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "wlien",
+      "reading": "when"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "Tliey",
+      "reading": "They"
+    },
+    {
+      "ocr": "trutli",
+      "reading": "truth"
+    },
+    {
+      "ocr": "tlieirs",
+      "reading": "theirs"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "liarmony",
+      "reading": "harmony"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    }
+  ],
+  "text": "data/texts/ia-onchristiandoctr00augu-cd.txt",
+  "sha256": "77ff675ee8f6ce1343875052ba1d69bc01ea1fa83b21c4ccd1926800fbe3e41e",
+  "checked": "2026-12-21",
+  "handFixes": [
+    {
+      "leaf": 20,
+      "page": null,
+      "ocr": "BOOK F I E S T,",
+      "reading": "BOOK FIRST,"
+    },
+    {
+      "leaf": 20,
+      "page": null,
+      "ocr": "Chap. i. — The interpretation of Scripture depends on the discovery and enuncia-",
+      "reading": "CHAP. I.—The interpretation of Scripture depends on the discovery and enunciation of the meaning, and is to be undertaken in dependence on God's aid."
+    },
+    {
+      "leaf": 20,
+      "page": null,
+      "ocr": "tion of the meaning^ and is to be undertaken in dependence on God's aid.",
+      "reading": ""
+    },
+    {
+      "leaf": 21,
+      "page": null,
+      "ocr": "Cur. 11.— What a thing is, and what a sign.",
+      "reading": "CHAP. II.—What a thing is, and what a sign."
+    },
+    {
+      "leaf": 22,
+      "page": null,
+      "ocr": "Chap. hi. — Some things are for use, some for enjoyment.",
+      "reading": "CHAP. III.—Some things are for use, some for enjoyment."
+    },
+    {
+      "leaf": 22,
+      "page": null,
+      "ocr": "Chap. iv. — Difference of use and enjoyment.",
+      "reading": "CHAP. IV.—Difference of use and enjoyment."
+    },
+    {
+      "leaf": 23,
+      "page": null,
+      "ocr": "Cn.vp. V. — The Trinity the true object of enjoyment.",
+      "reading": "CHAP. V.—The Trinity the true object of enjoyment."
+    },
+    {
+      "leaf": 24,
+      "page": null,
+      "ocr": "CuAP. Yi. — In ivhat sense God is ineffable.",
+      "reading": "CHAP. VI.—In what sense God is ineffable."
+    },
+    {
+      "leaf": 24,
+      "page": null,
+      "ocr": "Chap. vir. — What all men understand hy the term God.",
+      "reading": "CHAP. VII.—What all men understand by the term God."
+    },
+    {
+      "leaf": 25,
+      "page": null,
+      "ocr": "CHAP. vini. —God to be esteemed above all else, because He is unchangeable",
+      "reading": "CHAP. VIII.—God to be esteemed above all else, because He is unchangeable wisdom."
+    },
+    {
+      "leaf": 25,
+      "page": null,
+      "ocr": "wisdom.",
+      "reading": ""
+    },
+    {
+      "leaf": 26,
+      "page": null,
+      "ocr": "Cuap. 1x.—All acknowledge the superiority of unchangeable wisdom to",
+      "reading": "CHAP. IX.—All acknowledge the superiority of unchangeable wisdom to that which is variable."
+    },
+    {
+      "leaf": 26,
+      "page": null,
+      "ocr": "that which is variable. '",
+      "reading": ""
+    },
+    {
+      "leaf": 26,
+      "page": null,
+      "ocr": "Chap, x, — To see God, the soul must he purified.",
+      "reading": "CHAP. X.—To see God, the soul must be purified."
+    },
+    {
+      "leaf": 26,
+      "page": null,
+      "ocr": "Chap. xi. — Wisdom becoming incarnate, a pattern to tis of purification.",
+      "reading": "CHAP. XI.—Wisdom becoming incarnate, a pattern to us of purification."
+    },
+    {
+      "leaf": 27,
+      "page": null,
+      "ocr": "CHAP. XII.—In what sense the Wisdom of God came to us.",
+      "reading": "CHAP. XII.—In what sense the Wisdom of God came to us."
+    },
+    {
+      "leaf": 27,
+      "page": null,
+      "ocr": "Chap. xiii. — The Word was made flesh.",
+      "reading": "CHAP. XIII.—The Word was made flesh."
+    },
+    {
+      "leaf": 28,
+      "page": null,
+      "ocr": "CHAP. XIV.—How the Wisdom of God healed man.",
+      "reading": "CHAP. XIV.—How the Wisdom of God healed man."
+    },
+    {
+      "leaf": 29,
+      "page": null,
+      "ocr": "Cuap. xv.—Faith is buttressed by the resurrection and ascension of Christ, and",
+      "reading": "CHAP. XV.—Faith is buttressed by the resurrection and ascension of Christ, and is stimulated by His coming to judgment."
+    },
+    {
+      "leaf": 29,
+      "page": null,
+      "ocr": "is stimulated by His coming to judgment.",
+      "reading": ""
+    },
+    {
+      "leaf": 29,
+      "page": null,
+      "ocr": "Chap. xvi. — Christ purges His Church by medicinal afflictions.",
+      "reading": "CHAP. XVI.—Christ purges His Church by medicinal afflictions."
+    },
+    {
+      "leaf": 29,
+      "page": null,
+      "ocr": "CHAP. XVII.—Christ, by forgiving our sins, opened the way to our home.",
+      "reading": "CHAP. XVII.—Christ, by forgiving our sins, opened the way to our home."
+    },
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "Chap, xviii. — The keys given to the Chi^rch.",
+      "reading": "CHAP. XVIII.—The keys given to the Church."
+    },
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "Chap. xix. — Bodily and spiritual death and resurrection.",
+      "reading": "CHAP. XIX.—Bodily and spiritual death and resurrection."
+    },
+    {
+      "leaf": 31,
+      "page": null,
+      "ocr": "Chat. xx.—The resurrection to damnation.",
+      "reading": "CHAP. XX.—The resurrection to damnation."
+    },
+    {
+      "leaf": 31,
+      "page": null,
+      "ocr": "Chap. xxi. — Neither body nor soul extinguished at death.",
+      "reading": "CHAP. XXI.—Neither body nor soul extinguished at death."
+    },
+    {
+      "leaf": 31,
+      "page": null,
+      "ocr": "Chap. xxu.—God p.Ione to be enjoyed.",
+      "reading": "CHAP. XXII.—God alone to be enjoyed."
+    },
+    {
+      "leaf": 32,
+      "page": null,
+      "ocr": "Cur. xx111.—Man needs no injunction to love himself and his own body.",
+      "reading": "CHAP. XXIII.—Man needs no injunction to love himself and his own body."
+    },
+    {
+      "leaf": 33,
+      "page": null,
+      "ocr": "Cuap, xx1v.—No man hates his own flesh, not even those who abuse it.",
+      "reading": "CHAP. XXIV.—No man hates his own flesh, not even those who abuse it."
+    },
+    {
+      "leaf": 35,
+      "page": null,
+      "ocr": "CHAP. xxv.—A man may love something more than his body, but does not there-",
+      "reading": "CHAP. XXV.—A man may love something more than his body, but does not therefore hate his body."
+    },
+    {
+      "leaf": 35,
+      "page": null,
+      "ocr": "fore hate hii body.",
+      "reading": ""
+    },
+    {
+      "leaf": 35,
+      "page": null,
+      "ocr": "Chat. xxvi. — The command to love God and our neighbour includes a command",
+      "reading": "CHAP. XXVI.—The command to love God and our neighbour includes a command to love ourselves."
+    },
+    {
+      "leaf": 35,
+      "page": null,
+      "ocr": "to love ourselves.",
+      "reading": ""
+    },
+    {
+      "leaf": 36,
+      "page": null,
+      "ocr": "Chap, xxvii. — The order of love.",
+      "reading": "CHAP. XXVII.—The order of love."
+    },
+    {
+      "leaf": 37,
+      "page": null,
+      "ocr": "CHAP. XXVIII.—How we are to decide whom to aid.",
+      "reading": "CHAP. XXVIII.—How we are to decide whom to aid."
+    },
+    {
+      "leaf": 37,
+      "page": null,
+      "ocr": "CHAP. XXIX.—We are to desire and endeavour that all men may love God.",
+      "reading": "CHAP. XXIX.—We are to desire and endeavour that all men may love God."
+    },
+    {
+      "leaf": 38,
+      "page": null,
+      "ocr": "CHAP. XXX.—Whether angels are to be reckoned our neighbours.",
+      "reading": "CHAP. XXX.—Whether angels are to be reckoned our neighbours."
+    },
+    {
+      "leaf": 40,
+      "page": null,
+      "ocr": "Chap. xxxr. — God uses rather than enjoys us.",
+      "reading": "CHAP. XXXI.—God uses rather than enjoys us."
+    },
+    {
+      "leaf": 40,
+      "page": null,
+      "ocr": "Chap, xxxii. — In u-7iat ivay God uses man.",
+      "reading": "CHAP. XXXII.—In what way God uses man."
+    },
+    {
+      "leaf": 41,
+      "page": null,
+      "ocr": "CHAP. XXXIII.—In what way man should be enjoyed.",
+      "reading": "CHAP. XXXIII.—In what way man should be enjoyed."
+    },
+    {
+      "leaf": 42,
+      "page": null,
+      "ocr": "Chap, xxxiv. — Christ the first ivoy to God.",
+      "reading": "CHAP. XXXIV.—Christ the first way to God."
+    },
+    {
+      "leaf": 43,
+      "page": null,
+      "ocr": "Chap, xxxv. — The fulfilment and end of Scripture is the love of God and",
+      "reading": "CHAP. XXXV.—The fulfilment and end of Scripture is the love of God and our neighbour."
+    },
+    {
+      "leaf": 43,
+      "page": null,
+      "ocr": "our neighbour.",
+      "reading": ""
+    },
+    {
+      "leaf": 43,
+      "page": null,
+      "ocr": "Cur. xxxvi.— That interpretation of Scripture which builds us up in love is not",
+      "reading": "CHAP. XXXVI.—That interpretation of Scripture which builds us up in love is not perniciously deceptive nor mendacious, even though it be faulty. The inter-"
+    },
+    {
+      "leaf": 43,
+      "page": null,
+      "ocr": "perniciously deceptive nor mendacious, even though it be faulty. The inter-",
+      "reading": ""
+    },
+    {
+      "leaf": 44,
+      "page": null,
+      "ocr": "Chap, xxxvii. — Dangers of mistaken interpretation.",
+      "reading": "CHAP. XXXVII.—Dangers of mistaken interpretation."
+    },
+    {
+      "leaf": 45,
+      "page": null,
+      "ocr": "CHAP. XXXVIII.—Love never faileth.",
+      "reading": "CHAP. XXXVIII.—Love never faileth."
+    },
+    {
+      "leaf": 45,
+      "page": null,
+      "ocr": "CHAP. XXXIX.—He who is mature in faith, hope, and love, needs Scripture no",
+      "reading": "CHAP. XXXIX.—He who is mature in faith, hope, and love, needs Scripture no longer."
+    },
+    {
+      "leaf": 45,
+      "page": null,
+      "ocr": "longer.",
+      "reading": ""
+    },
+    {
+      "leaf": 46,
+      "page": null,
+      "ocr": "Chap, xl. — JVJiat manner of reader Scripture demands.",
+      "reading": "CHAP. XL.—What manner of reader Scripture demands."
+    },
+    {
+      "leaf": 47,
+      "page": null,
+      "ocr": "LOOK S E C 0 X D.",
+      "reading": "BOOK SECOND."
+    },
+    {
+      "leaf": 47,
+      "page": null,
+      "ocr": "Chap. i. — Signs, their nature and variety.",
+      "reading": "CHAP. I.—Signs, their nature and variety."
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "Chap. ii. — Of the hind of signs we are now concerned with.",
+      "reading": "CHAP. II.—Of the kind of signs we are now concerned with."
+    },
+    {
+      "leaf": 49,
+      "page": null,
+      "ocr": "CHAP. III.—Among signs, words hold the chief place.",
+      "reading": "CHAP. III.—Among signs, words hold the chief place."
+    },
+    {
+      "leaf": 49,
+      "page": null,
+      "ocr": "Chat. iv. — Origin of irriting.",
+      "reading": "Chat. iv. — Origin of irriting."
+    },
+    {
+      "leaf": 49,
+      "page": null,
+      "ocr": "Chat. iv. — Origin of irriting.",
+      "reading": "CHAP. IV.—Origin of writing."
+    },
+    {
+      "leaf": 50,
+      "page": null,
+      "ocr": "Chap. v. — Scripture translated into various languages.",
+      "reading": "CHAP. V.—Scripture translated into various languages."
+    },
+    {
+      "leaf": 50,
+      "page": null,
+      "ocr": "Cuap. vi.— Use of the obscurities in Scripture which arise from its figurative",
+      "reading": "CHAP. VI.—Use of the obscurities in Scripture which arise from its figurative language."
+    },
+    {
+      "leaf": 50,
+      "page": null,
+      "ocr": "language.",
+      "reading": ""
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "Chap. vii. — Steps to wisdom: First, fear ; second, piety; third, Tcnowledge ;",
+      "reading": "CHAP. VII.—Steps to wisdom : First, fear ; second, piety ; third, knowledge ; fourth, resolution ; fifth, counsel ; sixth, purification of heart ; seventh, stop"
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "fourth, resolution ; fifth, counsel ; sixth, purification of heart ; seventh, stop",
+      "reading": ""
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "Chap. viii. — The canonical boohs.",
+      "reading": "CHAP. VIII.—The canonical books."
+    },
+    {
+      "leaf": 56,
+      "page": null,
+      "ocr": "Chap. ix. — How we should proceed in studying Scripture.",
+      "reading": "CHAP. IX.—How we should proceed in studying Scripture."
+    },
+    {
+      "leaf": 56,
+      "page": null,
+      "ocr": "Cuap. x.— Unknown or ambiguous signs prevent Scripture from being",
+      "reading": "CHAP. X.—Unknown or ambiguous signs prevent Scripture from being understood."
+    },
+    {
+      "leaf": 56,
+      "page": null,
+      "ocr": "understood.",
+      "reading": ""
+    },
+    {
+      "leaf": 57,
+      "page": null,
+      "ocr": "Cuap. xi. Knowledge of languages, especially of Greek and Hebrew, necessary",
+      "reading": "CHAP. XI.—Knowledge of languages, especially of Greek and Hebrew, necessary to remove ignorance of signs."
+    },
+    {
+      "leaf": 57,
+      "page": null,
+      "ocr": "to remove ignorance of signs.",
+      "reading": ""
+    },
+    {
+      "leaf": 57,
+      "page": null,
+      "ocr": "Cuap. x11.—A diversity of interpretations is useful. Errors arising from",
+      "reading": "CHAP. XII.—A diversity of interpretations is useful. Errors arising from ambiguous words."
+    },
+    {
+      "leaf": 57,
+      "page": null,
+      "ocr": "ambiguous words.",
+      "reading": ""
+    },
+    {
+      "leaf": 59,
+      "page": null,
+      "ocr": "CiiAi'. XIII. — 11 ow faulty interpretations can be emended.",
+      "reading": "CHAP. XIII.—How faulty interpretations can be emended."
+    },
+    {
+      "leaf": 61,
+      "page": null,
+      "ocr": "Cuap. x1v.—How the meaning of unknown words and idioms is to be discovered.",
+      "reading": "Cuap. x1v.—How the meaning of unknown words and idioms is to be discovered."
+    },
+    {
+      "leaf": 61,
+      "page": null,
+      "ocr": "Cuap. x1v.—How the meaning of unknown words and idioms is to be discovered.",
+      "reading": "CHAP. XIV.—How the meaning of unknown words and idioms is to be discovered."
+    },
+    {
+      "leaf": 62,
+      "page": null,
+      "ocr": "CHAP. XV.—Among versions a preference is given to the Septuagint and the",
+      "reading": "CHAP. XV.—Among versions a preference is given to the Septuagint and the Itala."
+    },
+    {
+      "leaf": 62,
+      "page": null,
+      "ocr": "Itala.",
+      "reading": ""
+    },
+    {
+      "leaf": 64,
+      "page": null,
+      "ocr": "Cuap. xvi1.—The knowledge both of language and things is helpful for the",
+      "reading": "CHAP. XVI.—The knowledge both of language and things is helpful for the understanding of figurative expressions."
+    },
+    {
+      "leaf": 64,
+      "page": null,
+      "ocr": "understanding of figurative expressions,",
+      "reading": ""
+    },
+    {
+      "leaf": 67,
+      "page": null,
+      "ocr": "CHAP. XVII.—Origin of the legend of the nine Muses.",
+      "reading": "CHAP. XVII.—Origin of the legend of the nine Muses."
+    },
+    {
+      "leaf": 68,
+      "page": null,
+      "ocr": "Cuap. XVIII.—No help is to be despised, even though it come from a profane",
+      "reading": "CHAP. XVIII.—No help is to be despised, even though it come from a profane source."
+    },
+    {
+      "leaf": 68,
+      "page": null,
+      "ocr": "•source.",
+      "reading": ""
+    },
+    {
+      "leaf": 68,
+      "page": null,
+      "ocr": "CnAr. XIX. — Two kinds of heathen Jcnoidedge.",
+      "reading": "CHAP. XIX.—Two kinds of heathen knowledge."
+    },
+    {
+      "leaf": 69,
+      "page": null,
+      "ocr": "Chap. xx. — The svpei'st'Uious nature of human institutions.",
+      "reading": "CHAP. XX.—The superstitious nature of human institutions."
+    },
+    {
+      "leaf": 70,
+      "page": null,
+      "ocr": "Chap. xxi. — Superstition of astrologers.",
+      "reading": "CHAP. XXI.—Superstition of astrologers."
+    },
+    {
+      "leaf": 71,
+      "page": null,
+      "ocr": "CHAP. XXII.—The folly of observing the stars in order to predict the events of a life.",
+      "reading": "CHAP. XXII.—The folly of observing the stars in order to predict the events of a life."
+    },
+    {
+      "leaf": 72,
+      "page": null,
+      "ocr": "Chap, xxiii. — Why ice repudiate arts of divination.",
+      "reading": "CHAP. XXIII.—Why we repudiate arts of divination."
+    },
+    {
+      "leaf": 74,
+      "page": null,
+      "ocr": "CHAP. XXIV.—The intercourse and agreement with demons which superstitious",
+      "reading": "CHAP. XXIV.—The intercourse and agreement with demons which superstitious observances maintain."
+    },
+    {
+      "leaf": 74,
+      "page": null,
+      "ocr": "observances maintain.",
+      "reading": ""
+    },
+    {
+      "leaf": 75,
+      "page": null,
+      "ocr": "CHAP. XXV.—In human institutions which are not superstitious, there are some",
+      "reading": "CHAP. XXV.—In human institutions which are not superstitious, there are some things superfluous and some convenient and necessary."
+    },
+    {
+      "leaf": 75,
+      "page": null,
+      "ocr": "things superfluous and some convenient and necessary.",
+      "reading": ""
+    },
+    {
+      "leaf": 76,
+      "page": null,
+      "ocr": "Cuap. xxvi.— What human contrivances we are to adopt, and what we are to",
+      "reading": "CHAP. XXVI.—What human contrivances we are to adopt, and what we are to avoid."
+    },
+    {
+      "leaf": 76,
+      "page": null,
+      "ocr": "avoid.",
+      "reading": ""
+    },
+    {
+      "leaf": 77,
+      "page": null,
+      "ocr": "CHAP. XXVII.—Some departments of knowledge, not of mere human invention,",
+      "reading": "CHAP. XXVII.—Some departments of knowledge, not of mere human invention, aid us in interpreting Scripture."
+    },
+    {
+      "leaf": 77,
+      "page": null,
+      "ocr": "aid tis in interpreting Scripture.",
+      "reading": ""
+    },
+    {
+      "leaf": 77,
+      "page": null,
+      "ocr": "Cuap. xxvu1.—T7o0 what extent history is an aid.",
+      "reading": "CHAP. XXVIII.—To what extent history is an aid."
+    },
+    {
+      "leaf": 79,
+      "page": null,
+      "ocr": "Cuap. xxix.— To what extent natural science is an exegetical aid.",
+      "reading": "CHAP. XXIX.—To what extent natural science is an exegetical aid."
+    },
+    {
+      "leaf": 80,
+      "page": null,
+      "ocr": "CHAP. XXX.—What the mechanical arts contribute to exegetics.",
+      "reading": "CHAP. XXX.—What the mechanical arts contribute to exegetics."
+    },
+    {
+      "leaf": 80,
+      "page": null,
+      "ocr": "Chap. xxxt. — Use of dialectics. Of fallacies.",
+      "reading": "CHAP. XXXI.—Use of dialectics. Of fallacies."
+    },
+    {
+      "leaf": 82,
+      "page": null,
+      "ocr": "Chap, xxxii. — Valid logical sequence is not devised hut only observed hy man.",
+      "reading": "CHAP. XXXII.—Valid logical sequence is not devised but only observed by man."
+    },
+    {
+      "leaf": 83,
+      "page": null,
+      "ocr": "CHAP. XXXIII.—False inferences may be drawn from valid reasonings, and vice",
+      "reading": "CHAP. XXXIII.—False inferences may be drawn from valid reasonings, and vice versa."
+    },
+    {
+      "leaf": 83,
+      "page": null,
+      "ocr": "versa.",
+      "reading": ""
+    },
+    {
+      "leaf": 83,
+      "page": null,
+      "ocr": "CHAP. XXXIV.—It is one thing to know the laws of inference, another to know the",
+      "reading": "CHAP. XXXIV.—It is one thing to know the laws of inference, another to know the truth of opinions."
+    },
+    {
+      "leaf": 83,
+      "page": null,
+      "ocr": "truth of opinions.",
+      "reading": ""
+    },
+    {
+      "leaf": 84,
+      "page": null,
+      "ocr": "CHAP. Xxxv.— The science of definition is not false, though it may be applied to",
+      "reading": "CHAP. XXXV.—The science of definition is not false, though it may be applied to falsities."
+    },
+    {
+      "leaf": 84,
+      "page": null,
+      "ocr": "falsities.",
+      "reading": ""
+    },
+    {
+      "leaf": 85,
+      "page": null,
+      "ocr": "CHAP. XXXVI.—The rules of eloquence are true, though sometimes used to persuade",
+      "reading": "CHAP. XXXVI.—The rules of eloquence are true, though sometimes used to persuade men of what is false."
+    },
+    {
+      "leaf": 85,
+      "page": null,
+      "ocr": "men of what is false.",
+      "reading": ""
+    },
+    {
+      "leaf": 85,
+      "page": null,
+      "ocr": "Chap, xxxvii. — Use of rhetoric and dialectic.",
+      "reading": "CHAP. XXXVII.—Use of rhetoric and dialectic."
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "Chap, xxxviii. — The science of numbers not created, hut only discovered, by man.",
+      "reading": "CHAP. XXXVIII.—The science of numbers not created, but only discovered, by man."
+    },
+    {
+      "leaf": 87,
+      "page": null,
+      "ocr": "CHAP. XXXIX.—To which of the above-mentioned studies attention should",
+      "reading": "CHAP. XXXIX.—To which of the above-mentioned studies attention should be given, and in what spirit."
+    },
+    {
+      "leaf": 87,
+      "page": null,
+      "ocr": "be given, and in what spirit.",
+      "reading": ""
+    },
+    {
+      "leaf": 88,
+      "page": null,
+      "ocr": "Cuap. xL.— Whatever has been rightly said by the heathen, we must appropriate",
+      "reading": "CHAP. XL.—Whatever has been rightly said by the heathen, we must appropriate to our uses."
+    },
+    {
+      "leaf": 88,
+      "page": null,
+      "ocr": "to our uses.",
+      "reading": ""
+    },
+    {
+      "leaf": 90,
+      "page": null,
+      "ocr": "CHap. xLI.— What kind of spirit is required for the study of Holy Scripture.",
+      "reading": "CHAP. XLI.—What kind of spirit is required for the study of Holy Scripture."
+    },
+    {
+      "leaf": 91,
+      "page": null,
+      "ocr": "Chap. xlii. — Sacred Scripture compared with profane authors,",
+      "reading": "CHAP. XLII.—Sacred Scripture compared with profane authors."
+    },
+    {
+      "leaf": 93,
+      "page": null,
+      "ocr": "LOOK T II I li D.",
+      "reading": "BOOK THIRD."
+    },
+    {
+      "leaf": 93,
+      "page": null,
+      "ocr": "Cuap. 1.—Summary of the foregoing books, and scope of that which follows.",
+      "reading": "CHAP. I.—Summary of the foregoing books, and scope of that which follows."
+    },
+    {
+      "leaf": 94,
+      "page": null,
+      "ocr": "Chap. ii. — Rule for removing ambiguity hy attending to punctuation.",
+      "reading": "CHAP. II.—Rule for removing ambiguity by attending to punctuation."
+    },
+    {
+      "leaf": 96,
+      "page": null,
+      "ocr": "CHAP. 111.—How pronunciation serves to remove ambiguity. Different kinds of",
+      "reading": "CHAP. III.—How pronunciation serves to remove ambiguity. Different kinds of interrogation."
+    },
+    {
+      "leaf": 96,
+      "page": null,
+      "ocr": "interrogation.",
+      "reading": ""
+    },
+    {
+      "leaf": 98,
+      "page": null,
+      "ocr": "Chap, iv, — How ambiguities may he solved.",
+      "reading": "CHAP. IV.—How ambiguities may be solved."
+    },
+    {
+      "leaf": 99,
+      "page": null,
+      "ocr": "Cuap. v. —44 is a wretched slavery which takes the figurative expressions of",
+      "reading": "CHAP. V.—It is a wretched slavery which takes the figurative expressions of Scripture in a literal sense."
+    },
+    {
+      "leaf": 99,
+      "page": null,
+      "ocr": "Scripture in a literal sense.",
+      "reading": ""
+    },
+    {
+      "leaf": 99,
+      "page": null,
+      "ocr": "Cuap. v1.— Utility of the bondage of the Jews.",
+      "reading": "CHAP. VI.—Utility of the bondage of the Jews."
+    },
+    {
+      "leaf": 100,
+      "page": null,
+      "ocr": "Chap. vii. — The useless homlage of the Gentiles.",
+      "reading": "CHAP. VII.—The useless bondage of the Gentiles."
+    },
+    {
+      "leaf": 101,
+      "page": null,
+      "ocr": "Chap. viii. — The Jews liberated from their bondage in one way, the Gentiles",
+      "reading": "CHAP. VIII.—The Jews liberated from their bondage in one way, the Gentiles in another."
+    },
+    {
+      "leaf": 101,
+      "page": null,
+      "ocr": "in another.",
+      "reading": ""
+    },
+    {
+      "leaf": 102,
+      "page": null,
+      "ocr": "Chap. ix. — Who is in bondage to signs, and who not.",
+      "reading": "CHAP. IX.—Who is in bondage to signs, and who not."
+    },
+    {
+      "leaf": 102,
+      "page": null,
+      "ocr": "CHAP. x.—How we are to discern whether a phrase is figurative.",
+      "reading": "CHAP. X.—How we are to discern whether a phrase is figurative."
+    },
+    {
+      "leaf": 104,
+      "page": null,
+      "ocr": "Chap. xi. — Rule for interpreting i^hrases which seem to ascribe severity to God",
+      "reading": "CHAP. XI.—Rule for interpreting phrases which seem to ascribe severity to God and the saints."
+    },
+    {
+      "leaf": 104,
+      "page": null,
+      "ocr": "and the saints.",
+      "reading": ""
+    },
+    {
+      "leaf": 105,
+      "page": null,
+      "ocr": "Cuap. x1t.—Rule for interpreting those sayings and actions which are",
+      "reading": "CHAP. XII.—Rule for interpreting those sayings and actions which are ascribed to God and the saints, and which yet seem to the unskilful to be"
+    },
+    {
+      "leaf": 105,
+      "page": null,
+      "ocr": "ascribed to God and the mints, and which yet seem to the unskilful to be",
+      "reading": ""
+    },
+    {
+      "leaf": 107,
+      "page": null,
+      "ocr": "CnAP. xin. — Same suhjtct continued.",
+      "reading": "CHAP. XIII.—Same subject continued."
+    },
+    {
+      "leaf": 107,
+      "page": null,
+      "ocr": "Cuap. xiv.—Zrror of those who think that there is no absolute right",
+      "reading": "CHAP. XIV.—Error of those who think that there is no absolute right and wrong."
+    },
+    {
+      "leaf": 107,
+      "page": null,
+      "ocr": "and wrong.",
+      "reading": ""
+    },
+    {
+      "leaf": 108,
+      "page": null,
+      "ocr": "Chap. xv. — Rule for interpreting figurative expressions.",
+      "reading": "CHAP. XV.—Rule for interpreting figurative expressions."
+    },
+    {
+      "leaf": 108,
+      "page": null,
+      "ocr": "Cuap. xvi.— Rule for interpreting commands and prohibitions.",
+      "reading": "CHAP. XVI.—Rule for interpreting commands and prohibitions."
+    },
+    {
+      "leaf": 109,
+      "page": null,
+      "ocr": "Chap. xvii. — Some commands are given to all in common, others to",
+      "reading": "CHAP. XVII.—Some commands are given to all in common, others to particular classes."
+    },
+    {
+      "leaf": 109,
+      "page": null,
+      "ocr": "particular classes.",
+      "reading": ""
+    },
+    {
+      "leaf": 109,
+      "page": null,
+      "ocr": "CHAP. XVIII.—We must take into consideration the time at which anything",
+      "reading": "CHAP. XVIII.—We must take into consideration the time at which anything was enjoined or allowed."
+    },
+    {
+      "leaf": 109,
+      "page": null,
+      "ocr": "was enjoined or allowed.",
+      "reading": ""
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "CHAP. xix.— Wicked men judge others by themselves.",
+      "reading": "CHAP. xix.— Wicked men judge others by themselves."
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "CHAP. xix.— Wicked men judge others by themselves.",
+      "reading": "CHAP. XIX.—Wicked men judge others by themselves."
+    },
+    {
+      "leaf": 111,
+      "page": null,
+      "ocr": "CHAP. XX.—Consistency of good men in all outward circumstances.",
+      "reading": "CHAP. XX.—Consistency of good men in all outward circumstances."
+    },
+    {
+      "leaf": 112,
+      "page": null,
+      "ocr": "Chap. xxi. — David not lustful^ though he fell into adultery.",
+      "reading": "CHAP. XXI.—David not lustful, though he fell into adultery."
+    },
+    {
+      "leaf": 113,
+      "page": null,
+      "ocr": "Chap. xxii. — Rule regarding passages of Scripture in which approval is ex-",
+      "reading": "CHAP. XXII.—Rule regarding passages of Scripture in which approval is expressed of actions which are now condemned by good men."
+    },
+    {
+      "leaf": 113,
+      "page": null,
+      "ocr": "pressed of actions which are now condemned by good men.",
+      "reading": ""
+    },
+    {
+      "leaf": 113,
+      "page": null,
+      "ocr": "CHAP. XXIII.—Rule regarding the narrative of sins of great men.",
+      "reading": "CHAP. XXIII.—Rule regarding the narrative of sins of great men."
+    },
+    {
+      "leaf": 114,
+      "page": null,
+      "ocr": "CHAP. XXIV.—The character of the expressions used is above all to have weight.",
+      "reading": "CHAP. XXIV.—The character of the expressions used is above all to have weight."
+    },
+    {
+      "leaf": 114,
+      "page": null,
+      "ocr": "Chap. xxv. — The same word does not always signify the same thing.",
+      "reading": "CHAP. XXV.—The same word does not always signify the same thing."
+    },
+    {
+      "leaf": 115,
+      "page": null,
+      "ocr": "Chap. xxvi. — Obscure passages are to be interpreted by those which are clearer.",
+      "reading": "Chap. xxvi. — Obscure passages are to be interpreted by those which are clearer."
+    },
+    {
+      "leaf": 115,
+      "page": null,
+      "ocr": "Chap. xxvi. — Obscure passages are to be interpreted by those which are clearer.",
+      "reading": "CHAP. XXVI.—Obscure passages are to be interpreted by those which are clearer."
+    },
+    {
+      "leaf": 116,
+      "page": null,
+      "ocr": "Chap, xxyii. — One jJassage susceptible of various interpretations.",
+      "reading": "CHAP. XXVII.—One passage susceptible of various interpretations."
+    },
+    {
+      "leaf": 117,
+      "page": null,
+      "ocr": "CHAP. XXVIII.—It is safer to explain a doubtful passage by other passages of",
+      "reading": "CHAP. XXVIII.—It is safer to explain a doubtful passage by other passages of Scripture than by reason."
+    },
+    {
+      "leaf": 117,
+      "page": null,
+      "ocr": "A^crijjture than by reason.",
+      "reading": ""
+    },
+    {
+      "leaf": 117,
+      "page": null,
+      "ocr": "Chap. xxix. — The knowledge of tropes w necessary.",
+      "reading": "CHAP. XXIX.—The knowledge of tropes is necessary."
+    },
+    {
+      "leaf": 118,
+      "page": null,
+      "ocr": "Cuap. xxx.—The rules of Tichonius the Donatist examined.",
+      "reading": "Cuap. xxx.—The rules of Tichonius the Donatist examined."
+    },
+    {
+      "leaf": 118,
+      "page": null,
+      "ocr": "Cuap. xxx.—The rules of Tichonius the Donatist examined.",
+      "reading": "CHAP. XXX.—The rules of Tichonius the Donatist examined."
+    },
+    {
+      "leaf": 120,
+      "page": null,
+      "ocr": "Chap. xxxi. — The first rule of Tichonius,",
+      "reading": "CHAP. XXXI.—The first rule of Tichonius."
+    },
+    {
+      "leaf": 121,
+      "page": null,
+      "ocr": "Cii.vr. xx.xii. — The second rule of Tichoniua.",
+      "reading": "CHAP. XXXII.—The second rule of Tichonius."
+    },
+    {
+      "leaf": 122,
+      "page": null,
+      "ocr": "Chap, xxxiir. — The third rule of Tichonlus.",
+      "reading": "CHAP. XXXIII.—The third rule of Tichonius."
+    },
+    {
+      "leaf": 123,
+      "page": null,
+      "ocr": "Ch.vp. wxiv. — The fourth rule of Tichonius.",
+      "reading": "CHAP. XXXIV.—The fourth rule of Tichonius."
+    },
+    {
+      "leaf": 126,
+      "page": null,
+      "ocr": "Chap. xxxv. — The fifth rule of Tichonlus.",
+      "reading": "CHAP. XXXV.—The fifth rule of Tichonius."
+    },
+    {
+      "leaf": 127,
+      "page": null,
+      "ocr": "CHAP. XXXVI.—The sixth rule of Tichonius.",
+      "reading": "CHAP. XXXVI.—The sixth rule of Tichonius."
+    },
+    {
+      "leaf": 130,
+      "page": null,
+      "ocr": "CHAP. xxxvil.— The seventh rule of Tichonius.",
+      "reading": "CHAP. XXXVII.—The seventh rule of Tichonius."
+    },
+    {
+      "leaf": 133,
+      "page": null,
+      "ocr": "BOOK F 0 U E T IL",
+      "reading": "BOOK FOURTH."
+    },
+    {
+      "leaf": 133,
+      "page": null,
+      "ocr": "Cuap. 1.—This work not intended as a treatise on Rhetoric.",
+      "reading": "CHAP. I.—This work not intended as a treatise on Rhetoric."
+    },
+    {
+      "leaf": 134,
+      "page": null,
+      "ocr": "Chap. ii. — It is lawful for a Christian teacher to use the art of rhetoric.",
+      "reading": "CHAP. II.—It is lawful for a Christian teacher to use the art of rhetoric."
+    },
+    {
+      "leaf": 135,
+      "page": null,
+      "ocr": "Chap. hi. — The proper age and the proper means for acquiring rhetorical skill.",
+      "reading": "CHAP. III.—The proper age and the proper means for acquiring rhetorical skill."
+    },
+    {
+      "leaf": 136,
+      "page": null,
+      "ocr": "CHAP. IV.—The duty of the Christian teacher.",
+      "reading": "CHAP. IV.—The duty of the Christian teacher."
+    },
+    {
+      "leaf": 137,
+      "page": null,
+      "ocr": "Chap. v. — Wisdom of more importance than eloquence to the Christian teacher.",
+      "reading": "CHAP. V.—Wisdom of more importance than eloquence to the Christian teacher."
+    },
+    {
+      "leaf": 139,
+      "page": null,
+      "ocr": "Chap. vi. — The sacred writers unite eloquence with wisdom.",
+      "reading": "CHAP. VI.—The sacred writers unite eloquence with wisdom."
+    },
+    {
+      "leaf": 140,
+      "page": null,
+      "ocr": "Chap. vii. — Examples of true eloquence drawn from the Epistles of Paul and",
+      "reading": "CHAP. VII.—Examples of true eloquence drawn from the Epistles of Paul and the Prophecies of Amos."
+    },
+    {
+      "leaf": 140,
+      "page": null,
+      "ocr": "the Prophecies of Amos.",
+      "reading": ""
+    },
+    {
+      "leaf": 148,
+      "page": null,
+      "ocr": "CHAP. VIII.—The obscurity of the sacred writers, though compatible with",
+      "reading": "CHAP. VIII.—The obscurity of the sacred writers, though compatible with eloquence, not to be imitated by Christian teachers."
+    },
+    {
+      "leaf": 148,
+      "page": null,
+      "ocr": "eloquence, noftolevmUdtedTy~Uhrl^Udn^",
+      "reading": ""
+    },
+    {
+      "leaf": 149,
+      "page": null,
+      "ocr": "Cur. 1x.—How, and with whom, difficult passages are to be discussed.",
+      "reading": "CHAP. IX.—How, and with whom, difficult passages are to be discussed."
+    },
+    {
+      "leaf": 150,
+      "page": null,
+      "ocr": "Cuap. x.— Te necessity for perspicuity of style.",
+      "reading": "CHAP. X.—The necessity for perspicuity of style."
+    },
+    {
+      "leaf": 152,
+      "page": null,
+      "ocr": "CHAP. XI.—The Christian teacher must speak clearly, but not inelegantly.",
+      "reading": "CHAP. XI.—The Christian teacher must speak clearly, but not inelegantly."
+    },
+    {
+      "leaf": 152,
+      "page": null,
+      "ocr": "Chap. xii. — Tlie aim of the orator, according to Cicero, is to teach, to delight,",
+      "reading": "CHAP. XII.—The aim of the orator, according to Cicero, is to teach, to delight, and to move. Of these, teaching is the most essential."
+    },
+    {
+      "leaf": 152,
+      "page": null,
+      "ocr": "and to move. Of these, teaching is the most essential.",
+      "reading": ""
+    },
+    {
+      "leaf": 154,
+      "page": null,
+      "ocr": "CHap. xIII.—The hearer must be moved as well as instructed.",
+      "reading": "CHAP. XIII.—The hearer must be moved as well as instructed."
+    },
+    {
+      "leaf": 154,
+      "page": null,
+      "ocr": "Chap. xiv. — Beauty of diction to he in keeping with the matter.",
+      "reading": "CHAP. XIV.—Beauty of diction to be in keeping with the matter."
+    },
+    {
+      "leaf": 156,
+      "page": null,
+      "ocr": "Chap. xv. — The Christian teacher should x^ray before preaching.",
+      "reading": "CHAP. XV.—The Christian teacher should pray before preaching."
+    },
+    {
+      "leaf": 157,
+      "page": null,
+      "ocr": "CHAP. XVI.—Human directions not to be despised, though God makes the true",
+      "reading": "CHAP. XVI.—Human directions not to be despised, though God makes the true teacher."
+    },
+    {
+      "leaf": 157,
+      "page": null,
+      "ocr": "teacher.",
+      "reading": ""
+    },
+    {
+      "leaf": 158,
+      "page": null,
+      "ocr": "CHAP. XVII.—Threefold division of the various styles of speech.",
+      "reading": "CHAP. XVII.—Threefold division of the various styles of speech."
+    },
+    {
+      "leaf": 159,
+      "page": null,
+      "ocr": "CHAP. XVIII.—The Christian orator is constantly dealing with great matters.",
+      "reading": "CHAP. XVIII.—The Christian orator is constantly dealing with great matters."
+    },
+    {
+      "leaf": 161,
+      "page": null,
+      "ocr": "Cuap. xix.— The Christian teacher must use different styles on different",
+      "reading": "CHAP. XIX.—The Christian teacher must use different styles on different occasions."
+    },
+    {
+      "leaf": 161,
+      "page": null,
+      "ocr": "occasions.",
+      "reading": ""
+    },
+    {
+      "leaf": 162,
+      "page": null,
+      "ocr": "CHAP. XX.—Examples of the various styles drawn from Scripture.",
+      "reading": "CHAP. XX.—Examples of the various styles drawn from Scripture."
+    },
+    {
+      "leaf": 168,
+      "page": null,
+      "ocr": "CHAP. XXI.—Examples of the various styles, drawn from the teachers of the",
+      "reading": "CHAP. XXI.—Examples of the various styles, drawn from the teachers of the Church, especially Ambrose and Cyprian."
+    },
+    {
+      "leaf": 168,
+      "page": null,
+      "ocr": "Church, especially Ambrose and Cyprian.",
+      "reading": ""
+    },
+    {
+      "leaf": 174,
+      "page": null,
+      "ocr": "Chap. xxii. — The necessity of variety in style.",
+      "reading": "CHAP. XXII.—The necessity of variety in style."
+    },
+    {
+      "leaf": 175,
+      "page": null,
+      "ocr": "CuAP. XXIII. — How the various styles should he mingled.",
+      "reading": "CHAP. XXIII.—How the various styles should be mingled."
+    },
+    {
+      "leaf": 176,
+      "page": null,
+      "ocr": "Chap. xxiv. — The effects produced by the majestic style.",
+      "reading": "CHAP. XXIV.—The effects produced by the majestic style."
+    },
+    {
+      "leaf": 177,
+      "page": null,
+      "ocr": "Cuap. xxv.—How the temperate style is to be used,",
+      "reading": "CHAP. XXV.—How the temperate style is to be used,"
+    },
+    {
+      "leaf": 178,
+      "page": null,
+      "ocr": "CHAP. XXVI.—In every style the orator should aim at perspicuity, beauty,",
+      "reading": "CHAP. XXVI.—In every style the orator should aim at perspicuity, beauty, and persuasiveness."
+    },
+    {
+      "leaf": 178,
+      "page": null,
+      "ocr": "and persuasiveness.",
+      "reading": ""
+    },
+    {
+      "leaf": 180,
+      "page": null,
+      "ocr": "Chap, xxvii. — The man whose life is in harmony with his teaching will",
+      "reading": "CHAP. XXVII.—The man whose life is in harmony with his teaching will teach with greater effect."
+    },
+    {
+      "leaf": 180,
+      "page": null,
+      "ocr": "teach with greater effect.",
+      "reading": ""
+    },
+    {
+      "leaf": 181,
+      "page": null,
+      "ocr": "CHAP. xxvii. — Truth is more important than expression. What is meant by",
+      "reading": "CHAP. XXVIII.—Truth is more important than expression. What is meant by strife about words."
+    },
+    {
+      "leaf": 181,
+      "page": null,
+      "ocr": "strife about words.",
+      "reading": ""
+    },
+    {
+      "leaf": 182,
+      "page": null,
+      "ocr": "CHAP. xx1x.—It is permissible for a preacher to deliver to the people what has",
+      "reading": "CHAP. XXIX.—It is permissible for a preacher to deliver to the people what has been written by a more eloquent man than himself."
+    },
+    {
+      "leaf": 182,
+      "page": null,
+      "ocr": "been written by a more eloquent man than himself.",
+      "reading": ""
+    },
+    {
+      "leaf": 183,
+      "page": null,
+      "ocr": "Cuap. xxx.— The preacher should commence his discourse with prayer to God.",
+      "reading": "Cuap. xxx.— The preacher should commence his discourse with prayer to God."
+    },
+    {
+      "leaf": 183,
+      "page": null,
+      "ocr": "Cuap. xxx.— The preacher should commence his discourse with prayer to God.",
+      "reading": "CHAP. XXX.—The preacher should commence his discourse with prayer to God."
+    },
+    {
+      "leaf": 184,
+      "page": null,
+      "ocr": "CHAP. XXXI.—Apology for the length of the work.",
+      "reading": "CHAP. XXXI.—Apology for the length of the work."
+    }
+  ],
+  "verifiedWords": [
+    "κόμματα"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 69370,
+    "unknown": 21,
+    "readRate": 0.9997,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6108,
+      "tesseract": 561
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 71
+      },
+      "completeness": {
+        "ocr2Words": 69082,
+        "shortLeaves": [],
+        "leavesLostText": [
+          91,
+          115,
+          122,
+          157,
+          166,
+          169,
+          170,
+          181
+        ],
+        "outputWords": 69370,
+        "ratio": 1.0042,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 69364,
+        "unread": 21,
+        "readRate": 0.9997
+      },
+      "grc": {
+        "words": 6,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 69282,
+        "unread": 21,
+        "readByList": 0,
+        "readRate": 0.9997
+      },
+      "la": {
+        "name": "Latin",
+        "words": 76,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 6,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      14,
+      184
+    ],
+    "omitted": [],
+    "handFixes": 207,
+    "verifiedWords": 1,
+    "foreignWords": {},
+    "measured": "2026-12-21"
+  },
+  "note": "Same scan as the Enchiridion edition (T. & T. Clark, 1873, translated by Professor J. F. Shaw); this edition is the first work of that volume, On Christian Doctrine, leaves 14 to 184."
+}

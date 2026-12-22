@@ -35,13 +35,20 @@ class BibliothecaSync(unittest.TestCase):
         nworks = len(self.doc['works'])
         apply(ROOT, self.stage, self.doc)
         after = {e['id']: e for w in self.doc['works'] for e in w['editions']}
-        self.assertEqual(len(self.doc['works']), nworks + 79)
-        self.assertEqual(len(after), len(before) + 162)
+        self.assertEqual(len(self.doc['works']), nworks + 88)
+        self.assertEqual(len(after), len(before) + 172)
         self.assertEqual({k: after[k] for k in before}, before)
         self.assertEqual(sum(e['language'] == 'Latin' for k,e in after.items() if k not in before),73)
-        self.assertEqual(len(self.manifest['heldSameId']),6)
+        self.assertEqual(len(self.manifest['heldSameId']),7)
+        self.assertEqual(len(self.manifest['reviewedDeferred']),55)
+        self.assertEqual({i['evidence']['revision'] for r in self.manifest['works'] for i in r['editions']},
+                         {self.manifest['previousRevision'], self.manifest['review']['evidenceHead'],
+                          self.manifest['revision']})
+        self.assertEqual(self.manifest['review']['head'], self.manifest['revision'])
         self.assertIn('bc:edition/ebible-dra-matthew-la',after)
         self.assertIn('bc:edition/ia-oftheloveofgod-nb',after)
+        self.assertIn('bc:edition/ia-onchristiandoctr00augu-cd',after)
+        self.assertIn('bc:edition/ia-stathanasiusonth00athauoft',after)
         status=json.loads((self.stage/'data/status.json').read_bytes())
         self.assertEqual(status['metrics']['hostedEditions'],sum(x['rights']['hosting']=='hosted' for x in after.values()))
         self.assertEqual(status['metrics']['works'],len(self.doc['works']))

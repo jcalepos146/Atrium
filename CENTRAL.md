@@ -48,6 +48,10 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
 ### 2026-12-21, Codex | Implementation
+- Reviewed Bibliotheca `b9de2755` to `4e20f2f0`: 142 commits, complete tree walk, no divergence.
+- Adds ten `pd-date` OCR editions with exact evidence and nine new works; Catholic Controversy and On Christian Doctrine use corrected bytes, 55 candidates remain pending or held, and upstream features stay excluded.
+
+### 2026-12-21, Codex | Implementation
 - Package only the staged public library for Windows x64 with a loopback launcher, per-user installer, optional updates, and rollback.
 - Generate a verified content manifest for Pages and desktop. Optional collections share cached text files by digest.
 - Atlas readings links exact references to existing local editions. Historical PDF intake and searchable OCR remain local and unreviewed.
@@ -56,10 +60,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 ### 2026-12-20, Codex | Implementation
 - Phase 2 reconciles 20 dated, existing Eodem Sensu editions to central entries; checks archive member hashes and preserves their notices and scope.
 - Five priority acquisition candidates remain linked only, with edition evidence and holds in atrium/tools/magisterial-candidates.json; no new text published.
-
-### 2026-12-19, Codex | Implementation
-- Added separately licensed Atrium Reading Tools with 73 checked scripture alignments, ranked catalog search, and citations.
-- Corresponding source, license, and attribution are offered at the app; no upstream design or uncleared media copied.
 
 ## Open items
 

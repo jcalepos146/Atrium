@@ -1,0 +1,273 @@
+{
+  "id": "ia-shilling191600chesuoft-c1",
+  "kind": "ocr-transcription",
+  "title": "A Shilling for My Thoughts",
+  "author": "G. K. Chesterton",
+  "rights": "Public domain in the USA. First published 1916; the scanned printing is of 1916.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "shilling191600chesuoft",
+      "url": "https://archive.org/details/shilling191600chesuoft",
+      "year": 1916,
+      "publisher": "London : Methuen",
+      "ocr": "shilling191600chesuoft_djvu.xml",
+      "ocrSha256": "9c4c6f499e98df0d7841d915e5a4ef3a4c37d015ff98b7e749d413f6cff5ba08",
+      "leaves": [
+        6,
+        193
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7004,
+          "tesseract": 37
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 12 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng) was run on the scan's page images and its reading taken for a line only where it read more words (37 of 7041 lines).",
+  "words": 63245,
+  "unknownWords": 8,
+  "readRate": 0.9999,
+  "flaggedBlocks": 8,
+  "flagged": [
+    {
+      "block": 108,
+      "words": [
+        "virescence"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "pastrycooks"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "imagina-"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "glebis,"
+      ]
+    },
+    {
+      "block": 465,
+      "words": [
+        "Js"
+      ]
+    },
+    {
+      "block": 490,
+      "words": [
+        "whizzygig"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "Pebbleswick,"
+      ]
+    },
+    {
+      "block": 528,
+      "words": [
+        "guish"
+      ]
+    }
+  ],
+  "corrections": 9,
+  "correctionList": [
+    {
+      "ocr": "tbus",
+      "reading": "thus"
+    },
+    {
+      "ocr": "reaUy",
+      "reading": "really"
+    },
+    {
+      "ocr": "eveiy",
+      "reading": "every"
+    },
+    {
+      "ocr": "Diseursions",
+      "reading": "Discursions"
+    },
+    {
+      "ocr": "urgecl",
+      "reading": "urged"
+    },
+    {
+      "ocr": "niade",
+      "reading": "made"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "niore",
+      "reading": "more"
+    },
+    {
+      "ocr": "coniposedly",
+      "reading": "composedly"
+    }
+  ],
+  "text": "data/texts/ia-shilling191600chesuoft-c1.txt",
+  "sha256": "bac77998e9792d050f1034911a239b81b81634b8b4e7dfdd8bb30868137efe48",
+  "checked": "2026-12-21",
+  "handFixes": [
+    {
+      "leaf": 11,
+      "page": null,
+      "ocr": "DICKENS AND CHRISTMAS . - - . l8o",
+      "reading": "DICKENS AND CHRISTMAS . - - . 180"
+    },
+    {
+      "leaf": 38,
+      "page": null,
+      "ocr": "THE BALLADE OF A STRANGE TOWN l",
+      "reading": "THE BALLADE OF A STRANGE TOWN"
+    },
+    {
+      "leaf": 43,
+      "page": null,
+      "ocr": "AN ESSAY ON TWO CITIES l",
+      "reading": "AN ESSAY ON TWO CITIES"
+    },
+    {
+      "leaf": 72,
+      "page": null,
+      "ocr": "THE GOLD OF GLASTONBURY l",
+      "reading": "THE GOLD OF GLASTONBURY"
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "THE WRONG INCENDIARY l",
+      "reading": "THE WRONG INCENDIARY"
+    },
+    {
+      "leaf": 135,
+      "page": null,
+      "ocr": "HOUSE-AGENT l",
+      "reading": "HOUSE-AGENT"
+    },
+    {
+      "leaf": 158,
+      "page": null,
+      "ocr": "ANOTHER HOME IN THE BOUGHS1",
+      "reading": "ANOTHER HOME IN THE BOUGHS"
+    },
+    {
+      "leaf": 179,
+      "page": null,
+      "ocr": "THE PERFECT GAME l",
+      "reading": "THE PERFECT GAME"
+    },
+    {
+      "leaf": 135,
+      "page": null,
+      "ocr": "THE SINGULAR SPECULATION OF THE",
+      "reading": "THE SINGULAR SPECULATION OF THE"
+    },
+    {
+      "leaf": 38,
+      "page": null,
+      "ocr": "friend and I, in fooling about Flanders, fell",
+      "reading": "MY friend and I, in fooling about Flanders, fell"
+    },
+    {
+      "leaf": 135,
+      "page": null,
+      "ocr": "EEUTENANT DRUMMOND KEITH was a man",
+      "reading": "LIEUTENANT DRUMMOND KEITH was a man"
+    },
+    {
+      "leaf": 158,
+      "page": null,
+      "ocr": "' HTHE roads certainly seem to be very irregular/ said",
+      "reading": "‘THE roads certainly seem to be very irregular,’ said"
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 63245,
+    "unknown": 8,
+    "readRate": 0.9999,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7004,
+      "tesseract": 37
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 15
+      },
+      "completeness": {
+        "ocr2Words": 63086,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "outputWords": 63245,
+        "ratio": 1.0025,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 63245,
+        "unread": 8,
+        "readRate": 0.9999
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 63245,
+        "unread": 8,
+        "readByList": 0,
+        "readRate": 0.9999
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      6,
+      193
+    ],
+    "omitted": [],
+    "handFixes": 12,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-21"
+  },
+  "note": "C1 measure: OCR-2 read of the whole scan; front and back matter ranges set after the title and copyright pages are read."
+}
