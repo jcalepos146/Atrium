@@ -42,7 +42,8 @@ class BibliothecaSync(unittest.TestCase):
         self.assertEqual(len(self.manifest['heldSameId']),7)
         self.assertEqual(len(self.manifest['reviewedDeferred']),55)
         self.assertEqual({i['evidence']['revision'] for r in self.manifest['works'] for i in r['editions']},
-                         {self.manifest['previousRevision'], self.manifest['review']['evidenceHead']})
+                         {self.manifest['previousRevision'], self.manifest['review']['evidenceHead'],
+                          self.manifest['revision']})
         self.assertEqual(self.manifest['review']['head'], self.manifest['revision'])
         self.assertIn('bc:edition/ebible-dra-matthew-la',after)
         self.assertIn('bc:edition/ia-oftheloveofgod-nb',after)

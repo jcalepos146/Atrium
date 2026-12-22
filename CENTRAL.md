@@ -48,8 +48,9 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
 ### 2026-12-21, Codex | Implementation
-- Reviewed Bibliotheca `b9de2755` to `bec0961e`: 141 commits, complete tree walk, no divergence.
+- Reviewed Bibliotheca `b9de2755` to `4e20f2f0`: 142 commits, complete tree walk, no divergence.
 - Adds ten `pd-date` OCR editions with exact evidence and nine new works; 55 candidates remain pending or held, one same-ID promotion is held, and upstream application, audio, SEO, and guide changes stay excluded.
+- Refreshed Catholic Controversy and On Christian Doctrine to the corrected upstream bytes before merge; Catena Luke remains deferred.
 
 ### 2026-12-21, Codex | Implementation
 - Package only the staged public library for Windows x64 with a loopback launcher, per-user installer, optional updates, and rollback.

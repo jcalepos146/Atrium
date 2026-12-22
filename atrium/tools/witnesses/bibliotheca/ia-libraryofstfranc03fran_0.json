@@ -28,7 +28,7 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 78 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 1 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (391 of 14201 lines).",
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 80 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 1 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (391 of 14201 lines).",
   "words": 124154,
   "unknownWords": 375,
   "readRate": 0.997,
@@ -1643,7 +1643,7 @@
     }
   ],
   "text": "data/texts/ia-libraryofstfranc03fran_0.txt",
-  "sha256": "a9929bfbc89b04f9b9997bec57836c6ade671cb5d726e0c5513940175d24582f",
+  "sha256": "f9f17a2113251cb9bccdf472d6935ff165968b8d1937fc85735e551254fec9b0",
   "checked": "2026-12-21",
   "handFixes": [
     {
@@ -2113,6 +2113,18 @@
       "page": null,
       "ocr": "HOLY SCRIPTURE, THE FIRST RULE OF OUR FAITH.",
       "reading": ""
+    },
+    {
+      "leaf": 404,
+      "page": null,
+      "ocr": "ARLE EBLE,",
+      "reading": "ARTICLE II."
+    },
+    {
+      "leaf": 404,
+      "page": null,
+      "ocr": "PURGATORY.",
+      "reading": "PURGATORY."
     }
   ],
   "verifiedWords": [
@@ -2203,7 +2215,7 @@
       434
     ],
     "omitted": [],
-    "handFixes": 78,
+    "handFixes": 80,
     "verifiedWords": 1,
     "foreignWords": {},
     "measured": "2026-12-21"
