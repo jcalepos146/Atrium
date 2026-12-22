@@ -48,7 +48,7 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
 ### 2026-12-22, Codex | Implementation
-- Reviewed `4e20f2f0` to `99b61a38` with no divergence; excludes feature changes, adds ten deferred `pd-date` editions on exact prior evidence, and leaves 45 candidates and holds.
+- Reviewed `4e20f2f0` to `37716c5a` with no divergence; excludes feature changes, including the guide-only sixth commit, adds ten deferred `pd-date` editions on exact prior evidence, and leaves 45 candidates and holds.
 ### 2026-12-21, Codex | Implementation
 - Reviewed Bibliotheca `b9de2755` to `4e20f2f0`: 142 commits, complete tree walk, no divergence.
 - Adds ten `pd-date` OCR editions with exact evidence and nine new works; Catholic Controversy and On Christian Doctrine use corrected bytes, 55 candidates remain pending or held, and upstream features stay excluded.
