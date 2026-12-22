@@ -1,0 +1,4567 @@
+{
+  "id": "ia-theworksofcardinalnewmanmeditations-nb2",
+  "kind": "ocr-transcription",
+  "title": "MEDITATIONS AND DEVOTIONS OF THE LATE CARDINAL NEWMAN",
+  "author": "John Henry Newman",
+  "rights": "Public domain in the USA. First published 1916; the scanned printing is of 1916.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "TheWorksOfCardinalNewmanMeditations",
+      "url": "https://archive.org/details/TheWorksOfCardinalNewmanMeditations",
+      "year": 1916,
+      "publisher": "New York: Longmans, Green, and Co.",
+      "ocr": "TheWorksOfCardinalNewmanMeditations_djvu.xml",
+      "ocrSha256": "9213763c770ddfb7392854f2b61d1d7754078cfce73b2518eeb6dd0976031093",
+      "leaves": [
+        8,
+        462
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 10945,
+          "tesseract": 110
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 572 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (110 of 11055 lines).",
+  "words": 82547,
+  "unknownWords": 247,
+  "readRate": 0.997,
+  "flaggedBlocks": 144,
+  "flagged": [
+    {
+      "block": 21,
+      "words": [
+        "Eaglesim"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "Alimonda,",
+        "Giberne,",
+        "Capecelatro,",
+        "Stonor,",
+        "Capecelatro,",
+        "Stonor,",
+        "Stonor"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "Admirabilis"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "Honorabile"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "Intemerata"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "Tbiduo"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "tation"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "feiture"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "Prcedicanda"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "Prcedicanda,",
+        "Admirabilis,"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "Admira"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "tus”",
+        "sullies,"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "Immaculation"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "sppke",
+        "}vjhtoh",
+        "wa^",
+        "foem.."
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "fpprth"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "SJir..."
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "afd"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "uv!"
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "tempta-]"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "Raccolta",
+        "Raccolta;",
+        "Raccolta"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "palpitation"
+      ]
+    },
+    {
+      "block": 500,
+      "words": [
+        "Redemptor",
+        "Consiliarius",
+        "Pontificius,",
+        "fatidica,",
+        "umbratilis,",
+        "flammigerum."
+      ]
+    },
+    {
+      "block": 502,
+      "words": [
+        "Discretor",
+        "Gemma",
+        "pueritiae,",
+        "Piscator",
+        "fluctuantium,",
+        "Manuductor",
+        "pupillorum,",
+        "Patronus"
+      ],
+      "n": 23
+    },
+    {
+      "block": 503,
+      "words": [
+        "tollis"
+      ]
+    },
+    {
+      "block": 504,
+      "words": [
+        "tollis"
+      ]
+    },
+    {
+      "block": 507,
+      "words": [
+        "efficiamur"
+      ]
+    },
+    {
+      "block": 508,
+      "words": [
+        "Philippum,",
+        "Confessorem",
+        "sublimasti,",
+        "commemoratione",
+        "laetamur,",
+        "proficiamus"
+      ]
+    },
+    {
+      "block": 515,
+      "words": [
+        "Triduo"
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 523,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 533,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 537,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 538,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 542,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 543,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 548,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 549,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 554,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 560,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 561,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 565,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 567,
+      "words": [
+        "Jesusalem,"
+      ]
+    },
+    {
+      "block": 571,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 572,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 579,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 580,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 586,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 587,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 591,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 592,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 597,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 598,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 603,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 604,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 609,
+      "words": [
+        "Raccolta.)]"
+      ]
+    },
+    {
+      "block": 616,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 617,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 624,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 625,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 630,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 631,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 635,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 639,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 640,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 645,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 646,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 650,
+      "words": [
+        "Adcramus"
+      ]
+    },
+    {
+      "block": 651,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 655,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 656,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 660,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 661,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 665,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 670,
+      "words": [
+        "'Adoramus"
+      ]
+    },
+    {
+      "block": 671,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 673,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 674,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 678,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 679,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 683,
+      "words": [
+        "Adoramus"
+      ]
+    },
+    {
+      "block": 684,
+      "words": [
+        "redemisti"
+      ]
+    },
+    {
+      "block": 687,
+      "words": [
+        "Raccolta.]"
+      ]
+    },
+    {
+      "block": 705,
+      "words": [
+        "shuttest"
+      ]
+    },
+    {
+      "block": 747,
+      "words": [
+        "trates"
+      ]
+    },
+    {
+      "block": 791,
+      "words": [
+        "acknowledgeth"
+      ]
+    },
+    {
+      "block": 830,
+      "words": [
+        "Quinquagesima"
+      ]
+    },
+    {
+      "block": 843,
+      "words": [
+        "ance,"
+      ]
+    },
+    {
+      "block": 863,
+      "words": [
+        "jg"
+      ]
+    },
+    {
+      "block": 1003,
+      "words": [
+        "Redemptor",
+        "Consiliarius",
+        "Pontificius,",
+        "fatidica,",
+        "umbratilis,",
+        "flammigerum,"
+      ]
+    },
+    {
+      "block": 1004,
+      "words": [
+        "Discretor",
+        "Gemma",
+        "pueritiae,",
+        "Piscator",
+        "fluctuantium,",
+        "Manuductor",
+        "pupillorum,",
+        "Patronus"
+      ],
+      "n": 22
+    },
+    {
+      "block": 1005,
+      "words": [
+        "tollis",
+        "tollis"
+      ]
+    },
+    {
+      "block": 1007,
+      "words": [
+        "efficiamur"
+      ]
+    },
+    {
+      "block": 1009,
+      "words": [
+        "Philippum,",
+        "Confessorem",
+        "sublimasti,",
+        "commemoratione",
+        "laetamur,",
+        "proficiamus"
+      ]
+    },
+    {
+      "block": 1121,
+      "words": [
+        "Kkowledge"
+      ]
+    },
+    {
+      "block": 1129,
+      "words": [
+        "docendum",
+        "dentiae."
+      ]
+    },
+    {
+      "block": 1131,
+      "words": [
+        "flammae",
+        "rubi",
+        "redimendum",
+        "brachio",
+        "extento."
+      ]
+    },
+    {
+      "block": 1132,
+      "words": [
+        "Radix",
+        "populorum,",
+        "continebunt",
+        "liberandum"
+      ]
+    },
+    {
+      "block": 1133,
+      "words": [
+        "claudis",
+        "educ",
+        "vinctum"
+      ]
+    },
+    {
+      "block": 1134,
+      "words": [
+        "illumina",
+        "sedentes"
+      ]
+    },
+    {
+      "block": 1135,
+      "words": [
+        "desideratus",
+        "lapisque",
+        "angularis,",
+        "limo",
+        "formasti."
+      ]
+    },
+    {
+      "block": 1136,
+      "words": [
+        "Legifer"
+      ]
+    },
+    {
+      "block": 1161,
+      "words": [
+        "perditio"
+      ]
+    },
+    {
+      "block": 1166,
+      "words": [
+        "incomprehensibly"
+      ]
+    },
+    {
+      "block": 1167,
+      "words": [
+        "loadest"
+      ]
+    },
+    {
+      "block": 1170,
+      "words": [
+        "archetypical"
+      ]
+    },
+    {
+      "block": 1192,
+      "words": [
+        "inadvertency,"
+      ]
+    },
+    {
+      "block": 1203,
+      "words": [
+        "consum"
+      ]
+    },
+    {
+      "block": 1207,
+      "words": [
+        "happi-"
+      ]
+    },
+    {
+      "block": 1219,
+      "words": [
+        "-geniti"
+      ]
+    },
+    {
+      "block": 1229,
+      "words": [
+        "perior;"
+      ]
+    },
+    {
+      "block": 1245,
+      "words": [
+        "Saiictus"
+      ]
+    },
+    {
+      "block": 1246,
+      "words": [
+        "imntortalis."
+      ]
+    },
+    {
+      "block": 1247,
+      "words": [
+        "immortalis"
+      ]
+    },
+    {
+      "block": 1250,
+      "words": [
+        "vidisti"
+      ]
+    },
+    {
+      "block": 1262,
+      "words": [
+        "gra-",
+        "cious"
+      ]
+    },
+    {
+      "block": 1264,
+      "words": [
+        "confige"
+      ]
+    },
+    {
+      "block": 1273,
+      "words": [
+        "Habetis",
+        "manducetur?"
+      ]
+    },
+    {
+      "block": 1281,
+      "words": [
+        "strum",
+        "architriclinus"
+      ]
+    },
+    {
+      "block": 1283,
+      "words": [
+        "ejusf",
+        "nusquam",
+        "apprehendit"
+      ]
+    },
+    {
+      "block": 1286,
+      "words": [
+        "iticredulus"
+      ]
+    },
+    {
+      "block": 1292,
+      "words": [
+        "advesperascit"
+      ]
+    },
+    {
+      "block": 1293,
+      "words": [
+        "dawnest",
+        "advesperascit.”",
+        "advesperas",
+        "deficiens!"
+      ]
+    },
+    {
+      "block": 1311,
+      "words": [
+        "wooest"
+      ]
+    },
+    {
+      "block": 1325,
+      "words": [
+        "Vy"
+      ]
+    },
+    {
+      "block": 1330,
+      "words": [
+        "khewest"
+      ]
+    },
+    {
+      "block": 1337,
+      "words": [
+        "pected!"
+      ]
+    },
+    {
+      "block": 1342,
+      "words": [
+        "Tenuisti",
+        "volui",
+        "ceternum."
+      ]
+    },
+    {
+      "block": 1346,
+      "words": [
+        "handselling;"
+      ]
+    },
+    {
+      "block": 1351,
+      "words": [
+        "growthless,"
+      ]
+    },
+    {
+      "block": 1372,
+      "words": [
+        "unitest"
+      ]
+    },
+    {
+      "block": 1382,
+      "words": [
+        "cept"
+      ]
+    },
+    {
+      "block": 1383,
+      "words": [
+        "contemplatest"
+      ]
+    },
+    {
+      "block": 1386,
+      "words": [
+        "Sitivit"
+      ]
+    },
+    {
+      "block": 1392,
+      "words": [
+        "desideravi"
+      ]
+    },
+    {
+      "block": 1399,
+      "words": [
+        "templating"
+      ]
+    },
+    {
+      "block": 1408,
+      "words": [
+        "claritas",
+        "illuminavit"
+      ]
+    },
+    {
+      "block": 1417,
+      "words": [
+        "lifegiving."
+      ]
+    },
+    {
+      "block": 1419,
+      "words": [
+        "peream"
+      ]
+    },
+    {
+      "block": 1442,
+      "words": [
+        "ond"
+      ]
+    }
+  ],
+  "corrections": 12,
+  "correctionList": [
+    {
+      "ocr": "Cceli",
+      "reading": "Cccli"
+    },
+    {
+      "ocr": "sanc",
+      "reading": "sane"
+    },
+    {
+      "ocr": "Bjshop",
+      "reading": "Bishop"
+    },
+    {
+      "ocr": "ccntury",
+      "reading": "century"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "elelson",
+      "reading": "eleison"
+    },
+    {
+      "ocr": "elelson",
+      "reading": "eleison"
+    },
+    {
+      "ocr": "uill",
+      "reading": "hill"
+    },
+    {
+      "ocr": "rnercy",
+      "reading": "mercy"
+    },
+    {
+      "ocr": "wjll",
+      "reading": "will"
+    }
+  ],
+  "text": "data/texts/ia-theworksofcardinalnewmanmeditations-nb2.txt",
+  "sha256": "92919bf74e63123112ac0487eb803263cf7ffb591a3eb938050042ee7a66d824",
+  "checked": "2026-12-22",
+  "handFixes": [
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 9,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 9,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 10,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 11,
+      "page": null,
+      "ocr": "Digitized » Google",
+      "reading": "» Google"
+    },
+    {
+      "leaf": 12,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 13,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 14,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 14,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 15,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 16,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 17,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 18,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 19,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 20,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 21,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 22,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 23,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 24,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 25,
+      "page": null,
+      "ocr": "Digitized by LjOOQle",
+      "reading": ""
+    },
+    {
+      "leaf": 26,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 27,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 28,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 29,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "Digitized by doodle",
+      "reading": "doodle"
+    },
+    {
+      "leaf": 31,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 32,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 32,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 33,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 34,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 34,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 35,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 35,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 36,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 37,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 38,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 39,
+      "page": null,
+      "ocr": "Digitized by C»ooQLe",
+      "reading": "C»ooQLe"
+    },
+    {
+      "leaf": 40,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 41,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 42,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 43,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 44,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 45,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 46,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 47,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 49,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 50,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 51,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 53,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 55,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 55,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 56,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 57,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 58,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 58,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 59,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 60,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 60,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 61,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 62,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 63,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 64,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 65,
+      "page": null,
+      "ocr": "Digitized by C.ooQle",
+      "reading": "C.ooQle"
+    },
+    {
+      "leaf": 66,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 66,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 67,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 67,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 68,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 69,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 70,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 71,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 72,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 72,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 73,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 74,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 75,
+      "page": null,
+      "ocr": "Digitized by G»ooQLe",
+      "reading": "G»ooQLe"
+    },
+    {
+      "leaf": 76,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 77,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 78,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 79,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 80,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 80,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 81,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 82,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 82,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 83,
+      "page": null,
+      "ocr": "Digitized by C»ooQLe",
+      "reading": "C»ooQLe"
+    },
+    {
+      "leaf": 84,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 85,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 87,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 88,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 88,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 89,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 90,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 91,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 92,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 93,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 94,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 95,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 96,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 97,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 98,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 99,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 100,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 101,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 102,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 103,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 104,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 105,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 106,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 107,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 108,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 109,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 111,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 112,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 113,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 114,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 115,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 116,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 117,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 118,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 119,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 120,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 121,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 121,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 122,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 123,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 124,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 125,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 126,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 127,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 128,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 129,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 130,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 131,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 132,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 133,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 134,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 135,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 136,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 137,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 138,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 139,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 140,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 140,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 141,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 142,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 143,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 144,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 145,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 146,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 147,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 148,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 149,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 150,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 151,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 152,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 153,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 154,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 155,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 156,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 157,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 158,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 159,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 160,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 161,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 162,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 163,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 164,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 165,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 166,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 167,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 168,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 169,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 170,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 171,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 172,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 173,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 174,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 175,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 176,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 177,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 178,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 179,
+      "page": null,
+      "ocr": "Digitized by C»ooQLe",
+      "reading": "C»ooQLe"
+    },
+    {
+      "leaf": 180,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 181,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 182,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 183,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 184,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 185,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 186,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 187,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 188,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 189,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 190,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 191,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 192,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 193,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 193,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 194,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 195,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 196,
+      "page": null,
+      "ocr": "Digitized by C.ooQle",
+      "reading": "C.ooQle"
+    },
+    {
+      "leaf": 197,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 197,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 198,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 198,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 199,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 200,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 201,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 202,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 203,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 204,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 205,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 206,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 207,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 208,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 209,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 210,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 211,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 212,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 213,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 214,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 215,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 216,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 217,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 218,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 219,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 220,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 221,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 222,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 223,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 224,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 225,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 226,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 227,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 228,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 229,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 230,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 231,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 231,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 232,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 233,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 234,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 235,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 236,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 237,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 238,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 239,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 240,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 241,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 242,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 243,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 244,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 245,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 246,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 247,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 248,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 249,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 250,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 251,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 252,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 253,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 254,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 255,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 256,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 257,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 257,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 258,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 259,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 260,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 261,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 262,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 263,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 264,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 265,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 266,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 267,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 268,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 269,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 270,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 271,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 272,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 273,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 274,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 275,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 276,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 277,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 278,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 279,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 279,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 280,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 281,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 282,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 283,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 283,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 284,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 285,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 286,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 287,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 288,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 289,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 290,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 291,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 292,
+      "page": null,
+      "ocr": "Digitized by LjOOQle",
+      "reading": ""
+    },
+    {
+      "leaf": 293,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 293,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 294,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 294,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 295,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 296,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 297,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 298,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 299,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 300,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 301,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 302,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 303,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 304,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 305,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 306,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 307,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 308,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 309,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 310,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 311,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 312,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 313,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 314,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 315,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 316,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 317,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 318,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 319,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 320,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 321,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 322,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 323,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 324,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 325,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 326,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 327,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 328,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 329,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 330,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 331,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 332,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 333,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 334,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 335,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 336,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 337,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 338,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 339,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 340,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 341,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 342,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 343,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 344,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 345,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 346,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 347,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 348,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 349,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 350,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 351,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 352,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 353,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 354,
+      "page": null,
+      "ocr": "Digitized by C.ooQle",
+      "reading": "C.ooQle"
+    },
+    {
+      "leaf": 355,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 356,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 357,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 358,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 359,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 360,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 361,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 361,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 362,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 363,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 364,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 364,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 365,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 366,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 366,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 367,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 368,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 368,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 369,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 370,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 371,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 372,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 373,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 374,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 375,
+      "page": null,
+      "ocr": "Digitized by C.ooQle",
+      "reading": "C.ooQle"
+    },
+    {
+      "leaf": 376,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 377,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 378,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 379,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 379,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 380,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 380,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 381,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 382,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 383,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 383,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 384,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 385,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 386,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 387,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 388,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 389,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 390,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 391,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 391,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 392,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 393,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 394,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 395,
+      "page": null,
+      "ocr": "Digitized by C.ooQle",
+      "reading": "C.ooQle"
+    },
+    {
+      "leaf": 396,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 397,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 398,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 399,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 400,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 401,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 402,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 403,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 404,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 405,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 406,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 407,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 408,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 409,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 410,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 411,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 412,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 413,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 414,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 415,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 416,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 417,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 417,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 418,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 418,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 419,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 420,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 421,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 421,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 422,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 423,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 424,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 425,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 426,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 427,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 428,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 429,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 430,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 431,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 432,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 433,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 434,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 435,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 436,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 437,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 438,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 439,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 440,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 441,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 442,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 443,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 444,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 445,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 446,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 447,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 448,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 449,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 450,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 450,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 451,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 451,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 452,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 452,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 453,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 453,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 454,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 455,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 456,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 457,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 458,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 459,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 459,
+      "page": null,
+      "ocr": "Google",
+      "reading": ""
+    },
+    {
+      "leaf": 460,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 461,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 462,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 28,
+      "page": null,
+      "ocr": "( 2 )",
+      "reading": ""
+    },
+    {
+      "leaf": 33,
+      "page": null,
+      "ocr": "( 2 )",
+      "reading": ""
+    },
+    {
+      "leaf": 36,
+      "page": null,
+      "ocr": "( 3 )",
+      "reading": ""
+    },
+    {
+      "leaf": 38,
+      "page": null,
+      "ocr": "( 4 )",
+      "reading": ""
+    },
+    {
+      "leaf": 40,
+      "page": null,
+      "ocr": "( 5 )",
+      "reading": ""
+    },
+    {
+      "leaf": 46,
+      "page": null,
+      "ocr": "( 6 )",
+      "reading": ""
+    },
+    {
+      "leaf": 49,
+      "page": null,
+      "ocr": "( 7 )",
+      "reading": ""
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "( 2 )",
+      "reading": ""
+    },
+    {
+      "leaf": 56,
+      "page": null,
+      "ocr": "( 3 )",
+      "reading": ""
+    },
+    {
+      "leaf": 59,
+      "page": null,
+      "ocr": "( 4 )",
+      "reading": ""
+    },
+    {
+      "leaf": 62,
+      "page": null,
+      "ocr": "( 5 )",
+      "reading": ""
+    },
+    {
+      "leaf": 65,
+      "page": null,
+      "ocr": "( 6 )",
+      "reading": ""
+    },
+    {
+      "leaf": 68,
+      "page": null,
+      "ocr": "( 7 )",
+      "reading": ""
+    },
+    {
+      "leaf": 73,
+      "page": null,
+      "ocr": "( 2 )",
+      "reading": ""
+    },
+    {
+      "leaf": 75,
+      "page": null,
+      "ocr": "( 3 )",
+      "reading": ""
+    },
+    {
+      "leaf": 77,
+      "page": null,
+      "ocr": "( 4 )",
+      "reading": ""
+    },
+    {
+      "leaf": 79,
+      "page": null,
+      "ocr": "( 5 )",
+      "reading": ""
+    },
+    {
+      "leaf": 81,
+      "page": null,
+      "ocr": "( 6 )",
+      "reading": ""
+    },
+    {
+      "leaf": 83,
+      "page": null,
+      "ocr": "( 7 )",
+      "reading": ""
+    },
+    {
+      "leaf": 87,
+      "page": null,
+      "ocr": "(2)",
+      "reading": ""
+    },
+    {
+      "leaf": 89,
+      "page": null,
+      "ocr": "( 3 )",
+      "reading": ""
+    },
+    {
+      "leaf": 91,
+      "page": null,
+      "ocr": "( 4 )",
+      "reading": ""
+    },
+    {
+      "leaf": 93,
+      "page": null,
+      "ocr": "( 5 )",
+      "reading": ""
+    },
+    {
+      "leaf": 95,
+      "page": null,
+      "ocr": "( 6 )",
+      "reading": ""
+    },
+    {
+      "leaf": 97,
+      "page": null,
+      "ocr": "( 7 )",
+      "reading": ""
+    },
+    {
+      "leaf": 99,
+      "page": null,
+      "ocr": "( 8 )",
+      "reading": ""
+    },
+    {
+      "leaf": 117,
+      "page": null,
+      "ocr": "(2)",
+      "reading": ""
+    },
+    {
+      "leaf": 120,
+      "page": null,
+      "ocr": "( 3 )",
+      "reading": ""
+    },
+    {
+      "leaf": 123,
+      "page": null,
+      "ocr": "( 4 )",
+      "reading": ""
+    },
+    {
+      "leaf": 126,
+      "page": null,
+      "ocr": "( 5 )",
+      "reading": ""
+    },
+    {
+      "leaf": 129,
+      "page": null,
+      "ocr": "( 6 )",
+      "reading": ""
+    },
+    {
+      "leaf": 132,
+      "page": null,
+      "ocr": "( 7 )",
+      "reading": ""
+    },
+    {
+      "leaf": 134,
+      "page": null,
+      "ocr": "( 8 )",
+      "reading": ""
+    },
+    {
+      "leaf": 137,
+      "page": null,
+      "ocr": "( 9 )",
+      "reading": ""
+    },
+    {
+      "leaf": 199,
+      "page": null,
+      "ocr": "( 2 )",
+      "reading": ""
+    },
+    {
+      "leaf": 202,
+      "page": null,
+      "ocr": "( 3 )",
+      "reading": ""
+    },
+    {
+      "leaf": 205,
+      "page": null,
+      "ocr": "( 4 )",
+      "reading": ""
+    },
+    {
+      "leaf": 208,
+      "page": null,
+      "ocr": "( 5 )",
+      "reading": ""
+    },
+    {
+      "leaf": 211,
+      "page": null,
+      "ocr": "( 6 )",
+      "reading": ""
+    },
+    {
+      "leaf": 213,
+      "page": null,
+      "ocr": "( 7 )",
+      "reading": ""
+    },
+    {
+      "leaf": 216,
+      "page": null,
+      "ocr": "( 8 )",
+      "reading": ""
+    },
+    {
+      "leaf": 219,
+      "page": null,
+      "ocr": "( 9 )",
+      "reading": ""
+    },
+    {
+      "leaf": 226,
+      "page": null,
+      "ocr": "( 12 )",
+      "reading": ""
+    },
+    {
+      "leaf": 253,
+      "page": null,
+      "ocr": "( 2 )",
+      "reading": ""
+    },
+    {
+      "leaf": 257,
+      "page": null,
+      "ocr": "( 3 )",
+      "reading": ""
+    },
+    {
+      "leaf": 264,
+      "page": null,
+      "ocr": "( 5 )",
+      "reading": ""
+    },
+    {
+      "leaf": 267,
+      "page": null,
+      "ocr": "( 6 )",
+      "reading": ""
+    },
+    {
+      "leaf": 323,
+      "page": null,
+      "ocr": "(2)",
+      "reading": ""
+    },
+    {
+      "leaf": 325,
+      "page": null,
+      "ocr": "( 3 )",
+      "reading": ""
+    },
+    {
+      "leaf": 332,
+      "page": null,
+      "ocr": "(2)",
+      "reading": ""
+    },
+    {
+      "leaf": 344,
+      "page": null,
+      "ocr": "( 3 )",
+      "reading": ""
+    },
+    {
+      "leaf": 348,
+      "page": null,
+      "ocr": "(4)",
+      "reading": ""
+    },
+    {
+      "leaf": 352,
+      "page": null,
+      "ocr": "(2)",
+      "reading": ""
+    },
+    {
+      "leaf": 354,
+      "page": null,
+      "ocr": "( 3 )",
+      "reading": ""
+    },
+    {
+      "leaf": 358,
+      "page": null,
+      "ocr": "( 2 )",
+      "reading": ""
+    },
+    {
+      "leaf": 360,
+      "page": null,
+      "ocr": "( 3 )",
+      "reading": ""
+    },
+    {
+      "leaf": 362,
+      "page": null,
+      "ocr": "( 4 )",
+      "reading": ""
+    },
+    {
+      "leaf": 363,
+      "page": null,
+      "ocr": "(5)",
+      "reading": ""
+    },
+    {
+      "leaf": 365,
+      "page": null,
+      "ocr": "( 6 )",
+      "reading": ""
+    },
+    {
+      "leaf": 367,
+      "page": null,
+      "ocr": "( 7 )",
+      "reading": ""
+    },
+    {
+      "leaf": 376,
+      "page": null,
+      "ocr": "( 2 )",
+      "reading": ""
+    },
+    {
+      "leaf": 378,
+      "page": null,
+      "ocr": "( 3 )",
+      "reading": ""
+    },
+    {
+      "leaf": 384,
+      "page": null,
+      "ocr": "( 2 )",
+      "reading": ""
+    },
+    {
+      "leaf": 386,
+      "page": null,
+      "ocr": "( 3 )",
+      "reading": ""
+    },
+    {
+      "leaf": 403,
+      "page": null,
+      "ocr": "(2)",
+      "reading": ""
+    },
+    {
+      "leaf": 405,
+      "page": null,
+      "ocr": "(3)",
+      "reading": ""
+    },
+    {
+      "leaf": 407,
+      "page": null,
+      "ocr": "(4)",
+      "reading": ""
+    },
+    {
+      "leaf": 412,
+      "page": null,
+      "ocr": "(2)",
+      "reading": ""
+    },
+    {
+      "leaf": 414,
+      "page": null,
+      "ocr": "(3)",
+      "reading": ""
+    },
+    {
+      "leaf": 416,
+      "page": null,
+      "ocr": "(4)",
+      "reading": ""
+    },
+    {
+      "leaf": 421,
+      "page": null,
+      "ocr": "(2)",
+      "reading": ""
+    },
+    {
+      "leaf": 423,
+      "page": null,
+      "ocr": "(3)",
+      "reading": ""
+    },
+    {
+      "leaf": 425,
+      "page": null,
+      "ocr": "( 4 )",
+      "reading": ""
+    },
+    {
+      "leaf": 430,
+      "page": null,
+      "ocr": "(2)",
+      "reading": ""
+    },
+    {
+      "leaf": 432,
+      "page": null,
+      "ocr": "( 3 )",
+      "reading": ""
+    },
+    {
+      "leaf": 220,
+      "page": null,
+      "ocr": "I 9 7",
+      "reading": ""
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 82547,
+    "unknown": 247,
+    "readRate": 0.997,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 10945,
+      "tesseract": 110
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 406
+      },
+      "completeness": {
+        "ocr2Words": 84191,
+        "shortLeaves": [
+          25,
+          292
+        ],
+        "leavesLostText": [
+          19,
+          25,
+          255,
+          257,
+          258,
+          261,
+          264,
+          292
+        ],
+        "outputWords": 82547,
+        "ratio": 0.9805,
+        "leavesMissingRuns": [
+          25,
+          104,
+          292
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 82547,
+        "unread": 247,
+        "readRate": 0.997
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 82432,
+        "unread": 247,
+        "readByList": 0,
+        "readRate": 0.997
+      },
+      "la": {
+        "name": "Latin",
+        "words": 97,
+        "unread": 0,
+        "readByList": 11,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 18,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      8,
+      462
+    ],
+    "omitted": [],
+    "handFixes": 572,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-22"
+  },
+  "note": "Title page: 'New impression', Longmans, Green, and Co., 1916; copyright 1893, first edition June 1893, reprinted 1901 to 1916."
+}

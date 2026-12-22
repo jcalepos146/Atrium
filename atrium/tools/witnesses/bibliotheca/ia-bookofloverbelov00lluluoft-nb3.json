@@ -1,0 +1,439 @@
+{
+  "id": "ia-bookofloverbelov00lluluoft-nb3",
+  "kind": "ocr-transcription",
+  "title": "BOOK OF THE LOVER AND THE BELOVED",
+  "author": "Ramon Llull, tr. E. Allison Peers",
+  "rights": "Public domain in the USA. First published 1923; the scanned printing is of 1923.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "bookofloverbelov00lluluoft",
+      "url": "https://archive.org/details/bookofloverbelov00lluluoft",
+      "year": 1923,
+      "publisher": "London: Society for Promoting Christian Knowledge; New York: The Macmillan Company",
+      "ocr": "bookofloverbelov00lluluoft_djvu.xml",
+      "ocrSha256": "0e3473935c47281fe4b89c74f8d2536a572372a404cf8e6afcf1ddfbcdd3ce5b",
+      "leaves": [
+        8,
+        117
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2957,
+          "tesseract": 57
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 4 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (57 of 3014 lines).",
+  "words": 22951,
+  "unknownWords": 85,
+  "readRate": 0.9963,
+  "flaggedBlocks": 40,
+  "flagged": [
+    {
+      "block": 10,
+      "words": [
+        "Majorcan"
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "Blanquerna,",
+        "Els",
+        "Deu,",
+        "Desconort,"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "Majorcan",
+        "Ramon"
+      ]
+    },
+    {
+      "block": 18,
+      "words": [
+        "Picany,"
+      ]
+    },
+    {
+      "block": 19,
+      "words": [
+        "Ramon,"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "Randa,"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "Randa",
+        "Desconorty"
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "Berengario,",
+        "Miramar"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "Miramar,",
+        "Majorcan"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "Blanquerna,"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "Bugia,"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "Averroism,"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "Bugia.",
+        "Bugia.",
+        "Ramon",
+        "Bugia,"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "Ramon",
+        "Blanquerna,"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Amich"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "Randa.",
+        "Rossello,",
+        "Blanquerna"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "mattins,",
+        "thenargument",
+        "Blanquerna"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "inconstancies."
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "Ram6n",
+        "RamSn),",
+        "(Els",
+        "Deu),",
+        "Nombres",
+        "Salamancan",
+        "Le6n.",
+        "Desconort,"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "Blanquerna,",
+        "Evast,",
+        "Aloma.",
+        "Aloma",
+        "Blanquerna,",
+        "Aloma,",
+        "Blanquerna"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "Aloma",
+        "Blanquerna",
+        "Evast",
+        "Aloma",
+        "Blanquerna",
+        "Blanquerna,"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "Blanquerna's"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "Ramon"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "Blanquerna,"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "sufism,"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "Menendez",
+        "Pelayo"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "fai,",
+        "posso",
+        "patire;",
+        "preso",
+        "m'hai,",
+        "famme",
+        "languire,",
+        "desioso,"
+      ],
+      "n": 10
+    },
+    {
+      "block": 93,
+      "words": [
+        "trusl:",
+        "masler?"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "fervency"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "87ySick",
+        "ajphysjcjan"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "jf"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "Wellbeloved:"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "thejemptation"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "Jiour"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "treasuers"
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "doTToveahd"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "Wellbeloved"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "wouldsl"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "doft"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "vainglories."
+      ]
+    }
+  ],
+  "corrections": 3,
+  "correctionList": [
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    }
+  ],
+  "text": "data/texts/ia-bookofloverbelov00lluluoft-nb3.txt",
+  "sha256": "55d50b43fcac0b6f274b9f8d8e8b008f6678ca9b66292abdd17ac44ad38e4722",
+  "checked": "2026-12-22",
+  "handFixes": [
+    {
+      "leaf": 9,
+      "page": null,
+      "ocr": "BV",
+      "reading": ""
+    },
+    {
+      "leaf": 9,
+      "page": null,
+      "ocr": "50K>",
+      "reading": ""
+    },
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "THE BOOK OF THE LOVER",
+      "reading": "THE BOOK OF THE LOVER"
+    },
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "AND THE BELOVED",
+      "reading": "AND THE BELOVED"
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 22951,
+    "unknown": 85,
+    "readRate": 0.9963,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2957,
+      "tesseract": 57
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 14
+      },
+      "completeness": {
+        "ocr2Words": 22945,
+        "shortLeaves": [],
+        "leavesLostText": [
+          56
+        ],
+        "outputWords": 22951,
+        "ratio": 1.0003,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 22951,
+        "unread": 85,
+        "readRate": 0.9963
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 22951,
+        "unread": 85,
+        "readByList": 0,
+        "readRate": 0.9963
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      8,
+      117
+    ],
+    "omitted": [],
+    "handFixes": 4,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-22"
+  },
+  "note": "Translated from the Catalan with an introductory essay by E. Allison Peers. Title page: 1923."
+}

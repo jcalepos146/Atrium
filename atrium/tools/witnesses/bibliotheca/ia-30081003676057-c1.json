@@ -1,0 +1,185 @@
+{
+  "id": "ia-30081003676057-c1",
+  "kind": "ocr-transcription",
+  "title": "Five Types",
+  "author": "G. K. Chesterton",
+  "rights": "Public domain in the USA. First published 1910; the scanned printing is of 1910.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "30081003676057",
+      "url": "https://archive.org/details/30081003676057",
+      "year": 1910,
+      "publisher": "London: Arthur L. Humphreys",
+      "ocr": "30081003676057_djvu.xml",
+      "ocrSha256": "480e0f35dc989b428742fc235d64cdbf2417f183e81ae0276863c7d063cfe998",
+      "leaves": [
+        14,
+        87
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 1506,
+          "tesseract": 3
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 4 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng) was run on the scan's page images and its reading taken for a line only where it read more words (3 of 1509 lines).",
+  "words": 9495,
+  "unknownWords": 10,
+  "readRate": 0.9989,
+  "flaggedBlocks": 6,
+  "flagged": [
+    {
+      "block": 49,
+      "words": [
+        "forarts"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "ee",
+        "ee"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "supposethat",
+        "onegentleman"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "tothe",
+        "lengthof",
+        "turningatragedy"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "enthu-"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "siasm"
+      ]
+    }
+  ],
+  "corrections": 1,
+  "correctionList": [
+    {
+      "ocr": "Wuen",
+      "reading": "When"
+    }
+  ],
+  "text": "data/texts/ia-30081003676057-c1.txt",
+  "sha256": "ca17ed97fb35b1e626bec65d970dbec1ef79f86f19206f0a62aca10f6211aaec",
+  "checked": "2026-12-22",
+  "handFixes": [
+    {
+      "leaf": 14,
+      "page": null,
+      "ocr": "CH",
+      "reading": ""
+    },
+    {
+      "leaf": 14,
+      "page": null,
+      "ocr": "QO)",
+      "reading": ""
+    },
+    {
+      "leaf": 14,
+      "page": null,
+      "ocr": "C35",
+      "reading": ""
+    },
+    {
+      "leaf": 14,
+      "page": null,
+      "ocr": "Oo",
+      "reading": ""
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 9495,
+    "unknown": 10,
+    "readRate": 0.9989,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 1506,
+      "tesseract": 3
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 11
+      },
+      "completeness": {
+        "ocr2Words": 9661,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "outputWords": 9495,
+        "ratio": 0.9828,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 9495,
+        "unread": 10,
+        "readRate": 0.9989
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 9495,
+        "unread": 10,
+        "readByList": 0,
+        "readRate": 0.9989
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      14,
+      87
+    ],
+    "omitted": [],
+    "handFixes": 4,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-22"
+  },
+  "note": "Title page: London, Arthur L. Humphreys, 1910."
+}

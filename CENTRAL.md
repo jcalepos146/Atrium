@@ -48,8 +48,8 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
 ### 2026-12-22, Codex | Implementation
-- Reviewed Bibliotheca `37716c5a` to `ec4f44c4`: 10 commits, complete pinned comparison, no divergence.
-- Add both 1921 French *La vie intellectuelle* reads; hold the unreviewed 2026 machine translation link-only. Exclude upstream feature and operations changes.
+- Reviewed Bibliotheca `37716c5a` to `14959790`: 11 commits, complete pinned comparison, no divergence.
+- Add both 1921 French *La vie intellectuelle* reads and nine verified `pd-date` transcriptions; hold the unreviewed machine translation link-only. Exclude upstream code, generated media, and operations changes.
 
 ### 2026-12-21, Codex | Implementation
 - Reviewed `b9de2755` to `4e20f2f0`; add ten `pd-date` editions and nine works, with 55 candidates pending or held.

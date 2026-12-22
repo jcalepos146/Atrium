@@ -1,0 +1,1483 @@
+{
+  "id": "ia-theartofthinking00balmuoft",
+  "kind": "ocr-transcription",
+  "title": "The Art of Thinking Well",
+  "author": "James Balmes, tr. William McDonald",
+  "rights": "Public domain in the USA. First published 1882; the scanned printing is of 1882.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "theartofthinking00balmuoft",
+      "url": "https://archive.org/details/theartofthinking00balmuoft",
+      "year": 1882,
+      "publisher": "Dublin: M. H. Gill & Son",
+      "ocr": "theartofthinking00balmuoft_djvu.xml",
+      "ocrSha256": "140888111167e60f6b734a362b142228721b334d482f9fd7efded4f549f13490",
+      "leaves": [
+        2,
+        377
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 11580,
+          "tesseract": 60
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 3 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (60 of 11640 lines).",
+  "words": 99003,
+  "unknownWords": 359,
+  "readRate": 0.9964,
+  "flaggedBlocks": 180,
+  "flagged": [
+    {
+      "block": 36,
+      "words": [
+        "whatisjperceived",
+        "foregoin",
+        "vn.—"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "krow"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "vr."
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "ctions"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "medi."
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "vn."
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "Marceline."
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "xn.—"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "vn."
+      ]
+    },
+    {
+      "block": 95,
+      "words": [
+        "xirr.—",
+        "xvn."
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "xxn.",
+        "xxyi."
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "Nicacius"
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "Cerrajeros,",
+        "Vich,",
+        "furrier",
+        "Urpia."
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "Ramon",
+        "Bofill,",
+        "Bofill."
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "Garzas,"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "Vich,",
+        "Meccenas;",
+        "Vich,",
+        "Corcuera,",
+        "Cervera."
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "Vich",
+        "Cervera",
+        "Drs.",
+        "Caixal,",
+        "Xarrie,",
+        "Ricard,"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "Eixala,"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "Cervera",
+        "Vich.",
+        "Codony",
+        "Codony",
+        "Codony"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "Puigdollers,",
+        "Codony",
+        "Codony",
+        "Codony"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "Cervera,",
+        "Caixal",
+        "Ricard,\"",
+        "Ramon"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "Magistral",
+        "Vich.",
+        "laconism,",
+        "Ristol.",
+        "Magistral",
+        "Vich,",
+        "Domat",
+        "Vinio,"
+      ],
+      "n": 13
+    },
+    {
+      "block": 127,
+      "words": [
+        "Magistral,",
+        "Vich,"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "Vich,\"",
+        "Ristol:",
+        "\"Vich,"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "Quintana,",
+        "Cervera",
+        "Ristol,",
+        "Quintana,"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "Vich,"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "Quintana;",
+        "Cervera",
+        "Quintana,",
+        "Quintana",
+        "Quintana",
+        "Cervera,"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "Vich,",
+        "Vich."
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "Puigdollers)",
+        "Piedad,"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "Sarmiento,",
+        "Perez",
+        "Vich,",
+        "Taulo"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "heartrendin",
+        "Vich,"
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "Anacreon,",
+        "Tibulus,"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "Vich,",
+        "Ristol,",
+        "Espartero,"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "Vich.",
+        "Galadies,",
+        "Puigdollers,",
+        "otia",
+        "scientifica."
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "Vich,",
+        "Galadies,",
+        "Galadies",
+        "Vallejo,"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "Balmistic.",
+        "pigeonholing"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "Campa,",
+        "Campa.",
+        "Diccionaire",
+        "\"Cerveau\"",
+        "Spurzheim,",
+        "Cas"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "Quintana",
+        "Orfila",
+        "Reo",
+        "Miierte?",
+        "Cien",
+        "Siglos",
+        "Despues\""
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "Vich.",
+        "Madrileno",
+        "Catoh'co,"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "Ristol,",
+        "Vich,"
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "Inocencio",
+        "Riesco",
+        "Madrileno",
+        "Catolico.",
+        "Vich,\""
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "Ristol:"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "Ristol,",
+        "Eusebio",
+        "Vich"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "Ristol,",
+        "Toreno,",
+        "Perpina,",
+        "intercalation"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "Vich"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "Ristol"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "Jaime"
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "Taulo."
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "Taulo,",
+        "Vich",
+        "Taulo",
+        "Figueras",
+        "Foxa",
+        "Magin",
+        "Seminaire,"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "Alfarrax,",
+        "Gironella,",
+        "Bonetti,",
+        "Unversite",
+        "Catholique^",
+        "Toreno,",
+        "Orgilla,",
+        "Rotavo,"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "facias?...",
+        "derniere,"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "Vich",
+        "Cervera"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "Vich"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "Pamplona,",
+        "Coria,"
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "Espartero,",
+        "Zafout,",
+        "Criterio"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "Pensamiento",
+        "Assis,",
+        "Montpensier,",
+        "Pensamiento"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "Pensamiento",
+        "Ristol"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "Ristol,",
+        "amanuenses"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "Leganitos,",
+        "Perez,",
+        "Pensamiento,",
+        "Castellana,",
+        "Affre,"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "herpetic",
+        "hydrosulphate",
+        "Ponciano",
+        "Ponzano,",
+        "Ponzano",
+        "Perez",
+        "exclaustrated"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "Cienfuegos"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "Campa"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "palpitations,"
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "Affre,",
+        "Sterks,"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "Ristol,"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "Vich,",
+        "Monseny",
+        "Tangamanent,"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "Vich"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "Hoz,",
+        "Esperanza,",
+        "Hoz",
+        "Cabarga",
+        "Rubalcaba,"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "Hoz"
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "Hoz"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "stupifies.\"",
+        "Ristol"
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "lenitive"
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "Ristol,"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "Ristol,",
+        "Montemolin,",
+        "Cabrera.",
+        "Vich,",
+        "Mariano",
+        "Bojou's",
+        "Bojou's"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "Vich"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "Vich"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "prescind"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "Garcilaso,",
+        "Ercilla,",
+        "Melendez,"
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "tentate",
+        "recusent"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "methodising"
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "prescinding"
+      ]
+    },
+    {
+      "block": 286,
+      "words": [
+        "hydrostatical"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "Avernus"
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "Lava"
+      ]
+    },
+    {
+      "block": 362,
+      "words": [
+        "casualty"
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "roue"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "despaches"
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "pervertor"
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "reciprocately"
+      ]
+    },
+    {
+      "block": 444,
+      "words": [
+        "ambas-.",
+        "sador,"
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "yth"
+      ]
+    },
+    {
+      "block": 486,
+      "words": [
+        "gth",
+        "backstairs"
+      ]
+    },
+    {
+      "block": 496,
+      "words": [
+        "concisest"
+      ]
+    },
+    {
+      "block": 508,
+      "words": [
+        "ideology"
+      ]
+    },
+    {
+      "block": 509,
+      "words": [
+        "impermeable"
+      ]
+    },
+    {
+      "block": 510,
+      "words": [
+        "bodie"
+      ]
+    },
+    {
+      "block": 512,
+      "words": [
+        "unsolvable"
+      ]
+    },
+    {
+      "block": 518,
+      "words": [
+        "ideological"
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "Vieta,",
+        "Fermat,",
+        "Raffael,"
+      ]
+    },
+    {
+      "block": 523,
+      "words": [
+        "nonplussing",
+        "Trasimenus;",
+        "\"Sofocles\"",
+        "Raffael"
+      ]
+    },
+    {
+      "block": 526,
+      "words": [
+        "Raffael",
+        "bespangle",
+        "parallax,",
+        "semidiametres,",
+        "foci",
+        "Raffael,"
+      ]
+    },
+    {
+      "block": 536,
+      "words": [
+        "ideology,"
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "equidistant"
+      ]
+    },
+    {
+      "block": 544,
+      "words": [
+        "equidistant",
+        "equidistant;"
+      ]
+    },
+    {
+      "block": 545,
+      "words": [
+        "equidistant",
+        "equidistant",
+        "equidistant"
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "geometric"
+      ]
+    },
+    {
+      "block": 550,
+      "words": [
+        "manacle"
+      ]
+    },
+    {
+      "block": 552,
+      "words": [
+        "Condillac",
+        "Condillac"
+      ]
+    },
+    {
+      "block": 558,
+      "words": [
+        "crestfallen,"
+      ]
+    },
+    {
+      "block": 560,
+      "words": [
+        "prurience"
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "prescind"
+      ]
+    },
+    {
+      "block": 577,
+      "words": [
+        "d'appuit"
+      ]
+    },
+    {
+      "block": 586,
+      "words": [
+        "Barataria,"
+      ]
+    },
+    {
+      "block": 620,
+      "words": [
+        "roguery",
+        "bail,"
+      ]
+    },
+    {
+      "block": 667,
+      "words": [
+        "Melchor",
+        "nervos"
+      ]
+    },
+    {
+      "block": 672,
+      "words": [
+        "Archimides,"
+      ]
+    },
+    {
+      "block": 679,
+      "words": [
+        "Infinitessimal"
+      ]
+    },
+    {
+      "block": 697,
+      "words": [
+        "vinculated"
+      ]
+    },
+    {
+      "block": 699,
+      "words": [
+        "harmonical"
+      ]
+    },
+    {
+      "block": 713,
+      "words": [
+        "conic",
+        "hyperbolas?"
+      ]
+    },
+    {
+      "block": 739,
+      "words": [
+        "Becaria",
+        "Filangieri?"
+      ]
+    },
+    {
+      "block": 742,
+      "words": [
+        "Ijut"
+      ]
+    },
+    {
+      "block": 751,
+      "words": [
+        "Granicus,"
+      ]
+    },
+    {
+      "block": 752,
+      "words": [
+        "moreretur."
+      ]
+    },
+    {
+      "block": 763,
+      "words": [
+        "bespattering"
+      ]
+    },
+    {
+      "block": 764,
+      "words": [
+        "roguery"
+      ]
+    },
+    {
+      "block": 782,
+      "words": [
+        "celine."
+      ]
+    },
+    {
+      "block": 783,
+      "words": [
+        "Marceline",
+        "Marceline"
+      ]
+    },
+    {
+      "block": 785,
+      "words": [
+        "Marceline"
+      ]
+    },
+    {
+      "block": 786,
+      "words": [
+        "Marceline",
+        "Marceline"
+      ]
+    },
+    {
+      "block": 787,
+      "words": [
+        "Marceline",
+        "Marceline,",
+        "Marceline's"
+      ]
+    },
+    {
+      "block": 788,
+      "words": [
+        "Marceline",
+        "Marceline"
+      ]
+    },
+    {
+      "block": 794,
+      "words": [
+        "obfuscate"
+      ]
+    },
+    {
+      "block": 795,
+      "words": [
+        "vil."
+      ]
+    },
+    {
+      "block": 799,
+      "words": [
+        "prescind"
+      ]
+    },
+    {
+      "block": 804,
+      "words": [
+        "illegalities"
+      ]
+    },
+    {
+      "block": 813,
+      "words": [
+        "xn."
+      ]
+    },
+    {
+      "block": 816,
+      "words": [
+        "prurience"
+      ]
+    },
+    {
+      "block": 824,
+      "words": [
+        "ilosophy"
+      ]
+    },
+    {
+      "block": 828,
+      "words": [
+        "bail"
+      ]
+    },
+    {
+      "block": 836,
+      "words": [
+        "fromphysiognomy,"
+      ]
+    },
+    {
+      "block": 844,
+      "words": [
+        "foolishest"
+      ]
+    },
+    {
+      "block": 920,
+      "words": [
+        "sophistic",
+        "prurience"
+      ]
+    },
+    {
+      "block": 940,
+      "words": [
+        "vil."
+      ]
+    },
+    {
+      "block": 951,
+      "words": [
+        "prurience"
+      ]
+    },
+    {
+      "block": 954,
+      "words": [
+        "cavillous"
+      ]
+    },
+    {
+      "block": 976,
+      "words": [
+        "epopceia."
+      ]
+    },
+    {
+      "block": 980,
+      "words": [
+        "effemination"
+      ]
+    },
+    {
+      "block": 985,
+      "words": [
+        "drawingroom"
+      ]
+    },
+    {
+      "block": 986,
+      "words": [
+        "roue"
+      ]
+    },
+    {
+      "block": 988,
+      "words": [
+        "stniggle."
+      ]
+    },
+    {
+      "block": 998,
+      "words": [
+        "Whathashappened?",
+        "Nothingbutascrap"
+      ]
+    },
+    {
+      "block": 1001,
+      "words": [
+        "prescind"
+      ]
+    },
+    {
+      "block": 1021,
+      "words": [
+        "irresistableness"
+      ]
+    },
+    {
+      "block": 1029,
+      "words": [
+        "prurience"
+      ]
+    },
+    {
+      "block": 1036,
+      "words": [
+        "propend",
+        "Avernus",
+        "lava"
+      ]
+    },
+    {
+      "block": 1044,
+      "words": [
+        "prescind"
+      ]
+    },
+    {
+      "block": 1045,
+      "words": [
+        "xxxvni."
+      ]
+    },
+    {
+      "block": 1055,
+      "words": [
+        "sullies"
+      ]
+    },
+    {
+      "block": 1057,
+      "words": [
+        "nosce"
+      ]
+    },
+    {
+      "block": 1068,
+      "words": [
+        "obfuscated"
+      ]
+    },
+    {
+      "block": 1071,
+      "words": [
+        "fecundate"
+      ]
+    },
+    {
+      "block": 1084,
+      "words": [
+        "wrongheadedness",
+        "puerility"
+      ]
+    },
+    {
+      "block": 1086,
+      "words": [
+        "Nicacius"
+      ]
+    },
+    {
+      "block": 1087,
+      "words": [
+        "Nicacius",
+        "Nicacius",
+        "Nicacius"
+      ]
+    },
+    {
+      "block": 1088,
+      "words": [
+        "Nicacius'",
+        "Nicacius"
+      ]
+    },
+    {
+      "block": 1089,
+      "words": [
+        "Nicacius'"
+      ]
+    },
+    {
+      "block": 1090,
+      "words": [
+        "Nicacius,"
+      ]
+    },
+    {
+      "block": 1091,
+      "words": [
+        "Nicacius,"
+      ]
+    },
+    {
+      "block": 1098,
+      "words": [
+        "Nicacius",
+        "Nicacius",
+        "Nicacius"
+      ]
+    },
+    {
+      "block": 1107,
+      "words": [
+        "lut"
+      ]
+    },
+    {
+      "block": 1109,
+      "words": [
+        "Prescinding"
+      ]
+    },
+    {
+      "block": 1111,
+      "words": [
+        "suffocate"
+      ]
+    },
+    {
+      "block": 1118,
+      "words": [
+        "hardheadedness."
+      ]
+    },
+    {
+      "block": 1123,
+      "words": [
+        "Huygens"
+      ]
+    },
+    {
+      "block": 1129,
+      "words": [
+        "Vaucanson",
+        "Lafontaine"
+      ]
+    },
+    {
+      "block": 1140,
+      "words": [
+        "prescinding"
+      ]
+    },
+    {
+      "block": 1141,
+      "words": [
+        "Wrongheadedness",
+        "wrongheadedness",
+        "prurience"
+      ]
+    },
+    {
+      "block": 1148,
+      "words": [
+        "outstepped"
+      ]
+    },
+    {
+      "block": 1149,
+      "words": [
+        "Escorial,"
+      ]
+    }
+  ],
+  "corrections": 19,
+  "correctionList": [
+    {
+      "ocr": "weil",
+      "reading": "well"
+    },
+    {
+      "ocr": "xxui",
+      "reading": "xxiii"
+    },
+    {
+      "ocr": "xxvu",
+      "reading": "xxvii"
+    },
+    {
+      "ocr": "xxvui",
+      "reading": "xxviii"
+    },
+    {
+      "ocr": "Gali",
+      "reading": "Gall"
+    },
+    {
+      "ocr": "Natioris",
+      "reading": "Nations"
+    },
+    {
+      "ocr": "Hernan",
+      "reading": "Heman"
+    },
+    {
+      "ocr": "relatiou",
+      "reading": "relation"
+    },
+    {
+      "ocr": "Hernan",
+      "reading": "Heman"
+    },
+    {
+      "ocr": "Caunæ",
+      "reading": "Cannæ"
+    },
+    {
+      "ocr": "assassinatiou",
+      "reading": "assassination"
+    },
+    {
+      "ocr": "vvith",
+      "reading": "with"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "irnposes",
+      "reading": "imposes"
+    },
+    {
+      "ocr": "xviil",
+      "reading": "xviii"
+    },
+    {
+      "ocr": "xxil",
+      "reading": "xxii"
+    },
+    {
+      "ocr": "xxxil",
+      "reading": "xxxii"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "drawu",
+      "reading": "drawn"
+    }
+  ],
+  "text": "data/texts/ia-theartofthinking00balmuoft.txt",
+  "sha256": "3cd11416db71577942ccc50f5e6330f47097ded50ea4679e1551eb4c182beee1",
+  "checked": "2026-12-22",
+  "handFixes": [
+    {
+      "leaf": 2,
+      "page": null,
+      "ocr": "THE",
+      "reading": "THE"
+    },
+    {
+      "leaf": 2,
+      "page": null,
+      "ocr": "ART OF THINKING WELL",
+      "reading": "ART OF THINKING WELL"
+    },
+    {
+      "leaf": 2,
+      "page": null,
+      "ocr": "REV. JAMES BALMES,",
+      "reading": "REV. JAMES BALMES,"
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 99003,
+    "unknown": 359,
+    "readRate": 0.9964,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 11580,
+      "tesseract": 60
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 34
+      },
+      "completeness": {
+        "ocr2Words": 98639,
+        "shortLeaves": [],
+        "leavesLostText": [
+          2,
+          6
+        ],
+        "outputWords": 99003,
+        "ratio": 1.0037,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 99003,
+        "unread": 359,
+        "readRate": 0.9964
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 98995,
+        "unread": 359,
+        "readByList": 0,
+        "readRate": 0.9964
+      },
+      "fr": {
+        "name": "French",
+        "words": 6,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 2,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      2,
+      377
+    ],
+    "omitted": [],
+    "handFixes": 3,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-22"
+  },
+  "note": "Redeemer Library, Windsor. Title page: Dublin, M. H. Gill & Son, 1882; preceded by a life of Balmes. The scan ends on page 389, partway through the Notes, with a library label covering the page; the text here stops at the end of chapter XXI (page 376) and leaves the incomplete Notes out."
+}
