@@ -1,6 +1,7 @@
 // Hosted editions are packaged with Atrium and verified before display.
 // shown with its notices, divided into sections, with highlights, notes and citations kept on this device.
-import { D, esc, enc, mine, here } from './data.js';
+import { D, esc, enc, mine, here, store } from './data.js';
+import { paginate, spreadFor } from './book-layout.js';
 
 const cache = new Map();
 
@@ -147,7 +148,7 @@ export function citation(work, edition, section, style) {
 // ---------------------------------------------------------------- the reader view
 export async function renderReader(el, editionId, sectionRaw, opts = {}, focus) {
   const found = findEdition(editionId);
-  if (!found || !found.edition.text) {
+  if (!found || found.edition.rights.hosting !== 'hosted' || !found.edition.text) {
     el.innerHTML = `<p class="empty">This edition is not hosted, so it cannot be read here. Its record lists where it can be read.</p>`;
     return;
   }
@@ -159,31 +160,68 @@ export async function renderReader(el, editionId, sectionRaw, opts = {}, focus) 
     el.innerHTML = `<p class="empty">The text could not be loaded (${esc(e.message)}). Return to the <a href="#/work/${enc(work.id)}">work record</a>.</p>`;
     return;
   }
+  // A route may have changed while the verified fetch was running.
+  if (opts.immersive && !el.isConnected) return;
+  if (!t.sections.length) { el.innerHTML = '<p class="empty">This verified edition has no readable sections.</p>'; return; }
   const saved = mine.progress()[editionId];
   const g = focus && /^g\d+$/.test(focus) ? Number(focus.slice(1)) : null;
   let k = g !== null ? sectionOf(t, g) : sectionRaw !== undefined && sectionRaw !== '' ? Number(sectionRaw) : (saved ? saved.section : 0);
-  k = Math.max(0, Math.min(t.sections.length - 1, k || 0));
+  k = Math.max(0, Math.min(t.sections.length - 1, Number.isSafeInteger(k) ? k : 0));
   const s = t.sections[k];
   mine.setProgress(editionId, k, t.sections.length);
   const base = opts.base || ('#/read/' + enc(editionId) + '/');
+  let volume = null;
+  if (opts.immersive) {
+    const leaves = paginate(s.paras);
+    const savedLeaf = store.get('volumePositions', {})[editionId];
+    const requested = focus && /^p\d+$/.test(focus) ? Number(focus.slice(1)) : g;
+    const remembered = sectionRaw === undefined && savedLeaf?.section === k && savedLeaf.digest === t.digest
+      ? savedLeaf.paragraph : null;
+    const anchor = requested ?? opts.anchor ?? remembered;
+    const first = spreadFor(leaves, s.gs.indexOf(anchor), focus === 'last');
+    const shown = leaves.slice(first, first + 2);
+    const start = s.gs[shown[0][0]];
+    opts.anchor = start;
+    const positions = store.get('volumePositions', {});
+    positions[editionId] = {section: k, paragraph: start, digest: t.digest};
+    store.set('volumePositions', positions);
+    const leafUrl = i => base + k + '/p' + s.gs[leaves[i][0]];
+    const previous = first > 0 ? leafUrl(first - 2) : k > 0 ? base + (k - 1) + '/last' : '';
+    const next = first + 2 < leaves.length ? leafUrl(first + 2) : k + 1 < t.sections.length ? base + (k + 1) : '';
+    const prefs = store.get('volumeAppearance', {});
+    volume = {leaves, first, shown, start, previous, next,
+      paper: ['parchment','ivory','night'].includes(prefs.paper) ? prefs.paper : 'parchment',
+      size: prefs.size === 'large' ? 'large' : 'normal'};
+  }
   const check = t.digest == null ? '<span class="badge warn">Checksum not checked in this browser</span>'
     : t.verified ? `<span class="badge ok" title="SHA-256 ${esc(t.digest)}">Checksum matches the catalog</span>`
     : `<span class="badge warn" title="Got ${esc(t.digest)}, expected ${esc(edition.text.sha256)}">Checksum differs from the catalog</span>`;
   const notes = mine.notes().filter(n => n.edition === editionId && n.section === k);
   const noted = new Set(notes.map(n => n.para));
+  const paragraph = i => `<p data-i="${i}" id="g${s.gs[i]}" class="${noted.has(i) ? 'noted' : ''}${s.gs[i] === g ? ' found' : ''}">${esc(s.paras[i])}</p>`;
+  const volumeControls = volume ? `<label>Paper <select class="volume-paper" aria-label="Paper">
+      <option value="parchment"${volume.paper === 'parchment' ? ' selected' : ''}>Parchment</option><option value="ivory"${volume.paper === 'ivory' ? ' selected' : ''}>Ivory</option><option value="night"${volume.paper === 'night' ? ' selected' : ''}>Night</option></select></label>
+    <label>Type <select class="volume-size" aria-label="Text size"><option value="normal"${volume.size === 'normal' ? ' selected' : ''}>Normal</option><option value="large"${volume.size === 'large' ? ' selected' : ''}>Large</option></select></label>` : '';
+  const spread = volume ? `<div class="volume-spread${volume.shown.length === 1 ? ' single' : ''}">${volume.shown.map((indices, i) => `<div class="volume-leaf"><div class="leaf-body">${indices.map(paragraph).join('')}</div><footer>Leaf ${volume.first + i + 1}</footer></div>`).join('')}</div>` : s.paras.map((_, i) => paragraph(i)).join('');
+  const pager = volume ? `<nav class="pager" aria-label="Reading leaves">
+    ${volume.previous ? `<a class="btn" data-volume-prev href="${volume.previous}">Previous</a>` : '<span></span>'}
+    <span class="small">Section ${k + 1} of ${t.sections.length} · leaf ${volume.first + 1}${volume.shown.length > 1 ? ' to ' + (volume.first + 2) : ''} of ${volume.leaves.length} (digital layout)</span>
+    ${volume.next ? `<a class="btn" data-volume-next href="${volume.next}">Next</a>` : '<span></span>'}</nav>`
+    : `<nav class="pager">${k > 0 ? `<a class="btn" href="${base}${k - 1}">Previous</a>` : '<span></span>'}<span class="small">Section ${k + 1} of ${t.sections.length}</span>${k < t.sections.length - 1 ? `<a class="btn" href="${base}${k + 1}">Next</a>` : '<span></span>'}</nav>`;
   el.innerHTML = `
     ${opts.compact ? '' : `<p class="trail"><a href="#/work/${enc(work.id)}">${esc(work.title)}</a></p>
     <h1 class="title">${esc(work.title)}</h1>
     <p class="byline">${esc(work.author || '')}${edition.translator ? ' · translated by ' + esc(edition.translator) : ''} · ${esc(edition.label)}</p>`}
+    ${opts.compact ? '' : volume ? `<p><a href="#/read/${enc(editionId)}/${k}/g${volume.start}">Standard reader</a></p>` : `<p><a href="#/volume/${enc(editionId)}/${k}${g !== null ? '/g' + g : ''}">Immersive reader</a></p>`}
     <div class="readbar">
       <select class="sec" aria-label="Section">${t.sections.map((x, i) => `<option value="${i}" ${i === k ? 'selected' : ''}>${esc(x.title.slice(0, 80))}</option>`).join('')}</select>
-      ${check}<span class="small">Loaded from the ${esc(t.from)}</span>
+      ${check}<span class="small">Loaded from the ${esc(t.from)}</span>${volumeControls}
     </div>
-    <article class="text" data-ed="${esc(editionId)}" data-sec="${k}">
+    <article class="text${volume ? ' volume-text' : ''}" data-ed="${esc(editionId)}" data-sec="${k}"${volume ? ` data-paper="${volume.paper}" data-size="${volume.size}" tabindex="0" aria-label="Reading spread"` : ''}>
       <h2>${esc(s.title)}</h2>
-      ${s.paras.map((p, i) => `<p data-i="${i}" id="g${s.gs[i]}" class="${noted.has(i) ? 'noted' : ''}${s.gs[i] === g ? ' found' : ''}">${esc(p)}</p>`).join('')}
+      ${spread}
     </article>
-    <nav class="pager">${k > 0 ? `<a class="btn" href="${base}${k - 1}">Previous</a>` : '<span></span>'}<span class="small">Section ${k + 1} of ${t.sections.length}</span>${k < t.sections.length - 1 ? `<a class="btn" href="${base}${k + 1}">Next</a>` : '<span></span>'}</nav>
+    ${pager}
     ${opts.compact ? '' : `<section class="aside">
       <h3>Notes in this section</h3>
       ${notes.length ? notes.map(n => `<div class="note"><blockquote>${esc(n.quote)}</blockquote>${n.note ? `<p>${esc(n.note)}</p>` : ''}<button class="link" data-del="${esc(n.id)}">Remove</button></div>`).join('') : '<p class="small">Select words in the text, then choose Note, to keep a passage with your note.</p>'}
@@ -194,6 +232,21 @@ export async function renderReader(el, editionId, sectionRaw, opts = {}, focus) 
       <h3>Rights and source</h3><p class="small">${esc(edition.rights.statement)} ${edition.credit ? esc(edition.credit) + '.' : ''} Source notices are kept in the text itself (see the opening section).</p>
     </section>`}`;
   el.querySelector('.sec').addEventListener('change', ev => { location.hash = base + ev.target.value; });
+  if (volume) {
+    const art = el.querySelector('.volume-text');
+    const paper = el.querySelector('.volume-paper'), size = el.querySelector('.volume-size');
+    const change = () => {
+      art.dataset.paper = paper.value; art.dataset.size = size.value;
+      store.set('volumeAppearance', {paper: paper.value, size: size.value});
+    };
+    paper.addEventListener('change', change); size.addEventListener('change', change);
+    art.addEventListener('keydown', ev => {
+      // Scoped to the focused reading spread; do not intercept selections or form controls.
+      if (ev.target !== art || ev.ctrlKey || ev.altKey || ev.metaKey || ev.shiftKey || String(window.getSelection())) return;
+      const url = ev.key === 'ArrowLeft' ? volume.previous : ev.key === 'ArrowRight' ? volume.next : '';
+      if (url) { ev.preventDefault(); location.hash = url; }
+    });
+  }
   if (g !== null) { const f = el.querySelector('#g' + g); if (f) f.scrollIntoView({ block: 'center' }); }
   el.querySelectorAll('[data-cite]').forEach(b => b.addEventListener('click', () => {
     el.querySelector('#cite').textContent = citation(work, edition, s.title, b.dataset.cite);

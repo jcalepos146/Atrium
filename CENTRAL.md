@@ -2,7 +2,7 @@
 
 Read AGENTS.md and this file at session start. Read detailed references only for the task at hand. Update this file in place at handoff. Cap (owner rule change, November 14, 2026): handoff entries of at most 5 lines, the 3 newest only, and under 80 lines in all (`tests/test_central.py`). No separate dated report files for handoffs. No secrets, reader notes, or private account records here.
 
-Updated December 19, 2026 (America/Chicago). This is the shared site implementation handoff; the rules are in AGENTS.md (including what to do when an instruction file and the code disagree). Cross-channel routing, editorial coordination, and approval records are kept privately outside this repository.
+Updated December 23, 2026 (America/Chicago). This is the shared site implementation handoff; the rules are in AGENTS.md (including what to do when an instruction file and the code disagree). Cross-channel routing, editorial coordination, and approval records are kept privately outside this repository.
 
 ## Project and authority
 
@@ -46,6 +46,10 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 ## Handoff log
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
+### 2026-12-23, Codex | Implementation
+- Adds the Bookshelves catalog mode and an immersive display of verified text, using the shared reader, original anchors, notes, and source notices.
+- Digital leaves preserve paragraphs; local paper, type, and reading position settings. No hosted texts, external assets, or licensing changes.
+- Unit tests and blocked-origin/compact browser regression coverage; review against the exact PR head before merge.
 
 ### 2026-12-21, Codex | Implementation
 - Reviewed Bibliotheca `b9de2755` to `4e20f2f0`: 142 commits, complete tree walk, no divergence.
@@ -56,10 +60,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 - Generate a verified content manifest for Pages and desktop. Optional collections share cached text files by digest.
 - Atlas readings links exact references to existing local editions. Historical PDF intake and searchable OCR remain local and unreviewed.
 - Release publication requires a successful public build, Windows installation smoke test, and validation of the same main commit.
-
-### 2026-12-20, Codex | Implementation
-- Phase 2 reconciles 20 dated, existing Eodem Sensu editions to central entries; checks archive member hashes and preserves their notices and scope.
-- Five priority acquisition candidates remain linked only, with edition evidence and holds in atrium/tools/magisterial-candidates.json; no new text published.
 
 ## Open items
 
