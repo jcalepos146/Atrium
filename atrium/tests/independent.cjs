@@ -93,6 +93,74 @@ const base=process.env.ATRIUM_URL||'http://127.0.0.1:8766/index.html';
     }
     await p.goto(base+'#/read/bc%3Aedition%2Fpg-3296/1');
     await p.waitForSelector('.text p');assert.match(await p.innerText('.badge'),/matches/i);
+    // The third library view is available with all original origins blocked, in the staged public library.
+    await p.goto(base+'#/shelves');
+    await p.waitForSelector('.shelf-spine');
+    await p.getByRole('searchbox',{name:'Find a volume'}).fill('Confessions');
+    const volumeId='bc:edition/pg-3296';
+    const spine=p.locator('[data-spine="'+volumeId+'"]');
+    await spine.click();
+    assert.equal(await spine.getAttribute('aria-pressed'),'true');
+    await p.locator('#shelf-selection a[href^="#/volume/"]').click();
+    await p.waitForSelector('.volume-text .leaf-body p');
+    assert.match(await p.innerText('.badge'),/matches/i);
+    const section=await p.evaluate(async id=>{
+      const {findEdition,loadText}=await import('./app/reader.js');
+      const {paginate}=await import('./app/book-layout.js');
+      const t=await loadText(findEdition(id).edition);
+      return t.sections.findIndex(s=>paginate(s.paras).length>=3);
+    },volumeId);
+    assert(section>=0);
+    await p.goto(base+'#/volume/'+encodeURIComponent(volumeId)+'/'+section);
+    await p.waitForSelector('.volume-text p');
+    const first=await p.locator('.volume-text p').first().getAttribute('id');
+    const original=await p.evaluate(async id=>{
+      const {findEdition,loadText}=await import('./app/reader.js');
+      const t=await loadText(findEdition(id).edition);
+      return [...document.querySelectorAll('.volume-text p')].every(x=>x.textContent===t.paras[Number(x.id.slice(1))]);
+    },volumeId);
+    assert(original);
+    await p.locator('[data-volume-next]').click();
+    await p.waitForFunction(old=>document.querySelector('.volume-text p')?.id!==old,first);
+    const second=await p.locator('.volume-text p').first().getAttribute('id');
+    await p.getByLabel('Paper',{exact:true}).selectOption('night');
+    await p.getByLabel('Text size').selectOption('large');
+    assert.equal(await p.locator('.volume-text').getAttribute('data-paper'),'night');
+    await p.goto(base+'#/shelves');
+    await p.waitForSelector('.shelf-spine');
+    await p.goto(base+'#/volume/'+encodeURIComponent(volumeId));
+    await p.waitForSelector('.volume-text p');
+    assert.equal(await p.locator('.volume-text p').first().getAttribute('id'),second);
+    assert.equal(await p.locator('.volume-text').getAttribute('data-size'),'large');
+    // Check selection/annotation round trip on the same original section and paragraph anchor.
+    await p.evaluate(()=>{
+      const el=document.querySelector('.volume-text p');
+      const range=document.createRange(); range.setStart(el.firstChild,0); range.setEnd(el.firstChild,Math.min(20,el.textContent.length));
+      const sel=getSelection();sel.removeAllRanges();sel.addRange(range);
+      el.closest('article').dispatchEvent(new MouseEvent('mouseup',{bubbles:true}));
+    });
+    await p.locator('.notepop input').fill('immersive reader annotation');
+    await p.locator('.notepop button').click();
+    await p.waitForSelector('.volume-text p.noted');
+    assert.equal(await p.locator('.volume-text p').first().getAttribute('id'),second);
+    await p.goto(base+'#/mine/notes'); await p.waitForSelector('.notes .note');
+    assert.match(await p.innerText('.notes'),/immersive reader annotation/);
+    await p.setViewportSize({width:390,height:844});
+    await p.goto(base+'#/shelves'); await p.waitForSelector('.shelf-spine');
+    assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    await p.goto(base+'#/volume/'+encodeURIComponent(volumeId));
+    await p.waitForSelector('.volume-text p');
+    assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    await p.setViewportSize({width:1280,height:900});
+    const linked=await p.evaluate(async()=>{
+      const {D}=await import('./app/data.js');
+      return D.cat.works.flatMap(w=>w.editions).find(e=>e.rights.hosting==='link')?.id;
+    });
+    assert(linked);
+    await p.goto(base+'#/volume/'+encodeURIComponent(linked));
+    await p.waitForSelector('#reader .empty');
+    assert.match(await p.innerText('#reader'),/not hosted/i);
+    assert.equal(await p.locator('.volume-text').count(),0);
     await p.goto(base+'#/assessment');
     await p.frameLocator('iframe.quiz').locator('.start-btn').first().waitFor({state:'attached'});
     await p.goto(base+'#/hall/ultra');await p.waitForSelector('canvas[data-instances]');

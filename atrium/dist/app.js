@@ -7,7 +7,7 @@ import {scan, scanLinks, facsimileLinks} from './app/scans.js';
 // Atrium: the library app. Hash routes (see docs/CONTRACT.md):
 //   #/  #/mine  #/collections  #/collection/<code>  #/people  #/person/<id>  #/works  #/work/<id>
 //   #/read/<editionId>[/<section>]  #/desk  #/find/<q>  #/passage/<id>  #/tradition/<id>  #/app/<id>
-//   #/hall  #/dashboard  #/credits  #/assessment
+//   #/shelves  #/volume/<editionId>[/<section>[/<paragraph>]]  #/hall  #/dashboard  #/credits  #/assessment
 // Old prototype addresses (#w-confessions, #a-thomas-aquinas, #d-1839, #app0 …) are redirected through data/legacy.json.
 import { sources } from './app/sources.js';
 import { magisterialSources } from './app/magisterial.js';
@@ -15,6 +15,7 @@ import { D, esc, enc, fold, here, load, loadLegacy, loadStatus, mine, personGrou
 import { downloadText, citation, findEdition, notesBlocks, notesMarkdown, renderReader } from './app/reader.js';
 import { docx } from './app/docx.js';
 import { fullText, passages } from './app/search.js';
+import { libraryModes, renderBookshelf } from './app/bookshelf.js';
 
 const main = document.getElementById('main');
 const q = document.getElementById('q');
@@ -74,6 +75,7 @@ function viewHome() {
     </section>
     ${prog.length ? `<section><h2 class="rule">Continue reading</h2><ul class="recs">${prog.map(([ed, p]) => { const f = findEdition(ed); return f ? `<li class="rec"><a href="#/read/${enc(ed)}/${p.section}"><span class="t">${esc(f.work.title)}</span><span class="m">${esc(f.edition.label)} · section ${p.section + 1} of ${p.of}</span></a></li>` : ''; }).join('')}</ul></section>` : ''}
     <section class="source-invite"><div><p class="eyebrow">Source explorer</p><h2>Where is Scripture cited?</h2><p>Follow a verse from the Bible to a council, or look up a Denzinger number.</p></div><div><a href="#/sources/denz/Matthew%2016%3A18">Matthew 16:18</a><a href="#/sources">Browse sources →</a></div></section>
+    <section><h2 class="rule">Browse the library</h2>${libraryModes('')}</section>
     <section><h2 class="rule">Projects</h2><ul class="apps">${D.cat.apps.map(a => `<li><a href="#/apps/${projectCode(a.id)}"><b>${esc(a.name)}</b><span>${esc(a.sub)}</span></a></li>`).join('')}<li><a href="#/apps/authors"><b>Bibliotheca Authorum</b><span>Bossuet in Bibliotheca Authorum</span></a></li><li><a href="#/hall"><b>Grand Reading Hall</b><span>The library in three dimensions</span></a></li></ul></section>
     <section><h2 class="rule">Collections</h2><ol class="alpha">${D.cat.collections.map(c => `<li class="${c.count ? '' : 'empty'}"><a href="#/collection/${c.code}"><span class="code">${c.code}</span><span class="t">${esc(c.title)}</span><span class="n">${c.count}</span></a></li>`).join('')}</ol>
       <p class="small">Works are placed by named rules (an author's era, a named school, a project's own category) and the placements are not yet reviewed by hand. Each work's page says which rule placed it.</p></section>
@@ -141,7 +143,7 @@ function viewPerson(id) {
 function viewWorks() {
   navOn('works');
   const st = store.get('workFilter', { q: '', src: '', kind: '', read: false });
-  page('Works', `<h1 class="title">Works</h1><p class="lede">Intellectual works, kept apart from their editions, translations and files. A conciliar or papal text is marked as such; its authority is a fact about the text, not a judgment on any reading of it.</p>
+  page('Works', `<h1 class="title">Works</h1>${libraryModes('works')}<p class="lede">Intellectual works, kept apart from their editions, translations and files. A conciliar or papal text is marked as such; its authority is a fact about the text, not a judgment on any reading of it.</p>
     <div class="filter"><input type="search" id="wf" value="${esc(st.q)}" placeholder="Filter by title, author or subject" aria-label="Filter works">
       <select id="ws" aria-label="Project"><option value="">All projects</option>${Object.entries(SOURCE).filter(([k]) => D.cat.works.some(w => w.source === k)).map(([k, v]) => `<option value="${k}" ${st.src === k ? 'selected' : ''}>${esc(v)}</option>`).join('')}</select>
       <select id="wk" aria-label="Kind"><option value="">All kinds</option>${Object.entries(KIND).map(([k, v]) => `<option value="${k}" ${st.kind === k ? 'selected' : ''}>${esc(v)}</option>`).join('')}</select>
@@ -172,7 +174,7 @@ function viewWork(id) {
   const ed = e => `<li class="edition"><div><b>${esc(e.label)}</b>${e.language ? ' · ' + esc(e.language) : ''}${e.translator ? ' · translated by ' + esc(e.translator) : ''}${e.machine ? ' <span class="badge warn">machine translation</span>' : ''}
       <p class="small">${esc(BASIS[e.rights.basis] || e.rights.basis)}. ${esc(e.rights.statement)} <span class="small">(rights decided by ${esc(SOURCE[e.rights.decidedBy] || e.rights.decidedBy)})</span></p>
       ${e.credit ? `<p class="small">${esc(e.credit)}</p>` : ''}${e.text ? `<p class="small">File SHA-256 <code>${esc(e.text.sha256.slice(0, 16))}…</code></p>` : ''}</div>
-      <div class="acts">${e.text ? `<a class="btn primary" href="#/read/${enc(e.id)}">Read</a><button class="btn" data-original="${esc(e.id)}">Download text</button><span role="status"></span>` : ''}${e.source && !archived(e.source) ? `<a class="btn" href="${esc(e.source)}" rel="noopener">Source</a>` : ''}</div></li>`;
+      <div class="acts">${e.rights.hosting === 'hosted' && e.text ? `<a class="btn primary" href="#/read/${enc(e.id)}">Read</a><a class="btn" href="#/volume/${enc(e.id)}">Open volume</a><button class="btn" data-original="${esc(e.id)}">Download text</button><span role="status"></span>` : ''}${e.source && !archived(e.source) ? `<a class="btn" href="${esc(e.source)}" rel="noopener">Source</a>` : ''}</div></li>`;
   page(w.title, `<p class="eyebrow">${esc(KIND[w.kind] || w.kind)}${w.authority !== 'none' ? ' · ' + esc(w.authority) + ' text' : ''}</p>
     <h1 class="title">${esc(w.title)}</h1>
     <p class="byline">${people.length ? people.map(p => `<a href="#/person/${enc(p.id)}">${esc(p.name)}</a>`).join(', ') : esc(w.author || '')}${w.year ? ' · ' + w.year : ''} ${mark(w.id)}</p>
@@ -242,7 +244,7 @@ function viewLibrary(tab) {
     const h = mine.history();
     body = h.length ? `<p><button class="link" id="clearh">Clear history</button></p><ul class="recs">${h.map(x => rec(x.id)).join('')}</ul>` : '<p class="empty">Nothing opened yet on this device.</p>';
   }
-  page('My Library', `<h1 class="title">My Library</h1><p class="lede">Kept on this device only. Nothing is sent anywhere.</p>
+  page('My Library', `<h1 class="title">My Library</h1><p><a href="#/shelves">Browse the bookshelves</a></p><p class="lede">Kept on this device only. Nothing is sent anywhere.</p>
     <nav class="tabs">${tabs.map(([k, v]) => `<a class="tab ${k === tab ? 'on' : ''}" href="#/mine/${k}">${v}</a>`).join('')}</nav>${body}`);
   const ex = document.getElementById('exportmd');
   if (ex) ex.addEventListener('click', () => download('atrium-notes.md', notesMarkdown(), 'text/markdown'));
@@ -267,6 +269,14 @@ async function viewRead(edId, section, focus) {
   document.title = (f ? f.work.title : 'Reader') + ' · Atrium';
   main.innerHTML = '<div id="reader"></div>';
   await renderReader(document.getElementById('reader'), edId, section, {}, focus);
+}
+
+async function viewVolume(edId, section, focus) {
+  navOn('shelves');
+  const found = findEdition(edId);
+  page(found ? found.work.title : 'Reading desk', `<div class="volume-top">${libraryModes('shelves')}</div><div id="reader" class="volume-reader"></div>`);
+  const el = document.getElementById('reader');
+  await renderReader(el, edId, section, {immersive: true, base: '#/volume/' + enc(edId) + '/'}, focus);
 }
 
 async function viewDesk() {
@@ -407,7 +417,7 @@ function viewApp(id) {
 
 async function viewHall(mode) {
   navOn('hall');
-  page('Grand Reading Hall', `<div id="hall" class="hall" role="application" aria-label="Grand Reading Hall"><p class="loading">Opening the hall…</p></div>
+  page('Grand Reading Hall', `${libraryModes('hall')}<div id="hall" class="hall" role="application" aria-label="Grand Reading Hall"><p class="loading">Opening the hall…</p></div>
     <p class="small"><a href="#/hall/ultra">Ultra light</a> · <a href="#/hall/retro">Retro mode</a> · <a href="#/hall">Standard hall</a> · R changes rendering, H hides controls. ${fromLounge?'Sticks walk and look · Bumpers visit cases · A shelf · X catalog · Y view · B back':''} <a href="#/">Return to the library</a>.</p>`);
   try {
     const mod = await import('./hall/hall.js');
@@ -480,6 +490,8 @@ async function route() {
     else if (kind === 'people') viewAuthors();
     else if (kind === 'person') viewPerson(a);
     else if (kind === 'works') viewWorks();
+    else if (kind === 'shelves') { navOn('shelves'); renderBookshelf(page, main); }
+    else if (kind === 'volume') await viewVolume(a, b, rest[2]);
     else if (kind === 'scan') { navOn('works'); scan(a,page,notFound); }
     else if (kind === 'case') viewCase(a);
     else if (kind === 'work') viewWork(a);
