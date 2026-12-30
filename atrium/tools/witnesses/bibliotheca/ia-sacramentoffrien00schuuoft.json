@@ -1,0 +1,247 @@
+{
+  "id": "ia-sacramentoffrien00schuuoft",
+  "kind": "ocr-transcription",
+  "title": "The Sacrament of Friendship",
+  "author": "Henry Clement Schuyler",
+  "rights": "Public domain in the USA. First published 1916; the scanned printing is of 1916.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "sacramentoffrien00schuuoft",
+      "url": "https://archive.org/details/sacramentoffrien00schuuoft",
+      "year": 1916,
+      "publisher": "Philadelphia : Peter Reilly, Publisher",
+      "ocr": "sacramentoffrien00schuuoft_djvu.xml",
+      "ocrSha256": "af0d062f0379997ad4c6ad41f971bb87da07af8a78af8245695e8e7bb36bf649",
+      "leaves": [
+        0,
+        249
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5240,
+          "tesseract": 43
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (43 of 5283 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 33935,
+  "unknownWords": 10,
+  "readRate": 0.9997,
+  "flaggedBlocks": 9,
+  "flagged": [
+    {
+      "block": 4,
+      "words": [
+        "Schuyler"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "Archbp",
+        "Philadelphiensis"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "Theophanies"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "splender"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "Cenacle"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "Cenacle"
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "utilize"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "energtic"
+      ]
+    },
+    {
+      "block": 462,
+      "words": [
+        "perdures"
+      ]
+    }
+  ],
+  "corrections": 15,
+  "correctionList": [
+    {
+      "ocr": "qnod",
+      "reading": "quod"
+    },
+    {
+      "ocr": "Jesn",
+      "reading": "Jesu"
+    },
+    {
+      "ocr": "songht",
+      "reading": "sought"
+    },
+    {
+      "ocr": "Natnre",
+      "reading": "Nature"
+    },
+    {
+      "ocr": "mnst",
+      "reading": "must"
+    },
+    {
+      "ocr": "crnel",
+      "reading": "cruel"
+    },
+    {
+      "ocr": "pnblic",
+      "reading": "public"
+    },
+    {
+      "ocr": "npon",
+      "reading": "upon"
+    },
+    {
+      "ocr": "npon",
+      "reading": "upon"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "nndue",
+      "reading": "undue"
+    },
+    {
+      "ocr": "thns",
+      "reading": "thus"
+    },
+    {
+      "ocr": "sonl",
+      "reading": "soul"
+    },
+    {
+      "ocr": "fatigne",
+      "reading": "fatigue"
+    },
+    {
+      "ocr": "faee",
+      "reading": "face"
+    }
+  ],
+  "text": "data/texts/ia-sacramentoffrien00schuuoft.txt",
+  "sha256": "7abf370d11e20d73bbbee719f3de6c108725aaff1264b4d9b11fe6d9b86a85ef",
+  "checked": "2026-12-30",
+  "readGate": {
+    "gate": 0.995,
+    "words": 33935,
+    "unknown": 10,
+    "readRate": 0.9997,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5240,
+      "tesseract": 43
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 4
+      },
+      "completeness": {
+        "ocr2Words": 34738,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 34045,
+        "ratio": 0.9801,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 34045,
+        "unread": 17,
+        "readRate": 0.9995
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 34026,
+        "unread": 17,
+        "readByList": 0,
+        "readRate": 0.9995
+      },
+      "la": {
+        "name": "Latin",
+        "words": 19,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      249
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 1,
+    "hyphenCheck": true,
+    "measured": "2026-12-30"
+  },
+  "note": "backlog bl-E206: Philadelphia: Peter Reilly, Publisher, 1916; confirm on the title page",
+  "pageCheck": {
+    "checked": "2026-12-28",
+    "ledger": "docs/research/page-corrections-2026-12-29/ia-sacramentoffrien00schuuoft.ledger.csv",
+    "notes": "docs/research/page-corrections-2026-12-29/ia-sacramentoffrien00schuuoft.notes.md"
+  }
+}
