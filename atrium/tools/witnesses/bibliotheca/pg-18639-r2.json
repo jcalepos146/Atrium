@@ -1,0 +1,41 @@
+{
+  "id": "pg-18639-r2",
+  "kind": "public-domain-text",
+  "title": "The Victorian Age in Literature",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1913",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/victorianageinli00chesiala",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-18639-r2",
+  "derivedFrom": {
+    "edition": "pg-18639",
+    "text": "data/texts/pg-18639.txt",
+    "sha256": "d1be513dd5495995c0b7b0e0551d9988236f5ee4631f2d9da9d2d2b83890e3b6",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "d1be513dd5495995c0b7b0e0551d9988236f5ee4631f2d9da9d2d2b83890e3b6",
+  "iaWitness": {
+    "identifier": "victorianageinli00chesiala",
+    "url": "https://archive.org/details/victorianageinli00chesiala",
+    "year": 1914,
+    "publisher": "London: Williams & Norgate, 1914",
+    "ocrSha256": "e79ec20e10683b636ea2bdde1c554ac782a642ff811e2e4a28f9d0985dcf3f4d",
+    "titlePageLeaf": null,
+    "printingNote": "London: Williams & Norgate, 1914. Home University Library; first printed February 1913, revised and printed February 1914."
+  },
+  "collation": {
+    "agreement": 0.9861,
+    "agreementHyphensJoined": null,
+    "sourceWords": 42819,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-18639.json"
+  },
+  "sourceNotice": "HOME UNIVERSITY LIBRARY\n\nOF MODERN KNOWLEDGE\n\n\nNo. 61\n\n_Editors:_\n\nTHE RT. HON. H. A. L. FISHER, M.A., F.B.A.\n\nPROF. GILBERT MURRAY, LITT.D., LL.D., F.B.A.\n\nPROF. SIR J. ARTHUR THOMSON, M.A.\n\nPROF. WILLIAM T. BREWSTER, M.A.\n\n_A complete classified list of the volumes of The Home University\nLibrary already published to be found at the back of this book._\n\n\n\n\nTHE VICTORIAN AGE\nIN LITERATURE\n\nBY\n\nG. K. CHESTERTON\n\nNEW YORK\nHENRY HOLT AND COMPANY\n\nLONDON\nTHORNTON BUTTERWORTH LTD.\n\nCOPYRIGHT, 1913,\n\nBY\n\nHENRY HOLT AND COMPANY\n\n\n\n\nCONTENTS\n\n\nCHAP.                                           PAGE\n\n      INTRODUCTION                                 7\n\n    I THE VICTORIAN COMPROMISE AND ITS ENEMIES    12\n\n   II THE GREAT VICTORIAN NOVELISTS               90\n\n  III THE GREAT VICTORIAN POETS                  156\n\n   IV THE BREAK-UP OF THE COMPROMISE             204\n\n      BIBLIOGRAPHICAL NOTE                       253\n\n      INDEX                                      255\n\n\nThe Editors wish to explain that this book is not put forward as an\nauthoritative history of Victorian literature. It is a free and personal\nstatement of views and impressions about the significance of Victorian\nliterature made by Mr. Chesterton at the Editors' express invitation.\n\n\n\n\nTHE VICTORIAN AGE IN LITERATURE\n\n\n\n\nINTRODUCTION\n\n\nA section of a long and splendid literature can be most conveniently\ntreated in one of two ways. It can be divided as one cuts a currant cake\nor a Gruyère cheese, taking the currants (or t",
+  "removedFromBody": [
+    "Produced by Karina Aleksandrova, Juliet Sutherland and the Online Distributed Proofreading Team at http://www.pgdp.net"
+  ],
+  "sha256": "804f3ad53654e26c49f1d8b71b9f9d6064becf852cda067d959a4575ce044e23",
+  "bytes": 243723,
+  "checked": "2026-12-20"
+}

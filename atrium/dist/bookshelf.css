@@ -104,3 +104,22 @@
 @media (prefers-reduced-motion: reduce) {
   .shelf-spine, .volume-leaf { transition: none; animation: none; }
 }
+
+/* A compact build can put a 64-character digest in a citation URL.
+   Let unbroken references, edition names and notes wrap inside the page. */
+.volume-reader, .volume-reader .aside, .volume-reader pre.cite {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.volume-reader :is(.readbar,.pager,.tabs) > * {
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+}
+.volume-reader .tabs { flex-wrap: wrap; }
+.volume-reader .readbar select { min-width: 0; max-width: 100%; }
+@media (max-width: 480px) {
+  .volume-reader .readbar .sec { flex: 1 1 100%; width: 100%; }
+  .volume-reader .readbar label { flex-wrap: wrap; }
+  .volume-reader pre.cite { white-space: pre-wrap; word-break: break-word; }
+}

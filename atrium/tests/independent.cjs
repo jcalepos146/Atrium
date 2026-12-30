@@ -151,6 +151,14 @@ const base=process.env.ATRIUM_URL||'http://127.0.0.1:8766/index.html';
     await p.goto(base+'#/volume/'+encodeURIComponent(volumeId));
     await p.waitForSelector('.volume-text p');
     assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    for(const width of [320,390]){
+      await p.setViewportSize({width,height:844});
+      for(const style of ['bibtex','ris','chicago']){
+        await p.locator('[data-cite="'+style+'"]').click();
+        assert(await p.locator('pre.cite').evaluate(el=>el.scrollWidth<=el.clientWidth+1),style);
+        assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),style+' at '+width);
+      }
+    }
     await p.setViewportSize({width:1280,height:900});
     const linked=await p.evaluate(async()=>{
       const {D}=await import('./app/data.js');
