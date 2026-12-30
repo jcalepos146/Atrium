@@ -1,4 +1,5 @@
-import {D,esc,enc,mine,store} from './data.js';
+import {apps,artwork} from "./app-catalog.js";
+import {here,D,esc,enc,mine,store} from './data.js';
 import {findEdition} from './reader.js';
 
 const icons={
@@ -11,7 +12,7 @@ const icons={
 };
 const icon=k=>`<svg aria-hidden="true" viewBox="0 0 40 40"><path d="${icons[k]}"/></svg>`;
 const profiles={ultra:'Ultra light',retro:'Retro',medium:'Standard',high:'High detail'};
-const tile=([path,name,sub,glyph])=>`<a href="#/${path}" class="tv-tile">${icon(glyph)}
+const tile=([path,name,sub,glyph])=>`<a href="#/${path}" class="tv-tile" data-place="${esc(path)}">${icon(glyph)}
   <strong>${esc(name)}</strong><small>${esc(sub)}</small></a>`;
 
 export function lounge(page){
@@ -28,20 +29,59 @@ export function lounge(page){
     ['assessment','Assessment','Theology quiz','star'],
     ['dashboard','Progress','Archive and development','hall']
   ];
-  const studies=[['denz','Denzinger'],['fig','Scripture'],['lect','Lectionarium'],['authors','Collected works'],
-    ['prdl','PRDL'],['bc','Bibliotheca'],['quiz','Quiz prompts']].map(([id,name])=>['apps/'+id,name,'Details and records','book']);
-  const row=(name,items)=>`<h2>${name}</h2><div class="tv-row">${items.map(tile).join('')}</div>`;
-  page('Lounge',`<section class="tv">
-    <div class="tv-head"><b>${icon('hall')} ATRIUM</b>
+  const shelf=apps.filter(a=>a.id!=='hall');
+  const art=a=>here('app-art/'+a.art+(['aug','ben','bern','fran','thom','jes'].includes(a.art)?'.jpg':'.webp'));
+  const cover=a=>`<a class="folio" href="#/apps/${a.id}">
+    <img src="${esc(art(a))}" alt=""><span><small>${esc(a.category)}</small>
+    <strong>${esc(a.name)}</strong><em>${esc(a.description)}</em></span></a>`;
+  const credits=[...new Set(["bc","ben","quiz",...shelf.map(a=>a.art)])].map(key=>{
+    const c=artwork[key];
+    return `<li><a href="${esc(c.source)}">${esc(c.title)}</a>, ${esc(c.author)} · <a href="${esc(c.licenseUrl)}">${esc(c.license)}</a> (cropped)</li>`;
+  }).join('');
+  const sections={
+    Library:[['apps/archive','Offline archive','Build a reading copy','book'],['apps','All applications','Browse and save','shelf'],...collection],
+    'Continue reading':recent,
+    'Saved apps':apps.filter(a=>store.get('apps:favorites',[]).includes(a.id)).map(a=>['apps/'+a.id,a.name,a.category,'star'])
+  };
+  page('Lounge',`<section class="tv cloister">
+    <div class="tv-head"><b>✠ ATRIUM</b>
+    <a href="#/works">Find works</a><a href="#/apps/archive">Offline archive</a>
     <button id="tv-home" aria-pressed="${store.get('loungeHome',false)}">Start here</button>
     <button id="tv-full">Full screen</button><a href="#/discover">Desktop</a></div>
-    <div class="tv-feature"><div><small>THE READING HALL</small>
-    <h1>Salone Sistino</h1><p>Walk the aisles, find a shelf, and open a book.</p>
-    <div class="tv-modes">${Object.entries(profiles).map(([mode,name])=>`<a href="#/hall/${mode}" data-mode="${mode}">${name}</a>`).join('')}</div></div></div>
-    ${recent.length?row('Continue reading',recent):''}
-    ${row('Apps',[['apps','App library','Browse all','shelf'],...studies,['apps/vault','Local editions','Read now','book']])}${row('Library',collection)}
-    <div class="tv-foot">Arrows or stick to move · Enter or A to open · Escape or B to go back</div>
+    <h1>Applications</h1>
+    <div class="codices" aria-label="Applications">
+      <div class="folio selected sanctuary"><span><small>Atrium · 3D library</small>
+      <strong>Grand Reading Hall</strong>
+      <div class="tv-modes">${Object.entries(profiles).map(([mode,name])=>`<a href="#/hall/${mode}" data-mode="${mode}">${name}</a>`).join('')}</div></span></div>
+      ${shelf.map(cover).join('')}
+    </div>
+    <div class="offices">${Object.keys(sections).map((name,i)=>`<button aria-pressed="${!i}">${name}</button>`).join('')}</div>
+    <div class="tv-row">${collection.map(tile).join('')}</div>
+    <details><summary>Artwork credits</summary><p>The hall illustration shows the Biblioteca Casanatense in Rome.</p><ul>${credits}</ul></details>
+    <div class="tv-foot">← → Browse　 ·　 Enter / A Open　 ·　 Esc / B Back</div>
   </section>`);
+  const rail=document.querySelector('.codices');
+  function select(node){
+    const card=node.closest('.folio');
+    if(!card||card.classList.contains('selected'))return;
+    rail.querySelector('.selected').classList.remove('selected');
+    card.classList.add('selected');
+    card.scrollIntoView({inline:'nearest',block:'nearest'});
+  }
+  // A pointer click must finish on the same link before the shelf can reflow.
+  rail.addEventListener('focusin',event=>{
+    if(event.target.matches(':focus-visible'))select(event.target);
+  });
+  const row=document.querySelector('.cloister .tv-row');
+  const tabs=[...document.querySelectorAll('.offices button')];
+  for(const tab of tabs)tab.onclick=()=>{
+    for(const other of tabs)other.setAttribute('aria-pressed',String(tab===other));
+    const items=sections[tab.textContent];
+    row.innerHTML=items.length?items.map(tile).join(''):
+      tab===tabs[1]?'<a class="tv-tile" href="#/works">Open a work to start reading</a>':
+      '<a class="tv-tile" href="#/apps">Save applications in the app library</a>';
+  };
+  tabs[0].click();
   const home=document.querySelector('#tv-home');
   function label(){home.textContent=home.getAttribute('aria-pressed')==='true'?'✓ Start here':'Start here';}
   label();
@@ -59,9 +99,14 @@ export function lounge(page){
   };
   document.onfullscreenchange=()=>{full.textContent=document.fullscreenElement?'Windowed':'Full screen';};
   document.onfullscreenchange();
+  const resume=recent.some(([path])=>'#/'+path===store.get('lastTile',''));
+  if(resume)tabs[1].click();
   const links=[...document.querySelectorAll('.tv a')];
-  const first=links.find(a=>a.hash===store.get('lastTile',''))||document.querySelector('[data-mode="ultra"]');
-  for(const a of links)a.onclick=()=>store.set('lastTile',a.hash);
+  const first=links.filter(a=>!a.closest('details')).find(a=>a.hash===store.get('lastTile',''))||document.querySelector('[data-mode="ultra"]');
+  document.querySelector('.cloister').addEventListener('click',event=>{
+    const link=event.target.closest('a[href^="#/"]');
+    if(link)store.set('lastTile',link.hash);
+  });
   first.focus({preventScroll:true});
   first.scrollIntoView({block:'nearest'});
 }
@@ -73,6 +118,14 @@ function move(direction){
     .filter(n=>!n.disabled&&n.getClientRects().length);
   const from=document.activeElement;
   if(!nodes.includes(from)){nodes[0]?.focus();return;}
+  // The selected panel expands. Keep horizontal moves in its own row.
+  const line=from.closest('.codices,.offices,.tv-row');
+  if(line&&direction[0]){
+    const peers=nodes.filter(node=>line.contains(node));
+    const next=peers[peers.indexOf(from)+direction[0]];
+    if(next){next.focus({preventScroll:true});next.scrollIntoView({block:'nearest',inline:'nearest'});}
+    return;
+  }
   const point=n=>{const r=n.getBoundingClientRect();return [r.left+r.width/2,r.top+r.height/2];};
   const [x,y]=point(from);
   const [dx,dy]=direction;

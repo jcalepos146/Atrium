@@ -79,3 +79,82 @@
  .app-store .app-card-actions{flex-wrap:wrap}
 }
 .app-store .app-card-art{align-self:start;width:100%}
+
+/* The cloister, a horizontal shelf of illuminated panels */
+body.tv-open{background:radial-gradient(ellipse at 18% 44%,#53212a,transparent 55%),#10151d}
+.tv.cloister{max-width:112rem;padding:1.4rem 4vw 5rem;color:#fff1d7}
+.cloister .tv-head{padding-bottom:1rem;border-bottom:3px double #a28551}
+.cloister .tv-head b{color:#f2d394;letter-spacing:.21em}
+.cloister .tv-head :is(a,button),.cloister .offices button{background:none;border:0;border-radius:0;padding:.6rem;color:#f6e5c9}
+.cloister .tv-head button[aria-pressed=true]{color:#f7cc74}
+.cloister h1{font:normal clamp(1.6rem,3vw,2.8rem) var(--display);color:inherit;margin:1.2rem 0 .6rem}
+.codices{display:flex;overflow-x:auto;padding:.6rem;gap:1rem;scrollbar-color:#b89a63 #211c20;scrollbar-width:thin}
+.cloister .folio{position:relative;isolation:isolate;display:flex;align-items:end;flex:0 0 clamp(11rem,15vw,18rem);height:clamp(20rem,42vh,32rem);background:#291e20;border:1px solid #b39760;border-radius:50% 50% 0 0 / 28% 28% 0 0;overflow:hidden}
+.cloister .folio.selected{flex-basis:min(47vw,48rem);border-radius:48% 48% 0 0 / 18% 18% 0 0;box-shadow:0 0 0 3px #231c18,0 0 0 5px #dfbb73}
+.folio img,.folio:before,.folio:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;z-index:-2}
+.folio:before,.folio:after{content:"";z-index:-1;background:linear-gradient(transparent 25%,#100d1199 55%,#0e0c11fa)}
+.folio:after{inset:7px;width:auto;height:auto;border:1px solid #edcf8788;border-radius:inherit;background:none}
+.cloister .sanctuary{background:url('app-art/bc.webp') center/cover}
+.folio>span{padding:1.35rem;min-width:0}
+.folio small{color:#f6d28a;font:600 .72rem var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.folio strong{display:block;font:normal 1.4rem/1.08 var(--display);margin:.4rem 0;overflow-wrap:anywhere}
+.folio.selected strong{font-size:clamp(2rem,3.7vw,4.2rem)}
+.folio em{display:none;font:1rem/1.4 var(--sans)}
+.folio.selected em{display:block}
+.cloister .tv-modes{gap:.4rem;margin-top:1rem}
+.cloister .tv-modes a{padding:.5rem;background:#17151bea;border:1px solid #bd9d64;border-radius:0}
+.cloister .offices{display:flex;justify-content:center;gap:2vw;margin:1.6rem 0 1rem;border-bottom:1px solid #a28551}
+.cloister .offices button[aria-pressed=true]{color:#ffd991;border-bottom:3px solid currentColor}
+.cloister .tv-row{display:flex;overflow:auto;padding:.6rem;scrollbar-color:#b89a63 #211c20;scrollbar-width:thin}
+.cloister .tv-tile{flex:0 0 clamp(15rem,22vw,25rem);border-radius:0;border:1px solid #c5a05c88;background:linear-gradient(115deg,#12141cf7,#12141c88),url('app-art/bc.webp') center/cover}
+.cloister .tv-tile:nth-child(2n){background-image:linear-gradient(115deg,#27121afa,#27121a88),url('app-art/denz.webp')}
+.cloister details{margin:1rem 0;color:#dfc899}
+.cloister summary{cursor:pointer}
+.cloister .tv-foot{z-index:2;background:#100f16}
+@media(max-width:840px){
+ .cloister .folio.selected{flex-basis:80vw}
+ .cloister .tv-head{gap:.2rem}
+ .cloister .offices button{font-size:.88rem;padding:.5rem}
+ .cloister .folio:not(.selected).sanctuary{flex-basis:16rem}
+}
+.reliquary li{padding:1rem 0;border-bottom:1px solid var(--rule);list-style:none;overflow-wrap:anywhere}
+.reliquary small{display:block;margin:.4rem 0}
+.reliquary label{cursor:pointer}
+.reliquary input[type=search]{max-width:100%;min-width:0;padding:.7rem;font:inherit;color:inherit;background:transparent;border:1px solid var(--gold)}
+.reliquary input[type=checkbox]{width:1.2rem;height:1.2rem}
+.reliquary .acts{display:flex;align-items:center;flex-wrap:wrap;gap:1rem}
+.reliquary .btn:disabled{opacity:.55}
+
+.cloister .tv-tile{background-image:linear-gradient(110deg,#100d15ef,#110e1691),var(--illustration,url('app-art/fig.webp'));background-position:center 35%}
+.cloister [data-place="apps/archive"]{--illustration:url('app-art/prdl.webp')}
+.cloister [data-place="apps"]{--illustration:url('app-art/quiz.webp')}
+.cloister [data-place="mine"]{--illustration:url('app-art/ben.jpg')}
+.cloister [data-place="sources"]{--illustration:url('app-art/lect.webp')}
+.cloister [data-place="works"]{--illustration:url('app-art/bc.webp')}
+.cloister [data-place="people"]{--illustration:url('app-art/aug.jpg')}
+.cloister [data-place="collections"]{--illustration:url('app-art/denz.webp')}
+.cloister [data-place="assessment"]{--illustration:url('app-art/thom.jpg')}
+.cloister [data-place="dashboard"]{--illustration:url('app-art/bossuet.webp')}
+
+/* Local devotional guides */
+.oratory{padding:1.5rem 0;line-height:1.6}
+.oratory .title{margin:.6rem 0}
+.oratory>p{max-width:68ch}
+.oratory .oratory-grid:not([hidden]){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26rem),1fr));gap:0 2rem;margin:1.5rem 0}
+.oratory article{display:flex;align-items:flex-start;gap:1.25rem;padding:1.5rem 0;border-top:3px double var(--gold)}
+.oratory img{width:clamp(5rem,9vw,8rem);aspect-ratio:2/3;object-fit:cover;object-position:50% 25%;border:3px double var(--gold);border-radius:50% 50% 0 0 / 35% 35% 0 0}
+.oratory h2{font:normal 1.65rem/1.2 var(--display);margin:0}
+.oratory article p{margin:.7rem 0}
+.oratory .btn,.oratory select{min-height:44px;margin:.25rem .5rem .25rem 0;cursor:pointer}
+.oratory .btn:disabled{opacity:.5;cursor:default}
+.oratory article a{display:inline-block;padding:.6rem 0}
+.oratory .oratory-reader{margin:2rem auto;padding:clamp(1rem,4vw,3rem);max-width:42rem;border:3px double var(--gold);text-align:center}
+.oratory .oratory-reader p{font:clamp(1.4rem,3vw,2.1rem)/1.35 var(--display);min-height:4em}
+.oratory progress{width:100%;accent-color:var(--accent);margin:0 0 1rem}
+.oratory.plain,.oratory.plain :is(.btn,a,h1,h2,select){color:black;background:white;border-color:black}
+.oratory.plain{padding:1rem}
+.oratory.plain img{display:none}
+.oratory.plain :is(a,button,select):focus-visible{outline:3px solid black;outline-offset:3px}
+.oratory.plain a{text-decoration:underline}
+.oratory :is(.oratory-grid,.oratory-reader)[hidden]{display:none}
+@media(max-width:420px){.oratory article{gap:.7rem}.oratory img{width:3.8rem}.oratory h2{font-size:1.3rem}}

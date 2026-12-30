@@ -94,6 +94,12 @@ function appHeader(a){
     <details class="app-credit"><summary>Artwork credit</summary>${credit(a)}</details></div></div>`;
 }
 export async function library(id,page){
+  if(id==='archive'||id==='prayer'){
+    const route=location.hash;
+    const render=id==='archive'?(await import('./archive.js')).archive:(await import('./prayer.js')).prayer;
+    if(location.hash===route){recordVisit(id);render(page);}
+    return;
+  }
   if(Object.hasOwn(studyApps,id)){studyApps[id](page);return;}
   if(id==='scientia'){scientia(page);return;}
   if(id==='scriptorium'){scriptorium(page);return;}

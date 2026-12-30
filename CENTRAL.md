@@ -47,6 +47,10 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-30, Codex | Implementation
+- Add an illuminated Lounge and prayer guides plus a local archive for selected public-domain-by-date editions.
+- Use existing reader verification, source notices, and credited artwork. No new hosting or network service.
+
 ### 2026-12-21, Codex | Implementation
 - Reviewed Bibliotheca `b9de2755` to `4e20f2f0`: 142 commits, complete tree walk, no divergence.
 - Adds ten `pd-date` OCR editions with exact evidence and nine new works; Catholic Controversy and On Christian Doctrine use corrected bytes, 55 candidates remain pending or held, and upstream features stay excluded.
@@ -56,10 +60,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 - Generate a verified content manifest for Pages and desktop. Optional collections share cached text files by digest.
 - Atlas readings links exact references to existing local editions. Historical PDF intake and searchable OCR remain local and unreviewed.
 - Release publication requires a successful public build, Windows installation smoke test, and validation of the same main commit.
-
-### 2026-12-20, Codex | Implementation
-- Phase 2 reconciles 20 dated, existing Eodem Sensu editions to central entries; checks archive member hashes and preserves their notices and scope.
-- Five priority acquisition candidates remain linked only, with edition evidence and holds in atrium/tools/magisterial-candidates.json; no new text published.
 
 ## Open items
 

@@ -115,6 +115,28 @@ export const artwork = {
 };
 export const apps = [
   {
+    "id": "prayer",
+    "name": "Prayer & Devotions",
+    "category": "Devotions",
+    "description": "Daily Office, Rosary, Litanies and Chaplets, Stations of the Cross, Mass and Penance.",
+    "hint": "Our Lady and St John, OLSJ, Illuminated Missal, Sacrament of Penance",
+    "art": "solemnis",
+    "launch": "#/apps/prayer",
+    "launchLabel": "Open devotions",
+    "availability": "Local guides and external prayer apps"
+  },
+  {
+    "id": "archive",
+    "name": "Offline archive",
+    "category": "Library",
+    "description": "Choose verified public-domain readings and save a portable reader and manifest.",
+    "hint": "Search editions and download a reading copy.",
+    "art": "prdl",
+    "launch": "#/apps/archive",
+    "launchLabel": "Build a reader",
+    "availability": "Local export"
+  },
+  {
     "id": "bc",
     "name": "Bibliotheca",
     "category": "Research",

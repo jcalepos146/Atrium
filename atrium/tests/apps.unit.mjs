@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {apps,artwork,filterApps,searchRecords} from '../dist/app/app-catalog.js';
 test('app metadata includes every route and attributed, packaged artwork',async()=>{
-  assert.equal(apps.length,10);
+  assert.equal(apps.length,12);
   assert.equal(new Set(apps.map(a=>a.id)).size,apps.length);
   for(const app of apps){
     const credit=artwork[app.art];
@@ -61,13 +61,21 @@ test('existing source layer loads the checked-in catalog and all application sou
       globalThis.location={hash:'#/apps/'+id};
       const fields=new Map();
       const root={addEventListener(){},querySelector(selector){
-        if(!fields.has(selector))fields.set(selector,{value:'',addEventListener(){},focus(){}});
+        if(!fields.has(selector))fields.set(selector,{children:[],querySelectorAll(){return [];},value:'',addEventListener(){},focus(){}});
         return fields.get(selector);
       }};
       globalThis.document.querySelector=()=>root;
       let html;
       await library(id,(_,content)=>{html=content;});
       assert(html.includes('data-app="'+(id==='bossuet'?'authors':id)+'"'),id);
+      if(id==='prayer'){
+        assert.equal((html.match(/data-guide=/g)||[]).length,6);
+        continue;
+      }
+      if(id==='archive'){
+        assert.match(fields.get('ul').innerHTML,/Source and rights/);
+        continue;
+      }
       if(['solemnis','hall'].includes(id))continue;
       assert.match(fields.get('ul').innerHTML,/app-record/,id);
       if(id==='bossuet')assert.match(fields.get('ul').innerHTML,/Bossuet/);
