@@ -1,0 +1,42 @@
+{
+  "id": "pg-1720-r2",
+  "kind": "public-domain-text",
+  "title": "The Man Who Knew Too Much",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1922",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/manwhoknewtoomuc00chesuoft",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-1720-r2",
+  "derivedFrom": {
+    "edition": "pg-1720",
+    "text": "data/texts/pg-1720.txt",
+    "sha256": "3fae9881d7b8659830ded1be58c43abddbc1a3a131c405e25dc3e06c8e9cf335",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "3fae9881d7b8659830ded1be58c43abddbc1a3a131c405e25dc3e06c8e9cf335",
+  "iaWitness": {
+    "identifier": "manwhoknewtoomuc00chesuoft",
+    "url": "https://archive.org/details/manwhoknewtoomuc00chesuoft",
+    "year": 1922,
+    "publisher": "New York and London: Harper and Brothers, 1922",
+    "ocrSha256": "b8a284c95bcad36cdaa182bce2e9fbdd8ac6ce7fdfc7a9dd06f8261a770361ec",
+    "titlePageLeaf": 9,
+    "printingNote": "New York and London: Harper and Brothers, 1922"
+  },
+  "collation": {
+    "agreement": 0.9844,
+    "agreementHyphensJoined": null,
+    "sourceWords": 59922,
+    "wordCoverage": null,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-1720.json"
+  },
+  "sourceNotice": "THE MAN WHO KNEW TOO MUCH\nBy Gilbert K. Chesterton\n\n\n\n\nCONTENTS\n\nTHE MAN WHO KNEW TOO MUCH:\n  I. THE FACE IN THE TARGET\n  II. THE VANISHING PRINCE\n  III. THE SOUL OF THE SCHOOLBOY\n  IV. THE BOTTOMLESS WELL\n  V. THE FAD OF THE FISHERMAN\n  VI. THE HOLE IN THE WALL\n  VII. THE TEMPLE OF  SILENCE\n  VIII. THE VENGEANCE OF THE STATUE\n\n\n\n\nTHE MAN WHO KNEW TOO MUCH\n\nI. THE FACE IN THE TARGET\n\nHarold March, the rising reviewer and social critic, was walking\nvigorously across a great tableland of moors and commons, the\nhorizon of which was fringed with the far-off woods of the famous\nestate of Torwood Park. He was a good-looking young man in tweeds,\nwith very pale curly hair and pale clear eyes. Walking in wind and\nsun in the very landscape of liberty, he was still young enough to\nremember his politics and not merely try to forget them. For his\nerrand at Torwood Park was a political one; it was the place of\nappointment named by no less a person than the Chancellor of the\nExchequer, Sir Howard Horne, then introducing his so-called\nSocialist budget, and prepared to expound it in an interview with so\npromising a penman. Harold March was the sort of man who knows\neverything about politics, and nothing about politicians. He also\nknew a great deal about art, letters, philosophy, and general\nculture; about almost everything, indeed, except the world he was\nliving in.\n\nAbruptly, in the mid",
+  "removedFromBody": [
+    "End of Project Gutenberg's The Man Who Knew Too Much, by G.K. Chesterton"
+  ],
+  "sha256": "7ac77e1df525b8448da8b67f300b2169027faf8fd0fa0dea2e466a49d627e096",
+  "bytes": 329070,
+  "checked": "2026-12-24"
+}

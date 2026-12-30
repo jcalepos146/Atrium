@@ -1,0 +1,1481 @@
+{
+  "id": "ia-introductiontodefran-ocr2-r4",
+  "kind": "ocr-transcription",
+  "title": "Introduction to a devout life : from the French of St. Francis de Sales",
+  "author": "Francis de Sales",
+  "rights": "Public domain in the USA. First published 1609; the scanned printing is of 1900.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "introductiontodefran",
+      "url": "https://archive.org/details/introductiontodefran",
+      "year": 1900,
+      "publisher": "F. Pustet & Co.",
+      "ocr": "introductiontodefran_djvu.xml",
+      "ocrSha256": "6e084203804a12f0e2be63da9140d6ca692d9bed87cfd9d9e12b52b15d200379",
+      "leaves": [
+        6,
+        394
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.3.4",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 11786,
+          "tesseract": 383
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 159 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 61 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (383 of 12169 lines).",
+  "words": 95939,
+  "unknownWords": 26,
+  "readRate": 0.9997,
+  "flaggedBlocks": 24,
+  "flagged": [
+    {
+      "block": 6,
+      "words": [
+        "Puatet"
+      ]
+    },
+    {
+      "block": 19,
+      "words": [
+        "fsi"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "xvin.",
+        "xxn."
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "xxvin.",
+        "xxxn."
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "dryne:"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "devo-"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "Amedseus,"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "eter~"
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "tation;"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "tf"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "Phiiothea,"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "Yilaret,"
+      ]
+    },
+    {
+      "block": 386,
+      "words": [
+        "cuse"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "hav-"
+      ]
+    },
+    {
+      "block": 424,
+      "words": [
+        "deiflcai"
+      ]
+    },
+    {
+      "block": 441,
+      "words": [
+        "Castrel,1"
+      ]
+    },
+    {
+      "block": 563,
+      "words": [
+        "wproxis"
+      ]
+    },
+    {
+      "block": 572,
+      "words": [
+        "admoni-"
+      ]
+    },
+    {
+      "block": 627,
+      "words": [
+        "tual"
+      ]
+    },
+    {
+      "block": 669,
+      "words": [
+        "Eietta"
+      ]
+    },
+    {
+      "block": 768,
+      "words": [
+        "tempta-"
+      ]
+    },
+    {
+      "block": 773,
+      "words": [
+        "aftec-"
+      ]
+    },
+    {
+      "block": 893,
+      "words": [
+        "sincethouhastbeensodeartoinysweetJesus!"
+      ]
+    },
+    {
+      "block": 910,
+      "words": [
+        "vation,"
+      ]
+    }
+  ],
+  "corrections": 45,
+  "correctionList": [
+    {
+      "ocr": "Xiil",
+      "reading": "Xiii"
+    },
+    {
+      "ocr": "ditference",
+      "reading": "difference"
+    },
+    {
+      "ocr": "xxvil",
+      "reading": "xxvii"
+    },
+    {
+      "ocr": "xvil",
+      "reading": "xvii"
+    },
+    {
+      "ocr": "whieh",
+      "reading": "which"
+    },
+    {
+      "ocr": "whieh",
+      "reading": "which"
+    },
+    {
+      "ocr": "exxxviii",
+      "reading": "cxxxviii"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "hough",
+      "reading": "bough"
+    },
+    {
+      "ocr": "generai",
+      "reading": "general"
+    },
+    {
+      "ocr": "exxxvii",
+      "reading": "cxxxvii"
+    },
+    {
+      "ocr": "affectiou",
+      "reading": "affection"
+    },
+    {
+      "ocr": "tlesh",
+      "reading": "flesh"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "thaf",
+      "reading": "that"
+    },
+    {
+      "ocr": "conld",
+      "reading": "could"
+    },
+    {
+      "ocr": "eolor",
+      "reading": "color"
+    },
+    {
+      "ocr": "artitices",
+      "reading": "artifices"
+    },
+    {
+      "ocr": "fiow",
+      "reading": "flow"
+    },
+    {
+      "ocr": "tlesh",
+      "reading": "flesh"
+    },
+    {
+      "ocr": "whicu",
+      "reading": "which"
+    },
+    {
+      "ocr": "fcareth",
+      "reading": "feareth"
+    },
+    {
+      "ocr": "wouidst",
+      "reading": "wouldst"
+    },
+    {
+      "ocr": "wouidst",
+      "reading": "wouldst"
+    },
+    {
+      "ocr": "tilth",
+      "reading": "filth"
+    },
+    {
+      "ocr": "jnly",
+      "reading": "july"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlian",
+      "reading": "than"
+    },
+    {
+      "ocr": "boweis",
+      "reading": "bowels"
+    },
+    {
+      "ocr": "victoiy",
+      "reading": "victory"
+    },
+    {
+      "ocr": "altogetuer",
+      "reading": "altogether"
+    },
+    {
+      "ocr": "winc",
+      "reading": "wine"
+    },
+    {
+      "ocr": "frain",
+      "reading": "train"
+    },
+    {
+      "ocr": "tilthiness",
+      "reading": "filthiness"
+    },
+    {
+      "ocr": "iever",
+      "reading": "lever"
+    },
+    {
+      "ocr": "Ueart",
+      "reading": "Heart"
+    },
+    {
+      "ocr": "detile",
+      "reading": "defile"
+    },
+    {
+      "ocr": "iove",
+      "reading": "love"
+    },
+    {
+      "ocr": "eonsolations",
+      "reading": "consolations"
+    },
+    {
+      "ocr": "whicb",
+      "reading": "which"
+    },
+    {
+      "ocr": "histoiy",
+      "reading": "history"
+    },
+    {
+      "ocr": "totaily",
+      "reading": "totally"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "sliall",
+      "reading": "shall"
+    },
+    {
+      "ocr": "perbaps",
+      "reading": "perhaps"
+    }
+  ],
+  "text": "data/texts/ia-introductiontodefran-ocr2-r4.txt",
+  "sha256": "afc9fe7f5d94fca43f69e1796e633b98ce974e5209c21be62179cb75c8ca48a8",
+  "checked": "2026-12-28",
+  "handFixes": [
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "VII. — Of the second purgation, which is that of affections <",
+      "reading": "VII. — Of the second purgation, which is that of affections"
+    },
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "the soul makes of a devout life . •",
+      "reading": "the soul makes of a devout life ."
+    },
+    {
+      "leaf": 10,
+      "page": null,
+      "ocr": "IX. — Of meekness towards oui'selves 158",
+      "reading": "IX. — Of meekness towards ourselves 158"
+    },
+    {
+      "leaf": 10,
+      "page": null,
+      "ocr": "Xlll= — Advice how to preserve chastity 172",
+      "reading": "XIII — Advice how to preserve chastity 172"
+    },
+    {
+      "leaf": 11,
+      "page": null,
+      "ocr": "vii. — That we must resist small temptations . : : > 9 90k",
+      "reading": "vii. — That we must resist small temptations . : : 9 90k"
+    },
+    {
+      "leaf": 12,
+      "page": null,
+      "ocr": "xiv. — Of spiritual dryne:^ 322",
+      "reading": "xiv. — Of spiritual dryne: 322"
+    },
+    {
+      "leaf": 17,
+      "page": null,
+      "ocr": "and b}r the intercession of the holy prelate. All the",
+      "reading": "and by the intercession of the holy prelate. All the"
+    },
+    {
+      "leaf": 17,
+      "page": null,
+      "ocr": "4. Claudius Julier, aged ten 3-ears, was afflicted in",
+      "reading": "4. Claudius Julier, aged ten years, was afflicted in"
+    },
+    {
+      "leaf": 17,
+      "page": null,
+      "ocr": "5. Frances de la Pesse, who, by falling into a river.,",
+      "reading": "5. Frances de la Pesse, who, by falling into a river,"
+    },
+    {
+      "leaf": 20,
+      "page": null,
+      "ocr": "f^?LYCERA,the nosegay-inaker, knew so well how to",
+      "reading": "f?LYCERA,the nosegay-inaker, knew so well how to"
+    },
+    {
+      "leaf": 22,
+      "page": null,
+      "ocr": "common advantage of man}7 souls ; I make use of a",
+      "reading": "common advantage of many souls ; I make use of a"
+    },
+    {
+      "leaf": 24,
+      "page": null,
+      "ocr": "are ; yet the}7 declined not to superintend the particular",
+      "reading": "are ; yet they declined not to superintend the particular"
+    },
+    {
+      "leaf": 25,
+      "page": null,
+      "ocr": "For, as a great and learned man has said, \" to stud}',",
+      "reading": "For, as a great and learned man has said, \" to study,"
+    },
+    {
+      "leaf": 28,
+      "page": null,
+      "ocr": "^y^OU aspire to devotion, my dearest Philothea.",
+      "reading": "yOU aspire to devotion, my dearest Philothea."
+    },
+    {
+      "leaf": 28,
+      "page": null,
+      "ocr": "^A^. because, being a Christian, you know it to",
+      "reading": "A. because, being a Christian, you know it to"
+    },
+    {
+      "leaf": 34,
+      "page": null,
+      "ocr": "^k to bring forth their fruits, each one according",
+      "reading": "k to bring forth their fruits, each one according"
+    },
+    {
+      "leaf": 37,
+      "page": null,
+      "ocr": "^*&- Rages, answered, \"I know not the way.\" \" Go",
+      "reading": "Rages, answered, \"I know not the way.\" \" Go"
+    },
+    {
+      "leaf": 37,
+      "page": null,
+      "ocr": "art in a good and secure wa}r ; seest thou her pen-",
+      "reading": "art in a good and secure way ; seest thou her pen-"
+    },
+    {
+      "leaf": 39,
+      "page": null,
+      "ocr": "vancement. Since, then, it concerns }^ou so much",
+      "reading": "vancement. Since, then, it concerns you so much"
+    },
+    {
+      "leaf": 44,
+      "page": null,
+      "ocr": "^^ effect out of the land of Egypt, yet they did",
+      "reading": "effect out of the land of Egypt, yet they did"
+    },
+    {
+      "leaf": 46,
+      "page": null,
+      "ocr": "from the ^ .ate of sin, and still retain these affec-",
+      "reading": "from the .ate of sin, and still retain these affec-"
+    },
+    {
+      "leaf": 51,
+      "page": null,
+      "ocr": "^5? Beseech him to inspire you.",
+      "reading": "5? Beseech him to inspire you."
+    },
+    {
+      "leaf": 53,
+      "page": null,
+      "ocr": "comforts fo^ its us**- «nd recreations for its sup-",
+      "reading": "comforts fo its us**- «nd recreations for its sup-"
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "ments? How man}' internal illuminations and",
+      "reading": "ments? How many internal illuminations and"
+    },
+    {
+      "leaf": 56,
+      "page": null,
+      "ocr": "-^ Beseech him to inspire you.",
+      "reading": "Beseech him to inspire you."
+    },
+    {
+      "leaf": 60,
+      "page": null,
+      "ocr": "sins which before seemed very small will appear a^",
+      "reading": "sins which before seemed very small will appear a"
+    },
+    {
+      "leaf": 60,
+      "page": null,
+      "ocr": "that dreadful da}' ; make that hour happy and",
+      "reading": "that dreadful day ; make that hour happy and"
+    },
+    {
+      "leaf": 65,
+      "page": null,
+      "ocr": "a^5? Humble yourself, and implore his assistance.",
+      "reading": "a5? Humble yourself, and implore his assistance."
+    },
+    {
+      "leaf": 67,
+      "page": null,
+      "ocr": "a^ Beseech him to inspire you with his grace.",
+      "reading": "a Beseech him to inspire you with his grace."
+    },
+    {
+      "leaf": 68,
+      "page": null,
+      "ocr": "ure. There every one does his utmost, and sing.^",
+      "reading": "ure. There every one does his utmost, and sing."
+    },
+    {
+      "leaf": 69,
+      "page": null,
+      "ocr": ">>*;<",
+      "reading": ""
+    },
+    {
+      "leaf": 69,
+      "page": null,
+      "ocr": "*^s? Humble yourself before him, and beseech",
+      "reading": "*s? Humble yourself before him, and beseech"
+    },
+    {
+      "leaf": 77,
+      "page": null,
+      "ocr": "^' of the whole court of heaven, having considered",
+      "reading": "of the whole court of heaven, having considered"
+    },
+    {
+      "leaf": 80,
+      "page": null,
+      "ocr": "^^ of your heart to hear the sentence of absolu-",
+      "reading": "of your heart to hear the sentence of absolu-"
+    },
+    {
+      "leaf": 84,
+      "page": null,
+      "ocr": "<^s? shows, being things which, considered in their",
+      "reading": "<s? shows, being things which, considered in their"
+    },
+    {
+      "leaf": 84,
+      "page": null,
+      "ocr": ">XKc",
+      "reading": ""
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "^jfcF-E have, moreover, Philothea, certain natural",
+      "reading": "jfcF-E have, moreover, Philothea, certain natural"
+    },
+    {
+      "leaf": 92,
+      "page": null,
+      "ocr": "¥^UT perhaps, Philothea, you know not how to",
+      "reading": "¥UT perhaps, Philothea, you know not how to"
+    },
+    {
+      "leaf": 92,
+      "page": null,
+      "ocr": "^s» pray mentally, for it is a thing with which",
+      "reading": "s» pray mentally, for it is a thing with which"
+    },
+    {
+      "leaf": 93,
+      "page": null,
+      "ocr": "place, and I knewitnot.\" — Gen. xxxviii., meaning",
+      "reading": "place, and I knew it not.\" — Gen. xxxviii., meaning"
+    },
+    {
+      "leaf": 95,
+      "page": null,
+      "ocr": "A^ God, prostrate yourself before him with the",
+      "reading": "A God, prostrate yourself before him with the"
+    },
+    {
+      "leaf": 100,
+      "page": null,
+      "ocr": "^,AST of all, we must conclude our meditation",
+      "reading": ",AST of all, we must conclude our meditation"
+    },
+    {
+      "leaf": 100,
+      "page": null,
+      "ocr": "> by forming three acts, which must be done",
+      "reading": "by forming three acts, which must be done"
+    },
+    {
+      "leaf": 108,
+      "page": null,
+      "ocr": "your good angel, and the saints, that they may aU",
+      "reading": "your good angel, and the saints, that they may all"
+    },
+    {
+      "leaf": 108,
+      "page": null,
+      "ocr": "<a^l past by means of meditation, so before supper,",
+      "reading": "<al past by means of meditation, so before supper,"
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "^T is to this point, my dear Philothea, that I",
+      "reading": "T is to this point, my dear Philothea, that I"
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "^ wish to draw your particular attention, since",
+      "reading": "wish to draw your particular attention, since"
+    },
+    {
+      "leaf": 115,
+      "page": null,
+      "ocr": "motions and aspirations of the soul t^ God. Be-",
+      "reading": "motions and aspirations of the soul t God. Be-"
+    },
+    {
+      "leaf": 120,
+      "page": null,
+      "ocr": "^OLY SACRIFICE OF THE MASS. 93",
+      "reading": "OLY SACRIFICE OF THE MASS. 93"
+    },
+    {
+      "leaf": 123,
+      "page": null,
+      "ocr": "^^ESIDES hearing Mass on Sundays and holidays,",
+      "reading": "ESIDES hearing Mass on Sundays and holidays,"
+    },
+    {
+      "leaf": 123,
+      "page": null,
+      "ocr": "^^^ you ought also, Philothea, to be present a'",
+      "reading": "you ought also, Philothea, to be present a'"
+    },
+    {
+      "leaf": 124,
+      "page": null,
+      "ocr": "^EINCE God often sends us inspirations by his",
+      "reading": "EINCE God often sends us inspirations by his"
+    },
+    {
+      "leaf": 124,
+      "page": null,
+      "ocr": "^^ angels, we also ought frequently to send back",
+      "reading": "angels, we also ought frequently to send back"
+    },
+    {
+      "leaf": 126,
+      "page": null,
+      "ocr": "T|^ISTEN with devotion to the word of God,",
+      "reading": "T|ISTEN with devotion to the word of God,"
+    },
+    {
+      "leaf": 128,
+      "page": null,
+      "ocr": "^* tractions, motions, reproaches and remorses,",
+      "reading": "tractions, motions, reproaches and remorses,"
+    },
+    {
+      "leaf": 132,
+      "page": null,
+      "ocr": "5#^UR Saviour has left the holy sacrament of",
+      "reading": "5#UR Saviour has left the holy sacrament of"
+    },
+    {
+      "leaf": 135,
+      "page": null,
+      "ocr": "day > We must, then, tell the fact, the motive, and",
+      "reading": "day We must, then, tell the fact, the motive, and"
+    },
+    {
+      "leaf": 142,
+      "page": null,
+      "ocr": "should be to advance in virtue, to strengthen }'our-",
+      "reading": "should be to advance in virtue, to strengthen your-"
+    },
+    {
+      "leaf": 144,
+      "page": null,
+      "ocr": "PRACTICE OP VIRTUES •:",
+      "reading": "PRACTICE OP VIRTUES"
+    },
+    {
+      "leaf": 146,
+      "page": null,
+      "ocr": "nor equality be compared to the stars ; for a^",
+      "reading": "nor equality be compared to the stars ; for a"
+    },
+    {
+      "leaf": 149,
+      "page": null,
+      "ocr": "by the exercise of the other virtues, whilst the}?",
+      "reading": "by the exercise of the other virtues, whilst they?"
+    },
+    {
+      "leaf": 150,
+      "page": null,
+      "ocr": "^SJFOUNG beginners in devotion, says St. Austin,",
+      "reading": "SJFOUNG beginners in devotion, says St. Austin,"
+    },
+    {
+      "leaf": 154,
+      "page": null,
+      "ocr": "*^ the will of God, you may receive the",
+      "reading": "the will of God, you may receive the"
+    },
+    {
+      "leaf": 160,
+      "page": null,
+      "ocr": "^MORROTT empty vessels, not a few,\" said Eli-",
+      "reading": "MORROTT empty vessels, not a few,\" said Eli-"
+    },
+    {
+      "leaf": 160,
+      "page": null,
+      "ocr": "■■** seus to the poor widow, 4 Kings iv. 3 ; \" and",
+      "reading": "seus to the poor widow, 4 Kings iv. 3 ; \" and"
+    },
+    {
+      "leaf": 168,
+      "page": null,
+      "ocr": "quires it, in order that w^e may enlarge, increase,",
+      "reading": "quires it, in order that we may enlarge, increase,"
+    },
+    {
+      "leaf": 170,
+      "page": null,
+      "ocr": "^ PROCEED now, and tell you, Philothea, that",
+      "reading": "PROCEED now, and tell you, Philothea, that"
+    },
+    {
+      "leaf": 174,
+      "page": null,
+      "ocr": "^^ men for every degree of virtue, but for an",
+      "reading": "men for every degree of virtue, but for an"
+    },
+    {
+      "leaf": 179,
+      "page": null,
+      "ocr": "<^s we use in the Church of God for confirmations",
+      "reading": "<s we use in the Church of God for confirmations"
+    },
+    {
+      "leaf": 182,
+      "page": null,
+      "ocr": "MEEKNESS TOWARDS OUR NEIGHBOR. 15^",
+      "reading": "MEEKNESS TOWARDS OUR NEIGHBOR. 15"
+    },
+    {
+      "leaf": 183,
+      "page": null,
+      "ocr": "bod}r where he can once get in his head.",
+      "reading": "body where he can once get in his head."
+    },
+    {
+      "leaf": 183,
+      "page": null,
+      "ocr": "^nd they must be observed in all the remedies",
+      "reading": "nd they must be observed in all the remedies"
+    },
+    {
+      "leaf": 184,
+      "page": null,
+      "ocr": "all 3^0111* words, and doing all your actions, little",
+      "reading": "all 30111* words, and doing all your actions, little"
+    },
+    {
+      "leaf": 185,
+      "page": null,
+      "ocr": "^^ perform is that of which the subject is",
+      "reading": "perform is that of which the subject is"
+    },
+    {
+      "leaf": 188,
+      "page": null,
+      "ocr": "3>^«",
+      "reading": "3>«"
+    },
+    {
+      "leaf": 188,
+      "page": null,
+      "ocr": "^^ attend to our concerns must never be con-",
+      "reading": "attend to our concerns must never be con-"
+    },
+    {
+      "leaf": 191,
+      "page": null,
+      "ocr": "^^obedience, chastity, and poverty, are the three",
+      "reading": "obedience, chastity, and poverty, are the three"
+    },
+    {
+      "leaf": 194,
+      "page": null,
+      "ocr": "*^) almost equal to angels. Nothing is beautiful",
+      "reading": "*) almost equal to angels. Nothing is beautiful"
+    },
+    {
+      "leaf": 199,
+      "page": null,
+      "ocr": "T^E exceedingly diligent in turning yourself from",
+      "reading": "TE exceedingly diligent in turning yourself from"
+    },
+    {
+      "leaf": 202,
+      "page": null,
+      "ocr": "*^ the kingdom of heaven.\" Matt. v. 3. Cursed,",
+      "reading": "the kingdom of heaven.\" Matt. v. 3. Cursed,"
+    },
+    {
+      "leaf": 210,
+      "page": null,
+      "ocr": "poverish }^ou, more or less, as in the case of",
+      "reading": "poverish you, more or less, as in the case of"
+    },
+    {
+      "leaf": 212,
+      "page": null,
+      "ocr": "same not to you by choice, but b}r the will of God,",
+      "reading": "same not to you by choice, but by the will of God,"
+    },
+    {
+      "leaf": 212,
+      "page": null,
+      "ocr": "is nearly allied ^o riches ; at least, it is not",
+      "reading": "is nearly allied o riches ; at least, it is not"
+    },
+    {
+      "leaf": 213,
+      "page": null,
+      "ocr": "/?-^OVE holds the first place among the several",
+      "reading": "/?-OVE holds the first place among the several"
+    },
+    {
+      "leaf": 216,
+      "page": null,
+      "ocr": "age of those lovers whose virtue is, as }'et, only",
+      "reading": "age of those lovers whose virtue is, as yet, only"
+    },
+    {
+      "leaf": 218,
+      "page": null,
+      "ocr": "the consequence? | He shall be pleasing to thee",
+      "reading": "the consequence? He shall be pleasing to thee"
+    },
+    {
+      "leaf": 219,
+      "page": null,
+      "ocr": "ashes, and }'our reputation to smoke. \"Who will",
+      "reading": "ashes, and your reputation to smoke. \"Who will"
+    },
+    {
+      "leaf": 222,
+      "page": null,
+      "ocr": "each other in this world, as we shall ao eternally",
+      "reading": "each other in this world, as we shall so eternally"
+    },
+    {
+      "leaf": 225,
+      "page": null,
+      "ocr": "OF THE DIFFERENCE BETWEEN TRUE AND VAIN FRIENDSHIP^",
+      "reading": "OF THE DIFFERENCE BETWEEN TRUE AND VAIN FRIENDSHIP"
+    },
+    {
+      "leaf": 225,
+      "page": null,
+      "ocr": "^J* tion. As the poisonous honey of Heraclea is",
+      "reading": "J* tion. As the poisonous honey of Heraclea is"
+    },
+    {
+      "leaf": 225,
+      "page": null,
+      "ocr": "Sfl^BSERVE, Philothea, this important admoni-",
+      "reading": "OBSERVE, Philothea, this important admoni-"
+    },
+    {
+      "leaf": 226,
+      "page": null,
+      "ocr": "simple and modest ; its caresses pure and sincere }",
+      "reading": "simple and modest ; its caresses pure and sincere"
+    },
+    {
+      "leaf": 230,
+      "page": null,
+      "ocr": "these wretched snares : cut them, — break them, — ■",
+      "reading": "these wretched snares : cut them, — break them, —"
+    },
+    {
+      "leaf": 232,
+      "page": null,
+      "ocr": "^ on this subject. Friendship requires great",
+      "reading": "on this subject. Friendship requires great"
+    },
+    {
+      "leaf": 236,
+      "page": null,
+      "ocr": "If you are able to endure fasting, }~ou would do",
+      "reading": "If you are able to endure fasting, you would do"
+    },
+    {
+      "leaf": 237,
+      "page": null,
+      "ocr": "were the}r constrained to favor them in the end.",
+      "reading": "were they constrained to favor them in the end."
+    },
+    {
+      "leaf": 242,
+      "page": null,
+      "ocr": "^^ tremes equally blamable in the devotion of",
+      "reading": "tremes equally blamable in the devotion of"
+    },
+    {
+      "leaf": 246,
+      "page": null,
+      "ocr": "^^ same may be said of men, should be attired",
+      "reading": "same may be said of men, should be attired"
+    },
+    {
+      "leaf": 246,
+      "page": null,
+      "ocr": "The married woman ma}' and ought to adorn her-",
+      "reading": "The married woman may and ought to adorn her-"
+    },
+    {
+      "leaf": 248,
+      "page": null,
+      "ocr": "^^ a man by looking on his tongue, so our words",
+      "reading": "a man by looking on his tongue, so our words"
+    },
+    {
+      "leaf": 250,
+      "page": null,
+      "ocr": "5^<",
+      "reading": "5<"
+    },
+    {
+      "leaf": 251,
+      "page": null,
+      "ocr": "speaking such words were convinced that in con ■",
+      "reading": "speaking such words were convinced that in con"
+    },
+    {
+      "leaf": 255,
+      "page": null,
+      "ocr": "juice of the herb of ^Ethiopia, called ophiusa, im-",
+      "reading": "juice of the herb of Ethiopia, called ophiusa, im-"
+    },
+    {
+      "leaf": 257,
+      "page": null,
+      "ocr": "But can we never judge our neighbor? ^No,",
+      "reading": "But can we never judge our neighbor? No,"
+    },
+    {
+      "leaf": 258,
+      "page": null,
+      "ocr": "supposes some difficult}', great or small, true or",
+      "reading": "supposes some difficulty, great or small, true or"
+    },
+    {
+      "leaf": 259,
+      "page": null,
+      "ocr": "^^ASH judgment engenders uneasiness, contempt",
+      "reading": "ASH judgment engenders uneasiness, contempt"
+    },
+    {
+      "leaf": 259,
+      "page": null,
+      "ocr": "^^ of our neighbor, pride, self-complacency, and",
+      "reading": "of our neighbor, pride, self-complacency, and"
+    },
+    {
+      "leaf": 261,
+      "page": null,
+      "ocr": "remains in the minds of th^ hearers, when it is",
+      "reading": "remains in the minds of th hearers, when it is"
+    },
+    {
+      "leaf": 268,
+      "page": null,
+      "ocr": "^ well as our bodies, by some kind of recreation.",
+      "reading": "well as our bodies, by some kind of recreation."
+    },
+    {
+      "leaf": 271,
+      "page": null,
+      "ocr": "the}' are at play, for fear of giving offence. In",
+      "reading": "they are at play, for fear of giving offence. In"
+    },
+    {
+      "leaf": 272,
+      "page": null,
+      "ocr": "^^ of their own nature indifferent, yet, on account",
+      "reading": "of their own nature indifferent, yet, on account"
+    },
+    {
+      "leaf": 275,
+      "page": null,
+      "ocr": "^ ful we must use them as a recreation, without",
+      "reading": "ful we must use them as a recreation, without"
+    },
+    {
+      "leaf": 277,
+      "page": null,
+      "ocr": "since he requires not your e}res, give him at least",
+      "reading": "since he requires not your eyes, give him at least"
+    },
+    {
+      "leaf": 280,
+      "page": null,
+      "ocr": "^ it is a rare thing to find men truly reasonable ;",
+      "reading": "it is a rare thing to find men truly reasonable ;"
+    },
+    {
+      "leaf": 296,
+      "page": null,
+      "ocr": "> the Apostle says, Heb. xiii. 5; that is to",
+      "reading": "the Apostle says, Heb. xiii. 5; that is to"
+    },
+    {
+      "leaf": 298,
+      "page": null,
+      "ocr": "when the order appointed for the procreation ^x",
+      "reading": "when the order appointed for the procreation x"
+    },
+    {
+      "leaf": 301,
+      "page": null,
+      "ocr": "^JAINT PAUL instructs all prelates in the person",
+      "reading": "JAINT PAUL instructs all prelates in the person"
+    },
+    {
+      "leaf": 301,
+      "page": null,
+      "ocr": "&^ of Timothy, saying, \" Honor widows that are",
+      "reading": "& of Timothy, saying, \" Honor widows that are"
+    },
+    {
+      "leaf": 302,
+      "page": null,
+      "ocr": "wise and devout director • by this means all will",
+      "reading": "wise and devout director by this means all will"
+    },
+    {
+      "leaf": 304,
+      "page": null,
+      "ocr": "INSTRUCTION ,> FOR WIDOWS. 277",
+      "reading": "INSTRUCTION FOR WIDOWS. 277"
+    },
+    {
+      "leaf": 307,
+      "page": null,
+      "ocr": "^*> you, for the rest you will hud elsewhere. If",
+      "reading": "you, for the rest you will hud elsewhere. If"
+    },
+    {
+      "leaf": 311,
+      "page": null,
+      "ocr": "is benevolent and kind, sa}rs St. Paul, but the",
+      "reading": "is benevolent and kind, says St. Paul, but the"
+    },
+    {
+      "leaf": 317,
+      "page": null,
+      "ocr": "he sa}rs that the flesh lusts against the spirit, and",
+      "reading": "he says that the flesh lusts against the spirit, and"
+    },
+    {
+      "leaf": 317,
+      "page": null,
+      "ocr": "•^ince there it is found, and with it he may kindle",
+      "reading": "•ince there it is found, and with it he may kindle"
+    },
+    {
+      "leaf": 318,
+      "page": null,
+      "ocr": "^^ this matter perfectly, I will explain it more at",
+      "reading": "this matter perfectly, I will explain it more at"
+    },
+    {
+      "leaf": 321,
+      "page": null,
+      "ocr": "> temptations, Philothea are permitted by",
+      "reading": "temptations, Philothea are permitted by"
+    },
+    {
+      "leaf": 323,
+      "page": null,
+      "ocr": "^ not prevent the dishonorable proposal which",
+      "reading": "not prevent the dishonorable proposal which"
+    },
+    {
+      "leaf": 324,
+      "page": null,
+      "ocr": "yourself; this is to be understood when you co^ld",
+      "reading": "yourself; this is to be understood when you cold"
+    },
+    {
+      "leaf": 326,
+      "page": null,
+      "ocr": "^^ follow the example of children when they see",
+      "reading": "follow the example of children when they see"
+    },
+    {
+      "leaf": 326,
+      "page": null,
+      "ocr": "shake your courage. Divert }'our thoughts to",
+      "reading": "shake your courage. Divert your thoughts to"
+    },
+    {
+      "leaf": 328,
+      "page": null,
+      "ocr": ">XXc",
+      "reading": ""
+    },
+    {
+      "leaf": 330,
+      "page": null,
+      "ocr": "^^ suspicion, impatience, jealousy, envy, fond",
+      "reading": "suspicion, impatience, jealousy, envy, fond"
+    },
+    {
+      "leaf": 331,
+      "page": null,
+      "ocr": "^^ most predominant in your soul ; and, having",
+      "reading": "most predominant in your soul ; and, having"
+    },
+    {
+      "leaf": 335,
+      "page": null,
+      "ocr": "and directions of his divine will. For as the}'",
+      "reading": "and directions of his divine will. For as they"
+    },
+    {
+      "leaf": 341,
+      "page": null,
+      "ocr": "amidst so great an inequality of occurrences •,",
+      "reading": "amidst so great an inequality of occurrences"
+    },
+    {
+      "leaf": 341,
+      "page": null,
+      "ocr": "tions, nor the depth of afflict ions, nor tenderness^",
+      "reading": "tions, nor the depth of afflict ions, nor tenderness"
+    },
+    {
+      "leaf": 342,
+      "page": null,
+      "ocr": "called after him to prove to him his innocence^",
+      "reading": "called after him to prove to him his innocence"
+    },
+    {
+      "leaf": 346,
+      "page": null,
+      "ocr": "in our lives, — then, doubtless, Plr'lothea, they pro-",
+      "reading": "in our lives, — then, doubtless, Philothea, they pro-"
+    },
+    {
+      "leaf": 349,
+      "page": null,
+      "ocr": "^k just now directed you, dear Philothea ! But",
+      "reading": "k just now directed you, dear Philothea ! But"
+    },
+    {
+      "leaf": 357,
+      "page": null,
+      "ocr": "service of God. Being suddenly deprived of con ■",
+      "reading": "service of God. Being suddenly deprived of con"
+    },
+    {
+      "leaf": 361,
+      "page": null,
+      "ocr": "^^ being thoroughly sensible of their importance.",
+      "reading": "being thoroughly sensible of their importance."
+    },
+    {
+      "leaf": 361,
+      "page": null,
+      "ocr": "air. For this reason, dear Philothea, }~ou must",
+      "reading": "air. For this reason, dear Philothea, you must"
+    },
+    {
+      "leaf": 363,
+      "page": null,
+      "ocr": "^^ONSIDER the points of your protestation.",
+      "reading": "ONSIDER the points of your protestation."
+    },
+    {
+      "leaf": 363,
+      "page": null,
+      "ocr": "^^ First, that you would forsake, cast away, de-",
+      "reading": "First, that you would forsake, cast away, de-"
+    },
+    {
+      "leaf": 366,
+      "page": null,
+      "ocr": "3*^ in order to practise it I must tell you that it",
+      "reading": "3* in order to practise it I must tell you that it"
+    },
+    {
+      "leaf": 367,
+      "page": null,
+      "ocr": "}^ou must be more retired than usual, especially",
+      "reading": "you must be more retired than usual, especially"
+    },
+    {
+      "leaf": 369,
+      "page": null,
+      "ocr": "hind it ? \" Ah ! \" said David^ \" I remembered God,",
+      "reading": "hind it ? \" Ah ! \" said David \" I remembered God,"
+    },
+    {
+      "leaf": 371,
+      "page": null,
+      "ocr": ">^<",
+      "reading": ""
+    },
+    {
+      "leaf": 378,
+      "page": null,
+      "ocr": "^KONSIDER that nothing but virtue and devotion",
+      "reading": "KONSIDER that nothing but virtue and devotion"
+    },
+    {
+      "leaf": 378,
+      "page": null,
+      "ocr": "^^ can satisfy your soul in this world. Behold",
+      "reading": "can satisfy your soul in this world. Behold"
+    },
+    {
+      "leaf": 380,
+      "page": null,
+      "ocr": "^|50XSIDER the examples of the saints in every",
+      "reading": "|50XSIDER the examples of the saints in every"
+    },
+    {
+      "leaf": 380,
+      "page": null,
+      "ocr": "^2) condition of life. What have they not done",
+      "reading": "2) condition of life. What have they not done"
+    },
+    {
+      "leaf": 383,
+      "page": null,
+      "ocr": "^) borne towards you : for, before our Lord Jesus",
+      "reading": ") borne towards you : for, before our Lord Jesus"
+    },
+    {
+      "leaf": 384,
+      "page": null,
+      "ocr": "^#> God, with his own hand has planted in the",
+      "reading": "#> God, with his own hand has planted in the"
+    },
+    {
+      "leaf": 387,
+      "page": null,
+      "ocr": "<^s these exercises and advices are so numerous,",
+      "reading": "<s these exercises and advices are so numerous,"
+    },
+    {
+      "leaf": 387,
+      "page": null,
+      "ocr": "But do not }'ou perceive the delusion? If they",
+      "reading": "But do not you perceive the delusion? If they"
+    },
+    {
+      "leaf": 389,
+      "page": null,
+      "ocr": "}^our whole heart, and you will find great ease",
+      "reading": "your whole heart, and you will find great ease"
+    },
+    {
+      "leaf": 37,
+      "page": null,
+      "ocr": "Rages, answered, \"I know not the way.\" \" Go",
+      "reading": "Rages, answered, \"I know not the way.\" \" Go"
+    },
+    {
+      "leaf": 44,
+      "page": null,
+      "ocr": "OF THF SECOND PURGATION, WHICH IS TH'~ OF AFFECTION TO SlN.i",
+      "reading": "OF THF SECOND PURGATION, WHICH IS TH'~ OF AFFECTION TO SlN.i"
+    }
+  ],
+  "verifiedWords": [
+    "Alipius",
+    "Annessy",
+    "Balak",
+    "Bazil",
+    "Bellintani",
+    "Boaz",
+    "Borromeus",
+    "Campaspe",
+    "Capilia",
+    "Chelidonian",
+    "Delphina",
+    "Elzear",
+    "Evrax",
+    "Fiesola",
+    "Fulgina",
+    "Fulgino",
+    "Furia",
+    "Galonius",
+    "Gemin",
+    "Glycera",
+    "Granerius",
+    "Heliotropium",
+    "Julier",
+    "Kestrel",
+    "Mara",
+    "Marmon",
+    "Materon",
+    "Maxmius",
+    "Michol",
+    "Noemi",
+    "Onan",
+    "Parrhasius",
+    "Pausius",
+    "Pelalia",
+    "Pesse",
+    "Pihelle",
+    "Profuturus",
+    "Salvia",
+    "Tagasta",
+    "Tylos",
+    "alleviatest",
+    "amities",
+    "beautifies",
+    "cherubin",
+    "complacencies",
+    "consorious",
+    "enamelling",
+    "execrably",
+    "forepart",
+    "impassibilities",
+    "inadvertencies",
+    "laundress",
+    "mithridate",
+    "ophiusa",
+    "palpitation",
+    "putrified",
+    "sempstress",
+    "sitten",
+    "vilified",
+    "watchmaker",
+    "witherest"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 95939,
+    "unknown": 26,
+    "readRate": 0.9997,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 11786,
+      "tesseract": 383
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 125
+      },
+      "completeness": {
+        "ocr2Words": 95938,
+        "shortLeaves": [],
+        "leavesLostText": [
+          19
+        ],
+        "outputWords": 95939,
+        "ratio": 1.0,
+        "leavesMissingRuns": [
+          19
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 95939,
+        "unread": 26,
+        "readRate": 0.9997
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 95938,
+        "unread": 26,
+        "readByList": 0,
+        "readRate": 0.9997
+      },
+      "pt": {
+        "name": "Portuguese",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "la-vulgate.txt"
+    ],
+    "leavesScored": [
+      6,
+      394
+    ],
+    "omitted": [],
+    "handFixes": 159,
+    "verifiedWords": 61,
+    "foreignWords": {},
+    "measured": "2026-12-17"
+  },
+  "headingsRestored": {
+    "method": "title blocks read by Unlimited-OCR-2 inserted as their own paragraphs by docs/research/cm-rereads-2026-12/headings/restore_headings.py; no hand text",
+    "counts": {
+      "inserted": 133,
+      "present": 10,
+      "unanchored": 1
+    },
+    "report": "docs/research/cm-rereads-2026-12/headings/ia-introductiontodefran-ocr2.rep.json"
+  },
+  "headingNote": "Heading order fixed after the build (chapter numbers and titles taken from the Unlimited-OCR-2 page reads; repeated heading lines removed). readRate and words are those of the build before this step.",
+  "bytes": 550673,
+  "correctedFrom": {
+    "edition": "ia-introductiontodefran-ocr2-r3",
+    "text": "data/texts/ia-introductiontodefran-ocr2-r3.txt",
+    "sha256": "56860b107871dcecb47956118b9644171ae42b388541a03ed397431d34f86013",
+    "note": "The earlier edition, kept unchanged as the retired edition."
+  },
+  "pageCorrections": {
+    "count": 2,
+    "date": "2026-12-28",
+    "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-24/ia-introductiontodefran-ocr2-r3.json."
+  }
+}

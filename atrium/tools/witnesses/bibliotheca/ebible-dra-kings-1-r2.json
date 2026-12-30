@@ -1,0 +1,447 @@
+{
+  "id": "ebible-dra-kings-1-r2",
+  "kind": "public-domain-text",
+  "title": "The First Book of Kings (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/1SA01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The First Book of Samuel\n\n1 Samuel 1\n\n1 There was a man of Ramathaimsophim, of mount Ephraim, and his name was Elcana, the son of Jeroham, the son of Eliu, the son of Thohu, the son of Suph, an Ephraimite:\n\n2 And he had two wives, the name of one was Anna, and the name of the other Phenenna. Phenenna had children: but Anna had no children.\n\n3 And this man went up out of his city upon the appointed days, to adore and to offer sacrifice to the Lord of hosts in Silo. And the two sons of Heli, Ophni and Phinees, were there priests of the Lord.\n\n4 Now the day came, and Elcana offered sacrifice, and gave to Phenenna his wife, and to all her sons and daughters, portions:\n\n5 But to Anna he gave one portion with sorrow, because he loved Anna. And the Lord had shut up her womb.\n\n6 Her rival also afflicted her, and troubled her exceedingly, insomuch that she upbraided her, that the Lord had shut up her womb:\n\n7 And thus she did every year, when the time returned that they went up to the temple of the Lord: and thus she provoked her: but Anna wept, and did not eat.\n\n8 Then Elcana her husband said to her: Anna, why weepest thou? and why dost thou not eat? And why dost thou afflict thy heart? Am not I better to thee than ten children?\n\n9 So Anna arose after she had eaten and drunk in Silo: And Heli the priest sitting upon a stool, before the door of the temple of the Lord:\n\n10 As Anna had her heart full of grief, she prayed to the Lord, shedding many tears,\n\n11 And she made a vow, saying: ",
+  "sourceFileSha256": "946de36a778edc028731deefec9c08a465f609c5654bf80ea17aaa059efbde38",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/1SA01.htm",
+      "sha256": "841c0d021e29578fbb3ce48c5cfd96ac757e54b0909045bf5dd0efc182e9d7de",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA02.htm",
+      "sha256": "631112072f34000d3666f2ed355285c524ad3503e1253e6c938fb800a623ce93",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA03.htm",
+      "sha256": "b199c80520db818a2ac107cc5ed2221b4c9969e976f9d3d9e61f503ffe5d9933",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA04.htm",
+      "sha256": "eb1801ccf560fa6ddb7309f2c0b034c2a38d568aa69e315590293aead60cc697",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA05.htm",
+      "sha256": "6f741ebf536ddf9398915453115bf98850ebab7df32e07c0332bcc4d2b169b28",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA06.htm",
+      "sha256": "b8043bd3ed82a7a740094d7e16eb31214ba4d33fa1fc31933ac54185c1314ab2",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA07.htm",
+      "sha256": "a9e348501bc1053ea983531799c7dabf03365cec01474149856027bf322e949d",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA08.htm",
+      "sha256": "f2df98489f8f419544639d90badb8960caa7d214c0806523678f94b549d5b139",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA09.htm",
+      "sha256": "61f2898f75e944058556c1e175f63785a464b08c8a29a74cf9e9bc9d3b4582ab",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA10.htm",
+      "sha256": "1ed6975269fb2e9e371882450102622416cc2a2a13fe380d621e526d9586be96",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA11.htm",
+      "sha256": "afc2f4ecefcbaebbafaf1d51316fc87f42e097b89118dbe597e026ac64b4d5ef",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA12.htm",
+      "sha256": "e86c8e821606b90ccfccc6a4d26c0aa1bc4b687dc44b9e4d28284dca81cbedd5",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA13.htm",
+      "sha256": "38ff749972f1d6de1b3f4dcc699761317e289a9b5091c173347966bf908d513f",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA14.htm",
+      "sha256": "35a8c8b3ae1c743361ecb877895bad7487abf5adfed31ee75190d2ff30b8f16f",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA15.htm",
+      "sha256": "c6e423783f24f5b34d8e6543c375ced5864f103524649937a5b1e655cbbb49f2",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA16.htm",
+      "sha256": "852463f928081f8e9726d44407978e43b13c0ef907629b217d9adf79c89cbd83",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/16.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA17.htm",
+      "sha256": "5d8d90378ef542d5ace20081eda1c7bbee0858dd70e1ff2d96858c5959588d85",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/17.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA18.htm",
+      "sha256": "3b33bc629beb9439f084fb2dbf5d71fd13ca4a6bf0c5d872783795ea2f353434",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/18.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA19.htm",
+      "sha256": "243629e916899155d34b19ca91991c0c9d5eb29c3fa707914ae36bc8b5c6d3ab",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/19.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA20.htm",
+      "sha256": "d8d04757ed73a481a18c893aced23e86c5c919a37a7d1bc2f2eb1e4e5c4dfacf",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/20.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA21.htm",
+      "sha256": "3e2259e15193479a641a1bd3b2ee003387ae7df244621572c20e1f76e0dd4cac",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/21.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA22.htm",
+      "sha256": "d0d58a22bd0e2dda2029dd13e2de0182418064e9f46b7bd98656b8af8a2d0794",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/22.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA23.htm",
+      "sha256": "af11e23390b5b293ddadb771fa49c5ec2906d53cdc65db555b5b356f7a64d6a6",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/23.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA24.htm",
+      "sha256": "79f708d1ce42b46fcd09c9280eb8d045e4caf7b4acaa41449501c0b5b77e31fb",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/24.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA25.htm",
+      "sha256": "5d63a1ee61d5ce628b72dac93ab81ea56c7b10c97a8773e73a777319499cb776",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/25.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA26.htm",
+      "sha256": "2bbb6b4d72fbe70b2a2a7ba2bced03d30903ef6c630b892a2d5eab2e909cea00",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/26.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA27.htm",
+      "sha256": "8ad3db963e3d516333125a7ab469bdb09367cc4458ed4089a502ad326caab72a",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/27.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA28.htm",
+      "sha256": "2fb385aa96172f2994488f245831d402f732c95461546b6cd0aa704379fef821",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/28.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA29.htm",
+      "sha256": "7db95b0fa3e0500e223528d4bbb65879d8b834469a875ed735114537a3f2388a",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/29.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA30.htm",
+      "sha256": "ae3ca197313569605764346e3422c5b613fe654d0e98632050f24377a618f121",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/30.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/1SA31.htm",
+      "sha256": "d220fb652842e5cba3ddf8b6cf365f29712fdb5b89b693ba8c19250a6113b487",
+      "file": "data/sources/html-pages/ebible-dra-kings-1/31.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 25423,
+    "unknown": 62,
+    "readRate": 0.9976,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Abia",
+    "Accaronites",
+    "Achimaas",
+    "Ailon",
+    "Amalecite",
+    "Aphia",
+    "Arama",
+    "Asan",
+    "Athach",
+    "Azeca",
+    "Badan",
+    "Bechorath",
+    "Bethchar",
+    "Cerethi",
+    "Dommim",
+    "Ephrathite",
+    "Esthamo",
+    "Ezel",
+    "Gallium",
+    "Gerzi",
+    "Hadriel",
+    "Haret",
+    "Hasor",
+    "Hevila",
+    "Jeroham",
+    "Jesimon",
+    "Jessui",
+    "Jonathan’s",
+    "Magala",
+    "Maoch",
+    "Metri",
+    "Molathite",
+    "Nabal’s",
+    "Phalti",
+    "Plilistines",
+    "Ramathaimsophim",
+    "Salim",
+    "Salisa",
+    "Saraim",
+    "Sarvia",
+    "Sephamoth",
+    "Seror",
+    "Soba",
+    "Sual",
+    "Sunam",
+    "Thohu",
+    "Ziphites",
+    "churlish",
+    "concerneth",
+    "designeth",
+    "disturbest",
+    "fightest",
+    "goodlier",
+    "goodliest",
+    "greyheaded",
+    "horon",
+    "name’s",
+    "pitieth",
+    "shepherd’s",
+    "sitar",
+    "slewest",
+    "weaver’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "BOOK OF SAMUEL, OTHERWISE CALLED THE FIRST BOOK OF KINGS.",
+      "to": "SECOND BOOK OF SAMUEL,",
+      "words": 30015,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    },
+    "printingNote": "Title page read on the home PC, 2026-12-20: Benziger Brothers, New York, Cincinnati, and Chicago; Dublin: M. H. Gill & Son; Denvir approbation; no year printed. 1899 is the archive.org catalogue date only."
+  },
+  "collation": {
+    "sourceWords": 26296,
+    "scanWords": 30015,
+    "matchedWords": 25391,
+    "agreement": 0.9656,
+    "sampleDifferences": [
+      {
+        "source": "the son of thohu the son of",
+        "scan": "the son of ihohu the son of"
+      },
+      {
+        "source": "of suph an ephraimite 2 and he",
+        "scan": "of suph an eph raimite 2 and he"
+      },
+      {
+        "source": "one was anna and the name of",
+        "scan": "one was anna aud the name of"
+      },
+      {
+        "source": "of the other phenenna phenenna had children",
+        "scan": "of the other phe nenna phenenna had children"
+      },
+      {
+        "source": "sacrifice to the lord of hosts in",
+        "scan": "sacrifice to the lora of hosts in"
+      },
+      {
+        "source": "the two sons of heli ophni and",
+        "scan": "the two sons 9f heli ophni and"
+      },
+      {
+        "source": "heli ophni and phinees were there priests",
+        "scan": "heli ophni and phi nees were there priests"
+      },
+      {
+        "source": "her rival also afflicted her and troubled",
+        "scan": "her rival also affucted her and troubled"
+      },
+      {
+        "source": "insomuch that she upbraided her that the",
+        "scan": "insomuch that she up braided her that the"
+      },
+      {
+        "source": "and wilt be mindful of me and",
+        "scan": "and wilt be mind ful of me and"
+      },
+      {
+        "source": "not forget thy handmaid and wilt give",
+        "scan": "not forget thy hand maid and wilt give"
+      },
+      {
+        "source": "that heli observed her mouth 13 now",
+        "scan": "that heli observed er mouth 13 now"
+      },
+      {
+        "source": "how long wilt thou be drunk digest",
+        "scan": "how long wilt tliou be drunk digest"
+      },
+      {
+        "source": "an exceeding unhappy woman and have drunk",
+        "scan": "an exceeding unhappy wo man and have drunk"
+      },
+      {
+        "source": "strong drink but i have poured out",
+        "scan": "strong drink but 1 have poured out"
+      },
+      {
+        "source": "out of the abundance of my sorrow",
+        "scan": "out of the abun dance of my sorrow"
+      },
+      {
+        "source": "grant thee thy petition which thou hast",
+        "scan": "grant thee thy peti tion which thou hast"
+      },
+      {
+        "source": "lord and they returned and came into",
+        "scan": "lord and they re turned and came into"
+      },
+      {
+        "source": "their house at ramatha and elcana knew",
+        "scan": "their house at ra matha and elcana knew"
+      },
+      {
+        "source": "elcana knew anna his wife and the",
+        "scan": "elcana knew anna ins wife and the"
+      },
+      {
+        "source": "his house to offer to the lord",
+        "scan": "his house to otter to the lord"
+      },
+      {
+        "source": "and may abide always there 23 and",
+        "scan": "and may abide al ways there 23 and"
+      },
+      {
+        "source": "the lord may fulfill his word so",
+        "scan": "the lord may fulfil his word so"
+      },
+      {
+        "source": "so the woman stayed at home and",
+        "scan": "so the woman staid at home and"
+      },
+      {
+        "source": "a calf and offered the child to",
+        "scan": "a calf and offer ed the child to"
+      },
+      {
+        "source": "the child to heli 26 and anna",
+        "scan": "the child to hell 26 and anna"
+      },
+      {
+        "source": "and the lord hath granted me my",
+        "scan": "and the lord liath granted me my"
+      },
+      {
+        "source": "me my petition which i asked of",
+        "scan": "me my petition whicn i asked of"
+      },
+      {
+        "source": "over my enemies because i have joyed",
+        "scan": "over my enemies be cause i have joyed"
+      },
+      {
+        "source": "is a god of all knowledge and",
+        "scan": "is a god oi all know ledge"
+      },
+      {
+        "source": "god of all knowledge and to him",
+        "scan": "god oi all know ledge and to him"
+      },
+      {
+        "source": "children is weakened 6 the lord killeth",
+        "scan": "children is weakened 0 the lord killeth"
+      },
+      {
+        "source": "had offered a sacrifice the servant of",
+        "scan": "had offered a sacri lice the servant of"
+      },
+      {
+        "source": "boiling with a fleshhook of three teeth",
+        "scan": "boiling with a flesh hook of three teeth"
+      },
+      {
+        "source": "all that the fleshhook brought up the",
+        "scan": "all that the flesh hook brought up the"
+      },
+      {
+        "source": "first be burnt today according to the",
+        "scan": "first be burnt to day according to the"
+      },
+      {
+        "source": "now or else i will take it",
+        "scan": "now or else 1 will take it"
+      },
+      {
+        "source": "before the lord because they withdrew men",
+        "scan": "before the lord be cause they withdrew men"
+      },
+      {
+        "source": "became great before the lord 22 now",
+        "scan": "became great before tfie lord 22 now"
+      },
+      {
+        "source": "do ye these kinds of things which",
+        "scan": "do ye these kind of things which"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "dfd4a16a118150553067401dcf63ebabc7cd74a42556c971a90e03c465d39763",
+  "bytes": 134460,
+  "checked": "2026-12-24",
+  "text": "data/texts/ebible-dra-kings-1-r2.txt",
+  "correctedFrom": "ebible-dra-kings-1",
+  "typoCorrections": [
+    {
+      "old": "sitar",
+      "new": "altar",
+      "place": "kings-1 line 126"
+    },
+    {
+      "old": "soil",
+      "new": "son",
+      "place": "kings-1 line 1222"
+    }
+  ],
+  "typoCorrectionMethod": "Each word was found by matching the words around it in both Internet Archive scans of the Douay-Rheims Bible (holybibletransla00denv, 1899; holybibletransla00soui, 1912); both OCR texts print the same word, which differs from the eBible text. Not checked against the page images. Ledger: data/sources/ebible-dra-kings-1-r2.json (typoCorrections)."
+}

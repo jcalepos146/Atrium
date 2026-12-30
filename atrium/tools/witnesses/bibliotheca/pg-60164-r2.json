@@ -1,0 +1,40 @@
+{
+  "id": "pg-60164-r2",
+  "kind": "public-domain-text",
+  "title": "Fancies Versus Fads",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1923",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/fanciesversusfad0000ches",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-60164-r2",
+  "derivedFrom": {
+    "edition": "pg-60164",
+    "text": "data/texts/pg-60164.txt",
+    "sha256": "e45a912e2dbeb9cf265f1ed0cbfe408575b6a6dccb0ea07918ea4314e86f8131",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "e45a912e2dbeb9cf265f1ed0cbfe408575b6a6dccb0ea07918ea4314e86f8131",
+  "iaWitness": {
+    "identifier": "fanciesversusfad0000ches",
+    "url": "https://archive.org/details/fanciesversusfad0000ches",
+    "year": 1923,
+    "publisher": "London: Methuen and Co., 1923",
+    "ocrSha256": "820d15490cc968b9e3ed7556ca2d4988eed87b50335e9259c554bd108eefc373",
+    "titlePageLeaf": 7,
+    "printingNote": "London: Methuen and Co., 1923 (first published 1923)"
+  },
+  "collation": {
+    "agreement": 0.9902,
+    "agreementHyphensJoined": null,
+    "sourceWords": 69711,
+    "wordCoverage": null,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-60164.json"
+  },
+  "sourceNotice": "                          FANCIES VERSUS FADS\n\n                          BY THE SAME AUTHOR\n\n\n                     CHARLES DICKENS\n                     ALL THINGS CONSIDERED\n                     TREMENDOUS TRIFLES\n                     ALARMS AND DISCURSIONS\n                     A MISCELLANY OF MEN\n                     THE BALLAD OF THE WHITE HORSE\n                     WINE, WATER, AND SONG\n                     THE FLYING INN\n                     A SHILLING FOR MY THOUGHTS\n                     THE USES OF DIVERSITY\n\n\n\n\n                            FANCIES VERSUS\n                                 FADS\n\n                                  BY\n                           G. K. CHESTERTON\n\n                          METHUEN & CO. LTD.\n                         36 ESSEX STREET W.C.\n                                LONDON\n\n\n\n\n                       _First Published in 1923_\n\n\n                       PRINTED IN GREAT BRITAIN\n\n\n\n\nINTRODUCTION\n\n\nI have strung these things together on a slight enough thread; but as\nthe things themselves are slight, it is possible that the thread (and\nthe metaphor) may manage to hang together. These notes range over very\nvariegated topics and in many cases were made at very different times.\nThey concern all sorts of things from lady barristers to cave-men, and\nfrom psycho-analysis to free verse. Yet they have this amount of unity\nin their wandering, that they all imply that it is only a more\ntraditional spirit that is truly able to wander. The wild theorists of\nou",
+  "removedFromBody": [],
+  "sha256": "31173abfdee874648f8c8923ec887b625ada8f6598245bb462efbb3a447eddf0",
+  "bytes": 390600,
+  "checked": "2026-12-24"
+}

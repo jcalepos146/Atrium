@@ -1,0 +1,40 @@
+{
+  "id": "pg-9656-r2",
+  "kind": "public-domain-text",
+  "title": "Alarms and Discursions",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1910",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/alarmsdiscursion0000gkch_j5d0",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-9656-r2",
+  "derivedFrom": {
+    "edition": "pg-9656",
+    "text": "data/texts/pg-9656.txt",
+    "sha256": "f52bec8aa9f82e8dbff8e6240bf3e0b43663ed52f2f3bfa53bc3872d1e56d350",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "f52bec8aa9f82e8dbff8e6240bf3e0b43663ed52f2f3bfa53bc3872d1e56d350",
+  "iaWitness": {
+    "identifier": "alarmsdiscursion0000gkch_j5d0",
+    "url": "https://archive.org/details/alarmsdiscursion0000gkch_j5d0",
+    "year": 1927,
+    "publisher": "London: Methuen and Co., fifth edition, 1927",
+    "ocrSha256": "e4e4d0633b633b83d925981b887f244cfc9e66dfa913f823fe5bdeec9c4252f5",
+    "titlePageLeaf": 7,
+    "printingNote": "London: Methuen and Co., fifth edition, 1927"
+  },
+  "collation": {
+    "agreement": 0.9857,
+    "agreementHyphensJoined": null,
+    "sourceWords": 50823,
+    "wordCoverage": null,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-9656.json"
+  },
+  "sourceNotice": "ALARMS AND DISCURSIONS\n\nBy G. K. Chesterton\n\n\n\nCONTENTS\n\n 1: INTRODUCTORY:  ON GARGOYLES\n\n 2: THE SURRENDER OF A COCKNEY\n\n 3: THE NIGHTMARE\n\n 4: THE TELEGRAPH POLES\n\n 5: A DRAMA OF DOLLS\n\n 6: THE MAN AND HIS NEWSPAPER\n\n 7: THE APPETITE OF EARTH\n\n 8: SIMMONS AND THE SOCIAL TIE\n\n 9: CHEESE\n\n10: THE RED TOWN\n\n11: THE FURROWS\n\n12: THE PHILOSOPHY OF SIGHT-SEEING\n\n13: A CRIMINAL HEAD\n\n14: THE WRATH OF THE ROSES\n\n15: THE GOLD OF GLASTONBURY\n\n16: THE FUTURISTS\n\n17: DUKES\n\n18: THE GLORY OF GREY\n\n19: THE ANARCHIST\n\n20: HOW I FOUND THE SUPERMAN\n\n21: THE NEW HOUSE\n\n22: THE WINGS OF STONE\n\n23: THE THREE KINDS OF MEN\n\n24: THE STEWARD OF THE CHILTERN HUNDREDS\n\n25: THE FIELD OF BLOOD\n\n26: THE STRANGENESS OF LUXURY\n\n27: THE TRIUMPH OF THE DONKEY\n\n28: THE WHEEL\n\n29: FIVE HUNDRED AND FIFTY-FIVE\n\n30: ETHANDUNE\n\n31: THE FLAT FREAK\n\n32: THE GARDEN OF THE SEA\n\n33: THE SENTIMENTALIST\n\n34: THE WHITE HORSES\n\n35: THE LONG BOW\n\n36: THE MODERN SCROOGE\n\n37: THE HIGH PLAINS\n\n38: THE CHORUS\n\n39: A ROMANCE OF THE MARSHES\n\n\n\n\nIntroductory: On Gargoyles\n\nAlone at some distance from the wasting walls of a disused abbey I found\nhalf sunken in the grass the grey and goggle-eyed visage of one of those\ngraven monsters that made the ornamental water-spouts in the cathedrals\nof the Middle Ages. It lay there, scoured by ancient rains or striped by\nrecent fungus, but still looking like the head of some huge dragon slain\nby a primeval hero. And as I looked at it, I thought of the meaning of\nthe grotesque, and passed int",
+  "removedFromBody": [],
+  "sha256": "d9786dfb009b581170bb85867879c7862f5e238c69dfe4c435de64ded6bb98ac",
+  "bytes": 280100,
+  "checked": "2026-12-24"
+}

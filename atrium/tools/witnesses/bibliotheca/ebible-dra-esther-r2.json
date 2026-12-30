@@ -1,0 +1,335 @@
+{
+  "id": "ebible-dra-esther-r2",
+  "kind": "public-domain-text",
+  "title": "The Book of Esther (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/EST01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Book of\nEsther\n\nEsther 1\n\n1 In the days of Assuerus, who reigned from India to Ethiopia over a hundred and twenty-seven provinces:\n\n2 When he sat on the throne of his kingdom, the city Susan was the capital of his kingdom.\n\n3 Now in the third year of his reign he made a great feast for all the princes, and for his servants, for the most mighty of the Persians, and the nobles of the Medes, and the governors of the provinces in his sight,\n\n4 That he might shew the riches of the glory of his kingdom, and the greatness, and boasting of his power, for a long time, to wit, for a hundred and fourscore days.\n\n5 And when the days of the feast were expired, he invited all the people that were found in Susan, from the greatest to the least: and commanded a feast to be made seven days in the court of the garden, and of the wood, which was planted by the care and the hand of the king.\n\n6 And there were hung up on every side sky coloured, and green, and violet hangings, fastened with cords of silk, and of purple, which were put into rings of ivory, and were held up with marble pillars. The beds also were of gold and silver, placed in order upon a floor paved with porphyry and white marble: which was embellished with painting of wonderful variety.\n\n7 And they that were invited, drank in golden cups, and the meats were brought in divers vessels one after another. Wine also in abundance and of the best was presented, as was worthy of a king’s magnificence.\n\n8 Neither was there any one to ",
+  "sourceFileSha256": "83f666db3965c17380fd0234095cdd9e5653e1a9d00bb37dc55d919b81c4c366",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/EST01.htm",
+      "sha256": "3ce72d4cbfc618d05a5eb3c8cdcee3c6c73f7c90bdc8cc7d02d16650779fd4e3",
+      "file": "data/sources/html-pages/ebible-dra-esther/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EST02.htm",
+      "sha256": "c63f3a5168788a2dc8168756833e9322aa9843c96cf12303dc565354e73c41f5",
+      "file": "data/sources/html-pages/ebible-dra-esther/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EST03.htm",
+      "sha256": "75c9d3a3e2fee57ab9d5cbbaef261931dc6363bd3ad2a2345351dd3518d81f41",
+      "file": "data/sources/html-pages/ebible-dra-esther/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EST04.htm",
+      "sha256": "c4949436db126ddff0ff3b387c5495744b32f5905e23810164a451ed5b23faf5",
+      "file": "data/sources/html-pages/ebible-dra-esther/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EST05.htm",
+      "sha256": "0a9b22bc8ccc8fff816a096e194b8371027902a2f04b153ea0cffed9e2e13706",
+      "file": "data/sources/html-pages/ebible-dra-esther/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EST06.htm",
+      "sha256": "b5b4f682b3e784772c7aacd7dfb135657b6fd6ed839c316339259e67408a9b0a",
+      "file": "data/sources/html-pages/ebible-dra-esther/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EST07.htm",
+      "sha256": "c0e0caed4d18412f8d4e38bff19357952db02c6aa757828331e68dd1975261ba",
+      "file": "data/sources/html-pages/ebible-dra-esther/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EST08.htm",
+      "sha256": "1edb0883c1d630aef8cd2f4702b21d3eb06ec093905bfce3a3c18d361b810ac5",
+      "file": "data/sources/html-pages/ebible-dra-esther/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EST09.htm",
+      "sha256": "8bdcd7a954d09402bc4e64d6ebb1f7538ccd938b5b64adc28bfeb3c1f51f3cde",
+      "file": "data/sources/html-pages/ebible-dra-esther/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EST10.htm",
+      "sha256": "d299c5e8dba13fff635302dda59bd2d067e3f68dc57255120fcc64c8e4f80ebc",
+      "file": "data/sources/html-pages/ebible-dra-esther/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EST11.htm",
+      "sha256": "d894027bbd67c8e1bb764002cc013366f498fe326db421f2caeffeda1cc503f6",
+      "file": "data/sources/html-pages/ebible-dra-esther/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EST12.htm",
+      "sha256": "30e49bd165535ef365f6feb4c901c0c2ad5ef3014d07e2496b4ef10b8e12ec1d",
+      "file": "data/sources/html-pages/ebible-dra-esther/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EST13.htm",
+      "sha256": "4642e0bc820deedb14606a5d0fdf71bf6f6bc601e1a5712ca6287654d91c6531",
+      "file": "data/sources/html-pages/ebible-dra-esther/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EST14.htm",
+      "sha256": "a46186f19e7358815c4809db9bc943fe8a4e8d99a30f1b311be934b7c2b6e20a",
+      "file": "data/sources/html-pages/ebible-dra-esther/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EST15.htm",
+      "sha256": "4d7bb6904073e66b5515d3bb28983af5e51b18ce88ef1c130c01c59ae59ce48c",
+      "file": "data/sources/html-pages/ebible-dra-esther/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EST16.htm",
+      "sha256": "5cc766ad223293c2cb4466e0358befb97d96061e8b771bfd660429c4c0a5ed06",
+      "file": "data/sources/html-pages/ebible-dra-esther/16.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 8728,
+    "unknown": 30,
+    "readRate": 0.9966,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Abgatha",
+    "Adalia",
+    "Admatha",
+    "Aridai",
+    "Aridatha",
+    "Arisai",
+    "Bazatha",
+    "Bugite",
+    "Charcas",
+    "Charsena",
+    "Delphon",
+    "Edissa",
+    "Esphatha",
+    "Jezatha",
+    "Mardochai’s",
+    "Marsana",
+    "Mauman",
+    "Pharsandatha",
+    "Phermesta",
+    "Phoratha",
+    "Sethar",
+    "Siban",
+    "Susagaz",
+    "Tebeth",
+    "Thara",
+    "Zethar",
+    "brother’s",
+    "father’s",
+    "redoundeth",
+    "virgin’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "THE BOOK OF ESTHER.",
+      "to": "BOOK OF JOB,",
+      "words": 9793,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    },
+    "printingNote": "Title page read on the home PC, 2026-12-20: Benziger Brothers, New York, Cincinnati, and Chicago; Dublin: M. H. Gill & Son; Denvir approbation; no year printed. 1899 is the archive.org catalogue date only."
+  },
+  "collation": {
+    "sourceWords": 9019,
+    "scanWords": 9793,
+    "matchedWords": 8716,
+    "agreement": 0.9664,
+    "sampleDifferences": [
+      {
+        "source": "throne of his kingdom the city susan",
+        "scan": "throne of his king dom the city susan"
+      },
+      {
+        "source": "the feast were expired he invited all",
+        "scan": "the feast were ex pired he invited all"
+      },
+      {
+        "source": "green and violet hangings fastened with cords",
+        "scan": "green and violet hang ings fastened with cords"
+      },
+      {
+        "source": "silk and of purple which were put",
+        "scan": "silk and of pur ple which were put"
+      },
+      {
+        "source": "was embellished with painting of wonderful variety",
+        "scan": "was embellished with paint ing of wonderful variety"
+      },
+      {
+        "source": "abundance and of the best was presented as was",
+        "scan": "abundance and of tlie besc vv presented as was"
+      },
+      {
+        "source": "palace where king assuerus was used to",
+        "scan": "palace where king assue rus was used to"
+      },
+      {
+        "source": "after very much drinking was well warmed",
+        "scan": "after very much drink ing was well warmed"
+      },
+      {
+        "source": "with wine he commanded mauman and bazatha",
+        "scan": "with wine he com manded mauman and bazatha"
+      },
+      {
+        "source": "and bazatha and harbona and bagatha and",
+        "scan": "and bazatha and harbo na and bagatha and"
+      },
+      {
+        "source": "and abgatha and zethar and charcas the",
+        "scan": "and abgatha and zethai and charcas the"
+      },
+      {
+        "source": "great fury 13 baked the wise men",
+        "scan": "great fury 13 asked the wise men"
+      },
+      {
+        "source": "was by their counsel who knew the",
+        "scan": "was by their coun sel who knew the"
+      },
+      {
+        "source": "and marsana and mamuchan seven princes of",
+        "scan": "and marsana and ma muchan seven princes of"
+      },
+      {
+        "source": "answered in the hearing of the king",
+        "scan": "answered in the hear ing of the king"
+      },
+      {
+        "source": "the princes queen vasthi hath not only",
+        "scan": "the princes queen vas thi hath not only"
+      },
+      {
+        "source": "but also all the people and princes",
+        "scan": "but also all people and princes"
+      },
+      {
+        "source": "that they will despise their husbands and",
+        "scan": "that they will des pise their husbands and"
+      },
+      {
+        "source": "husbands and will say king assuerus commanded",
+        "scan": "husbands and will king as suerus"
+      },
+      {
+        "source": "will say king assuerus commanded that queen",
+        "scan": "and will king as suerus commanded that queen"
+      },
+      {
+        "source": "commandments of their husbands wherefore the kings",
+        "scan": "commandments of their hus bands wherefore the kings"
+      },
+      {
+        "source": "it be written according to the law",
+        "scan": "it be written ac cording to the law"
+      },
+      {
+        "source": "than her be made queen in her",
+        "scan": "than her be luade queen in her"
+      },
+      {
+        "source": "was appeased he remembered vasthi and what",
+        "scan": "was appeased he remember ed vasthi and what"
+      },
+      {
+        "source": "the city of susan and put them",
+        "scan": "the city of 8usan and put them"
+      },
+      {
+        "source": "let them receive womens ornaments and other",
+        "scan": "let them receive wo rnens ornaments and other"
+      },
+      {
+        "source": "her be queen instead of vasthi the",
+        "scan": "her be queen in stead of vasthi the"
+      },
+      {
+        "source": "carried away from jerusalem at the time",
+        "scan": "carried away from jeru salem at the time"
+      },
+      {
+        "source": "and he had brought up his brothers daughter",
+        "scan": "and he had b rought uo his brothers daughter"
+      },
+      {
+        "source": "lost both her parents and was exceeding",
+        "scan": "lost both her pa rents and was exceeding"
+      },
+      {
+        "source": "mother being dead mardochai adopted her for",
+        "scan": "mother being dead mar dochai adopted her for"
+      },
+      {
+        "source": "according to his commandment many beautiful virgins",
+        "scan": "according to his com mandment many beautiful virgins"
+      },
+      {
+        "source": "ornaments and to deliver to her her",
+        "scan": "ornaments and to de liver to her her"
+      },
+      {
+        "source": "which the chosen virgins were kept having",
+        "scan": "which the chosen vir gins were kept having"
+      },
+      {
+        "source": "asked to adorn themselves they received and",
+        "scan": "asked to adorn them selves they received and"
+      },
+      {
+        "source": "passed from the chamber of the women",
+        "scan": "passed from the cham ber of the women"
+      },
+      {
+        "source": "charge over the kings concubines neither could",
+        "scan": "charge over the kiugs concubines neither could"
+      },
+      {
+        "source": "the brother of mardochai whom he had",
+        "scan": "the brother of mardo chai whom he had"
+      },
+      {
+        "source": "but she sought not womens ornaments but",
+        "scan": "but she sought irot womens ornaments but"
+      },
+      {
+        "source": "appear agreeable and amiable in the eyes",
+        "scan": "appear agreeable and ami able in the eyes"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "641587e99b3e3f025830bb5a7043b3668daff9a30d984206de02cd3766110de9",
+  "bytes": 48982,
+  "checked": "2026-12-24",
+  "text": "data/texts/ebible-dra-esther-r2.txt",
+  "correctedFrom": "ebible-dra-esther",
+  "typoCorrections": [
+    {
+      "old": "Billed",
+      "new": "killed",
+      "place": "esther line 325"
+    }
+  ],
+  "typoCorrectionMethod": "Each word was found by matching the words around it in both Internet Archive scans of the Douay-Rheims Bible (holybibletransla00denv, 1899; holybibletransla00soui, 1912); both OCR texts print the same word, which differs from the eBible text. Not checked against the page images. Ledger: data/sources/ebible-dra-esther-r2.json (typoCorrections)."
+}

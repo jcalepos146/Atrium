@@ -1,0 +1,354 @@
+{
+  "id": "ia-theartofdyingwel00belluoft",
+  "kind": "ocr-transcription",
+  "title": "The Art of Dying Well",
+  "author": "Robert Bellarmine",
+  "rights": "Public domain in the USA. First published 1847; the scanned printing is of 1847.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "theartofdyingwel00belluoft",
+      "url": "https://archive.org/details/theartofdyingwel00belluoft",
+      "year": 1847,
+      "publisher": "London ; Printed by Richardson and Son",
+      "ocr": "theartofdyingwel00belluoft_djvu.xml",
+      "ocrSha256": "003b0b213a7c018e11f565f3b08bcc4f003532beee353c06d2955b87a04219e3",
+      "leaves": [
+        0,
+        165
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4753,
+          "tesseract": 99
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (99 of 4852 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 34093,
+  "unknownWords": 28,
+  "readRate": 0.9992,
+  "flaggedBlocks": 19,
+  "flagged": [
+    {
+      "block": 20,
+      "words": [
+        "Avrillon"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "liquidate"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "precpts"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "Exhortat"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "Parian"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "Aggseus"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "Casulanus"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "terat",
+        "superbiam",
+        "cibique",
+        "Parcitas"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "supposest",
+        "Hedibias"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "Religiosorum"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "Fotamius"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "Nepotianus"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "Sacerdotio"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "Chunecunda",
+        "Egdida",
+        "Eleazor",
+        "Dalphina"
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "dececitful"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "rodere",
+        "noverit"
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "Antiphanes",
+        "Padagogus"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "Eustochius"
+      ]
+    },
+    {
+      "block": 284,
+      "words": [
+        "exhilarate"
+      ]
+    }
+  ],
+  "corrections": 19,
+  "correctionList": [
+    {
+      "ocr": "conieth",
+      "reading": "cometh"
+    },
+    {
+      "ocr": "continucth",
+      "reading": "continueth"
+    },
+    {
+      "ocr": "reter",
+      "reading": "refer"
+    },
+    {
+      "ocr": "Gocl",
+      "reading": "God"
+    },
+    {
+      "ocr": "eart",
+      "reading": "cart"
+    },
+    {
+      "ocr": "valne",
+      "reading": "value"
+    },
+    {
+      "ocr": "tliou",
+      "reading": "thou"
+    },
+    {
+      "ocr": "tinie",
+      "reading": "time"
+    },
+    {
+      "ocr": "sittcth",
+      "reading": "sitteth"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "Almsdecds",
+      "reading": "Almsdeeds"
+    },
+    {
+      "ocr": "rious",
+      "reading": "nous"
+    },
+    {
+      "ocr": "standcth",
+      "reading": "standeth"
+    },
+    {
+      "ocr": "Thcodoret",
+      "reading": "Theodoret"
+    },
+    {
+      "ocr": "tinued",
+      "reading": "tinned"
+    },
+    {
+      "ocr": "rious",
+      "reading": "nous"
+    },
+    {
+      "ocr": "Jercmias",
+      "reading": "Jeremias"
+    },
+    {
+      "ocr": "fying",
+      "reading": "tying"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    }
+  ],
+  "text": "data/texts/ia-theartofdyingwel00belluoft.txt",
+  "sha256": "896ce075953ffc18100accf97f5ad398c54410ca0994880554ffca0c84c93faa",
+  "checked": "2026-12-29",
+  "readGate": {
+    "gate": 0.995,
+    "words": 34093,
+    "unknown": 28,
+    "readRate": 0.9992,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4753,
+      "tesseract": 99
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 259
+      },
+      "completeness": {
+        "ocr2Words": 34121,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          6,
+          54
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 34434,
+        "ratio": 1.0092,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 34434,
+        "unread": 50,
+        "readRate": 0.9985
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 34424,
+        "unread": 50,
+        "readByList": 0,
+        "readRate": 0.9985
+      },
+      "fr": {
+        "name": "French",
+        "words": 8,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "pt": {
+        "name": "Portuguese",
+        "words": 2,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      165
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 2,
+    "droppedHeadings": 1,
+    "hyphenCheck": true,
+    "measured": "2026-12-29"
+  },
+  "note": "backlog bl-E012: London: Richardson and Son, 1847; confirm on the title page",
+  "pageCheck": {
+    "checked": "2026-12-28",
+    "ledger": "docs/research/page-corrections-2026-12-29/ia-theartofdyingwel00belluoft.ledger.csv",
+    "notes": "docs/research/page-corrections-2026-12-29/ia-theartofdyingwel00belluoft.notes.md"
+  },
+  "foreignWords": {
+    "grc": {
+      "forms": [
+        "κληρός"
+      ],
+      "sampleSize": 1,
+      "sample": [
+        "κληρός"
+      ],
+      "wrong": [],
+      "result": "every sampled form correct",
+      "seed": "ia-theartofdyingwel00belluoft:grc"
+    }
+  }
+}

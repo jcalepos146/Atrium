@@ -1,0 +1,446 @@
+{
+ "id": "ia-oxfordconference00mcna",
+ "kind": "ocr-transcription",
+ "title": "Oxford Conferences on Prayer",
+ "author": "Vincent McNabb",
+ "rights": "Public domain in the USA. First published 1903; the scanned printing is of 1903.",
+ "rightsBasis": "pd-date",
+ "volumes": [
+  {
+   "identifier": "oxfordconference00mcna",
+   "url": "https://archive.org/details/oxfordconference00mcna",
+   "year": 1903,
+   "publisher": "London, Kegan Paul, Trench, Trübner",
+   "ocr": "oxfordconference00mcna_djvu.xml",
+   "ocrSha256": "6ebbed2e151ba91039ffc4cdb74611bf090dd1dbc87c1ef2aafd62bd1a2fc9dd",
+   "leaves": [
+    4,
+    195
+   ],
+   "secondOcr": {
+    "engine": "tesseract 5.5.0",
+    "langs": "eng+lat",
+    "scale": 1,
+    "lineChoices": {
+     "archive.org": 4623,
+     "tesseract": 17
+    }
+   }
+  }
+ ],
+ "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (17 of 4640 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps). Where the Internet Archive OCR skipped text, 4 blocks were taken whole from Unlimited-OCR-2's reading of the same page images, adding 11 words (keepOcr2Only). In the page-correction pass of 2026-12-23 the Greek word λειτουργόυντων (Acts xiii. 2, as the page image reads it, accent and spelling as printed) was read from the page image and is listed in verifiedWords.",
+ "words": 34416,
+ "unknownWords": 76,
+ "readRate": 0.9978,
+ "flaggedBlocks": 49,
+ "flagged": [
+  {
+   "block": 41,
+   "words": [
+    "creatureship."
+   ]
+  },
+  {
+   "block": 42,
+   "words": [
+    "superexcellence."
+   ]
+  },
+  {
+   "block": 43,
+   "words": [
+    "Bom.)"
+   ]
+  },
+  {
+   "block": 46,
+   "words": [
+    "sublety.”"
+   ]
+  },
+  {
+   "block": 51,
+   "words": [
+    "ttIcttcios.",
+    "vpoaevxv",
+    "vdj3acris",
+    "irpbs",
+    "debv.”]"
+   ]
+  },
+  {
+   "block": 53,
+   "words": [
+    "desiderii"
+   ]
+  },
+  {
+   "block": 59,
+   "words": [
+    "Trpocrevxv...",
+    "aLTpats",
+    "tCov",
+    "irpoariKovTuv",
+    "2—“volitorum"
+   ]
+  },
+  {
+   "block": 64,
+   "words": [
+    "yap",
+    "Oavudgew",
+    "6.vd",
+    "pOTTOL",
+    "TrpCoTOV",
+    "(plKoGCHpeCV...",
+    "ttus"
+   ]
+  },
+  {
+   "block": 72,
+   "words": [
+    "reflexive",
+    "reflexive"
+   ]
+  },
+  {
+   "block": 75,
+   "words": [
+    "perennis"
+   ]
+  },
+  {
+   "block": 78,
+   "words": [
+    "reflexiveness"
+   ]
+  },
+  {
+   "block": 79,
+   "words": [
+    "foretypes"
+   ]
+  },
+  {
+   "block": 80,
+   "words": [
+    "reflexive"
+   ]
+  },
+  {
+   "block": 85,
+   "words": [
+    "perfervid"
+   ]
+  },
+  {
+   "block": 91,
+   "words": [
+    "entropy",
+    "Entropy"
+   ]
+  },
+  {
+   "block": 92,
+   "words": [
+    "entropy,"
+   ]
+  },
+  {
+   "block": 100,
+   "words": [
+    "foreordered"
+   ]
+  },
+  {
+   "block": 102,
+   "words": [
+    "foreordinance",
+    "forewill"
+   ]
+  },
+  {
+   "block": 115,
+   "words": [
+    "tha"
+   ]
+  },
+  {
+   "block": 126,
+   "words": [
+    "atrophy"
+   ]
+  },
+  {
+   "block": 131,
+   "words": [
+    "atrophy"
+   ]
+  },
+  {
+   "block": 132,
+   "words": [
+    "atrophy"
+   ]
+  },
+  {
+   "block": 133,
+   "words": [
+    "nauseated",
+    "atrophy"
+   ]
+  },
+  {
+   "block": 142,
+   "words": [
+    "Kardpacris",
+    "Kevwcris,"
+   ]
+  },
+  {
+   "block": 143,
+   "words": [
+    "Contemptative"
+   ]
+  },
+  {
+   "block": 146,
+   "words": [
+    "intensities"
+   ]
+  },
+  {
+   "block": 148,
+   "words": [
+    "Clifton.]"
+   ]
+  },
+  {
+   "block": 152,
+   "words": [
+    "loiter"
+   ]
+  },
+  {
+   "block": 156,
+   "words": [
+    "anodyne"
+   ]
+  },
+  {
+   "block": 158,
+   "words": [
+    "dietary,"
+   ]
+  },
+  {
+   "block": 160,
+   "words": [
+    "irresponsive"
+   ]
+  },
+  {
+   "block": 167,
+   "words": [
+    "culated"
+   ]
+  },
+  {
+   "block": 169,
+   "words": [
+    "cœnaculum"
+   ]
+  },
+  {
+   "block": 171,
+   "words": [
+    "Propraetor"
+   ]
+  },
+  {
+   "block": 179,
+   "words": [
+    "Leçon"
+   ]
+  },
+  {
+   "block": 181,
+   "words": [
+    "vocis.”"
+   ]
+  },
+  {
+   "block": 186,
+   "words": [
+    "premia",
+    "xterne."
+   ]
+  },
+  {
+   "block": 189,
+   "words": [
+    "promissiones",
+    "Supernum",
+    "prodiens",
+    "Convescens",
+    "edulium,"
+   ]
+  },
+  {
+   "block": 192,
+   "words": [
+    "narthex"
+   ]
+  },
+  {
+   "block": 196,
+   "words": [
+    "sonora,",
+    "jucunda,"
+   ]
+  },
+  {
+   "block": 223,
+   "words": [
+    "Transubstan-tion"
+   ]
+  },
+  {
+   "block": 227,
+   "words": [
+    "self-contra-dictory"
+   ]
+  },
+  {
+   "block": 229,
+   "words": [
+    "idola",
+    "specus"
+   ]
+  },
+  {
+   "block": 230,
+   "words": [
+    "suppositorum.”]"
+   ]
+  },
+  {
+   "block": 240,
+   "words": [
+    "patteretk",
+    "Walmesly,"
+   ]
+  },
+  {
+   "block": 247,
+   "words": [
+    "melancholies"
+   ]
+  },
+  {
+   "block": 251,
+   "words": [
+    "impossi-"
+   ]
+  },
+  {
+   "block": 252,
+   "words": [
+    "bility,"
+   ]
+  },
+  {
+   "block": 267,
+   "words": [
+    "despiriting."
+   ]
+  }
+ ],
+ "corrections": 1,
+ "correctionList": [
+  {
+   "ocr": "ahsurdum",
+   "reading": "absurdum"
+  }
+ ],
+ "text": "data/texts/ia-oxfordconference00mcna.txt",
+ "sha256": "df669f89265b4c97a46f85642c3f56b7308a10655ea88797434122b5d0e149c0",
+ "checked": "2026-12-23",
+ "readGate": {
+  "gate": 0.995,
+  "words": 34416,
+  "unknown": 76,
+  "readRate": 0.9978,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 4623,
+   "tesseract": 17
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 6
+   },
+   "keptOnly": {
+    "blocks": 4,
+    "linesReplaced": 2,
+    "wordsAdded": 11
+   },
+   "completeness": {
+    "ocr2Words": 34821,
+    "shortLeaves": [],
+    "leavesLostText": [],
+    "leavesOutOfOrder": [
+     8
+    ],
+    "outputWords": 34442,
+    "ratio": 0.9891,
+    "leavesMissingRuns": []
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   4,
+   195
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-22"
+ },
+ "note": "backlog bl-E062: London, Kegan Paul, Trench, Trübner, 1903 (catalog record, unchecked); read the title page before using the credit",
+ "pageCorrected": {
+  "date": "2026-12-23",
+  "method": "Each page of the text was read against its page image and lines were corrected; a first pass, and some small defects remain. The read-rate figures above were counted again on the corrected text.",
+  "changeLog": "docs/research/page-corrected-2026-12-23/ia-oxfordconference00mcna.changelog.json"
+ },
+ "verifiedWords": [
+  "λειτουργόυντων"
+ ]
+}

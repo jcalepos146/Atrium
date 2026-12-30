@@ -1,0 +1,517 @@
+{
+  "id": "ia-confessionsofaco00bensuoft-nb-r2",
+  "kind": "ocr-transcription",
+  "title": "The Confessions of a Convert",
+  "author": "Robert Hugh Benson",
+  "rights": "Public domain in the USA. First published 1913; the scanned printing is of 1913.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "confessionsofaco00bensuoft",
+      "url": "https://archive.org/details/confessionsofaco00bensuoft",
+      "year": 1913,
+      "publisher": "London ; New York : Longmans",
+      "ocr": "confessionsofaco00bensuoft_djvu.xml",
+      "ocrSha256": "24e7a6c6fd0ab7aa2291bdd1e2cb9b10e526cdc1f54dde7568b898b9f5419b0b",
+      "leaves": [
+        0,
+        187
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.3.4",
+        "langs": "eng",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4243,
+          "tesseract": 16
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.3.4, eng) was run on the scan's page images and its reading taken for a line only where it read more words (16 of 4259 lines).",
+  "words": 35426,
+  "unknownWords": 76,
+  "readRate": 0.9979,
+  "flaggedBlocks": 57,
+  "flagged": [
+    {
+      "block": 10,
+      "words": [
+        "xgins.)."
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "approachable"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "Escop,",
+        "Truro,"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "Escop"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "uncut."
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "teristic"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "prude,"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "Woodard"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "Piz",
+        "Palu,",
+        "Bernina",
+        "Engadine,"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "Gidding,"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "\"Gospeller\";"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "Kemsing,",
+        "Sevenoaks,",
+        "Maturin"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "Zululand,",
+        "Brisbane,"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "Maturin"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "Hawarden.",
+        "Hawarden"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "Hawarden"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "Birdcage"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "Luxor"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "crimped"
+      ]
+    },
+    {
+      "block": 95,
+      "words": [
+        "Kemsing,"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "Maturin,",
+        "Kemsing."
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "Kemsing,"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "Cadenabbia."
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "Baldeschi"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "Kemsing"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "Mirfield"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "Calder.",
+        "Redemptorist",
+        "evangelistic"
+      ]
+    },
+    {
+      "block": 111,
+      "words": [
+        "Mirfield"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "\"riddels\";"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "Mirfield."
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "Mirfield"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "Mirfield,"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "Mirfield,"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "Mirfield,"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "Raynal,",
+        "visualize,"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "Mirfield"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "underhandedness"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "\"maximizers\"",
+        "\"maximizing\"",
+        "\"maximizing"
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "Mirfield;",
+        "Mirfield,",
+        "Mirfield,"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "Zanzibar;"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "Littledale,",
+        "Mallock,",
+        "Rivington."
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "Mirfield"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "Mirfield,"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "Mayfield,"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "Woodchester."
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "Stroud",
+        "Woodchester,"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "Minchinhampton,"
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "evangelistic"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "Erdington"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "Choctaw"
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "^querors"
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "maximizers"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "formalistic"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "Guyon"
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "Divo"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "Laterano"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "(rncab)"
+      ]
+    }
+  ],
+  "corrections": 9,
+  "correctionList": [
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "ference",
+      "reading": "terence"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "tence",
+      "reading": "fence"
+    },
+    {
+      "ocr": "mous",
+      "reading": "mons"
+    },
+    {
+      "ocr": "laries",
+      "reading": "lanes"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "dence",
+      "reading": "deuce"
+    }
+  ],
+  "text": "data/texts/ia-confessionsofaco00bensuoft-nb-r2.txt",
+  "sha256": "c02525e1a2fcf4052076ad7446d24acde6e935e08cb1f1852a7c1374932600f6",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 35426,
+    "unknown": 76,
+    "readRate": 0.9979,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4243,
+      "tesseract": 16
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 208
+      },
+      "completeness": {
+        "ocr2Words": 35208,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          57
+        ],
+        "outputWords": 35426,
+        "ratio": 1.0062,
+        "leavesMissingRuns": [
+          57
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 35426,
+        "unread": 76,
+        "readRate": 0.9979
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 35426,
+        "unread": 76,
+        "readByList": 0,
+        "readRate": 0.9979
+      }
+    },
+    "languageLists": [
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "la-vulgate.txt"
+    ],
+    "leavesScored": [
+      0,
+      187
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-19"
+  },
+  "bytes": 199836,
+  "correctedFrom": {
+    "edition": "ia-confessionsofaco00bensuoft-nb",
+    "text": "data/texts/ia-confessionsofaco00bensuoft-nb.txt",
+    "sha256": "b883dd20bf42d827e39f60abd62505a0934b8ec8e724710e3b5553fb2dcc2a48",
+    "note": "The earlier edition, kept unchanged as the retired edition."
+  },
+  "pageCorrections": {
+    "count": 23,
+    "date": "2026-12-23",
+    "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-23/ia-confessionsofaco00bensuoft-nb.json."
+  }
+}

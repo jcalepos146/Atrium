@@ -1,0 +1,209 @@
+{
+  "id": "ia-thetreatiseonpurgatory",
+  "kind": "ocr-transcription",
+  "title": "Treatise on Purgatory",
+  "author": "Catherine of Genoa",
+  "rights": "Public domain in the USA. First published 1858; the scanned printing is of 1858.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "TheTreatiseOnPurgatory",
+      "url": "https://archive.org/details/TheTreatiseOnPurgatory",
+      "year": 1858,
+      "publisher": "London : Burns and Lambert",
+      "ocr": "TheTreatiseOnPurgatory_djvu.xml",
+      "ocrSha256": "bf6f3fc3856e6679b01f5d7260418687ad6cd8b578889d8ace1210b84e8a44a1",
+      "leaves": [
+        0,
+        44
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 1020,
+          "tesseract": 11
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 28 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (11 of 1031 lines). The scanner's \"Digitized by Google\" stamp was dropped on 41 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 8025,
+  "unknownWords": 20,
+  "readRate": 0.9975,
+  "flaggedBlocks": 7,
+  "flagged": [
+    {
+      "block": 12,
+      "words": [
+        "standum",
+        "conformia"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "poverties"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "poenam"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "separationis"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "corrumpit",
+        "poenae",
+        "gratiae",
+        "ipsiusmet",
+        "gratiae",
+        "actuale",
+        "praecedens",
+        "causatur"
+      ],
+      "n": 10
+    },
+    {
+      "block": 112,
+      "words": [
+        "stessa"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "immoderatus",
+        "credibile",
+        "debeant",
+        "tribulationibus"
+      ]
+    }
+  ],
+  "corrections": 1,
+  "correctionList": [
+    {
+      "ocr": "homincm",
+      "reading": "hominem"
+    }
+  ],
+  "text": "data/texts/ia-thetreatiseonpurgatory.txt",
+  "sha256": "2e9e64b74a25e4b1a01012c126ed49b80b3f047d73eb7507cae78ee3bfacab02",
+  "checked": "2026-12-29",
+  "verifiedWords": [
+    "Adorno",
+    "Billuart",
+    "Fieschi",
+    "Trattato",
+    "acceso",
+    "actualium",
+    "affectionum",
+    "causat",
+    "connotans",
+    "fervoris",
+    "imbrattata",
+    "immoveably",
+    "impedito",
+    "instanti",
+    "istinto",
+    "liberorum",
+    "macchia",
+    "molestiis",
+    "mortibus",
+    "nihilate",
+    "nitoris",
+    "privatio",
+    "purgatories",
+    "purgatur",
+    "revelationibus",
+    "ruggine",
+    "variis"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 8025,
+    "unknown": 20,
+    "readRate": 0.9975,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 1020,
+      "tesseract": 11
+    },
+    "scripts": {
+      "latin": {
+        "words": 8081,
+        "unread": 23,
+        "readRate": 0.9972
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 8053,
+        "unread": 21,
+        "readByList": 0,
+        "readRate": 0.9974
+      },
+      "la": {
+        "name": "Latin",
+        "words": 24,
+        "unread": 1,
+        "readByList": 3,
+        "readRate": 0.9583
+      },
+      "fr": {
+        "name": "French",
+        "words": 4,
+        "unread": 1,
+        "readByList": 1,
+        "readRate": 0.75
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      44
+    ],
+    "scanStamps": {
+      "linesDropped": 41,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 27,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-29"
+  },
+  "note": "backlog bl-E119: London: Burns and Lambert, 1858 (catalog record, unchecked); read the title page before using the credit",
+  "pageCheck": {
+    "checked": "2026-12-28",
+    "ledger": "docs/research/page-corrections-2026-12-29/ia-thetreatiseonpurgatory.ledger.csv",
+    "notes": "docs/research/page-corrections-2026-12-29/ia-thetreatiseonpurgatory.notes.md"
+  }
+}

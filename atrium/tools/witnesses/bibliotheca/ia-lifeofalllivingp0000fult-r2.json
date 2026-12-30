@@ -1,0 +1,725 @@
+{
+  "id": "ia-lifeofalllivingp0000fult-r2",
+  "kind": "ocr-transcription",
+  "title": "The Life of All Living",
+  "author": "Fulton J. Sheen",
+  "rights": "Public domain in the USA. First published 1929; the scanned printing is of 1929.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "lifeofalllivingp0000fult",
+      "url": "https://archive.org/details/lifeofalllivingp0000fult",
+      "year": 1929,
+      "publisher": "The Century Company",
+      "ocr": "lifeofalllivingp0000fult_djvu.xml",
+      "ocrSha256": "048a5e857096ca26976cc17b569fd756cac51a70c150c042fecec195d443740f",
+      "leaves": [
+        6,
+        253
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5437,
+          "tesseract": 54
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (54 of 5491 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps). Where the Internet Archive OCR skipped text, 12 blocks were taken whole from Unlimited-OCR-2's reading of the same page images, adding 140 words (keepOcr2Only).",
+  "words": 40359,
+  "unknownWords": 151,
+  "readRate": 0.9963,
+  "flaggedBlocks": 83,
+  "flagged": [
+    {
+      "block": 7,
+      "words": [
+        "Agregé",
+        "l'Université"
+      ]
+    },
+    {
+      "block": 18,
+      "words": [
+        "Mahoney"
+      ]
+    },
+    {
+      "block": 19,
+      "words": [
+        "Ryan."
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "Celine:"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "hydrogen,"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "af",
+        "self-mov"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "sibel",
+        "alah",
+        "ie"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "-tellectum"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "finalities"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "phosphates,"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "ek",
+        "oy",
+        "Sd",
+        "ee"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "repre-study"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "Aj"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "convenientia"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "Sasecmaanesn",
+        "Kes",
+        "ee",
+        "ctaghet",
+        "eg,",
+        "eee",
+        "ft"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "__‘[exingtonQollege",
+        "Iilinois",
+        "To-day—in"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "pre-history—the",
+        "pre-history,—a",
+        "eval"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "¥pn,"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "Spi"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "anifesta-tions"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "ays"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "ie"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "Havergal."
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "paramecium",
+        "paramecia"
+      ]
+    },
+    {
+      "block": 111,
+      "words": [
+        "perfec-"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "self-confi-dence"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "ma-terial-expression"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "chalky"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "fibers"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "persecuteth",
+        "persecuteth.”’",
+        "tic"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "transfusion",
+        "anemic"
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "Kedron"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "anabolic",
+        "katabolic.",
+        "anabolic",
+        "katabolic",
+        "dissimilation,",
+        "dissimilation.",
+        "anabolism",
+        "katabolism"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "katabolic",
+        "metabolic",
+        "katabolic.",
+        "katabolism.]"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "phosphates",
+        "carbonates"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "boa-constric-tor"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "ities."
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "Colli-seum."
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "devitalized"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "localization"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "localization"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "ap-pearances—still"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "Armenis",
+        "(Denz.",
+        "“Huius",
+        "sumentis,",
+        "adunatio"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "supernat-"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "degenera-tion—degeneration"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "thority"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "clamorings"
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "natalitia,"
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "Beth-Lehem."
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "katabolic,",
+        "hydrogen,"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "carbonates"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "gov-"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "metabolic"
+      ]
+    },
+    {
+      "block": 233,
+      "words": [
+        "Sas",
+        "oes"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "‘derstands"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "platinum,",
+        "platinum"
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "dissimilation."
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "biogenesis,",
+        "biogenesis"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "gratiae",
+        "preparationem"
+      ]
+    },
+    {
+      "block": 297,
+      "words": [
+        "effectivo,",
+        "exigentias",
+        "cuislibet",
+        "creatae,",
+        "creatam",
+        "creabilem",
+        "cognoscitivas",
+        "appetitivas"
+      ],
+      "n": 11
+    },
+    {
+      "block": 298,
+      "words": [
+        "gratiae",
+        "maius"
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "_Pporates"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "dif-"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "quaedam",
+        "inchoatio"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "praesupponit",
+        "perfectibile.",
+        "Definitum",
+        "dissensio",
+        "eodemque",
+        "immutabili",
+        "optimo",
+        "orientur.”"
+      ],
+      "n": 9
+    },
+    {
+      "block": 305,
+      "words": [
+        "oxidization"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "pallbearer",
+        "pallbearer"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "courtroom"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "sep-ulcher."
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "swer",
+        "antag-"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "onist."
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "heterogeneity;"
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "Jan-guage"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "sacramentalizing",
+        "sacramentalize",
+        "Sacramentalizing",
+        "sacramentalizing"
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "“reéstablish"
+      ]
+    },
+    {
+      "block": 374,
+      "words": [
+        "vincebat,",
+        "vinceretur."
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "nobiles:"
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "germine."
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "clavos,"
+      ]
+    },
+    {
+      "block": 379,
+      "words": [
+        "Arcano"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "Ue"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "eee",
+        "ee"
+      ]
+    }
+  ],
+  "corrections": 7,
+  "correctionList": [
+    {
+      "ocr": "Sout",
+      "reading": "Sont"
+    },
+    {
+      "ocr": "Wuat",
+      "reading": "What"
+    },
+    {
+      "ocr": "tury",
+      "reading": "fury"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "hattle",
+      "reading": "battle"
+    },
+    {
+      "ocr": "Fronde",
+      "reading": "Froude"
+    },
+    {
+      "ocr": "flore",
+      "reading": "fiore"
+    }
+  ],
+  "text": "data/texts/ia-lifeofalllivingp0000fult-r2.txt",
+  "sha256": "56fd4b2d9097dad9c6299ffc2472ce039e55fbae0c756ac27bcbb3588ccd9f90",
+  "checked": "2026-12-24",
+  "readGate": {
+    "gate": 0.995,
+    "words": 40359,
+    "unknown": 151,
+    "readRate": 0.9963,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5437,
+      "tesseract": 54
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 45
+      },
+      "keptOnly": {
+        "blocks": 12,
+        "linesReplaced": 44,
+        "wordsAdded": 140
+      },
+      "completeness": {
+        "ocr2Words": 40209,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [
+          18,
+          22,
+          42
+        ],
+        "outputWords": 40435,
+        "ratio": 1.0056,
+        "leavesMissingRuns": []
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      6,
+      253
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-22"
+  },
+  "note": "backlog bl-E032: New York: The Century Co., 1929; confirm on the title page",
+  "pageCorrected": {
+    "date": "2026-12-23",
+    "method": "Each page of the text was read against its page image and lines were corrected; a first pass, and some small defects remain. The read-rate figures above were counted again on the corrected text.",
+    "changeLog": "docs/research/page-corrected-2026-12-23/ia-lifeofalllivingp0000fult.changelog.json"
+  },
+  "bytes": 221939,
+  "correctedFrom": {
+    "edition": "ia-lifeofalllivingp0000fult",
+    "text": "data/texts/ia-lifeofalllivingp0000fult.txt",
+    "sha256": "25dc3413bdf732a36e738289b2ebc88c345d340ef3de89148280a924872c8e6f",
+    "note": "The earlier edition, kept unchanged as the retired edition."
+  },
+  "pageCorrections": {
+    "count": 2,
+    "date": "2026-12-24",
+    "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-24/ia-lifeofalllivingp0000fult.json."
+  }
+}

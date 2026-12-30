@@ -1,0 +1,38 @@
+{
+  "id": "pg-64882-r2",
+  "kind": "public-domain-text",
+  "title": "The Servile State",
+  "author": "Hilaire Belloc",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/servilestate00belluoft",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-64882-r2",
+  "derivedFrom": {
+    "edition": "pg-64882",
+    "text": "data/texts/pg-64882.txt",
+    "sha256": "dd6eb9a2564ab426eb47e55b91f69eb0e786896eeb32abe165d326b71394aef1",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "dd6eb9a2564ab426eb47e55b91f69eb0e786896eeb32abe165d326b71394aef1",
+  "iaWitness": {
+    "identifier": "servilestate00belluoft",
+    "url": "https://archive.org/details/servilestate00belluoft",
+    "year": 1912,
+    "publisher": "London and Edinburgh: T. N. Foulis, 1912",
+    "ocrSha256": "1238c074fb4d297eacc3840eaeabc4255ce063503a6ae544a3109fc3714886d7",
+    "titlePageLeaf": 8,
+    "printingNote": "London and Edinburgh: T. N. Foulis, 1912. Title page: \"The Servile State, Hilaire Belloc, T. N. Foulis, London and Edinburgh, 1912\"; the Gutenberg text carries the same imprint."
+  },
+  "collation": {
+    "agreement": 0.9706,
+    "agreementHyphensJoined": null,
+    "sourceWords": 38808,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-64882.json"
+  },
+  "sourceNotice": "The Servile State\n\n\nBy Hilaire Belloc\n\n\n\"... If we do not restore the Institution of Property we cannot escape\nrestoring the Institution of Slavery; there is no third course.\"\n\n\nT.N. Foulis London & Edinburgh 1912\n\n\nTO E.S.P. Haynes\n\n* * *\n\nSynopsis of the Servile State\n\nIntroduction The Subject of this Book:--It is written to maintain the\nthesis that industrial society as we know it will tend towards the\nre-establishment of slavery.\n\n--The sections into which the book will be divided\n\nSection I\nDefinitions:--What _wealth_ is and why necessary to man--How\nproduced--The meaning of the words _Capital_, _Proletariat_, _Property_,\n_Means of Production_--The definition of the _Capitalist State_--The\ndefinition of the _/Servile State/_--What it is and what it is not--The\nre-establishment of status in the place of contract--That servitude is not\na question of degree but of kind--Summary of these definitions.\n\nSection II\nOur Civilisation was originally Servile:--The Servile\ninstitution in Pagan antiquity--Its fundamental character--A Pagan society\ntook it for granted--The institution disturbed by the advent of the\nChristian Church.\n\nSection III\nHow the Servile Institution was for a Time Dissolved:--The\nsubconscious effect of the Faith in this matter--The main elements of Pagan\neconomic society--The Villa--The transformation of the agricultural slave\ninto the Christian _serf_--Next into the Christian _peasant_--The\ncorresponding erection throughout Christendom of the /_Distributive\nSt",
+  "removedFromBody": [],
+  "sha256": "32afa18ce6e753b54630c5c2c93b6ae8dfba009dbc607f8be745d031356c3e60",
+  "bytes": 226366,
+  "checked": "2026-12-22"
+}

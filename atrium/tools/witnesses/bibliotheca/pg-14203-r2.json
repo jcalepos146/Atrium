@@ -1,0 +1,40 @@
+{
+  "id": "pg-14203-r2",
+  "kind": "public-domain-text",
+  "title": "Varied Types",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1903",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/variedtypes00chesiala",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-14203-r2",
+  "derivedFrom": {
+    "edition": "pg-14203",
+    "text": "data/texts/pg-14203.txt",
+    "sha256": "2d46a2a05ef76332e784d4e3f8538bb3392dbed43b20605ca5db562f0227bb81",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "2d46a2a05ef76332e784d4e3f8538bb3392dbed43b20605ca5db562f0227bb81",
+  "iaWitness": {
+    "identifier": "variedtypes00chesiala",
+    "url": "https://archive.org/details/variedtypes00chesiala",
+    "year": 1905,
+    "publisher": "New York: Dodd, Mead and Company, 1905",
+    "ocrSha256": "2c0193845393e9b5246537779752e8b083f3b4487a43901bd16e13315f2ab23e",
+    "titlePageLeaf": 9,
+    "printingNote": "New York: Dodd, Mead and Company, 1905. Title page reads 1905; the book was first published September 1903."
+  },
+  "collation": {
+    "agreement": 0.9802,
+    "agreementHyphensJoined": null,
+    "sourceWords": 39383,
+    "wordCoverage": null,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-14203.json"
+  },
+  "sourceNotice": "_Varied Types_\n\n_By_\n\nG.K. Chesterton\n\nAuthor _of_ \"The Defendant,\" etc.\n\nNew York: _Dodd, Mead and Company_\n\n\n\n\nPUBLISHED SEPTEMBER, 1905\n\n\n\n\nNOTE\n\nThese papers, with certain alterations and additions, are reprinted\nwith the kind permission of the Editors of _The Daily News_ and _The\nSpeaker_.\n\nG.K.C.\n\nKensington.\n\n\n\n\nCONTENTS\n\n                                       Page\nCharlotte Brontë                         3\nWilliam Morris And His School           15\nThe Optimism Of Byron                   29\nPope And The Art Of Satire              43\nFrancis                                 59\nRostand                                 73\nCharles II.                             85\nStevenson                               97\nThomas Carlyle                         109\nTolstoy And The Cult Of Simplicity     125\nSavonarola                             147\nThe Position Of Sir Walter Scott       159\nBret Harte                             179\nAlfred The Great                       199\nMaeterlinck                            209\nRuskin                                 217\nQueen Victoria                         225\nThe German Emperor                     227\nTennyson                               249\nElizabeth Barrett Browning             261\n\n\n\n\nCHARLOTTE BRONTË\n\n\nObjection is often raised against realistic biography because it reveals\nso much that is important and even sacred about a man's life. The real\nobjection to it will rather be found in the fact that it reveals about a\nman the precise points wh",
+  "removedFromBody": [],
+  "sha256": "67167bbfdd6feedf6de70ff9aadb8937a2dd68a08b23adfe95906880e7a44049",
+  "bytes": 224014,
+  "checked": "2026-12-22"
+}

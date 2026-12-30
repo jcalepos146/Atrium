@@ -1,0 +1,1351 @@
+{
+ "id": "ia-frenchrevolution00bellrich",
+ "kind": "ocr-transcription",
+ "title": "The French Revolution",
+ "author": "Hilaire Belloc",
+ "rights": "Public domain in the USA. First published 1911; the scanned printing is the Williams and Norgate / Henry Holt printing of that year (the title page prints no year; the preface is dated January 1911).",
+ "rightsBasis": "pd-date",
+ "volumes": [
+  {
+   "identifier": "frenchrevolution00bellrich",
+   "url": "https://archive.org/details/frenchrevolution00bellrich",
+   "year": 1911,
+   "publisher": "New York : H. Holt and Company; [etc., etc.",
+   "ocr": "frenchrevolution00bellrich_djvu.xml",
+   "ocrSha256": "aa06f01426c863fb02f1f98c1341ce80487ea7555d4435bc925c68cdc9390cd0",
+   "leaves": [
+    0,
+    267
+   ],
+   "secondOcr": {
+    "engine": "tesseract 5.5.0",
+    "langs": "eng+lat",
+    "scale": 1,
+    "lineChoices": {
+     "archive.org": 8871,
+     "tesseract": 128
+    }
+   }
+  }
+ ],
+ "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (128 of 8999 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps). Cleaned by hand for hosting (Dec 26 2026, every edit logged): library stamps, title pages, partial printed contents and index and loan slip cut; running heads, signature marks (B 2, C 2...) and map labels and captions cut; paragraphs and sentences split at page turns or by inline maps rejoined; footnotes glued into body sentences unwrapped as [Note:] blocks and notes moved after their paragraphs; missing chapter and phase numerals restored from the printed contents; stray ^ marks removed.",
+ "words": 59926,
+ "unknownWords": 296,
+ "readRate": 0.9951,
+ "flaggedBlocks": 156,
+ "flagged": [
+  {
+   "block": 3,
+   "words": [
+    "interlocking"
+   ]
+  },
+  {
+   "block": 28,
+   "words": [
+    "muddlement."
+   ]
+  },
+  {
+   "block": 40,
+   "words": [
+    "excitant"
+   ]
+  },
+  {
+   "block": 62,
+   "words": [
+    "provable"
+   ]
+  },
+  {
+   "block": 85,
+   "words": [
+    "Capetians"
+   ]
+  },
+  {
+   "block": 87,
+   "words": [
+    "inconjruous",
+    "integument"
+   ]
+  },
+  {
+   "block": 94,
+   "words": [
+    "aheady"
+   ]
+  },
+  {
+   "block": 98,
+   "words": [
+    "Dumouriez,",
+    "Fayette"
+   ]
+  },
+  {
+   "block": 106,
+   "words": [
+    "vacillated,"
+   ]
+  },
+  {
+   "block": 108,
+   "words": [
+    "Calonne,",
+    "chanceries"
+   ]
+  },
+  {
+   "block": 119,
+   "words": [
+    "Fayette,"
+   ]
+  },
+  {
+   "block": 124,
+   "words": [
+    "Lamballe",
+    "Pohgnac."
+   ]
+  },
+  {
+   "block": 125,
+   "words": [
+    "Axel",
+    "Fersen."
+   ]
+  },
+  {
+   "block": 132,
+   "words": [
+    "rSle.",
+    "nastiness"
+   ]
+  },
+  {
+   "block": 143,
+   "words": [
+    "Fayette"
+   ]
+  },
+  {
+   "block": 145,
+   "words": [
+    "Fayette",
+    "Fayette",
+    "Fayette"
+   ]
+  },
+  {
+   "block": 146,
+   "words": [
+    "Fayette"
+   ]
+  },
+  {
+   "block": 147,
+   "words": [
+    "anodyne,",
+    "Fayette"
+   ]
+  },
+  {
+   "block": 149,
+   "words": [
+    "Dumouriez"
+   ]
+  },
+  {
+   "block": 152,
+   "words": [
+    "Dumouriez'",
+    "Dumouriez",
+    "Argonne,"
+   ]
+  },
+  {
+   "block": 155,
+   "words": [
+    "Dumouriez"
+   ]
+  },
+  {
+   "block": 160,
+   "words": [
+    "Michelet,"
+   ]
+  },
+  {
+   "block": 161,
+   "words": [
+    "amative"
+   ]
+  },
+  {
+   "block": 162,
+   "words": [
+    "amative",
+    "Huguenotry,",
+    "subsoil"
+   ]
+  },
+  {
+   "block": 167,
+   "words": [
+    "Lamballe,"
+   ]
+  },
+  {
+   "block": 172,
+   "words": [
+    "sapper."
+   ]
+  },
+  {
+   "block": 175,
+   "words": [
+    "Hoondschoote"
+   ]
+  },
+  {
+   "block": 176,
+   "words": [
+    "Fouch6,"
+   ]
+  },
+  {
+   "block": 180,
+   "words": [
+    "scapegoat,"
+   ]
+  },
+  {
+   "block": 182,
+   "words": [
+    "vacuities."
+   ]
+  },
+  {
+   "block": 187,
+   "words": [
+    "Champfleury.]"
+   ]
+  },
+  {
+   "block": 198,
+   "words": [
+    "Robespierrean",
+    "Robespierrean."
+   ]
+  },
+  {
+   "block": 201,
+   "words": [
+    "Barrere,"
+   ]
+  },
+  {
+   "block": 219,
+   "words": [
+    "mandatory"
+   ]
+  },
+  {
+   "block": 221,
+   "words": [
+    "desued",
+    "Sieyes"
+   ]
+  },
+  {
+   "block": 226,
+   "words": [
+    "Barentin,"
+   ]
+  },
+  {
+   "block": 232,
+   "words": [
+    "muni-"
+   ]
+  },
+  {
+   "block": 237,
+   "words": [
+    "impregnability"
+   ]
+  },
+  {
+   "block": 238,
+   "words": [
+    "Fayette"
+   ]
+  },
+  {
+   "block": 240,
+   "words": [
+    "perimeter"
+   ]
+  },
+  {
+   "block": 254,
+   "words": [
+    "Fayette"
+   ]
+  },
+  {
+   "block": 255,
+   "words": [
+    "Tuileries;"
+   ]
+  },
+  {
+   "block": 257,
+   "words": [
+    "Tuileries"
+   ]
+  },
+  {
+   "block": 267,
+   "words": [
+    "Bouill6"
+   ]
+  },
+  {
+   "block": 268,
+   "words": [
+    "Montm6dy."
+   ]
+  },
+  {
+   "block": 274,
+   "words": [
+    "Fayette"
+   ]
+  },
+  {
+   "block": 276,
+   "words": [
+    "tawdriness"
+   ]
+  },
+  {
+   "block": 277,
+   "words": [
+    "Girondins."
+   ]
+  },
+  {
+   "block": 278,
+   "words": [
+    "Vergniaud",
+    "Isnard",
+    "Brissot"
+   ]
+  },
+  {
+   "block": 279,
+   "words": [
+    "Girondins"
+   ]
+  },
+  {
+   "block": 286,
+   "words": [
+    "Girondins,",
+    "Dumouriez,"
+   ]
+  },
+  {
+   "block": 287,
+   "words": [
+    "Landgrave",
+    "Dumouriez"
+   ]
+  },
+  {
+   "block": 289,
+   "words": [
+    "Girondin",
+    "Fayette,"
+   ]
+  },
+  {
+   "block": 290,
+   "words": [
+    "Longwy."
+   ]
+  },
+  {
+   "block": 291,
+   "words": [
+    "Coblentz,"
+   ]
+  },
+  {
+   "block": 294,
+   "words": [
+    "Tuileries)",
+    "Tuileries",
+    "enfiladed"
+   ]
+  },
+  {
+   "block": 298,
+   "words": [
+    "Redange:"
+   ]
+  },
+  {
+   "block": 299,
+   "words": [
+    "Longwy;"
+   ]
+  },
+  {
+   "block": 305,
+   "words": [
+    "Girondin"
+   ]
+  },
+  {
+   "block": 309,
+   "words": [
+    "Robinet,"
+   ]
+  },
+  {
+   "block": 312,
+   "words": [
+    "Tuileries."
+   ]
+  },
+  {
+   "block": 313,
+   "words": [
+    "Manege),"
+   ]
+  },
+  {
+   "block": 314,
+   "words": [
+    "monarchic"
+   ]
+  },
+  {
+   "block": 316,
+   "words": [
+    "Girondins"
+   ]
+  },
+  {
+   "block": 317,
+   "words": [
+    "Dumouriez",
+    "Jemappes,",
+    "Dumouriez"
+   ]
+  },
+  {
+   "block": 318,
+   "words": [
+    "Girondins"
+   ]
+  },
+  {
+   "block": 320,
+   "words": [
+    "wh'ch",
+    "Dumouriez",
+    "Neerwinden.",
+    "Girondin",
+    "Neerwinden",
+    "Dumouriez,",
+    "Barere,",
+    "Cambou"
+   ]
+  },
+  {
+   "block": 326,
+   "words": [
+    "Girondins."
+   ]
+  },
+  {
+   "block": 327,
+   "words": [
+    "Girondins"
+   ]
+  },
+  {
+   "block": 330,
+   "words": [
+    "Neerwinden",
+    "Machecoul,",
+    "Thouars,",
+    "Parthenay,",
+    "Girondins"
+   ]
+  },
+  {
+   "block": 332,
+   "words": [
+    "Girondins."
+   ]
+  },
+  {
+   "block": 333,
+   "words": [
+    "Girondins",
+    "insurrectionary",
+    "Girondin",
+    "Barere",
+    "Girondins,",
+    "Brissot,",
+    "Vergniaud"
+   ]
+  },
+  {
+   "block": 334,
+   "words": [
+    "referendum,"
+   ]
+  },
+  {
+   "block": 335,
+   "words": [
+    "Vendeans",
+    "Westermann,"
+   ]
+  },
+  {
+   "block": 336,
+   "words": [
+    "Girondin"
+   ]
+  },
+  {
+   "block": 337,
+   "words": [
+    "Barere",
+    "Jeanbon",
+    "Couthon,"
+   ]
+  },
+  {
+   "block": 347,
+   "words": [
+    "Girondins"
+   ]
+  },
+  {
+   "block": 348,
+   "words": [
+    "Hoondschoote,",
+    "Vendeans"
+   ]
+  },
+  {
+   "block": 358,
+   "words": [
+    "Thermidor.",
+    "Lebas"
+   ]
+  },
+  {
+   "block": 359,
+   "words": [
+    "Merda",
+    "Thermidor,"
+   ]
+  },
+  {
+   "block": 378,
+   "words": [
+    "alignment,"
+   ]
+  },
+  {
+   "block": 383,
+   "words": [
+    "archduchess"
+   ]
+  },
+  {
+   "block": 387,
+   "words": [
+    "Bouille."
+   ]
+  },
+  {
+   "block": 392,
+   "words": [
+    "Pillnitz."
+   ]
+  },
+  {
+   "block": 394,
+   "words": [
+    "Pillnitz",
+    "Pillnitz",
+    "Pillnitz",
+    "diastic"
+   ]
+  },
+  {
+   "block": 395,
+   "words": [
+    "Pillnitz),"
+   ]
+  },
+  {
+   "block": 396,
+   "words": [
+    "Dumouriez'",
+    "Kaunitz,",
+    "ingdrence"
+   ]
+  },
+  {
+   "block": 397,
+   "words": [
+    "Longwy"
+   ]
+  },
+  {
+   "block": 399,
+   "words": [
+    "Argonne."
+   ]
+  },
+  {
+   "block": 400,
+   "words": [
+    "Longwy",
+    "Dumouriez",
+    "Argonne"
+   ]
+  },
+  {
+   "block": 401,
+   "words": [
+    "Argonne"
+   ]
+  },
+  {
+   "block": 403,
+   "words": [
+    "Grandpre)",
+    "Dumouriez",
+    "Islettes,\"",
+    "Dumouriez,",
+    "Grandpr.",
+    "Grandpre",
+    "Dumouriez",
+    "Menehould."
+   ],
+   "n": 9
+  },
+  {
+   "block": 404,
+   "words": [
+    "Pouilleuse,",
+    "Argonne.",
+    "Dumouriez",
+    "Dumouriez'"
+   ]
+  },
+  {
+   "block": 405,
+   "words": [
+    "Dumouriez",
+    "Menehould,"
+   ]
+  },
+  {
+   "block": 410,
+   "words": [
+    "Dumouriez"
+   ]
+  },
+  {
+   "block": 412,
+   "words": [
+    "Dumouriez"
+   ]
+  },
+  {
+   "block": 413,
+   "words": [
+    "Dumouriez",
+    "Dumouriez'"
+   ]
+  },
+  {
+   "block": 416,
+   "words": [
+    "Jemappes."
+   ]
+  },
+  {
+   "block": 417,
+   "words": [
+    "Jemappes",
+    "Jemappes"
+   ]
+  },
+  {
+   "block": 418,
+   "words": [
+    "Jemappes",
+    "assignats",
+    "Beljium"
+   ]
+  },
+  {
+   "block": 419,
+   "words": [
+    "Jemappes",
+    "Dumouriez"
+   ]
+  },
+  {
+   "block": 421,
+   "words": [
+    "Dumouriez",
+    "Neerwinden."
+   ]
+  },
+  {
+   "block": 422,
+   "words": [
+    "Dumouriez'"
+   ]
+  },
+  {
+   "block": 423,
+   "words": [
+    "Dumouriez,",
+    "Dumouriez"
+   ]
+  },
+  {
+   "block": 424,
+   "words": [
+    "Dumouriez"
+   ]
+  },
+  {
+   "block": 425,
+   "words": [
+    "Dumouriez",
+    "Dumouriez"
+   ]
+  },
+  {
+   "block": 428,
+   "words": [
+    "Jemappes,"
+   ]
+  },
+  {
+   "block": 429,
+   "words": [
+    "Dumouriez,"
+   ]
+  },
+  {
+   "block": 430,
+   "words": [
+    "Custine,"
+   ]
+  },
+  {
+   "block": 436,
+   "words": [
+    "Lequesnoy",
+    "Dunioiuriez'",
+    "Lequesnoy"
+   ]
+  },
+  {
+   "block": 437,
+   "words": [
+    "Custine,",
+    "Weissembourg.",
+    "Weissembourg"
+   ]
+  },
+  {
+   "block": 439,
+   "words": [
+    "Custine,",
+    "Weissembourg,",
+    "Wurmser"
+   ]
+  },
+  {
+   "block": 442,
+   "words": [
+    "Custine",
+    "Custine",
+    "Houchard."
+   ]
+  },
+  {
+   "block": 443,
+   "words": [
+    "Custine"
+   ]
+  },
+  {
+   "block": 444,
+   "words": [
+    "Custine",
+    "Custine",
+    "Kilmaine,",
+    "Hessian"
+   ]
+  },
+  {
+   "block": 447,
+   "words": [
+    "Kilmaine",
+    "Houchard",
+    "Custine"
+   ]
+  },
+  {
+   "block": 450,
+   "words": [
+    "Girondins",
+    "Vendean"
+   ]
+  },
+  {
+   "block": 451,
+   "words": [
+    "Vendeans"
+   ]
+  },
+  {
+   "block": 454,
+   "words": [
+    "sapper",
+    "stopgap"
+   ]
+  },
+  {
+   "block": 460,
+   "words": [
+    "Lequesnoy,"
+   ]
+  },
+  {
+   "block": 466,
+   "words": [
+    "Menin,",
+    "Tourcoing",
+    "Linselles,"
+   ]
+  },
+  {
+   "block": 467,
+   "words": [
+    "Freytag,",
+    "Freytag",
+    "Bergues"
+   ]
+  },
+  {
+   "block": 468,
+   "words": [
+    "Freytag",
+    "Wormhoudt",
+    "Bergues.",
+    "Tetteghem."
+   ]
+  },
+  {
+   "block": 470,
+   "words": [
+    "Freytag",
+    "Bergues",
+    "Bergues",
+    "Bergues-"
+   ]
+  },
+  {
+   "block": 471,
+   "words": [
+    "Coudequerque."
+   ]
+  },
+  {
+   "block": 472,
+   "words": [
+    "Houchard",
+    "Freytag's",
+    "Houchard's",
+    "Houchard",
+    "Houchard",
+    "Dumesny,"
+   ]
+  },
+  {
+   "block": 473,
+   "words": [
+    "Freytag"
+   ]
+  },
+  {
+   "block": 476,
+   "words": [
+    "Freytag",
+    "Hondschoote",
+    "Houchard",
+    "Houchard,",
+    "Houchard",
+    "Freytag"
+   ]
+  },
+  {
+   "block": 477,
+   "words": [
+    "Hoondschoote,",
+    "Houchard",
+    "Houchard"
+   ]
+  },
+  {
+   "block": 478,
+   "words": [
+    "Houchard"
+   ]
+  },
+  {
+   "block": 479,
+   "words": [
+    "Hondschoote."
+   ]
+  },
+  {
+   "block": 486,
+   "words": [
+    "Jourdan,",
+    "Jourdan",
+    "synchrony"
+   ]
+  },
+  {
+   "block": 487,
+   "words": [
+    "Beauregard,",
+    "Fourmies",
+    "Avesnes"
+   ]
+  },
+  {
+   "block": 488,
+   "words": [
+    "succourable"
+   ]
+  },
+  {
+   "block": 493,
+   "words": [
+    "Wissembourg.",
+    "Hoche",
+    "Kaiserslautem.",
+    "Hoche",
+    "Haguenau.",
+    "Wissembourg"
+   ]
+  },
+  {
+   "block": 494,
+   "words": [
+    "Savenay"
+   ]
+  },
+  {
+   "block": 499,
+   "words": [
+    "Clerfayt",
+    "Menin.",
+    "Clerfayt",
+    "Tourcoing",
+    "Fleurus"
+   ]
+  },
+  {
+   "block": 500,
+   "words": [
+    "Tourcoing,"
+   ]
+  },
+  {
+   "block": 502,
+   "words": [
+    "Warcoing:",
+    "Tourcoing,",
+    "Clerfayt.",
+    "Tourcoing",
+    "Mouveaux",
+    "Marque,",
+    "Clerfayt,"
+   ]
+  },
+  {
+   "block": 503,
+   "words": [
+    "Mouscron,",
+    "Tourcoing",
+    "Clerfayt"
+   ]
+  },
+  {
+   "block": 506,
+   "words": [
+    "Tourcoing,",
+    "Tourcoing",
+    "Tourcoing,",
+    "Tourcoing"
+   ]
+  },
+  {
+   "block": 508,
+   "words": [
+    "Clerfayt"
+   ]
+  },
+  {
+   "block": 509,
+   "words": [
+    "Tourcoing,",
+    "synchrony"
+   ]
+  },
+  {
+   "block": 514,
+   "words": [
+    "Fleurus,",
+    "Fleurus,"
+   ]
+  },
+  {
+   "block": 515,
+   "words": [
+    "Fleurus"
+   ]
+  },
+  {
+   "block": 516,
+   "words": [
+    "Fleurus"
+   ]
+  },
+  {
+   "block": 520,
+   "words": [
+    "flagships."
+   ]
+  },
+  {
+   "block": 534,
+   "words": [
+    "hnigrt"
+   ]
+  },
+  {
+   "block": 546,
+   "words": [
+    "duello"
+   ]
+  },
+  {
+   "block": 550,
+   "words": [
+    "denaturalise)"
+   ]
+  },
+  {
+   "block": 590,
+   "words": [
+    "rdgime"
+   ]
+  },
+  {
+   "block": 596,
+   "words": [
+    "assignats,"
+   ]
+  },
+  {
+   "block": 602,
+   "words": [
+    "crystallisation",
+    "polarised"
+   ]
+  },
+  {
+   "block": 606,
+   "words": [
+    "Pillnitz,"
+   ]
+  },
+  {
+   "block": 616,
+   "words": [
+    "Guadet",
+    "Vergniaud,",
+    "Girondins,"
+   ]
+  },
+  {
+   "block": 620,
+   "words": [
+    "Tuileries."
+   ]
+  }
+ ],
+ "corrections": 32,
+ "correctionList": [
+  {
+   "ocr": "liistory",
+   "reading": "history"
+  },
+  {
+   "ocr": "modem",
+   "reading": "modern"
+  },
+  {
+   "ocr": "wlio",
+   "reading": "who"
+  },
+  {
+   "ocr": "spliere",
+   "reading": "sphere"
+  },
+  {
+   "ocr": "modem",
+   "reading": "modern"
+  },
+  {
+   "ocr": "modem",
+   "reading": "modern"
+  },
+  {
+   "ocr": "rehgion",
+   "reading": "religion"
+  },
+  {
+   "ocr": "amateiu",
+   "reading": "amateur"
+  },
+  {
+   "ocr": "hini",
+   "reading": "him"
+  },
+  {
+   "ocr": "democratie",
+   "reading": "democratic"
+  },
+  {
+   "ocr": "modem",
+   "reading": "modern"
+  },
+  {
+   "ocr": "Tliere",
+   "reading": "There"
+  },
+  {
+   "ocr": "mihtary",
+   "reading": "military"
+  },
+  {
+   "ocr": "militaiy",
+   "reading": "military"
+  },
+  {
+   "ocr": "rehgious",
+   "reading": "religious"
+  },
+  {
+   "ocr": "possibihty",
+   "reading": "possibility"
+  },
+  {
+   "ocr": "Tlie",
+   "reading": "The"
+  },
+  {
+   "ocr": "foiu",
+   "reading": "four"
+  },
+  {
+   "ocr": "revolutionaiy",
+   "reading": "revolutionary"
+  },
+  {
+   "ocr": "Vaimy",
+   "reading": "Valmy"
+  },
+  {
+   "ocr": "Mifes",
+   "reading": "Mites"
+  },
+  {
+   "ocr": "organisatiou",
+   "reading": "organisation"
+  },
+  {
+   "ocr": "tlie",
+   "reading": "the"
+  },
+  {
+   "ocr": "tlie",
+   "reading": "the"
+  },
+  {
+   "ocr": "Tlie",
+   "reading": "The"
+  },
+  {
+   "ocr": "crca",
+   "reading": "erca"
+  },
+  {
+   "ocr": "Kjng",
+   "reading": "King"
+  },
+  {
+   "ocr": "Publie",
+   "reading": "Public"
+  },
+  {
+   "ocr": "panie",
+   "reading": "panic"
+  },
+  {
+   "ocr": "VlII",
+   "reading": "ViII"
+  },
+  {
+   "ocr": "Maestrieht",
+   "reading": "Maestricht"
+  },
+  {
+   "ocr": "WeUington",
+   "reading": "Wellington"
+  }
+ ],
+ "text": "data/texts/ia-frenchrevolution00bellrich.txt",
+ "sha256": "a8d3d478613469f979cec8541d0fef2cdfdb7c7e058f3bb9a10d86658018a811",
+ "checked": "2026-12-27",
+ "readGate": {
+  "gate": 0.995,
+  "words": 59926,
+  "unknown": 296,
+  "readRate": 0.9951,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 8871,
+   "tesseract": 128
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 16
+   },
+   "completeness": {
+    "ocr2Words": 63677,
+    "shortLeaves": [
+     15
+    ],
+    "leavesLostText": [
+     2,
+     13,
+     15,
+     167,
+     190,
+     202,
+     257
+    ],
+    "leavesOutOfOrder": [
+     5,
+     167,
+     261
+    ],
+    "outputWords": 60847,
+    "ratio": 0.9556,
+    "leavesMissingRuns": [
+     167,
+     257
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 59926,
+    "unread": 296,
+    "readRate": 0.9951
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 59926,
+    "unread": 296,
+    "readByList": 0,
+    "readRate": 0.9951
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   267
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "note": "Printing: The French Revolution, London: Williams and Norgate / New York: Henry Holt and Company (Home University Library of Modern Knowledge), Richard Clay and Sons, Bungay. No year is printed on the title page; 1911 is from the catalogue record and the preface, which the author dated January 1911 (read on the page image). Public domain in the USA by date.",
+ "nearMiss": {
+  "floor": 0.99,
+  "readRate": 0.9951,
+  "namesCountedAsRead": 0.9992,
+  "basis": "Dec 24, 2026: Micah kept 99.5% as the general bar; the coordinator's reading allows a complete, readable book at 99.0% or better to be hosted with a short note. Of the 296 unread words, 249 are capitalised names; the rest are mostly Latin, Italian and early spellings. Three page turns, the title page and the start and end of the text were checked against the page images and the scan debris was cut (log in docs/research/near-miss-2026-12-23/). Not a manual proofread.",
+  "checked": "2026-12-23"
+ }
+}
