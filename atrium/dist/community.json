@@ -7,5 +7,14 @@
     "site": "https://bibliothecacatholica.com/",
     "feed": "bibliotheca",
     "icon": "aug"
+  },
+  {
+    "id": "academia-augustiniana",
+    "name": "Academia Augustiniana",
+    "creator": "adamgarbaz221",
+    "repo": "adamgarbaz221/scholaaugustiniana",
+    "site": "https://adamgarbaz221.github.io/scholaaugustiniana/index.html",
+    "feed": "link",
+    "icon": "aug"
   }
 ]

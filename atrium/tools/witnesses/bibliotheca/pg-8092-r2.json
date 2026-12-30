@@ -1,0 +1,39 @@
+{
+  "id": "pg-8092-r2",
+  "kind": "public-domain-text",
+  "title": "Tremendous Trifles",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1909",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/tremendoustrifle0000gilb_w8h3",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-8092-r2",
+  "derivedFrom": {
+    "edition": "pg-8092",
+    "text": "data/texts/pg-8092.txt",
+    "sha256": "4a0aeb920a34ee62eea9d82091ab3ea7732a031134d250c2cc97f8107f3c2311",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "4a0aeb920a34ee62eea9d82091ab3ea7732a031134d250c2cc97f8107f3c2311",
+  "iaWitness": {
+    "identifier": "tremendoustrifle0000gilb_w8h3",
+    "url": "https://archive.org/details/tremendoustrifle0000gilb_w8h3",
+    "year": 1910,
+    "publisher": "New York: Dodd, Mead and Company, 1910",
+    "ocrSha256": "29edbbe3743461b145f18d23add06969e4a3f9476d75eb2bd8c04632e2e48388",
+    "titlePageLeaf": null,
+    "printingNote": "New York: Dodd, Mead and Company, 1910. Copyright 1909; published October 1909."
+  },
+  "collation": {
+    "agreement": 0.9806,
+    "agreementHyphensJoined": null,
+    "sourceWords": 56337,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-8092.json"
+  },
+  "sourceNotice": "TREMENDOUS TRIFLES\n\nBy G. K. Chesterton\n\n\n\n\nPREFACE\n\n\nThese fleeting sketches are all republished by kind permission of the\nEditor of the DAILY NEWS, in which paper they appeared. They amount\nto no more than a sort of sporadic diary--a diary recording one day in\ntwenty which happened to stick in the fancy--the only kind of diary the\nauthor has ever been able to keep. Even that diary he could only keep\nby keeping it in public, for bread and cheese. But trivial as are the\ntopics they are not utterly without a connecting thread of motive.\nAs the reader’s eye strays, with hearty relief, from these pages, it\nprobably alights on something, a bed-post or a lamp-post, a window\nblind or a wall. It is a thousand to one that the reader is looking at\nsomething that he has never seen: that is, never realised. He could not\nwrite an essay on such a post or wall: he does not know what the post\nor wall mean. He could not even write the synopsis of an essay; as “The\nBed-Post; Its Significance--Security Essential to Idea of Sleep--Night\nFelt as Infinite--Need of Monumental Architecture,” and so on. He could\nnot sketch in outline his theoretic attitude towards window-blinds, even\nin the form of a summary. “The Window-Blind--Its Analogy to the Curtain\nand Veil--Is Modesty Natural?--Worship of and Avoidance of the Sun,\netc., etc.” None of us think enough of these things on which the eye\nrests. But don’t let us let the eye rest. Why should the eye be so lazy?\nLet us exercise the eye until it learns",
+  "removedFromBody": [],
+  "sha256": "f5e72e23cd847ee2c268488c178b388777dda45b927bd3afbd8ba1d60d773aa7",
+  "bytes": 308306,
+  "checked": "2026-12-20"
+}

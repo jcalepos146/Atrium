@@ -158,3 +158,11 @@ body.tv-open{background:radial-gradient(ellipse at 18% 44%,#53212a,transparent 5
 .oratory.plain a{text-decoration:underline}
 .oratory :is(.oratory-grid,.oratory-reader)[hidden]{display:none}
 @media(max-width:420px){.oratory article{gap:.7rem}.oratory img{width:3.8rem}.oratory h2{font-size:1.3rem}}
+.oratory :is(pre,.oratory-reader p){white-space:pre-wrap;overflow-wrap:anywhere}
+.oratory .oratory-reader p{font:1.25rem/1.65 var(--serif);text-align:left;min-height:0}
+.oratory .oratory-reader [data-count]{text-align:center;font:1rem var(--sans)}
+.oratory .oratory-reader label{display:block;margin:.5rem 0}
+.oratory .oratory-reader select{max-width:100%;margin:0;color:inherit;background:var(--surface);font:inherit}
+.oratory.plain .oratory-reader select{background:white}
+.oratory .oratory-reader{scroll-margin-top:1rem}
+.oratory .oratory-reader p[lang=la]{font-style:italic}

@@ -1,0 +1,41 @@
+{
+  "id": "pg-20058-r2",
+  "kind": "public-domain-text",
+  "title": "The Napoleon of Notting Hill",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1904",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/napoleonofnottin00chesiala",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-20058-r2",
+  "derivedFrom": {
+    "edition": "pg-20058",
+    "text": "data/texts/pg-20058.txt",
+    "sha256": "fa00ec668e1b767e87884216dc8d4ecb3a91da861703d58f20aff7f0da106237",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "fa00ec668e1b767e87884216dc8d4ecb3a91da861703d58f20aff7f0da106237",
+  "iaWitness": {
+    "identifier": "napoleonofnottin00chesiala",
+    "url": "https://archive.org/details/napoleonofnottin00chesiala",
+    "year": 1906,
+    "publisher": "New York; London: John Lane Company; John Lane, The Bodley Head, 1906",
+    "ocrSha256": "2a73f59184b4fec0d3288bdcf09a905c020b685607278226e57938be969dc567",
+    "titlePageLeaf": null,
+    "printingNote": "New York; London: John Lane Company; John Lane, The Bodley Head, 1906. The title page gives the year as MCMVI; copyright 1906."
+  },
+  "collation": {
+    "agreement": 0.984,
+    "agreementHyphensJoined": null,
+    "sourceWords": 55866,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-20058.json"
+  },
+  "sourceNotice": "[Illustration: IN THE DARK ENTRANCE THERE APPEARED A FLAMING\nFIGURE.]\n\n\n\n\nThe Napoleon of\nNotting Hill\n\n\n\n\nTHE NAPOLEON\n_of_\nNOTTING HILL\n\n_By_\nGILBERT K. CHESTERTON\n\n_With Seven Full-Page Illustrations by\nW. GRAHAM ROBERTSON\nand a Map of the Seat of War_\n\nREV. WILLIAM J. GORMLEY, C. M.\n\nJOHN LANE: THE BODLEY HEAD\nLONDON & NEW YORK. MDCCCCIV\n\n\n\n\n_Copyright in\nU.S.A., 1904_\n\nWilliam Clowes & Sons, Limited, London and Beccles.\n\n\n\n\n_TO HILAIRE BELLOC_\n\n     _For every tiny town or place\n     God made the stars especially;\n     Babies look up with owlish face\n     And see them tangled in a tree:\n     You saw a moon from Sussex Downs,\n     A Sussex moon, untravelled still,\n     I saw a moon that was the town's,\n     The largest lamp on Campden Hill._\n\n     _Yea; Heaven is everywhere at home\n     The big blue cap that always fits,\n     And so it is (be calm; they come\n     To goal at last, my wandering wits),\n     So is it with the heroic thing;\n     This shall not end for the world's end,\n     And though the sullen engines swing,\n     Be you not much afraid, my friend._\n\n     _This did not end by Nelson's urn\n     Where an immortal England sits--\n     Nor where your tall young men in turn\n     Drank death like wine at Austerlitz.\n     And when the pedants bade us mark\n     What cold mechanic happenings\n     Must come; our souls said in the dark,\n     \"Belike; but there are likelier things.\"_\n\n     _Likelier across these flats afar\n     These sulky levels smooth and free\n     The d",
+  "removedFromBody": [
+    "Produced by Jason Isbell, Diane Monico, and the Online Distributed Proofreading Team at http://www.pgdp.net"
+  ],
+  "sha256": "a4ec7cd9921343d2b8ca57573769c13dcbaaa528ce0861c7b661f89ca058d54f",
+  "bytes": 311622,
+  "checked": "2026-12-20"
+}

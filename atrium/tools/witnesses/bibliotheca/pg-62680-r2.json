@@ -1,0 +1,39 @@
+{
+  "id": "pg-62680-r2",
+  "kind": "public-domain-text",
+  "title": "The Superstition of Divorce",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1920",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/thesuperstition00chesuoft",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-62680-r2",
+  "derivedFrom": {
+    "edition": "pg-62680",
+    "text": "data/texts/pg-62680.txt",
+    "sha256": "efb85065135eaeb6648b4b19786356a4cfc8cb9b244bb821aea29b16ec1da55b",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "efb85065135eaeb6648b4b19786356a4cfc8cb9b244bb821aea29b16ec1da55b",
+  "iaWitness": {
+    "identifier": "thesuperstition00chesuoft",
+    "url": "https://archive.org/details/thesuperstition00chesuoft",
+    "year": 1920,
+    "publisher": "London: Chatto & Windus, 1920",
+    "ocrSha256": "617f48bb2b5a2f0a04ea8a18df837dfa7b6ba0383a0d22a3d3d5ca970be3ff89",
+    "titlePageLeaf": null,
+    "printingNote": "London: Chatto & Windus, 1920."
+  },
+  "collation": {
+    "agreement": 0.9866,
+    "agreementHyphensJoined": null,
+    "sourceWords": 24364,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-62680.json"
+  },
+  "sourceNotice": "                      THE SUPERSTITION OF DIVORCE\n\n                          BY THE SAME AUTHOR\n\n\n                           IRISH IMPRESSIONS\n                               HERETICS\n                               ORTHODOXY\n                         THE CRIMES OF ENGLAND\n                      A SHORT HISTORY OF ENGLAND\n                         ALL THINGS CONSIDERED\n                          GEORGE BERNARD SHAW\n                               MAN ALIVE\n                            THE FLYING INN\n                        THE BALL AND THE CROSS\n                     THE INNOCENCE OF FATHER BROWN\n                      THE WISDOM OF FATHER BROWN\n                     THE NAPOLEON OF NOTTING HILL\n\n\n                                 POEMS\n\n                     THE BALLAD OF THE WHITE HORSE\n\n\n\n\n                           THE SUPERSTITION\n                              OF DIVORCE\n\n                                  BY\n\n                           G. K. CHESTERTON\n\n                               AUTHOR OF\n          “HERETICS,” “ORTHODOXY,” “IRISH IMPRESSIONS,” ETC.\n\n\n                               NEW YORK\n                           JOHN LANE COMPANY\n                                 MCMXX\n\n\n\n\n                           Copyright, 1920,\n                         BY JOHN LANE COMPANY\n\n\n                               Press of\n                      J. J. Little & Ives Company\n                          New York, U. S. A.\n\n\n\n\n_Introductory Note_\n\n\nThe earlier part of this book appeared in the form of f",
+  "removedFromBody": [],
+  "sha256": "83d73eccf46acc5c47d4523d7c3a34511049c4ff6ed4166903b669f86168b40e",
+  "bytes": 137318,
+  "checked": "2026-12-20"
+}

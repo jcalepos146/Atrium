@@ -94,6 +94,12 @@ function appHeader(a){
     <details class="app-credit"><summary>Artwork credit</summary>${credit(a)}</details></div></div>`;
 }
 export async function library(id,page){
+  if(id==='academia'){
+    const route=location.hash;
+    const {academia}=await import('./academia.js');
+    if(location.hash===route){recordVisit(id);academia(page);}
+    return;
+  }
   if(id==='archive'||id==='prayer'){
     const route=location.hash;
     const render=id==='archive'?(await import('./archive.js')).archive:(await import('./prayer.js')).prayer;

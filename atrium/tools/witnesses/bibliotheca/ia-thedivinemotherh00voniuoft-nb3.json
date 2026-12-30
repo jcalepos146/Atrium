@@ -1,0 +1,473 @@
+{
+  "id": "ia-thedivinemotherh00voniuoft-nb3",
+  "kind": "ocr-transcription",
+  "title": "THE DIVINE MOTHERHOOD",
+  "author": "Anscar Vonier, O.S.B., Abbot of Buckfast",
+  "rights": "Public domain in the USA. First published 1921; the scanned printing is of 1921.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "thedivinemotherh00voniuoft",
+      "url": "https://archive.org/details/thedivinemotherh00voniuoft",
+      "year": 1921,
+      "publisher": "London and St. Louis: B. Herder",
+      "ocr": "thedivinemotherh00voniuoft_djvu.xml",
+      "ocrSha256": "aee4623a2a923cc5c8c5e72e3c1267485c7b9f0a54f7907f1a0a5bf7189d19c6",
+      "leaves": [
+        6,
+        115
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2518,
+          "tesseract": 15
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 14 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (15 of 2533 lines).",
+  "words": 20890,
+  "unknownWords": 72,
+  "readRate": 0.9966,
+  "flaggedBlocks": 33,
+  "flagged": [
+    {
+      "block": 7,
+      "words": [
+        "Rmo",
+        "Anschario",
+        "Vonier",
+        "Buckfastriensi,",
+        "conscriptum,",
+        "examinaverit",
+        "deprehenderit,",
+        "attinet,"
+      ]
+    },
+    {
+      "block": 8,
+      "words": [
+        "Sublaci,"
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "sigilli."
+      ]
+    },
+    {
+      "block": 18,
+      "words": [
+        "Vic."
+      ]
+    },
+    {
+      "block": 19,
+      "words": [
+        "Friburgi",
+        "Brisgoviae,"
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "Buckfast"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "Foreword"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "credibilitatis,",
+        "credibilitatis."
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "maternities",
+        "maternities",
+        "maternities"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "ternities,"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "enixa",
+        "sumens"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "contributory"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "vitalities",
+        "causalities",
+        "vitalities"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "vitalities"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "iiiris,"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "purissimi"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "purissimi",
+        "purissimi"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "purissimi",
+        "purissimi"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "natum"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "lifeblood",
+        "dormancy,",
+        "splendoribus"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "apostrophises",
+        "admiramini?",
+        "cernitis.",
+        "Exspectationis"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "duation,"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "miraculosa:"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "Octaviani",
+        "quadragesimo",
+        "lesus",
+        "aeternus",
+        "aeternusque",
+        "piissimo",
+        "novemque",
+        "decursis"
+      ],
+      "n": 11
+    },
+    {
+      "block": 137,
+      "words": [
+        "quaesumus,",
+        "liberet,"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "veniebat,"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "participant"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "Mariology"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "Admirabilis"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "solummodo",
+        "gubernat",
+        "aliarum",
+        "gubernando",
+        "instituat;"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "begrudge"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "infinitat",
+        "bonitatem,",
+        "arbore",
+        "bonitatem."
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "obligatoriness"
+      ]
+    }
+  ],
+  "corrections": 4,
+  "correctionList": [
+    {
+      "ocr": "Uniou",
+      "reading": "Union"
+    },
+    {
+      "ocr": "iugo",
+      "reading": "lugo"
+    },
+    {
+      "ocr": "Hypostatie",
+      "reading": "Hypostatic"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    }
+  ],
+  "text": "data/texts/ia-thedivinemotherh00voniuoft-nb3.txt",
+  "sha256": "186f7515c65612b264c463f9e7a457ccc68957af6b5e1d04d598c2290c44783d",
+  "checked": "2026-12-22",
+  "handFixes": [
+    {
+      "leaf": 46,
+      "page": null,
+      "ocr": "3*",
+      "reading": ""
+    },
+    {
+      "leaf": 62,
+      "page": null,
+      "ocr": "4*",
+      "reading": ""
+    },
+    {
+      "leaf": 78,
+      "page": null,
+      "ocr": "5'",
+      "reading": ""
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "• J 7*",
+      "reading": ""
+    },
+    {
+      "leaf": 51,
+      "page": null,
+      "ocr": "4O CHAPTER VI.",
+      "reading": ""
+    },
+    {
+      "leaf": 57,
+      "page": null,
+      "ocr": "46 CHAPTER VI [.",
+      "reading": ""
+    },
+    {
+      "leaf": 101,
+      "page": null,
+      "ocr": "<)0 CHAPTER XII.",
+      "reading": ""
+    },
+    {
+      "leaf": 12,
+      "page": null,
+      "ocr": "VONIER, The divine motherhood. I",
+      "reading": ""
+    },
+    {
+      "leaf": 28,
+      "page": null,
+      "ocr": "VONIEE, The divine motherhood.",
+      "reading": ""
+    },
+    {
+      "leaf": 44,
+      "page": null,
+      "ocr": "VONIER, The divine motherhood. -2",
+      "reading": ""
+    },
+    {
+      "leaf": 60,
+      "page": null,
+      "ocr": "VONIER, The divine motherhood. 4",
+      "reading": ""
+    },
+    {
+      "leaf": 92,
+      "page": null,
+      "ocr": "VONIER, The divine motherhood. 6",
+      "reading": ""
+    },
+    {
+      "leaf": 6,
+      "page": null,
+      "ocr": "THE DIVINE",
+      "reading": "THE DIVINE"
+    },
+    {
+      "leaf": 6,
+      "page": null,
+      "ocr": "MOTHERHOOD",
+      "reading": "MOTHERHOOD"
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 20890,
+    "unknown": 72,
+    "readRate": 0.9966,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2518,
+      "tesseract": 15
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 112
+      },
+      "completeness": {
+        "ocr2Words": 23788,
+        "shortLeaves": [
+          6
+        ],
+        "leavesLostText": [
+          6,
+          17
+        ],
+        "outputWords": 20890,
+        "ratio": 0.8782,
+        "leavesMissingRuns": [
+          6
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 20890,
+        "unread": 72,
+        "readRate": 0.9966
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 20835,
+        "unread": 72,
+        "readByList": 0,
+        "readRate": 0.9965
+      },
+      "la": {
+        "name": "Latin",
+        "words": 49,
+        "unread": 0,
+        "readByList": 2,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 6,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      6,
+      115
+    ],
+    "omitted": [],
+    "handFixes": 14,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-22"
+  },
+  "note": "The title page carries no year; the imprimaturs are dated 1920 and 1921 (Freiburg, April 25, 1921), and the catalogue date is 1921."
+}

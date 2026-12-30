@@ -11,17 +11,37 @@ const {chromium}=require(process.env.PW_MODULE||'playwright');
     const base=process.env.ATRIUM_URL||'http://127.0.0.1:8766/atrium.html';
     await p.goto(base+'#/apps');
     await p.locator('.app-grid .app-card').first().waitFor();
-    assert.equal(await p.locator('.app-card').count(),12);
+    assert.equal(await p.locator('.app-card').count(),13);
     await p.locator('.app-card img').evaluateAll(images=>images.forEach(i=>i.loading='eager'));
     await p.waitForFunction(()=>Array.from(document.querySelectorAll('.app-card img')).every(i=>i.complete&&i.naturalWidth>0));
-    assert(await p.locator('.app-card .app-credit').count()===12);
+    assert(await p.locator('.app-card .app-credit').count()===13);
     await p.goto(base+'#/apps/prayer');
     assert.equal(await p.locator('[data-guide]').first().waitFor().then(()=>p.locator('[data-guide]').count()),6);
     await p.locator('[data-guide="2"]').click();
     await p.getByLabel('Choose a prayer sequence').selectOption({label:'Glorious'});
     await p.locator('[data-next]').click();
-    assert.match(await p.locator('.oratory-reader p').innerText(),/2 \/ 67/);
+    assert.match(await p.locator('[data-count]').innerText(),/2 \/ 68/);
     await p.locator('[data-close]').click();
+    const [offline]=await Promise.all([p.waitForEvent('download'),p.click('[data-save]')]);
+    const isolated=await browser.newContext({offline:true});
+    try{
+      const book=await isolated.newPage();
+      book.setDefaultTimeout(8000);
+      const saved=require('node:path').join(require('node:os').tmpdir(),'atrium-prayer-'+process.pid+'.html');
+      await offline.saveAs(saved);
+      await book.goto(require('node:url').pathToFileURL(saved).href);
+      await require('node:fs/promises').unlink(saved);
+      for(let i=0;i<6;i++){
+        await book.locator('[data-guide="'+i+'"]').click();
+        assert((await book.locator('[data-prayer]').innerText()).length>8);
+        if(i===1){
+          await book.getByLabel('Language').selectOption('Latin');
+          assert.match(await book.locator('[data-latin]').innerText(),/Patris/);
+        }
+        await book.locator('[data-next]').click();
+        await book.locator('[data-close]').click();
+      }
+    }finally{await isolated.close();}
     await p.goto(base+'#/apps/archive');
     await p.locator('.reliquary li input').first().check();
     const [reader]=await Promise.all([p.waitForEvent('download'),p.click('#build')]);

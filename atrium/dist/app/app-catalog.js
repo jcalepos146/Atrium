@@ -115,6 +115,17 @@ export const artwork = {
 };
 export const apps = [
   {
+    "id": "academia",
+    "name": "Academia Augustiniana",
+    "category": "Research",
+    "description": "Augustinian authors, Latin works, and English translations.",
+    "hint": "Schola Augustiniana, Giles of Rome, Gregory of Rimini, Seripando, Noris, Bellelli, Berti",
+    "art": "aug",
+    "launch": "#/apps/academia",
+    "launchLabel": "Browse authors",
+    "availability": "Local index with external editions"
+  },
+  {
     "id": "prayer",
     "name": "Prayer & Devotions",
     "category": "Devotions",
@@ -123,7 +134,7 @@ export const apps = [
     "art": "solemnis",
     "launch": "#/apps/prayer",
     "launchLabel": "Open devotions",
-    "availability": "Local guides and external prayer apps"
+    "availability": "Six offline prayer apps"
   },
   {
     "id": "archive",

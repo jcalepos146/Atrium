@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {apps,artwork,filterApps,searchRecords} from '../dist/app/app-catalog.js';
 test('app metadata includes every route and attributed, packaged artwork',async()=>{
-  assert.equal(apps.length,12);
+  assert.equal(apps.length,13);
   assert.equal(new Set(apps.map(a=>a.id)).size,apps.length);
   for(const app of apps){
     const credit=artwork[app.art];
@@ -68,6 +68,11 @@ test('existing source layer loads the checked-in catalog and all application sou
       let html;
       await library(id,(_,content)=>{html=content;});
       assert(html.includes('data-app="'+(id==='bossuet'?'authors':id)+'"'),id);
+      if(id==='academia'){
+        assert.equal((fields.get('ul').innerHTML.match(/author-/g)||[]).length,6);
+        assert.equal(filterApps('Schola','',[])[0].id,'academia');
+        continue;
+      }
       if(id==='prayer'){
         assert.equal((html.match(/data-guide=/g)||[]).length,6);
         continue;
