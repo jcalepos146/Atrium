@@ -1,0 +1,2261 @@
+{
+  "id": "ia-scaleorladderofp00hilt",
+  "kind": "ocr-transcription",
+  "title": "The Scale of Perfection",
+  "author": "Walter Hilton",
+  "rights": "Public domain in the USA. First published 1908; the scanned printing is of 1908.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "scaleorladderofp00hilt",
+      "url": "https://archive.org/details/scaleorladderofp00hilt",
+      "year": 1908,
+      "publisher": "London: Westminster Art and Book Company",
+      "ocr": "scaleorladderofp00hilt_djvu.xml",
+      "ocrSha256": "2576d2caaf5f8f1b0cc8195dbe7259bdb1b72355678615a08f426b1d19d99faf",
+      "leaves": [
+        8,
+        424
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 14791,
+          "tesseract": 428
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 4 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (428 of 15219 lines).",
+  "words": 125890,
+  "unknownWords": 481,
+  "readRate": 0.9962,
+  "flaggedBlocks": 258,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "diaeval"
+      ]
+    },
+    {
+      "block": 2,
+      "words": [
+        "profecit",
+        "adorando",
+        "bellantium"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "Birminghamiensis"
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "Thurgarton"
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "Dalgairns's"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "assenteth"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "Ghobt"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "Lechery"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "overweighting"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "Pfeiffer",
+        "Lecoy"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "Regensburg,",
+        "Sargans,",
+        "Wallen."
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "Thurgarton,"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "Lewisham"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "Godric,",
+        "Obazine,",
+        "encaged"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "interestingaccount"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "Tarant",
+        "Poore,",
+        "Tarant,",
+        "Deulefet"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "Brockie,"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "custodire",
+        "sceculo,",
+        "eremite"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "sourest",
+        "hangest",
+        "foughtest"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "knightship"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "Lampit"
+      ]
+    },
+    {
+      "block": 111,
+      "words": [
+        "existingin",
+        "havingbeen",
+        "Lampit"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "Pfeifter,"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "Ibeeased?'\"§"
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "Trinitie"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "Trinitie,",
+        "Trinitie",
+        "Trinitie",
+        "Trinitie",
+        "Trinitie"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "Knighton,",
+        "Landino,"
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "Jtaliens,"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "Francaise"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "Schwab,"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "Cossey,"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "Jacquerie",
+        "Echvard",
+        "Walstan,",
+        "Cedric,",
+        "Meatless,"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "Poree",
+        "Fredrick",
+        "Borealis"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "Malespina",
+        "Malespina"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "Wycliffite",
+        "Bradwardine"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "followingnote,",
+        "\"Amongthe",
+        "eveniunt,'",
+        "belongingto"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "Cameronian",
+        "Necesitanarianism,",
+        "Motherhead;",
+        "Motherhead"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "nothingelse",
+        "beingmust"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "Berkhampstead."
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "Groot"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "Bilney,",
+        "Proteitant"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "Mone's",
+        "Proven9al,",
+        "*'Nachfolge,\"",
+        "\"Ayenbite",
+        "Inwit''"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "Mone,"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "diaeval"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "Thurgarton,"
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "exerciseth"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "C9r.",
+        "xHi."
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "edifies."
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "Ho'o)"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "Gustate",
+        "qiwniam"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "adhaeret"
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "handsell*"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "fected",
+        "tllumtna-"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "tio"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "fulshaped"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "deceivable,"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "phantasies,"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "unknitteth",
+        "lesseneth"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "lechery,"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "tngredieris"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "aimest",
+        "oughteth"
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "Lxile"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "qet"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "Up07i"
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "thwarteth"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "excercise."
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "smellest"
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "knowet'i"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "hismind."
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "p7'ay"
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "meiy",
+        "Medita-",
+        "iiv^",
+        "®xercise,",
+        "77ieditation",
+        "k7i07v",
+        "disableth"
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "oiten"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "ihatcomefrom",
+        "frighteth"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "Jol",
+        "despairest"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "luxl."
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "Hiany"
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "beggeth"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "07ie"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "Luhe"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "edness",
+        "]\\Iemory",
+        "lechery;"
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "thePalsion"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "msFasakm."
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "bnt"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "Jef",
+        "suJrilnal"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "ished",
+        "rSS,"
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "Cajif'c."
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "Hoiv",
+        "sotiqht."
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "Piov."
+      ]
+    },
+    {
+      "block": 284,
+      "words": [
+        "fsaim",
+        "SiMatLv'i",
+        "lajithoi",
+        "bjit"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "7nanifested",
+        "MoUe.",
+        "Swink."
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "stjohn",
+        "xiH."
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "thai"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "lechery."
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "ihcse"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "perience"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "ihat",
+        "si7i."
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "^%'ridfa!"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "ivhen",
+        "beguileth"
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "supposeth"
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "weeneth"
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "thanketh",
+        "wringeth",
+        "bepaint"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "Gol.",
+        "tn,",
+        "loathesome"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "medeful.",
+        "Ho7u",
+        "jesson,"
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "*^^^fy",
+        "hts,.",
+        "Patcl'",
+        "^aitk",
+        "to7igues"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "Sickerly."
+      ]
+    },
+    {
+      "block": 344,
+      "words": [
+        "angriness"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "bewrayed"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "angriness",
+        "beguileth"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "iveii"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "strangleth"
+      ]
+    },
+    {
+      "block": 355,
+      "words": [
+        "cumber"
+      ]
+    },
+    {
+      "block": 356,
+      "words": [
+        "lechery."
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "accompanieth"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "accompanygrateful"
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "lechery"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "lechery"
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "lechery,"
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "lechery,",
+        "lechery."
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "lechery,"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "becomest",
+        "lechery",
+        "^ihe",
+        "hvV"
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "sfuilZuid",
+        "Catitic."
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "gladlier"
+      ]
+    },
+    {
+      "block": 379,
+      "words": [
+        "^vhni",
+        "Luic",
+        "middlemost"
+      ]
+    },
+    {
+      "block": 385,
+      "words": [
+        "conceivest"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "tdolum"
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "(vizi,",
+        "wreaketh",
+        "lechery,",
+        "lechery."
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "Psah",
+        "tmagCy"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "Lechery,",
+        "Pauly",
+        "Epiies.",
+        "i7t",
+        "mawment"
+      ]
+    },
+    {
+      "block": 393,
+      "words": [
+        "benumb"
+      ]
+    },
+    {
+      "block": 394,
+      "words": [
+        "Tf"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "7vards",
+        "jnore"
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "charily"
+      ]
+    },
+    {
+      "block": 399,
+      "words": [
+        "Lechery;"
+      ]
+    },
+    {
+      "block": 400,
+      "words": [
+        "ouj"
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "-.imy"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "quircth"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "Heh."
+      ]
+    },
+    {
+      "block": 425,
+      "words": [
+        "enjoineth"
+      ]
+    },
+    {
+      "block": 428,
+      "words": [
+        "unperceivably",
+        "unperceivably,"
+      ]
+    },
+    {
+      "block": 432,
+      "words": [
+        "so7is"
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "^\"(jy"
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "paineth"
+      ]
+    },
+    {
+      "block": 441,
+      "words": [
+        "assenteth",
+        "beguileth"
+      ]
+    },
+    {
+      "block": 447,
+      "words": [
+        "performeth"
+      ]
+    },
+    {
+      "block": 448,
+      "words": [
+        "uot"
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "Ferusalem,"
+      ]
+    },
+    {
+      "block": 452,
+      "words": [
+        "ality,",
+        "aspireth",
+        "grudgeth"
+      ]
+    },
+    {
+      "block": 459,
+      "words": [
+        "lechery,"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "lechery,",
+        "Wroken"
+      ]
+    },
+    {
+      "block": 463,
+      "words": [
+        "wreaketh"
+      ]
+    },
+    {
+      "block": 464,
+      "words": [
+        "barketh"
+      ]
+    },
+    {
+      "block": 472,
+      "words": [
+        "wyte"
+      ]
+    },
+    {
+      "block": 476,
+      "words": [
+        "07tly",
+        "7vtll"
+      ]
+    },
+    {
+      "block": 477,
+      "words": [
+        "apaid",
+        "becompassed",
+        "aknown"
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "reformingin"
+      ]
+    },
+    {
+      "block": 488,
+      "words": [
+        "coveteth,"
+      ]
+    },
+    {
+      "block": 492,
+      "words": [
+        "Ixxxiii."
+      ]
+    },
+    {
+      "block": 501,
+      "words": [
+        "Swink"
+      ]
+    },
+    {
+      "block": 507,
+      "words": [
+        "smitest"
+      ]
+    },
+    {
+      "block": 513,
+      "words": [
+        "Jeriisakvi."
+      ]
+    },
+    {
+      "block": 515,
+      "words": [
+        "wiU",
+        "thoio",
+        "Umptation."
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "proifereth"
+      ]
+    },
+    {
+      "block": 518,
+      "words": [
+        "coveteth,"
+      ]
+    },
+    {
+      "block": 521,
+      "words": [
+        "assentest"
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "ticuni^",
+        "parteth",
+        "performeth"
+      ]
+    },
+    {
+      "block": 525,
+      "words": [
+        "busieth"
+      ]
+    },
+    {
+      "block": 528,
+      "words": [
+        "fenestras",
+        "luccat"
+      ]
+    },
+    {
+      "block": 529,
+      "words": [
+        "Ezec."
+      ]
+    },
+    {
+      "block": 531,
+      "words": [
+        "travelleth"
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "cozeneth"
+      ]
+    },
+    {
+      "block": 533,
+      "words": [
+        "feigneth",
+        "likeneth"
+      ]
+    },
+    {
+      "block": 535,
+      "words": [
+        "zelus",
+        "co7itentio,",
+        "phet",
+        "procedef^"
+      ]
+    },
+    {
+      "block": 536,
+      "words": [
+        "Deumy"
+      ]
+    },
+    {
+      "block": 537,
+      "words": [
+        "travelleth"
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "apaid,",
+        "lechery,"
+      ]
+    },
+    {
+      "block": 542,
+      "words": [
+        "coveteth",
+        "coveteth",
+        "coveteth",
+        "coveteth"
+      ]
+    },
+    {
+      "block": 543,
+      "words": [
+        "nihihim",
+        "redact",
+        "nesciin",
+        "ixxil.",
+        "anihulat",
+        "Isataslx.",
+        "tenedriSy",
+        "Ivlii."
+      ],
+      "n": 12
+    },
+    {
+      "block": 544,
+      "words": [
+        "dcBorum"
+      ]
+    },
+    {
+      "block": 546,
+      "words": [
+        "ustifying."
+      ]
+    },
+    {
+      "block": 548,
+      "words": [
+        "cxxxvlil."
+      ]
+    },
+    {
+      "block": 549,
+      "words": [
+        "neljrcB",
+        "prcBSCtvit^"
+      ]
+    },
+    {
+      "block": 554,
+      "words": [
+        "JlJy",
+        "childy"
+      ]
+    },
+    {
+      "block": 558,
+      "words": [
+        "lightlier",
+        "travelleth",
+        "meatless",
+        "drinkless,",
+        "exerciseth"
+      ]
+    },
+    {
+      "block": 560,
+      "words": [
+        "weeneth"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "tempereth",
+        "clotheth",
+        "Sptritus"
+      ]
+    },
+    {
+      "block": 567,
+      "words": [
+        "7iot"
+      ]
+    },
+    {
+      "block": 569,
+      "words": [
+        "Apparuerunt",
+        "Apostohs,"
+      ]
+    },
+    {
+      "block": 572,
+      "words": [
+        "Pyned."
+      ]
+    },
+    {
+      "block": 573,
+      "words": [
+        "conformari",
+        "expoundeth",
+        "agnitione,",
+        "novitate"
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "jn^",
+        "Expoliafites",
+        "homiiiem^"
+      ]
+    },
+    {
+      "block": 579,
+      "words": [
+        "unsavourly,"
+      ]
+    },
+    {
+      "block": 580,
+      "words": [
+        "groundeth",
+        "The7i"
+      ]
+    },
+    {
+      "block": 583,
+      "words": [
+        "soareth"
+      ]
+    },
+    {
+      "block": 589,
+      "words": [
+        "i7i",
+        "ttio",
+        "mdebimus"
+      ]
+    },
+    {
+      "block": 590,
+      "words": [
+        "heateth",
+        "quce",
+        "csterna,"
+      ]
+    },
+    {
+      "block": 593,
+      "words": [
+        "dtligamus"
+      ]
+    },
+    {
+      "block": 595,
+      "words": [
+        "Arrected."
+      ]
+    },
+    {
+      "block": 599,
+      "words": [
+        "noughteth",
+        "vui.",
+        "aguntur,"
+      ]
+    },
+    {
+      "block": 600,
+      "words": [
+        "emm",
+        "sujjictcnfes,"
+      ]
+    },
+    {
+      "block": 605,
+      "words": [
+        "manded"
+      ]
+    },
+    {
+      "block": 609,
+      "words": [
+        "Laboursome."
+      ]
+    },
+    {
+      "block": 611,
+      "words": [
+        "thrusteth",
+        "assenteth"
+      ]
+    },
+    {
+      "block": 612,
+      "words": [
+        "aforedone,",
+        "xxxvlli.",
+        "stantta",
+        "nihilunL",
+        "Tc."
+      ]
+    },
+    {
+      "block": 613,
+      "words": [
+        "corai7i",
+        "eOy"
+      ]
+    },
+    {
+      "block": 614,
+      "words": [
+        "mci",
+        "Dominu7n^"
+      ]
+    },
+    {
+      "block": 615,
+      "words": [
+        "Scuto",
+        "efiis,",
+        "sagitta",
+        "volante"
+      ]
+    },
+    {
+      "block": 616,
+      "words": [
+        "glanceth"
+      ]
+    },
+    {
+      "block": 618,
+      "words": [
+        "lightlier"
+      ]
+    },
+    {
+      "block": 620,
+      "words": [
+        "Kepe."
+      ]
+    },
+    {
+      "block": 622,
+      "words": [
+        "Ibaiit"
+      ]
+    },
+    {
+      "block": 624,
+      "words": [
+        "Lechery",
+        "accounteth"
+      ]
+    },
+    {
+      "block": 626,
+      "words": [
+        "Lechery"
+      ]
+    },
+    {
+      "block": 627,
+      "words": [
+        "chargeth"
+      ]
+    },
+    {
+      "block": 633,
+      "words": [
+        "biddeth"
+      ]
+    },
+    {
+      "block": 635,
+      "words": [
+        "Heh."
+      ]
+    },
+    {
+      "block": 637,
+      "words": [
+        "accordmaking;",
+        "spariíuz"
+      ]
+    },
+    {
+      "block": 639,
+      "words": [
+        "Accedat",
+        "Ixiii."
+      ]
+    },
+    {
+      "block": 640,
+      "words": [
+        "nbitur",
+        "co7ne"
+      ]
+    },
+    {
+      "block": 641,
+      "words": [
+        "Oneliness.",
+        "Noyous,"
+      ]
+    },
+    {
+      "block": 642,
+      "words": [
+        "sinketh",
+        "Secretuyn",
+        "Daho",
+        "abscon-",
+        "ditum^"
+      ]
+    },
+    {
+      "block": 644,
+      "words": [
+        "Tneutn",
+        "wakelh.",
+        "evtgtlanles",
+        "Spered,"
+      ]
+    },
+    {
+      "block": 647,
+      "words": [
+        "Fairhead."
+      ]
+    },
+    {
+      "block": 648,
+      "words": [
+        "Jol",
+        "ahscojideritj"
+      ]
+    },
+    {
+      "block": 649,
+      "words": [
+        "noji",
+        "tllicm,",
+        "vl.",
+        "dilecfe",
+        "Turii"
+      ]
+    },
+    {
+      "block": 650,
+      "words": [
+        "anointeth",
+        "effusiivt",
+        "tituin.",
+        "JSIame"
+      ]
+    },
+    {
+      "block": 651,
+      "words": [
+        "Sothfastness."
+      ]
+    },
+    {
+      "block": 652,
+      "words": [
+        "behaveth"
+      ]
+    },
+    {
+      "block": 654,
+      "words": [
+        "questered"
+      ]
+    },
+    {
+      "block": 656,
+      "words": [
+        "Gonyd."
+      ]
+    },
+    {
+      "block": 660,
+      "words": [
+        "changeably",
+        "7ihi",
+        "spirat^",
+        "bloiveth"
+      ]
+    },
+    {
+      "block": 661,
+      "words": [
+        "skilleth"
+      ]
+    },
+    {
+      "block": 662,
+      "words": [
+        "heateth",
+        "Chafteth."
+      ]
+    },
+    {
+      "block": 663,
+      "words": [
+        "incensum^",
+        "bilapped*"
+      ]
+    },
+    {
+      "block": 664,
+      "words": [
+        "Buccinate",
+        "ncomejita,",
+        "Ixxx.",
+        "coveteth"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "Syndon,"
+      ]
+    },
+    {
+      "block": 667,
+      "words": [
+        "sensum,",
+        "expoundeth"
+      ]
+    },
+    {
+      "block": 668,
+      "words": [
+        "dixi"
+      ]
+    },
+    {
+      "block": 669,
+      "words": [
+        "expoundeth"
+      ]
+    },
+    {
+      "block": 671,
+      "words": [
+        "dulcia",
+        "faucibus",
+        "Hozu",
+        "S7veet",
+        "cxvHi.",
+        "endited",
+        "(E7iigmate.",
+        "likeiiesSy"
+      ],
+      "n": 12
+    },
+    {
+      "block": 672,
+      "words": [
+        "Qiiociimque",
+        "spirttiis^",
+        "tlluc",
+        "gradtehantur",
+        "Ezec,",
+        "rotcE",
+        "sequeiites"
+      ]
+    },
+    {
+      "block": 673,
+      "words": [
+        "Aly"
+      ]
+    },
+    {
+      "block": 676,
+      "words": [
+        "Surgam",
+        "circuibo",
+        "ahoiit"
+      ]
+    },
+    {
+      "block": 679,
+      "words": [
+        "biddeth",
+        "Verte",
+        "impiiimy",
+        "zvicked^",
+        "vlli."
+      ]
+    },
+    {
+      "block": 681,
+      "words": [
+        "Ft",
+        "nescitis^",
+        "Shent."
+      ]
+    },
+    {
+      "block": 686,
+      "words": [
+        "proffereth",
+        "arrayeth",
+        "prcBparantis"
+      ]
+    },
+    {
+      "block": 687,
+      "words": [
+        "finisheth"
+      ]
+    },
+    {
+      "block": 690,
+      "words": [
+        "Wynkin"
+      ]
+    },
+    {
+      "block": 699,
+      "words": [
+        "securest",
+        "gettest,"
+      ]
+    },
+    {
+      "block": 700,
+      "words": [
+        "urgeth"
+      ]
+    },
+    {
+      "block": 701,
+      "words": [
+        "observest"
+      ]
+    },
+    {
+      "block": 707,
+      "words": [
+        "Prelacies,",
+        "requesteth,"
+      ]
+    },
+    {
+      "block": 708,
+      "words": [
+        "iitteth",
+        "thv",
+        "neglectest"
+      ]
+    },
+    {
+      "block": 709,
+      "words": [
+        "neglectest",
+        "defilest"
+      ]
+    },
+    {
+      "block": 714,
+      "words": [
+        "blowest"
+      ]
+    },
+    {
+      "block": 726,
+      "words": [
+        "rewardable.",
+        "meditatest,",
+        "meditatest"
+      ]
+    },
+    {
+      "block": 729,
+      "words": [
+        "spicery",
+        "mithridate,",
+        "mithridate,"
+      ]
+    },
+    {
+      "block": 740,
+      "words": [
+        "performest,"
+      ]
+    },
+    {
+      "block": 742,
+      "words": [
+        "enablement"
+      ]
+    }
+  ],
+  "corrections": 76,
+  "correctionList": [
+    {
+      "ocr": "fiie",
+      "reading": "file"
+    },
+    {
+      "ocr": "ceutury",
+      "reading": "century"
+    },
+    {
+      "ocr": "pubhshed",
+      "reading": "published"
+    },
+    {
+      "ocr": "vlii",
+      "reading": "viii"
+    },
+    {
+      "ocr": "cxxxvlii",
+      "reading": "cxxxviii"
+    },
+    {
+      "ocr": "retumeth",
+      "reading": "returneth"
+    },
+    {
+      "ocr": "tliou",
+      "reading": "thou"
+    },
+    {
+      "ocr": "hunibleth",
+      "reading": "humbleth"
+    },
+    {
+      "ocr": "tastest",
+      "reading": "fastest"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "whcn",
+      "reading": "when"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "mcrcy",
+      "reading": "mercy"
+    },
+    {
+      "ocr": "Ephcs",
+      "reading": "Ephes"
+    },
+    {
+      "ocr": "measiire",
+      "reading": "measure"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "fhey",
+      "reading": "they"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "tirst",
+      "reading": "first"
+    },
+    {
+      "ocr": "rnuch",
+      "reading": "much"
+    },
+    {
+      "ocr": "iviii",
+      "reading": "lviii"
+    },
+    {
+      "ocr": "hranches",
+      "reading": "branches"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "lovcth",
+      "reading": "loveth"
+    },
+    {
+      "ocr": "witliout",
+      "reading": "without"
+    },
+    {
+      "ocr": "seern",
+      "reading": "seem"
+    },
+    {
+      "ocr": "wiit",
+      "reading": "wilt"
+    },
+    {
+      "ocr": "Ecdus",
+      "reading": "Ecclus"
+    },
+    {
+      "ocr": "covetousncss",
+      "reading": "covetousness"
+    },
+    {
+      "ocr": "tmto",
+      "reading": "unto"
+    },
+    {
+      "ocr": "mauy",
+      "reading": "many"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "fieshliness",
+      "reading": "fleshliness"
+    },
+    {
+      "ocr": "jsaias",
+      "reading": "isaias"
+    },
+    {
+      "ocr": "flghting",
+      "reading": "fighting"
+    },
+    {
+      "ocr": "irig",
+      "reading": "ing"
+    },
+    {
+      "ocr": "hjmself",
+      "reading": "himself"
+    },
+    {
+      "ocr": "foUoweth",
+      "reading": "followeth"
+    },
+    {
+      "ocr": "xxvlii",
+      "reading": "xxviii"
+    },
+    {
+      "ocr": "fhey",
+      "reading": "they"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "anto",
+      "reading": "auto"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "xxvl",
+      "reading": "xxvi"
+    },
+    {
+      "ocr": "opencd",
+      "reading": "opened"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "Vohis",
+      "reading": "Vobis"
+    },
+    {
+      "ocr": "tlirough",
+      "reading": "through"
+    },
+    {
+      "ocr": "Maft",
+      "reading": "Matt"
+    },
+    {
+      "ocr": "jsaias",
+      "reading": "isaias"
+    },
+    {
+      "ocr": "ieaveth",
+      "reading": "leaveth"
+    },
+    {
+      "ocr": "xiiii",
+      "reading": "xliii"
+    },
+    {
+      "ocr": "w*orthy",
+      "reading": "worthy"
+    },
+    {
+      "ocr": "beliolding",
+      "reading": "beholding"
+    },
+    {
+      "ocr": "Magdaleri",
+      "reading": "Magdalen"
+    },
+    {
+      "ocr": "Confemplation",
+      "reading": "Contemplation"
+    },
+    {
+      "ocr": "sonietimes",
+      "reading": "sometimes"
+    },
+    {
+      "ocr": "gentcs",
+      "reading": "gentes"
+    },
+    {
+      "ocr": "Ociili",
+      "reading": "Oculi"
+    },
+    {
+      "ocr": "Covetousncss",
+      "reading": "Covetousness"
+    },
+    {
+      "ocr": "sig*ht",
+      "reading": "sight"
+    },
+    {
+      "ocr": "xxvjii",
+      "reading": "xxviii"
+    },
+    {
+      "ocr": "horno",
+      "reading": "homo"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "xxlv",
+      "reading": "xxiv"
+    },
+    {
+      "ocr": "Psaims",
+      "reading": "Psalms"
+    },
+    {
+      "ocr": "noii",
+      "reading": "noli"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "xxviil",
+      "reading": "xxviii"
+    },
+    {
+      "ocr": "tliough",
+      "reading": "though"
+    },
+    {
+      "ocr": "tliy",
+      "reading": "thy"
+    },
+    {
+      "ocr": "healtli",
+      "reading": "health"
+    },
+    {
+      "ocr": "higlier",
+      "reading": "higher"
+    }
+  ],
+  "text": "data/texts/ia-scaleorladderofp00hilt.txt",
+  "sha256": "03a2daa07805899fdbc03a64cf29e2cd0d2a2db1d00b39da443995dfbefc3bd5",
+  "checked": "2026-12-22",
+  "handFixes": [
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "%M",
+      "reading": ""
+    },
+    {
+      "leaf": 9,
+      "page": null,
+      "ocr": "U3ST. .\"-■-■;\" ' r'ET",
+      "reading": ""
+    },
+    {
+      "leaf": 9,
+      "page": null,
+      "ocr": "JAN 1 41992",
+      "reading": ""
+    },
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "^",
+      "reading": ""
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 125890,
+    "unknown": 481,
+    "readRate": 0.9962,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 14791,
+      "tesseract": 428
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 168
+      },
+      "completeness": {
+        "ocr2Words": 126219,
+        "shortLeaves": [
+          131
+        ],
+        "leavesLostText": [
+          74,
+          80,
+          86,
+          94,
+          115,
+          121,
+          131,
+          134,
+          139,
+          142,
+          143,
+          145,
+          146,
+          148,
+          150,
+          166,
+          168,
+          184,
+          192,
+          193,
+          194,
+          195,
+          198,
+          200,
+          220,
+          227,
+          228,
+          246,
+          248,
+          250,
+          264,
+          305,
+          322,
+          344
+        ],
+        "outputWords": 125890,
+        "ratio": 0.9974,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 125890,
+        "unread": 481,
+        "readRate": 0.9962
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 125874,
+        "unread": 480,
+        "readByList": 0,
+        "readRate": 0.9962
+      },
+      "la": {
+        "name": "Latin",
+        "words": 16,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.9375
+      },
+      "pt": {
+        "name": "Portuguese",
+        "words": 2,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      8,
+      424
+    ],
+    "omitted": [],
+    "handFixes": 4,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-22"
+  },
+  "note": "Title page: 'A new edition', Westminster Art and Book Company, 1908, with an essay on the spiritual life of mediaeval England by Fr. J. B. Dalgairns; the nihil obstat and re-imprimatur are dated 20 March 1901."
+}

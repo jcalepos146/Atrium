@@ -1,0 +1,38 @@
+{
+  "id": "pg-12047-r2",
+  "kind": "public-domain-text",
+  "title": "Legends of the Madonna as Represented in the Fine Arts",
+  "author": "Anna Jameson",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/legendsofmadonna00jame_4",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-12047-r2",
+  "derivedFrom": {
+    "edition": "pg-12047",
+    "text": "data/texts/pg-12047.txt",
+    "sha256": "5b401fbf6df73b3a8a20381a54c9388203c8b4c92c053bb5111b6cb94001e41e",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "5b401fbf6df73b3a8a20381a54c9388203c8b4c92c053bb5111b6cb94001e41e",
+  "iaWitness": {
+    "identifier": "legendsofmadonna00jame_4",
+    "url": "https://archive.org/details/legendsofmadonna00jame_4",
+    "year": 1898,
+    "publisher": "Boston and New York: Houghton, Mifflin and Company (The Riverside Press, Cambridge), 1898",
+    "ocrSha256": "947a564882e641e2fbd32e5f38350de729be4bbdf1bcd5276625deb9865febf3",
+    "titlePageLeaf": "n5",
+    "printingNote": "Boston and New York: Houghton, Mifflin and Company (The Riverside Press, Cambridge), 1898. Corrected and enlarged edition."
+  },
+  "collation": {
+    "agreement": 0.957,
+    "agreementHyphensJoined": null,
+    "sourceWords": 122522,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-12047.json"
+  },
+  "sourceNotice": "LEGENDS\n\nOF\n\nTHE MADONNA,\n\nAS\n\nREPRESENTED IN THE FINE ARTS.\n\nBY MRS. JAMESON.\n\nCORRECTED AND ENLARGED EDITION.\n\nBOSTON:\nHOUGHTON, MIFFLIN AND COMPANY.\nThe Riverside Press, Cambridge.\n1881.\n\n\n\n\nNOTE BY THE PUBLISHERS.\n\nSome months since Mrs. Jameson kindly consented to prepare for this\nEdition of her writings the series of _Sacred and Legendary Art_, but\ndying before she had time to fulfil her promise, the arrangement has\nbeen intrusted to other hands. The text of the whole series will be an\nexact reprint of the last English Edition.\n\nTICKNOR & FIELDS.\n\nBOSTON, Oct. 1st, 1860.\n\n\n\n\nCONTENTS.\n\nPREFACE\n\nINTRODUCTION--\n  Origin of the Worship of the Madonna.\n  Earliest artistic Representations.\n  Origin of the Group of the Virgin and Child in the Fifth Century.\n  The First Council at Ephesus.\n  The Iconoclasts.\n  First Appearance of the Effigy of the Virgin on Coins.\n  Period of Charlemagne.\n  Period of the Crusades.\n  Revival of Art in the Thirteenth Century.\n  The Fourteenth Century.\n  Influence of Dante.\n  The Fifteenth Century.\n  The Council of Constance and the Hussite Wars.\n  The Sixteenth Century.\n  The Luxury of Church Pictures.\n  The Influence of Classical Literature on the Representations of the\n      Virgin.\n  The Seventeenth Century.\n  Theological Art.\n  Spanish Art.\n  Influence of Jesuitism on Art.\n  Authorities followed by Painters in the earliest Times.\n  Legend of St. Luke.\n  Character of the Virgin Mary as drawn in the Gospels.\n  Early Descriptions of her Person;",
+  "removedFromBody": [],
+  "sha256": "7ce55a889aa50d981549fbd8e996e4be8b7147885e18a97d6a56f26054344d8b",
+  "bytes": 720454,
+  "checked": "2026-12-20"
+}

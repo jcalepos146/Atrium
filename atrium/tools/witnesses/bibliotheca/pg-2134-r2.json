@@ -1,0 +1,39 @@
+{
+  "id": "pg-2134-r2",
+  "kind": "public-domain-text",
+  "title": "Utopia of Usurers and Other Essays",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1917",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/utopiaofusurers00ches",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-2134-r2",
+  "derivedFrom": {
+    "edition": "pg-2134",
+    "text": "data/texts/pg-2134.txt",
+    "sha256": "815996681434a6e36e38da5c8d18e513650b1a1c301f8c99f0218e7063712228",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "815996681434a6e36e38da5c8d18e513650b1a1c301f8c99f0218e7063712228",
+  "iaWitness": {
+    "identifier": "utopiaofusurers00ches",
+    "url": "https://archive.org/details/utopiaofusurers00ches",
+    "year": 1917,
+    "publisher": "New York: Boni and Liveright, 1917",
+    "ocrSha256": "a876cd9e7929d60f333318c615d8615f3f51ccfa5bb53f100da52ce4573580d4",
+    "titlePageLeaf": null,
+    "printingNote": "New York: Boni and Liveright, 1917. Copyright 1917."
+  },
+  "collation": {
+    "agreement": 0.9746,
+    "agreementHyphensJoined": null,
+    "sourceWords": 32921,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-2134.json"
+  },
+  "sourceNotice": "Produced by Mike Pullen\n\n\n\n\n\n\nUTOPIA OF USURERS AND OTHER ESSAYS\n\nBy Gilbert Keith Chesterton\n\n\n\n\nCONTENTS\n\n     A Song of Swords\n\n     Utopia of Usurers\n      I. Art and Advertisement\n      II. Letters and the New Laureates\n      III. Unbusinesslike Business\n      IV. The War on Holidays\n      V. The Church of the Servile State\n      VI. Science and the Eugenists\n      VII. The Evolution of the Prison\n      VIII. The Lash for Labour\n      IX. The Mask of Socialism\n\n\n     The Escape\n     The New Raid\n     The New Name\n     A Workman’s History of England\n     The French Revolution and the Irish\n     Liberalism: A Sample\n     The Fatigue of Fleet Street\n     The Amnesty for Aggression\n     Revive the Court Jester\n     The Art of Missing the Point\n     The Servile State Again\n     The Empire of the Ignorant\n     The Symbolism of Krupp\n     The Tower of Bebel\n     A Real Danger\n     The Dregs of Puritanism\n     The Tyranny of Bad Journalism\n     The Poetry of the Revolution\n\n\n\n\n\nA SONG OF SWORDS\n\n  “A drove of cattle came into a village called Swords;\n  and was stopped by the rioters.”--Daily Paper.\n\n  In the place called Swords on the Irish road\n  It is told for a new renown\n  How we held the horns of the cattle, and how\n  We will hold the horns of the devils now\n  Ere the lord of hell with the horn on his brow\n  Is crowned in Dublin town.\n\n  Light in the East and light in the West,\n  And light on the cruel lords,\n  On the souls that suddenly all men knew,\n  And the green flag f",
+  "removedFromBody": [],
+  "sha256": "4af896140bc009063d7661c971ca33b14d9528c10af7b83d603f48b2b6452f53",
+  "bytes": 184608,
+  "checked": "2026-12-20"
+}

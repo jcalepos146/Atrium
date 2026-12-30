@@ -1,0 +1,39 @@
+{
+  "id": "pg-2015-r2",
+  "kind": "public-domain-text",
+  "title": "A Miscellany of Men",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1912",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/cu31924013462894",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-2015-r2",
+  "derivedFrom": {
+    "edition": "pg-2015",
+    "text": "data/texts/pg-2015.txt",
+    "sha256": "0eefdc9c4c8e2552d49dcf5f92754c069e36bf549f861d7b451f00cf88f61023",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "0eefdc9c4c8e2552d49dcf5f92754c069e36bf549f861d7b451f00cf88f61023",
+  "iaWitness": {
+    "identifier": "cu31924013462894",
+    "url": "https://archive.org/details/cu31924013462894",
+    "year": 1912,
+    "publisher": "New York: Dodd, Mead and Company, 1912",
+    "ocrSha256": "180ae05d1106cc289162d71277b171a36549993e276f3d2742e9e183d9135d0a",
+    "titlePageLeaf": null,
+    "printingNote": "New York: Dodd, Mead and Company, 1912. Copyright 1912."
+  },
+  "collation": {
+    "agreement": 0.9814,
+    "agreementHyphensJoined": null,
+    "sourceWords": 52914,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-2015.json"
+  },
+  "sourceNotice": "A MISCELLANY OF MEN\n\nBy G. K. Chesterton\n\n\n\nContents\n\n     THE SUFFRAGIST\n\n     THE POET AND THE CHEESE\n\n     THE THING\n\n     THE MAN WHO THINKS BACKWARDS\n\n     THE NAMELESS MAN\n\n     THE GARDENER AND THE GUINEA\n\n     THE VOTER AND THE TWO VOICES\n\n     THE MAD OFFICIAL\n\n     THE ENCHANTED MAN\n\n     THE SUN WORSHIPPER\n\n     THE WRONG INCENDIARY\n\n     THE FREE MAN\n\n     THE HYPOTHETICAL HOUSEHOLDER\n\n     THE PRIEST OF SPRING\n\n     THE REAL JOURNALIST\n\n     THE SENTIMENTAL SCOT\n\n     THE SECTARIAN OF SOCIETY\n\n     THE FOOL\n\n     THE CONSCRIPT AND THE CRISIS\n\n     THE MISER AND HIS FRIENDS\n\n     THE MYSTAGOGUE\n\n     THE RED REACTIONARY\n\n     THE SEPARATIST AND SACRED THINGS\n\n     THE MUMMER\n\n     THE ARISTOCRATIC 'ARRY\n\n     THE NEW THEOLOGIAN\n\n     THE ROMANTIC IN THE RAIN\n\n     THE FALSE PHOTOGRAPHER\n\n     THE SULTAN\n\n     THE ARCHITECT OF SPEARS\n\n     THE MAN ON TOP\n\n     THE OTHER KIND OF MAN\n\n     THE MEDIÆVAL VILLAIN\n\n     THE DIVINE DETECTIVE\n\n     THE ELF OF JAPAN\n\n     THE CHARTERED LIBERTINE\n\n     THE CONTENTED MAN\n\n     THE ANGRY AUTHOR: HIS FAREWELL\n\n\n\n\nTHE SUFFRAGIST\n\nRightly or wrongly, it is certain that a man both liberal and chivalric,\ncan and very often does feel a dis-ease and distrust touching\nthose political women we call Suffragettes. Like most other popular\nsentiments, it is generally wrongly stated even when it is rightly felt.\nOne part of it can be put most shortly thus: that when a woman puts up\nher fists to a man she is putting herself in the only postu",
+  "removedFromBody": [],
+  "sha256": "f3db4df70ecbe4aa1775956df82040f7f365a79596337d3bb81c5e6bb339e427",
+  "bytes": 294051,
+  "checked": "2026-12-20"
+}
