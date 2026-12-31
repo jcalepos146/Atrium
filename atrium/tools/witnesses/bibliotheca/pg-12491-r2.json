@@ -1,0 +1,39 @@
+{
+  "id": "pg-12491-r2",
+  "kind": "public-domain-text",
+  "title": "Twelve Types",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1902",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/twelvetypes00chesuoft",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-12491-r2",
+  "derivedFrom": {
+    "edition": "pg-12491",
+    "text": "data/texts/pg-12491.txt",
+    "sha256": "85f2279bba271ef88eb6cc10dbb65a291fa90ec7b2a7eaf73f640bc61cd5cd52",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "85f2279bba271ef88eb6cc10dbb65a291fa90ec7b2a7eaf73f640bc61cd5cd52",
+  "iaWitness": {
+    "identifier": "twelvetypes00chesuoft",
+    "url": "https://archive.org/details/twelvetypes00chesuoft",
+    "year": 1902,
+    "publisher": "London: Arthur L. Humphreys, 1902",
+    "ocrSha256": "edd2c730548846c2deea44bb7c3dd3b8803ac728f61e1c07bf6563dfa7dd3d98",
+    "titlePageLeaf": null,
+    "printingNote": "London: Arthur L. Humphreys, 1902."
+  },
+  "collation": {
+    "agreement": 0.9849,
+    "agreementHyphensJoined": null,
+    "sourceWords": 26414,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-12491.json"
+  },
+  "sourceNotice": "TWELVE TYPES\n\nBY G.K. CHESTERTON\n\nLONDON\nARTHUR L. HUMPHREYS\n1902\n\n\nNOTE\n\nThese papers, with certain alterations and additions, are reprinted with\nthe kind permission of the Editors of _The Daily News_ and _The Speaker_.\n\nG.K.C.\nKENSINGTON.\n\n\n\n\nCONTENTS\n\n\nCHARLOTTE BRONTË\nWILLIAM MORRIS AND HIS SCHOOL\nTHE OPTIMISM OF BYRON\nPOPE AND THE ART OF SATIRE\nFRANCIS\nROSTAND\nCHARLES II\nSTEVENSON\nTHOMAS CARLYLE\nTOLSTOY AND THE CULT OF SIMPLICITY\nSAVONAROLA\nTHE POSITION OF SIR WALTER SCOTT\n\n\n\n\nCHARLOTTE BRONTË\n\n\nObjection is often raised against realistic biography because it reveals\nso much that is important and even sacred about a man's life. The real\nobjection to it will rather be found in the fact that it reveals about a\nman the precise points which are unimportant. It reveals and asserts and\ninsists on exactly those things in a man's life of which the man himself\nis wholly unconscious; his exact class in society, the circumstances of\nhis ancestry, the place of his present location. These are things which\ndo not, properly speaking, ever arise before the human vision. They do\nnot occur to a man's mind; it may be said, with almost equal truth, that\nthey do not occur in a man's life. A man no more thinks about himself as\nthe inhabitant of the third house in a row of Brixton villas than he\nthinks about himself as a strange animal with two legs. What a man's\nname was, what his income was, whom he married, where he lived, these\nare not sanctities; they are irrelevancies.\n\nA very strong cas",
+  "removedFromBody": [],
+  "sha256": "e5d54bb05c1d053f621efd79ea52059a7cf761dabab9eb87f111a0b81645fb06",
+  "bytes": 150339,
+  "checked": "2026-12-20"
+}

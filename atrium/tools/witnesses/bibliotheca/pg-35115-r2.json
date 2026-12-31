@@ -1,0 +1,42 @@
+{
+  "id": "pg-35115-r2",
+  "kind": "public-domain-text",
+  "title": "Wine, Water, and Song",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1915",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/winewatersong00chesiala",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-35115-r2",
+  "derivedFrom": {
+    "edition": "pg-35115",
+    "text": "data/texts/pg-35115.txt",
+    "sha256": "b28e70a31ee8551950696ea20e3d565367ace5de5d2b041e9e4684398e92c8bb",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "b28e70a31ee8551950696ea20e3d565367ace5de5d2b041e9e4684398e92c8bb",
+  "iaWitness": {
+    "identifier": "winewatersong00chesiala",
+    "url": "https://archive.org/details/winewatersong00chesiala",
+    "year": 1915,
+    "publisher": "London: Methuen & Co., 1915",
+    "ocrSha256": "a3ba38e86adc15d56789ff51ab7d690626714c3d81fa536183a42df6824f044b",
+    "titlePageLeaf": null,
+    "printingNote": "London: Methuen & Co., 1915. Third edition, August 1915."
+  },
+  "collation": {
+    "agreement": 0.9727,
+    "agreementHyphensJoined": null,
+    "sourceWords": 4032,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-35115.json"
+  },
+  "sourceNotice": "  [ Transcriber's Notes:\n\n    Every effort has been made to replicate this text as faithfully as\n    possible, including inconsistencies in spelling and hyphenation;\n    no changes have been made to the original text.\n\n    Italic text has been marked with _underscores_.\n    Bold italic text has been marked with =equals signs=.\n  ]\n\n\n\n\nWINE, WATER, AND SONG\n\n\n\n\nBY THE SAME AUTHOR\n\n\n  CHARLES DICKENS\n  THE BALLAD OF THE WHITE HORSE\n  THE FLYING INN\n  ALL THINGS CONSIDERED\n  TREMENDOUS TRIFLES\n  ALARMS AND DISCURSIONS\n  A MISCELLANY OF MEN\n\n\n\n\n  WINE, WATER\n  AND SONG\n\n  BY\n  G. K. CHESTERTON\n\n\n  THIRD EDITION\n\n\n  METHUEN & CO. LTD.\n  36 ESSEX STREET W.C.\n  LONDON\n\n\n\n\n  First Published      August  6th 1915\n  Second Edition       August 10th 1915\n  Third Edition        August 23rd 1915\n\n\n\n\nNOTE\n\n\nThe Songs in this book are taken from \"THE FLYING INN,\" with the\nexception of \"The Good Rich Man\" and \"The Song of the Strange Ascetic,\"\nwhich are here included by kind permission of the editor of =The New\nWitness=, where they originally appeared.\n\n\n\n\nCONTENTS\n\n\n                                     Page\n\n  The Englishman                        9\n\n  Wine and Water                       11\n\n  The Song against Grocers             15\n\n  The Rolling English Road             20\n\n  The Song of Quoodle                  24\n\n  Pioneers, O Pioneers                 27\n\n  The Logical Vegetarian               31\n\n  \"The Saracen's Head\"                 34\n\n  The Good Rich Man                    37\n\n  ",
+  "removedFromBody": [
+    "Produced by Jana Srna, Bryan Ness and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.)",
+    "End of Project Gutenberg's Wine, Water, and Song, by Gilbert Keith Chesterton"
+  ],
+  "sha256": "519573edc82a81e0bbd97ce50dc02d7958f6943a1797be144f4746193b6e5ca7",
+  "bytes": 23206,
+  "checked": "2026-12-20"
+}
