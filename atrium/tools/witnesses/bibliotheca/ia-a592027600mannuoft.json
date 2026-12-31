@@ -1,0 +1,837 @@
+{
+  "id": "ia-a592027600mannuoft",
+  "kind": "ocr-transcription",
+  "title": "THE TRUE STORY OF THE VATICAN COUNCIL",
+  "author": "Henry Edward Manning",
+  "rights": "Public domain in the USA. First published 1877; the scanned printing is of 1877.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "a592027600mannuoft",
+      "url": "https://archive.org/details/a592027600mannuoft",
+      "year": 1877,
+      "publisher": "Henry S. King & Co., London",
+      "ocr": "a592027600mannuoft_djvu.xml",
+      "ocrSha256": "ec80c96cfb43ed4ce3b1fa57dc2fd07d5275d7d977c82cc8a138bd90913e85c1",
+      "leaves": [
+        8,
+        217
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6053,
+          "tesseract": 59
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 8 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (59 of 6112 lines). Title page checked on the scan: by Henry Edward, Cardinal Archbishop of Westminster. Footnotes are left out, cut by page position and checked by eye on sample pages.",
+  "words": 51116,
+  "unknownWords": 179,
+  "readRate": 0.9965,
+  "flaggedBlocks": 93,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "Polten."
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "Hohenlohe.—"
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "Fessler.",
+        "Reisach."
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "Schema"
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "Strossmayer."
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "Cecconi,",
+        "Ecumenico",
+        "Vaticano",
+        "Toscana,"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "duplicities,"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Patrizi,",
+        "Reisach,",
+        "Panebianco,",
+        "Bizzarri,",
+        "Caterini."
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "Giannelli,"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "docens"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "Eugubium."
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "solemnitate"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "catechismus",
+        "catechismus",
+        "parochos."
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "eirfawffos",
+        "Espen,",
+        "Hontheim",
+        "supremacies"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "Ricasoli"
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "mandatory,",
+        "diffusa"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "subtil"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "Kalocsa,",
+        "Franchi),",
+        "Haynald,",
+        "Kalocsa."
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "Qth",
+        "Hohenlohe,",
+        "Hohenlohe",
+        "Hohenlohe",
+        "Hohenlohe",
+        "Olozaga,"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "Barnabite,"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "admissibility",
+        "cecumenicity",
+        "distinguit,",
+        "distinguere"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "schemata,"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "schemata",
+        "schemata"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "schemata"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "schemata"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "schema,"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "schema"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "schema"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "schema"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "Schema"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "Schema"
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "Schema"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "Schema"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "Schema"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "Schema"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "schema",
+        "commissionis",
+        "postulationem",
+        "propositionem"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "schemata."
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "Polten,",
+        "Fessler,",
+        "Polten",
+        "Fessler"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "Reisach,",
+        "Reisach"
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "Patrizi,",
+        "Barili,",
+        "Corsi,",
+        "Riario",
+        "Rauscher,",
+        "Bonnechose,",
+        "Moreno,"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "Calvi",
+        "Jaen",
+        "Bilio"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "Clifton."
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "schema,",
+        "schema",
+        "schema"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "schema",
+        "schema"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "schema"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "schema"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "schema"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "schemata"
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "schema",
+        "schema."
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "Schema",
+        "schemata,"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "schema."
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "schemata"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "utilities"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "tacet,"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "clandestinity."
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "Geissel,"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "Schwarzenberg",
+        "Kalocza,"
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "schema,"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "schema"
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "subtil",
+        "Wolff,"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "obligat."
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "schema",
+        "schema"
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "schema"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "schema"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "Conrile,",
+        "dernttre",
+        "heure",
+        "Concile,"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "scrutators"
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "Schema"
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "Baldacchino"
+      ]
+    },
+    {
+      "block": 341,
+      "words": [
+        "schema",
+        "schemata,",
+        "schemata",
+        "Hohenlohe,"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "Daru,"
+      ]
+    },
+    {
+      "block": 344,
+      "words": [
+        "Pomponio"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "sdiemata",
+        "schema",
+        "schema"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "Pomponio",
+        "Pomponio",
+        "Pomponio",
+        "Pomponio",
+        "Schwarzenberg"
+      ]
+    },
+    {
+      "block": 350,
+      "words": [
+        "Pomponio"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "Pomponio"
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "Pomponio"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "Strossmayer,",
+        "apostrophise",
+        "Strossmayer"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "Infallibilitate",
+        "Magisterio"
+      ]
+    },
+    {
+      "block": 373,
+      "words": [
+        "truncating"
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "CEcumenical"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "charisma",
+        "charisma",
+        "charisma"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "irreformable"
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "interpretari."
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "Ultramontane"
+      ]
+    },
+    {
+      "block": 393,
+      "words": [
+        "discens",
+        "docens,"
+      ]
+    },
+    {
+      "block": 394,
+      "words": [
+        "schema",
+        "schema",
+        "schema",
+        "schema",
+        "schema",
+        "schema",
+        "schema",
+        "schema"
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "schema"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "schema"
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "Tenterden"
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "Lasker",
+        "Chiesa",
+        "nello",
+        "Penale."
+      ]
+    },
+    {
+      "block": 404,
+      "words": [
+        "teneam",
+        "mutantem",
+        "Protea",
+        "nodo?"
+      ]
+    },
+    {
+      "block": 406,
+      "words": [
+        "subtil",
+        "Friedbergh",
+        "Pomponio"
+      ]
+    },
+    {
+      "block": 412,
+      "words": [
+        "rescriptus",
+        "commenta",
+        "delet",
+        "Caelum",
+        "praeteribunt.\""
+      ]
+    }
+  ],
+  "corrections": 4,
+  "correctionList": [
+    {
+      "ocr": "ehanges",
+      "reading": "changes"
+    },
+    {
+      "ocr": "Secretaiy",
+      "reading": "Secretary"
+    },
+    {
+      "ocr": "ancl",
+      "reading": "and"
+    },
+    {
+      "ocr": "Nicza",
+      "reading": "Nicæa"
+    }
+  ],
+  "text": "data/texts/ia-a592027600mannuoft.txt",
+  "sha256": "3140bf3962f93ea21da1943e7a378c43b81fd792425e1153ea213ed63000e9fa",
+  "checked": "2026-12-21",
+  "handFixes": [
+    {
+      "leaf": 11,
+      "page": null,
+      "ocr": "Cardinal Presidents. — Fourth Public Session, July i8th. —",
+      "reading": "Cardinal Presidents. — Fourth Public Session, July 18th. —"
+    },
+    {
+      "leaf": 132,
+      "page": null,
+      "ocr": "sent in petitions of th^ir own to the same effect.",
+      "reading": "sent in petitions of their own to the same effect."
+    },
+    {
+      "leaf": 132,
+      "page": null,
+      "ocr": "^defining matters of faith and morals, cannot err.'",
+      "reading": "defining matters of faith and morals, cannot err.'"
+    },
+    {
+      "leaf": 147,
+      "page": null,
+      "ocr": "scJiema consisted of an introduction and four chapters,",
+      "reading": "schema consisted of an introduction and four chapters,"
+    },
+    {
+      "leaf": 172,
+      "page": null,
+      "ocr": "Review^ which, with a candour that stands alone, inserted in its first",
+      "reading": "Review, which, with a candour that stands alone, inserted in its first"
+    },
+    {
+      "leaf": 179,
+      "page": null,
+      "ocr": "by its judgment.!}: Finally, the Council of Florence defined :§",
+      "reading": "by its judgment.‡ Finally, the Council of Florence defined:§"
+    },
+    {
+      "leaf": 202,
+      "page": null,
+      "ocr": "the first scJiema on Catholic faith had been set aside,",
+      "reading": "the first schema on Catholic faith had been set aside,"
+    },
+    {
+      "leaf": 107,
+      "page": null,
+      "ocr": "discussion^",
+      "reading": "discussions"
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 51116,
+    "unknown": 179,
+    "readRate": 0.9965,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6053,
+      "tesseract": 59
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 36
+      },
+      "completeness": {
+        "ocr2Words": 53135,
+        "shortLeaves": [],
+        "leavesLostText": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 51116,
+        "unread": 179,
+        "readRate": 0.9965
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 51095,
+        "unread": 177,
+        "readByList": 0,
+        "readRate": 0.9965
+      },
+      "fr": {
+        "name": "French",
+        "words": 11,
+        "unread": 2,
+        "readByList": 0,
+        "readRate": 0.8182
+      },
+      "la": {
+        "name": "Latin",
+        "words": 10,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      8,
+      217
+    ],
+    "omitted": [],
+    "handFixes": 8,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-21"
+  },
+  "note": "title page checked on the scan (leaf 6): Henry S. King & Co., London, 1877, by Henry Edward, Cardinal Archbishop of Westminster; publisher advertisements from leaf 218 are left out; footnotes are left out, cut by page position (found from type size and note marks, checked by eye on sample pages)",
+  "printing": "Henry S. King & Co., London, 1877"
+}

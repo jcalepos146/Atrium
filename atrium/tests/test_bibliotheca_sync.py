@@ -36,8 +36,8 @@ class BibliothecaSync(unittest.TestCase):
         nworks = len(self.doc['works'])
         apply(ROOT, self.stage, self.doc)
         after = {e['id']: e for w in self.doc['works'] for e in w['editions']}
-        self.assertEqual(len(self.doc['works']), nworks + 138)
-        self.assertEqual(len(after), len(before) + 321)
+        self.assertEqual(len(self.doc['works']), nworks + 146)
+        self.assertEqual(len(after), len(before) + 332)
         self.assertEqual({k: after[k] for k in before}, before)
         self.assertEqual(sum(e['language'] == 'Latin' for k,e in after.items() if k not in before),75)
         self.assertEqual(len(self.manifest['heldSameId']),7)
@@ -60,6 +60,26 @@ class BibliothecaSync(unittest.TestCase):
         for eid in batch['held']:
             self.assertEqual(deferred[eid]['status'], 'held')
             self.assertNotIn('bc:edition/' + eid, after)
+        ocr = self.manifest['deferredBatches'][1]
+        self.assertEqual(ocr['revision'], batch['revision'])
+        self.assertEqual(len(set(ocr['addedInBatch'])), 11)
+        self.assertEqual(ocr['held'], ['ia-cu31924029359332-vatican-i-english'])
+        self.assertEqual(deferred[ocr['held'][0]]['status'], 'held')
+        self.assertNotIn('bc:edition/' + ocr['held'][0], after)
+        self.assertFalse(set(ocr['addedInBatch']) & set(batch['addedInBatch']))
+        for eid in ocr['addedInBatch']:
+            key = 'bc:edition/' + eid
+            self.assertEqual(deferred[eid]['status'], 'staged')
+            self.assertNotIn(key, before)
+            witness = ROOT / 'atrium/tools/witnesses/bibliotheca' / (eid + '.json')
+            record = json.loads(witness.read_bytes())
+            self.assertEqual(record['kind'], 'ocr-transcription')
+            self.assertEqual(after[key]['source'], record['volumes'][0]['url'])
+            self.assertEqual(after[key]['text']['sha256'], record['sha256'])
+        for original in ('ia-thingwhyiamcatho00ches-0-r2', 'ia-resurrectionofro0000gilb-r2',
+                         'ia-thespiritualcombat-nb'):
+            key = 'bc:edition/' + original
+            self.assertNotEqual(after[key]['text']['sha256'], after[key + '-ocr2']['text']['sha256'])
         evidence_revisions = {i['evidence']['revision'] for r in self.manifest['works'] for i in r['editions']}
         self.assertIn(self.manifest['review']['evidenceHead'], evidence_revisions)
         self.assertTrue(all(re.fullmatch(r'[0-9a-f]{40}', revision) for revision in evidence_revisions))
