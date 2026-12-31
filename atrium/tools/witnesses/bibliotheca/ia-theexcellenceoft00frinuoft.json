@@ -1,0 +1,175 @@
+{
+  "id": "ia-theexcellenceoft00frinuoft",
+  "kind": "ocr-transcription",
+  "title": "The Excellence of the Rosary",
+  "author": "M. J. Frings",
+  "rights": "Public domain in the USA. First published 1912; the scanned printing is of 1912.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "theexcellenceoft00frinuoft",
+      "url": "https://archive.org/details/theexcellenceoft00frinuoft",
+      "year": 1912,
+      "publisher": "New York : Joseph F. Wagner",
+      "ocr": "theexcellenceoft00frinuoft_djvu.xml",
+      "ocrSha256": "d6d475ed02104d1c16db4146d7486b7990931c916c6c30f824cdffc62c16ab01",
+      "leaves": [
+        0,
+        91
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2157,
+          "tesseract": 10
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (10 of 2167 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 22570,
+  "unknownWords": 10,
+  "readRate": 0.9996,
+  "flaggedBlocks": 7,
+  "flagged": [
+    {
+      "block": 54,
+      "words": [
+        "rosebud",
+        "rosebud",
+        "rosebud"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "Calarunga",
+        "berated"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Raimond"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "dissention"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "Hofbauer"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "Nissa"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "willpower"
+      ]
+    }
+  ],
+  "corrections": 1,
+  "correctionList": [
+    {
+      "ocr": "tive",
+      "reading": "five"
+    }
+  ],
+  "text": "data/texts/ia-theexcellenceoft00frinuoft.txt",
+  "sha256": "5701a79dd2b7f50c3c897100a1ea1a53dd31a4d3df61111d5b84aa718c594f34",
+  "checked": "2026-12-30",
+  "readGate": {
+    "gate": 0.995,
+    "words": 22570,
+    "unknown": 10,
+    "readRate": 0.9996,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2157,
+      "tesseract": 10
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 116
+      },
+      "completeness": {
+        "ocr2Words": 22653,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          5
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 22727,
+        "ratio": 1.0033,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 22727,
+        "unread": 18,
+        "readRate": 0.9992
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 22727,
+        "unread": 18,
+        "readByList": 0,
+        "readRate": 0.9992
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      91
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-30"
+  },
+  "note": "backlog bl-E147: New York: Joseph F. Wagner, 1912; confirm on the title page",
+  "pageCheck": {
+    "checked": "2026-12-28",
+    "ledger": "docs/research/page-corrections-2026-12-29/ia-theexcellenceoft00frinuoft.ledger.csv",
+    "notes": "docs/research/page-corrections-2026-12-29/ia-theexcellenceoft00frinuoft.notes.md"
+  }
+}

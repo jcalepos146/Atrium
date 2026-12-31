@@ -36,8 +36,8 @@ class BibliothecaSync(unittest.TestCase):
         nworks = len(self.doc['works'])
         apply(ROOT, self.stage, self.doc)
         after = {e['id']: e for w in self.doc['works'] for e in w['editions']}
-        self.assertEqual(len(self.doc['works']), nworks + 130)
-        self.assertEqual(len(after), len(before) + 302)
+        self.assertEqual(len(self.doc['works']), nworks + 132)
+        self.assertEqual(len(after), len(before) + 306)
         self.assertEqual({k: after[k] for k in before}, before)
         self.assertEqual(sum(e['language'] == 'Latin' for k,e in after.items() if k not in before),74)
         self.assertEqual(len(self.manifest['heldSameId']),7)
@@ -78,6 +78,25 @@ class BibliothecaSync(unittest.TestCase):
             self.assertIn('bc:edition/' + eid, after)
         for eid in pending['heldAdditions']:
             self.assertNotIn('bc:edition/' + eid, after)
+        delta = self.manifest['pendingIncrements'][0]
+        self.assertEqual(delta['base'], pending['head'])
+        self.assertFalse(delta['complete'])
+        self.assertEqual(len(delta['removedEditions']), 13)
+        self.assertEqual(len(delta['metadataOnlyEditionChanges']), 5)
+        self.assertEqual(len(delta['heldAdditions']), 5)
+        self.assertEqual(set(delta['addedInBatch']), {
+            'ia-generallyspeakin00ches-r2-ocr2-r2',
+            'ia-explanationofbal00kink-r3',
+            'ia-theexcellenceoft00frinuoft',
+            'ia-sacramentoffrien00schuuoft',
+        })
+        for eid in delta['addedInBatch']:
+            self.assertNotIn('bc:edition/' + eid, before)
+            self.assertIn('bc:edition/' + eid, after)
+        for eid in delta['heldAdditions']:
+            self.assertNotIn('bc:edition/' + eid, after)
+        for eid in delta['removedEditions']:
+            self.assertIn('bc:edition/' + eid, after)
         status=json.loads((self.stage/'data/status.json').read_bytes())
         self.assertEqual(status['metrics']['hostedEditions'],sum(x['rights']['hosting']=='hosted' for x in after.values()))
         self.assertEqual(status['metrics']['works'],len(self.doc['works']))
