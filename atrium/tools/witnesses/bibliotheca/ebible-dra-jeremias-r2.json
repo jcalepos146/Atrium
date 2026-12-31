@@ -1,0 +1,637 @@
+{
+  "id": "ebible-dra-jeremias-r2",
+  "kind": "public-domain-text",
+  "title": "The Prophecy of Jeremias (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/JER01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Book of\nJeremiah\n\nJeremiah 1\n\n1 The words of Jeremias the son of Helcias, of the priests that were in Anathoth, in the land of Benjamin.\n\n2 The word of the Lord which came to him in the days of Josias the son of Amon king of Juda, in the thirteenth year of his reign.\n\n3 And which came to him in the days of Joakim the son of Josias king of Juda, unto the end of the eleventh year of Sedecias the son of Josias king of Juda, even unto the carrying away of Jerusalem captive, in the fifth month.\n\n4 And the word of the Lord came to me, saying:\n\n5 Before I formed thee in the bowels of thy mother, I knew thee: and before thou camest forth out of the womb, I sanctified thee, and made thee a prophet unto the nations.\n\n6 And I said: Ah, ah, ah, Lord God: behold, I cannot speak, for I am a child.\n\n7 And the Lord said to me: Say not: I am a child: for thou shalt go to all that I shall send thee: and whatsoever I shall command thee, thou shalt speak.\n\n8 Be not afraid at their presence: for I am with thee to deliver thee, saith the Lord.\n\n9 And the Lord put forth his hand, and touched my mouth: and the Lord said to me: Behold I have given my words in thy mouth:\n\n10 Lo, I have set thee this day over the nations, and over the kingdoms, to root up, and pull down, and to waste, and to destroy, and to build, and to plant.\n\n11 And the word of the Lord came to me, saying: What seest thou, Jeremias? And I said: I see a rod watching.\n\n12 And the Lord said to me: Thou hast seen well: for I will wa",
+  "sourceFileSha256": "f0f3b4399ae4ee24a9310e1ef7473cc22377801af98afc175674654bf6851ef9",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/JER01.htm",
+      "sha256": "613ecd1f9a40f39a167bb38497e2f20f2fd55ef7cb04e625337beeb706b505e7",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER02.htm",
+      "sha256": "99ce92124141124505d249c876e5d70cd777327d230a9ae53ada4ee95051ba12",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER03.htm",
+      "sha256": "75e8881d5983a426f2b2d40972a72cd280c17031db52ba771c6d48640f9ec477",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER04.htm",
+      "sha256": "7818f73b01446cac4cf1e4324f8ef1b2596aa61e264de6dcc8660466c42d8ecb",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER05.htm",
+      "sha256": "722062e58242c211a1dfec1c22efa41d1a4f9a7e090c8c160c95d7dbdb38b22c",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER06.htm",
+      "sha256": "56516dc90caf80c968a6418a893bfde8ebd0bacd625d49a3d754ddfce8b49ba8",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER07.htm",
+      "sha256": "73deb92ac33bff1fa7fe99aa424309de0469cfadda59303044745f17b0073e4f",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER08.htm",
+      "sha256": "be90f45add5600234152cf207ebefb856b33d62fcdbb91d07c34d5b8a171be88",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER09.htm",
+      "sha256": "e74c4a270cef7fc464f5cc3eebdf59d8b105e51fb409a7d1464282d196ef4a18",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER10.htm",
+      "sha256": "9062976aba4dfc6c7a8759c04ff58c54fcc592c0fee69f96fab2d6d610fa7dcf",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER11.htm",
+      "sha256": "47d77d1670ccfea56bdaaf0fb69924d93522497bb9e4779d987e1ee84e752a21",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER12.htm",
+      "sha256": "ab961959000884b9460ea990b7f3ed0a595014b2cb731168501c20c48e5d040a",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER13.htm",
+      "sha256": "fde0e95aff476297b15fc65940637437ab7c15d15afcb3c100738296b31e7960",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER14.htm",
+      "sha256": "50d4576ce68964b1b0c0243548e9fca78b136fe26d58c17d06d5f8e38759b1e9",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER15.htm",
+      "sha256": "508b785e951df4ebb0f90b53c2f66488dae3565c24166782d08d3c8794176d49",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER16.htm",
+      "sha256": "2884f29c7e647d90756a95c3cf63ed283edcea92634ecdc8cf9f282a5476a5a0",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/16.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER17.htm",
+      "sha256": "41443a1ca251a1ef4e06e696b1615393464ad4390fd956925ad89d4b3cb92c46",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/17.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER18.htm",
+      "sha256": "4ad8a6fe411a1f2ec811cff6381185632166102460ded8ec513b25a37f7f2556",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/18.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER19.htm",
+      "sha256": "111d3742cfd01828612374ce24d14e540e1db0475f45d68935359d9cf60def8f",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/19.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER20.htm",
+      "sha256": "910f176f1b61081ab90f5687f39437ee2410a1e91906fed245de357fd8ad50a0",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/20.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER21.htm",
+      "sha256": "b8049c1ccd3be98c54d16fb7773557eecc575f1812a8a095274392c7c0b64cae",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/21.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER22.htm",
+      "sha256": "49f6363204eaccea704f011d1714ee4260b82405736450952dd4d2b3a279c8c9",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/22.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER23.htm",
+      "sha256": "2b4495890b640924ad4e9b94a97e4e223e0885dabc210074a61358bd9ba03093",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/23.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER24.htm",
+      "sha256": "899878b8d4a3e3791085bd47e442b0ba27115830f6b95a1a0ca144ee1a1956c0",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/24.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER25.htm",
+      "sha256": "9b219957b529571a7a1b94f53bc72fbda9e435732f79da8ec009275800df2c66",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/25.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER26.htm",
+      "sha256": "4c59fb73f9eafd504ad80581b89580b44a968606558d1e3e8e4a4cc92c44e8cd",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/26.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER27.htm",
+      "sha256": "889b8ea98a13f0a41bb9caeb61639fc4a85fa739e89bafb7fb44df06b2aa7620",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/27.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER28.htm",
+      "sha256": "8fad9a3a2e326fe1d64bc5889455056b090ae62c70c55a23aa2bc33b0557f2a7",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/28.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER29.htm",
+      "sha256": "3daa7ca677e09a16bb1db1231d1f57a03abeef4104aaeb71616f5f456fbec91b",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/29.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER30.htm",
+      "sha256": "cb2a819ca91d5515cfc0bd36715e6c8c9304abacaba51887cc9434581e788c84",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/30.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER31.htm",
+      "sha256": "2cea43c121e3ce3384dcd3aeaa6091f7be5b9c0a84afca997f8ba800f9d70a56",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/31.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER32.htm",
+      "sha256": "43ca785493ccd0f20c31a93923f222af5d0bb5c185983f5e77886290abb7770a",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/32.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER33.htm",
+      "sha256": "c6e80ac75686fcf8c109693a4f1b35bea6efa621b3ea63348f9c9927aba90801",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/33.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER34.htm",
+      "sha256": "b66a1ca0ac629019336f5ac073db06673ce60779284c4472b2127ff64df0a883",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/34.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER35.htm",
+      "sha256": "2ab7a61aa7c587882ed83f60d246b0a7863664e96f0c6aa33bc0a955e6f8ce76",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/35.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER36.htm",
+      "sha256": "894f3baef3737c22088cb3532990979b2cd1abcbdccabf9668248cb2cf0fb972",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/36.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER37.htm",
+      "sha256": "20d193e76715411cf57fb5d1caadb5d74abdb08c53482bbbb4bf08c82ed8e64f",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/37.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER38.htm",
+      "sha256": "04389b6c06749e0a7d9b32dde580bbdddb0fb79ba103192d8e6e8cda84e9dc1a",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/38.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER39.htm",
+      "sha256": "a16582b851a340bfc59d77e2903cbfe5d4fd4b1206e0e9aed0ede2bf231d9ed0",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/39.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER40.htm",
+      "sha256": "e6ecbea850fe65ec864843683d945b7310b73ec42596656738321ace35d0e36b",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/40.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER41.htm",
+      "sha256": "3b5ba91c8444d877b4ca064a7adf8f50873c3b13b254c4cd568b098ac362e781",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/41.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER42.htm",
+      "sha256": "3bae4928f6aae0926f3b7b5b087f7392c03e80af6be46564c27c90f2bedb80aa",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/42.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER43.htm",
+      "sha256": "ee2e7ad1ed1acdc6bf61c34f76e894eef2a9b1aa30240ca984f4e710c5e7405f",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/43.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER44.htm",
+      "sha256": "55c44f627e0b634a183a830687addfc94e7c1557f33f793d146cfb8ad24d0cea",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/44.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER45.htm",
+      "sha256": "353c20f2b79616cd3df3f89c268d59dc37f969d1996a7d943ff111087007ea77",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/45.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER46.htm",
+      "sha256": "1d2f93d4eb6af7fadc1cc44d9707083866992b504ed6161c18d4ccfc78f8bbd1",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/46.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER47.htm",
+      "sha256": "5628079fbf1bbee0efbb89c0b7cdd96b426bec747f6b3eb6995b81bb90e3ced0",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/47.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER48.htm",
+      "sha256": "1d297eed51c516ff05dd941ed84502c9643d4a655a2e4d9d8da20215d9b8ba52",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/48.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER49.htm",
+      "sha256": "fea8178011ce2d1eb7b1d11e647dc64ac53d31801fd2becce6307131761810d0",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/49.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER50.htm",
+      "sha256": "a1dc4e4a5d4aebe9fecd7db688ccc0c517452ed5f777b9ab74d4b79b7f1bf5fc",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/50.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER51.htm",
+      "sha256": "f8be96db50d27df71487c3e014fc0d840a7d656cac375945f036cdbd49dc80ca",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/51.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JER52.htm",
+      "sha256": "d1dad03abbf4724355f64f6376342de15e05b80fc471e83943e813ea4a2695a7",
+      "file": "data/sources/html-pages/ebible-dra-jeremias/52.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 43172,
+    "unknown": 82,
+    "readRate": 0.9981,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Abdeel",
+    "Amital",
+    "Anathothite",
+    "Ascenez",
+    "Asur",
+    "Ausitis",
+    "Azecha",
+    "Azur",
+    "Baasa",
+    "Bason",
+    "Bethacarem",
+    "Bethgamul",
+    "Bethmaon",
+    "Buz",
+    "Cedron",
+    "Chaldeass",
+    "Chamaam",
+    "Colias",
+    "Deblathaim",
+    "Elasa",
+    "Emmur",
+    "Ephree",
+    "Evilmerodach",
+    "Ezriel",
+    "Gareb",
+    "Gedelias",
+    "Goatha",
+    "Habsanias",
+    "Hanan",
+    "Helon",
+    "Jegedelias",
+    "Jeremiel",
+    "Joiada",
+    "Kesebon",
+    "Maachati",
+    "Menni",
+    "Mephaath",
+    "Morasthi",
+    "Nabusezban",
+    "Nechao",
+    "Netophathi",
+    "Oodolias",
+    "Ophaz",
+    "Ophi",
+    "Saphatias",
+    "Sareas",
+    "Sarsachim",
+    "Semegarnabu",
+    "Serezer",
+    "Sesac",
+    "Sesach",
+    "Taphnes",
+    "Taphsar",
+    "Thanehumeth",
+    "accoding",
+    "another’s",
+    "astonishent",
+    "borith",
+    "chapiter",
+    "comparest",
+    "contenance",
+    "corruptest",
+    "deckest",
+    "endeavourest",
+    "fanners",
+    "followedst",
+    "furbish",
+    "gloriest",
+    "homeborn",
+    "man’s",
+    "neighbor’s",
+    "opress",
+    "paintest",
+    "properity",
+    "raveth",
+    "secretary’s",
+    "shewedst",
+    "son’s",
+    "stibic",
+    "tamaric",
+    "triest",
+    "weakeneth"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "PROPHECY OF JEREMIAS.",
+      "to": "LAMENTATIONS OF JEREMIAS.",
+      "words": 49383,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    },
+    "printingNote": "Title page read on the home PC, 2026-12-20: Benziger Brothers, New York, Cincinnati, and Chicago; Dublin: M. H. Gill & Son; Denvir approbation; no year printed. 1899 is the archive.org catalogue date only."
+  },
+  "collation": {
+    "sourceWords": 44587,
+    "scanWords": 49383,
+    "matchedWords": 43151,
+    "agreement": 0.9678,
+    "sampleDifferences": [
+      {
+        "source": "the book of jeremiah jeremiah",
+        "scan": "city in the tribe of benjamin and"
+      },
+      {
+        "source": "the son of helcias of the priests",
+        "scan": "the son of hel cias of the priests"
+      },
+      {
+        "source": "that were in anathoth in the land",
+        "scan": "that were in ana thoth in the land"
+      },
+      {
+        "source": "son of amon king of juda in",
+        "scan": "son of amon idng of juda in"
+      },
+      {
+        "source": "the days of joakim the son of josias",
+        "scan": "the days of joakimthe son of josias"
+      },
+      {
+        "source": "and before thou camest forth out of",
+        "scan": "and before thou earnest forth out of"
+      },
+      {
+        "source": "of the womb i sanctified thee and",
+        "scan": "of the womb 1 sanctified thee and"
+      },
+      {
+        "source": "prophet unto the nations 6 and i",
+        "scan": "prophet unto the na tions 6 and i"
+      },
+      {
+        "source": "ah lord god behold i cannot speak for",
+        "scan": "ah lord god be hold 1 cannot speak for"
+      },
+      {
+        "source": "their presence for i am with thee",
+        "scan": "their presence for 1 am with thee"
+      },
+      {
+        "source": "nations and over the kingdoms to root",
+        "scan": "nations and over kingdoms to root"
+      },
+      {
+        "source": "thou jeremias and i said i see",
+        "scan": "thou jeremias and 1 said i see"
+      },
+      {
+        "source": "kingdoms of the north saith the lord",
+        "scan": "kingdoms of the noith saith the lord"
+      },
+      {
+        "source": "will pronounce my judgements against them touching",
+        "scan": "will pronounce my judgments i against them touching"
+      },
+      {
+        "source": "to fear their countenance 18 for behold",
+        "scan": "to fear their counte nance 18 for behold"
+      },
+      {
+        "source": "lord i have remembered thee pitying thy",
+        "scan": "lord i have remem bered thee pitying thy"
+      },
+      {
+        "source": "have remembered thee pitying thy soul pitying thy youth",
+        "scan": "remem bered thee pitying thy youth"
+      },
+      {
+        "source": "thy espousals when thou followedst me in",
+        "scan": "thy espousals when tnou followedst me in"
+      },
+      {
+        "source": "that devour him offend evils shall come",
+        "scan": "that devour him of fend evils shall come"
+      },
+      {
+        "source": "wherein no man walked nor any man",
+        "scan": "wherein no man walk ed nor any man"
+      },
+      {
+        "source": "the land of carmel to eat the",
+        "scan": "the land of car mel to eat the"
+      },
+      {
+        "source": "yet contend in judgement with you saith",
+        "scan": "yet contend in judg ment with you saith"
+      },
+      {
+        "source": "cedar and consider diligently and see if",
+        "scan": "cedar and consider dili gently and see if"
+      },
+      {
+        "source": "the fountain of living water and have",
+        "scan": "the fountain of liv ing water and have"
+      },
+      {
+        "source": "bondman or a homeborn slave why then",
+        "scan": "bondman or a home born slave why then"
+      },
+      {
+        "source": "of taphnes have deflowered thee even to",
+        "scan": "of taphnes have defloured thee even to"
+      },
+      {
+        "source": "done to thee because thou hast forsaken",
+        "scan": "done to thee be cause thou hast forsaken"
+      },
+      {
+        "source": "thee and thy apostasy shall rebuke thee",
+        "scan": "thee and thy apostacy shall rebuke thee"
+      },
+      {
+        "source": "on every high hill and under every green",
+        "scan": "on every high hilljand under every green"
+      },
+      {
+        "source": "for nothing o strange vineyard 22 though",
+        "scan": "for nothing o strang vineyard 22 though"
+      },
+      {
+        "source": "i am not polluted and i have not",
+        "scan": "i am not pol luted i have not"
+      },
+      {
+        "source": "accustomed to the wilderness in the desire",
+        "scan": "accustomed to the wilder ness in the desire"
+      },
+      {
+        "source": "shall find her 25 keep thy foot",
+        "scan": "shall find her 26 keep thy foot"
+      },
+      {
+        "source": "being bare and thy throat from thirst",
+        "scan": "being bare and thj throat from thirst"
+      },
+      {
+        "source": "with me in judgement you have all",
+        "scan": "with me in judgment t you have all"
+      },
+      {
+        "source": "like a ravaging lion 31 see ye",
+        "scan": "like a ravaging bon 31 see ye"
+      },
+      {
+        "source": "my people said we are revolted we",
+        "scan": "my people said w e are revolted we"
+      },
+      {
+        "source": "a bride her stomacher but my people",
+        "scan": "iv bride her stomaeher but mj people"
+      },
+      {
+        "source": "her stomacher but my people hath forgotten",
+        "scan": "her stomaeher but mj people hath forgotten"
+      },
+      {
+        "source": "love thou who has also taught thy",
+        "scan": "love thou who hast also taught thy"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "bdb2966812d80a7e98fd96e63d1b5f3b82a5097935cb845eeb4e00078275aec3",
+  "bytes": 230466,
+  "checked": "2026-12-24",
+  "text": "data/texts/ebible-dra-jeremias-r2.txt",
+  "correctedFrom": "ebible-dra-jeremias",
+  "typoCorrections": [
+    {
+      "old": "opress",
+      "new": "oppress",
+      "place": "jeremias line 383"
+    },
+    {
+      "old": "Topeth",
+      "new": "Topheth",
+      "place": "jeremias line 433"
+    },
+    {
+      "old": "Topeth",
+      "new": "Topheth",
+      "place": "jeremias line 435"
+    },
+    {
+      "old": "non",
+      "new": "none",
+      "place": "jeremias line 437"
+    },
+    {
+      "old": "accoding",
+      "new": "according",
+      "place": "jeremias line 681"
+    },
+    {
+      "old": "Emmur",
+      "new": "Emmer",
+      "place": "jeremias line 1005"
+    },
+    {
+      "old": "hoses",
+      "new": "hosts",
+      "place": "jeremias line 1463"
+    },
+    {
+      "old": "cam",
+      "new": "came",
+      "place": "jeremias line 1661"
+    },
+    {
+      "old": "thins",
+      "new": "thine",
+      "place": "jeremias line 1661"
+    },
+    {
+      "old": "Codolias",
+      "new": "Godolias",
+      "place": "jeremias line 2069"
+    },
+    {
+      "old": "Chaldeass",
+      "new": "Chaldeans",
+      "place": "jeremias line 2097"
+    },
+    {
+      "old": "Oodolias",
+      "new": "Godolias",
+      "place": "jeremias line 2109"
+    },
+    {
+      "old": "Kesebon",
+      "new": "Hesebon",
+      "place": "jeremias line 2463"
+    },
+    {
+      "old": "rind",
+      "new": "and",
+      "place": "jeremias line 2523"
+    },
+    {
+      "old": "Asur",
+      "new": "Asor",
+      "place": "jeremias line 2529"
+    }
+  ],
+  "typoCorrectionMethod": "Each word was found by matching the words around it in both Internet Archive scans of the Douay-Rheims Bible (holybibletransla00denv, 1899; holybibletransla00soui, 1912); both OCR texts print the same word, which differs from the eBible text. Not checked against the page images. Ledger: data/sources/ebible-dra-jeremias-r2.json (typoCorrections)."
+}

@@ -1,0 +1,42 @@
+{
+  "id": "pg-14706-r2",
+  "kind": "public-domain-text",
+  "title": "Greybeards at Play: Literature and Art for Old Gentlemen",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1900",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/greybeardsatpla00chesgoog",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-14706-r2",
+  "derivedFrom": {
+    "edition": "pg-14706",
+    "text": "data/texts/pg-14706.txt",
+    "sha256": "40852637f5d0263b82db6ff7f24fec65ed367b6957682eaaabe908682194c880",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "40852637f5d0263b82db6ff7f24fec65ed367b6957682eaaabe908682194c880",
+  "iaWitness": {
+    "identifier": "greybeardsatpla00chesgoog",
+    "url": "https://archive.org/details/greybeardsatpla00chesgoog",
+    "year": 1900,
+    "publisher": "London: R. Brimley Johnson, 1900",
+    "ocrSha256": "1f2da7a4330ccb149f5a8d21c85657d9c3f4efea6d6f015a95f975a273f0b0c5",
+    "titlePageLeaf": 6,
+    "printingNote": "London: R. Brimley Johnson, 1900. Title page: 8 York Buildings, Adelphi, MCM."
+  },
+  "collation": {
+    "agreement": 0.9547,
+    "agreementHyphensJoined": null,
+    "sourceWords": 1767,
+    "wordCoverage": null,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-14706.json"
+  },
+  "sourceNotice": "GREYBEARDS AT PLAY\n\nLiterature And Art For Old Gentlemen\n\nRhymes and Sketches by\n\nGILBERT CHESTERTON\n\nLondon: R. Brimley Johnson\n8, York Buildings, Adelphi\n\n1900\n\n\n\n\n\n\n\nA DEDICATION\n\nTO E.C.B.\n\n  He was, through boyhood's storm and shower,\n    My best, my nearest friend;\n  We wore one hat, smoked one cigar,\n    One standing at each end.\n\n  We were two hearts with single hope,\n    Two faces in one hood;\n  I knew the secrets of his youth;\n    I watched his every mood.\n\n  The little things that none but I\n    Saw were beyond his wont,\n  The streaming hair, the tie behind,\n    The coat tails worn in front.\n\n  I marked the absent-minded scream,\n    The little nervous trick\n  Of rolling in the grate, with eyes\n    By friendship's light made quick.\n\n  But youth's black storms are gone and past,\n    Bare is each aged brow;\n  And, since with age we're growing bald,\n    Let us be babies now.\n\n  Learning we knew; but still to-day,\n    With spelling-book devotion,\n  Words of one syllable we seek\n    In moments of emotion.\n\n  Riches we knew; and well dressed dolls--\n    Dolls living--who expressed\n  No filial thoughts, however much\n    You thumped them in the chest.\n\n  Old happiness is grey as we,\n    And we may still outstrip her;\n  If we be slippered pantaloons,\n    Oh let us hunt the slipper!\n\n  The old world glows with colours clear;\n    And if, as saith the saint,\n  The world is but a painted show,\n    Oh let us lick the paint!\n\n  Far, far behind are morbid hours,\n    And lonely hear",
+  "removedFromBody": [
+    "Note: Project Gutenberg also has an HTML version of this file which includes the original illustrations. See 14706-h.htm or 14706-h.zip: (https://www.gutenberg.org/dirs/1/4/7/0/14706/14706-h/14706-h.htm) or (https://www.gutenberg.org/dirs/1/4/7/0/14706/14706-h.zip)"
+  ],
+  "sha256": "2951b66be6bacdf965572f10aec15a99d4addb90f3580626adb363a70dd2cbfe",
+  "bytes": 11042,
+  "checked": "2026-12-22"
+}

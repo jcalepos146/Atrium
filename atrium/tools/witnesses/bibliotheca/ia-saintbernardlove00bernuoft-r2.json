@@ -1,0 +1,318 @@
+{
+  "id": "ia-saintbernardlove00bernuoft-r2",
+  "kind": "ocr-transcription",
+  "title": "Saint Bernard on the love of God",
+  "author": "Bernard of Clairvaux",
+  "rights": "Public domain in the USA. First published 1126; the scanned printing is of 1884.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "saintbernardlove00bernuoft",
+      "url": "https://archive.org/details/saintbernardlove00bernuoft",
+      "year": 1884,
+      "publisher": "Burns and Oates",
+      "ocr": "saintbernardlove00bernuoft_djvu.xml",
+      "ocrSha256": "8bdb3b27460a28c3a14d3770653930dff74c6cf309020b4c76b36d27abc3925e",
+      "leaves": [
+        6,
+        233
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.3.4",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5630,
+          "tesseract": 17
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 10 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 16 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (17 of 5647 lines).",
+  "words": 47335,
+  "unknownWords": 38,
+  "readRate": 0.9992,
+  "flaggedBlocks": 21,
+  "flagged": [
+    {
+      "block": 242,
+      "words": [
+        "Satriour"
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "aconr",
+        "anfc",
+        "iSlooUg",
+        "Stoeat"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "9SIe00eti"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "&rotonitt8",
+        "33le00eu"
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "33Ie00eti",
+        "Hortu"
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "80cen0ion",
+        "33le00e&"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "tfje"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "93le00en"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "Slijsitation"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "aconp",
+        "93IootJ£",
+        "<&toeat"
+      ]
+    },
+    {
+      "block": 317,
+      "words": [
+        "33Ie00eH",
+        "Hortu"
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "Wiessen"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "33Ie00eu",
+        "HatJg"
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "eaisitatiort"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "93irti?",
+        "33le00en",
+        "Hortu"
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "STrotoning",
+        "93Ie00eti",
+        "iLoru"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "oujc",
+        "iLortJ"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "Ee0urrcction",
+        "33Ie00eB"
+      ]
+    },
+    {
+      "block": 387,
+      "words": [
+        "2)e0cent"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "cif"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "33Ie00etJ",
+        "ftirein"
+      ]
+    }
+  ],
+  "corrections": 3,
+  "correctionList": [
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "foiir",
+      "reading": "four"
+    },
+    {
+      "ocr": "ri0t",
+      "reading": "riot"
+    }
+  ],
+  "text": "data/texts/ia-saintbernardlove00bernuoft-r2.txt",
+  "sha256": "0575fd9ec9efa77048e5f283737d6565b7de001dd3e3f1b8aa27f9de4045c2f4",
+  "checked": "2026-12-23",
+  "handFixes": [
+    {
+      "leaf": 6,
+      "page": null,
+      "ocr": "V:^ £2 :",
+      "reading": "V: £2 :"
+    },
+    {
+      "leaf": 6,
+      "page": null,
+      "ocr": "3 < D O :",
+      "reading": "3 D O :"
+    },
+    {
+      "leaf": 6,
+      "page": null,
+      "ocr": "s_ R-1 '^ -¥ <C",
+      "reading": "s_ R-1 -¥ <C"
+    },
+    {
+      "leaf": 6,
+      "page": null,
+      "ocr": "L*J '^1",
+      "reading": "L*J '1"
+    },
+    {
+      "leaf": 6,
+      "page": null,
+      "ocr": "•",
+      "reading": ""
+    },
+    {
+      "leaf": 10,
+      "page": null,
+      "ocr": "Christians . . . . . • 23",
+      "reading": "Christians . . . . . 23"
+    },
+    {
+      "leaf": 107,
+      "page": null,
+      "ocr": "'< It is I that speak justice and am a defender to",
+      "reading": "It is I that speak justice and am a defender to"
+    },
+    {
+      "leaf": 147,
+      "page": null,
+      "ocr": "Man meant to do when he said : •' Give me neither",
+      "reading": "Man meant to do when he said : Give me neither"
+    },
+    {
+      "leaf": 153,
+      "page": null,
+      "ocr": "The visits of the Divine Lover are full ^of grace",
+      "reading": "The visits of the Divine Lover are full of grace"
+    },
+    {
+      "leaf": 216,
+      "page": null,
+      "ocr": "^e 93irti? of our 33le00en Hortu",
+      "reading": "e 93irti? of our 33le00en Hortu"
+    }
+  ],
+  "verifiedWords": [
+    "Epithalamium",
+    "begrudge",
+    "begrudgingly",
+    "busiest",
+    "capacitated",
+    "edifies",
+    "imbruted",
+    "knewedst",
+    "lowlihead",
+    "metest",
+    "pasturest",
+    "reciprocate",
+    "redeemable",
+    "reposest",
+    "sherds",
+    "turnedst"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 47335,
+    "unknown": 38,
+    "readRate": 0.9992,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5630,
+      "tesseract": 17
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 131
+      }
+    },
+    "leavesScored": [
+      6,
+      233
+    ],
+    "omitted": [],
+    "handFixes": 10,
+    "verifiedWords": 16,
+    "foreignWords": {},
+    "measured": "2026-12-11"
+  },
+  "bytes": 253843,
+  "correctedFrom": {
+    "edition": "ia-saintbernardlove00bernuoft",
+    "text": "data/texts/ia-saintbernardlove00bernuoft.txt",
+    "sha256": "45137b60dfbb5c1a34151871339d8af8bbe4579fdc3b6fdd42b1796cecf9603b",
+    "note": "The earlier edition, kept unchanged as the retired edition."
+  },
+  "pageCorrections": {
+    "count": 111,
+    "date": "2026-12-23",
+    "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-23/ia-saintbernardlove00bernuoft.json."
+  }
+}

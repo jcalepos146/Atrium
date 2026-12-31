@@ -1,0 +1,42 @@
+{
+  "id": "pg-25795-r2",
+  "kind": "public-domain-text",
+  "title": "Lord Kitchener",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1917",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/kitchener00chesuoft",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-25795-r2",
+  "derivedFrom": {
+    "edition": "pg-25795",
+    "text": "data/texts/pg-25795.txt",
+    "sha256": "d73428eefa91eff426fdd3ad5e0b092832d66fc565c13da9532d448c721c985b",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "d73428eefa91eff426fdd3ad5e0b092832d66fc565c13da9532d448c721c985b",
+  "iaWitness": {
+    "identifier": "kitchener00chesuoft",
+    "url": "https://archive.org/details/kitchener00chesuoft",
+    "year": 1917,
+    "publisher": "London, 1917",
+    "ocrSha256": "c0fd8c77ebce4c074dd4903e50a7ce373dbb91e246490fd1e842b750c1dad082",
+    "titlePageLeaf": 9,
+    "printingNote": "London, 1917"
+  },
+  "collation": {
+    "agreement": 0.9857,
+    "agreementHyphensJoined": null,
+    "sourceWords": 8642,
+    "wordCoverage": null,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-25795.json"
+  },
+  "sourceNotice": "                            LORD KITCHENER\n\n                                  BY\n\n                           G. K. CHESTERTON\n\n                                LONDON\n\n                                 1917\n\n\n\n\n[Illustration: LORD KITCHENER\n\nBy G. K. Chesterton\n\n_Photo by Elliott & Fry, Ltd., London._]\n\n\n\n\n                            LORD KITCHENER\n\n\nHoratio Herbert Kitchener was Irish by birth but English by\nextraction, being born in County Kerry, the son of an English colonel.\nThe fanciful might see in this first and accidental fact the presence\nof this simple and practical man amid the more mystical western\nproblems and dreams which were very distant from his mind, an element\nwhich clings to all his career and gives it an unconscious poetry. He\nhad many qualities of the epic hero, and especially this--that he was\nthe last man in the world to be the epic poet. There is something\nalmost provocative to superstition in the way in which he stands at\nevery turn as the symbol of the special trials and the modern\ntransfiguration of England; from this moment when he was born among\nthe peasants of Ireland to the moment when he died upon the sea,\nseeking at the other end of the world the other great peasant\ncivilisation of Russia. Yet at each of these symbolic moments he is,\nif not as unconscious as a symbol, then as silent as a symbol; he is\nspeechless and supremely significant, like an ensign or a flag. The\nsuperficial picturesqueness of his life, at least, lies very much in\nthis--th",
+  "removedFromBody": [
+    "Produced by Irma Spehar and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries)"
+  ],
+  "sha256": "88b74de1c728399257a41e66ea39ec9ee2353632ef74412c2e069ddca0997263",
+  "bytes": 49356,
+  "checked": "2026-12-24"
+}

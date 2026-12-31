@@ -1,0 +1,38 @@
+{
+  "id": "pg-62254-r2",
+  "kind": "public-domain-text",
+  "title": "Fabiola; Or, The Church of the Catacombs",
+  "author": "Nicholas Wiseman",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/fabiola00wise",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-62254-r2",
+  "derivedFrom": {
+    "edition": "pg-62254",
+    "text": "data/texts/pg-62254.txt",
+    "sha256": "685d8c6b6efa50e89dfff95e9d6e427b63c060a32b0c12775baa6fd68f4bafb5",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "685d8c6b6efa50e89dfff95e9d6e427b63c060a32b0c12775baa6fd68f4bafb5",
+  "iaWitness": {
+    "identifier": "fabiola00wise",
+    "url": "https://archive.org/details/fabiola00wise",
+    "year": 1886,
+    "publisher": "New York: Benziger Brothers, 1886",
+    "ocrSha256": "b30e095086bbb58ed2d82b87feb25ded5baf80c251b780bf685ae9d487cb5d83",
+    "titlePageLeaf": 8,
+    "printingNote": "New York: Benziger Brothers, 1886 (illustrated edition, copyright 1885). Title page of the scan reads: illustrated edition, dated 1886; the Gutenberg text names the same Benziger 1886 printing."
+  },
+  "collation": {
+    "agreement": 0.9518,
+    "agreementHyphensJoined": null,
+    "sourceWords": 142588,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-62254.json"
+  },
+  "sourceNotice": "             [Illustration: St. Agnes, Virgin and Martyr.\n\n Published by Benziger Brothers, New York, Cincinnati and St. Louis.]\n\n                     [Illustration: F A B I O L A\n\n                                  OR\n\n                              The Church\n\n                                  OF\n\n                            The Catacombs,\n\n                         By Cardinal Wiseman.]\n\n\n\n\n                               FABIOLA;\n\n                                  OR,\n\n                     THE CHURCH OF THE CATACOMBS,\n\n                  _By His Eminence Cardinal Wiseman._\n\n\n                   HÆC, SUB ALTARI SITA SEMPITERNO,\n                   LAPSIBUS NOSTRIS VENIAM PRECATUR\n           TURBA, QUAM SERVAT PROCERUM CREATRIX PURPUREORUM.\n                             _Prudentius._\n\n                   HERE, BENEATH THE ETERNAL ALTAR,\n               LIES THAT THRONG OF ILLUSTRIOUS MARTYRS,\n                     WHO ASK PARDON FOR OUR SINS,\n         AND OVER WHOM THE CITY THAT GAVE THEM BIRTH WATCHES.\n\n                         A Historical Picture\n\n                                OF THE\n\n                    SUFFERINGS OF THE EARLY CHURCH\n\n                            IN PAGAN ROME,\n\n                           ILLUSTRATING THE\n\n                   Glories of the Christian Martyrs\n\n                    as exemplified in the lives of\n\n The fair young Virgin, St. Agnes; the heroic Soldier, St. Sebastian;\n             the devoted Youth, St. Pancratius; etc., etc.\n\n                         I",
+  "removedFromBody": [],
+  "sha256": "5f3bfa52428b717e3cc4dc226fb67b1d66006cad4e94140b25b7f38ac54f0a19",
+  "bytes": 832182,
+  "checked": "2026-12-22"
+}

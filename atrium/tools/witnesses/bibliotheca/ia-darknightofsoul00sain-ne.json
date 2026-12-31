@@ -1,0 +1,162 @@
+{
+ "id": "ia-darknightofsoul00sain-ne",
+ "kind": "ocr-transcription",
+ "title": "The dark night of the soul",
+ "author": "John of the Cross",
+ "rights": "Public domain in the USA. First published 1618; the scanned printing is of 1908.",
+ "rightsBasis": "pd-date",
+ "volumes": [
+  {
+   "identifier": "darknightofsoul00sain",
+   "url": "https://archive.org/details/darknightofsoul00sain",
+   "year": 1908,
+   "publisher": "Thomas Baker",
+   "ocr": "darknightofsoul00sain_djvu.xml",
+   "ocrSha256": "849e9b1f89d1fb3d4ef070d537180a3379b704774499619744f32d8c519bbb5e",
+   "leaves": [
+    4,
+    209
+   ],
+   "secondOcr": {
+    "engine": "tesseract 5.5.0",
+    "langs": "eng+lat+ita",
+    "scale": 1,
+    "lineChoices": {
+     "archive.org": 5464,
+     "tesseract": 57
+    }
+   }
+  }
+ ],
+ "method": "OCR-2 page reading: each page image was read block by block by the OCR-2 engine (tools in the notes file); running heads, page numbers and library stamps dropped; footnotes kept apart as notes after the paragraph they belong to; chapter, section and stanza numerals kept as headings; stanzas kept as lines; words rejoined across line breaks. Four pages (107, 108, 133, 134) had no OCR-2 page and were read from the archive text. Not a manual proofread. David Lewis's translation with Benedict Zimmerman's introduction (Thomas Baker, 1908); no later translation's text or notes included.",
+ "words": 47695,
+ "unknownWords": 33,
+ "readRate": 0.9992,
+ "text": "data/texts/ia-darknightofsoul00sain-ne.txt",
+ "sha256": "e34ae6f453272722fd8311825b904514e69500abe2d42adb4cdc05100c57aa85",
+ "checked": "2026-12-23",
+ "readGate": {
+  "gate": 0.995,
+  "words": 47695,
+  "unknown": 37,
+  "readRate": 0.9992,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5464,
+   "tesseract": 57
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 15
+   },
+   "completeness": {
+    "ocr2Words": 47545,
+    "shortLeaves": [],
+    "leavesLostText": [
+     106
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 47852,
+    "ratio": 1.0065,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 47669,
+    "unread": 29,
+    "readRate": 0.9994
+   },
+   "grc": {
+    "words": 26,
+    "unread": 4,
+    "unreadForms": {
+     "Ωπερ": 1,
+     "νυκτερίδων": 1,
+     "οὖτω": 1,
+     "φανερώτατα": 1
+    },
+    "readRate": 0.8462
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 47647,
+    "unread": 33,
+    "readByList": 0,
+    "readRate": 0.9993
+   },
+   "la": {
+    "name": "Latin",
+    "words": 22,
+    "unread": 0,
+    "readByList": 3,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "ocrHints": {
+   "lang": "eng",
+   "year": 1908,
+   "script": "antiqua"
+  },
+  "leavesScored": [
+   4,
+   209
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": [
+    "Digitized^by the Internet Archive"
+   ]
+  },
+  "omitted": [
+   {
+    "what": "the index",
+    "leaves": [
+     210,
+     214
+    ],
+    "pages": "185-187"
+   }
+  ],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 55,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "omitted": [
+  {
+   "what": "the index",
+   "leaves": [
+    210,
+    214
+   ],
+   "pages": "185-187"
+  }
+ ]
+}

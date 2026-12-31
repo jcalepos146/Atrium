@@ -1,0 +1,902 @@
+{
+  "id": "ia-OnThePriesthood-ocr2-r3",
+  "kind": "ocr-transcription",
+  "title": "S. John Chrysostom On the Priesthood: in six books",
+  "author": "John Chrysostom",
+  "rights": "Public domain in the USA. First published 390; the scanned printing is of 1866.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "OnThePriesthood",
+      "url": "https://archive.org/details/OnThePriesthood",
+      "year": 1866,
+      "publisher": "Williams and Norgate",
+      "ocr": "OnThePriesthood_djvu.xml",
+      "ocrSha256": "ba54df25c9c7b140f5265d3e3004ae0f2c874aaa55b3df8cd117787cd70b1401",
+      "leaves": [
+        9,
+        246
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.3.4",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6119,
+          "tesseract": 51
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 106 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 22 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (51 of 6170 lines).",
+  "words": 45027,
+  "unknownWords": 19,
+  "readRate": 0.9996,
+  "flaggedBlocks": 10,
+  "flagged": [
+    {
+      "block": 11,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "Bonce"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "hpevg,",
+        "sensum"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "mies,"
+      ]
+    },
+    {
+      "block": 698,
+      "words": [
+        "dili-"
+      ]
+    },
+    {
+      "block": 768,
+      "words": [
+        "yy",
+        "yy",
+        "yy",
+        "yy",
+        "yy",
+        "yy",
+        "yy",
+        "yy"
+      ],
+      "n": 9
+    },
+    {
+      "block": 826,
+      "words": [
+        "ambas-"
+      ]
+    },
+    {
+      "block": 827,
+      "words": [
+        "sador"
+      ]
+    },
+    {
+      "block": 832,
+      "words": [
+        "/xa,"
+      ]
+    },
+    {
+      "block": 909,
+      "words": [
+        "gression"
+      ]
+    }
+  ],
+  "corrections": 9,
+  "correctionList": [
+    {
+      "ocr": "hinf",
+      "reading": "hint"
+    },
+    {
+      "ocr": "fiilly",
+      "reading": "fully"
+    },
+    {
+      "ocr": "cviL",
+      "reading": "eviL"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "eudure",
+      "reading": "endure"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "Chureh",
+      "reading": "Church"
+    },
+    {
+      "ocr": "Thcss",
+      "reading": "Thess"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    }
+  ],
+  "text": "data/texts/ia-OnThePriesthood-ocr2-r3.txt",
+  "sha256": "f9aacdf310adb0777532a174df7cc0cb21f2b772a30bfaf41ada384a0e757282",
+  "checked": "2026-12-24",
+  "handFixes": [
+    {
+      "leaf": 12,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 13,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 15,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 16,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 26,
+      "page": null,
+      "ocr": "bishops, but for such as had not • received full",
+      "reading": "bishops, but for such as had not received full"
+    },
+    {
+      "leaf": 28,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 29,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 32,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 38,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 39,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 49,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 53,
+      "page": null,
+      "ocr": "riches of the Egyptians to the host of the Israelites. ||",
+      "reading": "riches of the Egyptians to the host of the Israelites."
+    },
+    {
+      "leaf": 53,
+      "page": null,
+      "ocr": "• Numb. xxv. 7, 8. %2 Kings i. 9—12.",
+      "reading": "Numb. xxv. 7, 8. %2 Kings i. 9—12."
+    },
+    {
+      "leaf": 53,
+      "page": null,
+      "ocr": "|| Gen. xxvii. 1—40 ; Exod. ii. 2, 3.",
+      "reading": "Gen. xxvii. 1—40 ; Exod. ii. 2, 3."
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 58,
+      "page": null,
+      "ocr": "• Tit. ii. 14. f Matth. xxiv. 45. $ Matth. xxiv. 47.",
+      "reading": "Tit. ii. 14. f Matth. xxiv. 45. $ Matth. xxiv. 47."
+    },
+    {
+      "leaf": 58,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 60,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 62,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 64,
+      "page": null,
+      "ocr": "becomes the occasion of a worse disease \\ because",
+      "reading": "becomes the occasion of a worse disease because"
+    },
+    {
+      "leaf": 64,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 69,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 71,
+      "page": null,
+      "ocr": "• 1 Tim. iii. 7.",
+      "reading": "1 Tim. iii. 7."
+    },
+    {
+      "leaf": 71,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 75,
+      "page": null,
+      "ocr": "• John xv. 13.",
+      "reading": "John xv. 13."
+    },
+    {
+      "leaf": 77,
+      "page": null,
+      "ocr": "• upon us.",
+      "reading": "upon us."
+    },
+    {
+      "leaf": 78,
+      "page": null,
+      "ocr": "155. But if I never allowed this to enter my mind, •",
+      "reading": "155. But if I never allowed this to enter my mind,"
+    },
+    {
+      "leaf": 79,
+      "page": null,
+      "ocr": "• Matt. iv. 9 ; Acts xviii. 3.",
+      "reading": "Matt. iv. 9 ; Acts xviii. 3."
+    },
+    {
+      "leaf": 82,
+      "page": null,
+      "ocr": "• Wisd. iv. 8, 9. f 1 Tim. iii. 6 ; iv. 12.",
+      "reading": "Wisd. iv. 8, 9. f 1 Tim. iii. 6 ; iv. 12."
+    },
+    {
+      "leaf": 82,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 84,
+      "page": null,
+      "ocr": "through arrogance > injured their own reputation.",
+      "reading": "through arrogance injured their own reputation."
+    },
+    {
+      "leaf": 87,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 89,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 90,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 92,
+      "page": null,
+      "ocr": "• Matth. xviii. 18. f John xx. 23.",
+      "reading": "Matth. xviii. 18. f John xx. 23."
+    },
+    {
+      "leaf": 94,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 95,
+      "page": null,
+      "ocr": "• Lev. xiv. 1 — 7. f Numb. xvi.",
+      "reading": "Lev. xiv. 1 — 7. f Numb. xvi."
+    },
+    {
+      "leaf": 96,
+      "page": null,
+      "ocr": "68 S. ^HRYSOSTOM ON THE PRIESTHOOD.",
+      "reading": "68 S. HRYSOSTOM ON THE PRIESTHOOD."
+    },
+    {
+      "leaf": 96,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 97,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 98,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 102,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 104,
+      "page": null,
+      "ocr": "but we who have profaned it with as many pollution^",
+      "reading": "but we who have profaned it with as many pollution"
+    },
+    {
+      "leaf": 104,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 107,
+      "page": null,
+      "ocr": "• 1 Tim.iii. 1.",
+      "reading": "1 Tim.iii. 1."
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 116,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 119,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 123,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 124,
+      "page": null,
+      "ocr": "> Compare Phil. ii. 7, 8. f Ezek. xxxiii. \\\\.",
+      "reading": "Compare Phil. ii. 7, 8. f Ezek. xxxiii."
+    },
+    {
+      "leaf": 124,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 125,
+      "page": null,
+      "ocr": "• Ezek. xviii. 23, xxiii. 33. f Tit. iii. 4 ; Rom. ii. 4 ; 2 Pet. iii. 9.",
+      "reading": "Ezek. xviii. 23, xxiii. 33. f Tit. iii. 4 ; Rom. ii. 4 ; 2 Pet. iii. 9."
+    },
+    {
+      "leaf": 126,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 128,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 134,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 136,
+      "page": null,
+      "ocr": "• Eccles. xlii. 9. Another reading of this passage is represented",
+      "reading": "Eccles. xlii. 9. Another reading of this passage is represented"
+    },
+    {
+      "leaf": 139,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 141,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 143,
+      "page": null,
+      "ocr": "• 2 Cor. ii. 7. t Heb. xiii. 17.",
+      "reading": "2 Cor. ii. 7. t Heb. xiii. 17."
+    },
+    {
+      "leaf": 146,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 147,
+      "page": null,
+      "ocr": "luctant and averse V }",
+      "reading": "luctant and averse V"
+    },
+    {
+      "leaf": 149,
+      "page": null,
+      "ocr": "• 1 Sam. xv.",
+      "reading": "1 Sam. xv."
+    },
+    {
+      "leaf": 150,
+      "page": null,
+      "ocr": "• 1 Sam. ii. 22 — 36; iv. 18. t E** xxxii. 10.",
+      "reading": "1 Sam. ii. 22 — 36; iv. 18. t E** xxxii. 10."
+    },
+    {
+      "leaf": 150,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 152,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 154,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 155,
+      "page": null,
+      "ocr": "invite and urge, they ought not to be regarded >",
+      "reading": "invite and urge, they ought not to be regarded"
+    },
+    {
+      "leaf": 156,
+      "page": null,
+      "ocr": "salvation? Whence can we procure forgiveness? |",
+      "reading": "salvation? Whence can we procure forgiveness?"
+    },
+    {
+      "leaf": 156,
+      "page": null,
+      "ocr": "| punishment, even if they are unacquainted with",
+      "reading": "punishment, even if they are unacquainted with"
+    },
+    {
+      "leaf": 176,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 177,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 179,
+      "page": null,
+      "ocr": "which are able to make thee wise.^f And again :",
+      "reading": "which are able to make thee wise.f And again :"
+    },
+    {
+      "leaf": 179,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 180,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 181,
+      "page": null,
+      "ocr": "|| Matt. v. 19.",
+      "reading": "Matt. v. 19."
+    },
+    {
+      "leaf": 181,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 182,
+      "page": null,
+      "ocr": "great unskilfulness, and is severed from the? c > of",
+      "reading": "great unskilfulness, and is severed from the? c of"
+    },
+    {
+      "leaf": 182,
+      "page": null,
+      "ocr": "many. What will he profit by his endurance ^",
+      "reading": "many. What will he profit by his endurance"
+    },
+    {
+      "leaf": 188,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 190,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 200,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 203,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 205,
+      "page": null,
+      "ocr": "warning would continually agitate my soul. •",
+      "reading": "warning would continually agitate my soul."
+    },
+    {
+      "leaf": 206,
+      "page": null,
+      "ocr": "man.^*",
+      "reading": "man.*"
+    },
+    {
+      "leaf": 206,
+      "page": null,
+      "ocr": "• Ezek. xxxiii. 6. t Gal. ii. 20.",
+      "reading": "Ezek. xxxiii. 6. t Gal. ii. 20."
+    },
+    {
+      "leaf": 207,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 208,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 211,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 212,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 213,
+      "page": null,
+      "ocr": "• There are other readings and renderings of the latter half of this",
+      "reading": "There are other readings and renderings of the latter half of this"
+    },
+    {
+      "leaf": 213,
+      "page": null,
+      "ocr": "The * tribune’ or /3 ^/xa, otherwise called the * choir’ and ‘ sanctuary,’",
+      "reading": "The * tribune’ or /3 /xa, otherwise called the * choir’ and ‘ sanctuary,’"
+    },
+    {
+      "leaf": 213,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 215,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 216,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 218,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 220,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 223,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 224,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 225,
+      "page": null,
+      "ocr": "{ 1 Tim. v. 17.",
+      "reading": "1 Tim. v. 17."
+    },
+    {
+      "leaf": 229,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 231,
+      "page": null,
+      "ocr": "persons is equal indeed, for both are fornication^",
+      "reading": "persons is equal indeed, for both are fornication"
+    },
+    {
+      "leaf": 231,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    },
+    {
+      "leaf": 237,
+      "page": null,
+      "ocr": "• p",
+      "reading": "p"
+    },
+    {
+      "leaf": 242,
+      "page": null,
+      "ocr": "Digitized by",
+      "reading": ""
+    }
+  ],
+  "verifiedWords": [
+    "Euripus",
+    "Gehenna",
+    "Hohler",
+    "Hollier",
+    "Kish",
+    "Meribah",
+    "artizan",
+    "bedims",
+    "bema",
+    "cautery",
+    "criminate",
+    "forewarn",
+    "greave",
+    "nullified",
+    "orphanhood",
+    "produceth",
+    "tentmakers",
+    "torpidity",
+    "traduce",
+    "traitress",
+    "unrebukeable",
+    "venality"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 45027,
+    "unknown": 19,
+    "readRate": 0.9996,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6119,
+      "tesseract": 51
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 30
+      },
+      "completeness": {
+        "ocr2Words": 49638,
+        "shortLeaves": [
+          10
+        ],
+        "leavesLostText": [
+          10
+        ],
+        "outputWords": 45027,
+        "ratio": 0.9071,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 45026,
+        "unread": 19,
+        "readRate": 0.9996
+      },
+      "grc": {
+        "words": 1,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 45026,
+        "unread": 19,
+        "readByList": 0,
+        "readRate": 0.9996
+      }
+    },
+    "languageLists": [
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "la-vulgate.txt"
+    ],
+    "leavesScored": [
+      9,
+      246
+    ],
+    "omitted": [],
+    "handFixes": 106,
+    "verifiedWords": 22,
+    "foreignWords": {},
+    "measured": "2026-12-17"
+  },
+  "headingsRestored": {
+    "method": "title blocks read by Unlimited-OCR-2 inserted as their own paragraphs by docs/research/cm-rereads-2026-12/headings/restore_headings.py; no hand text",
+    "counts": {
+      "inserted": 66,
+      "present": 4,
+      "unanchored": 2
+    },
+    "report": "docs/research/cm-rereads-2026-12/headings/ia-OnThePriesthood-ocr2.rep.json"
+  },
+  "headingNote": "Heading order fixed after the build (chapter numbers and titles taken from the Unlimited-OCR-2 page reads; repeated heading lines removed). readRate and words are those of the build before this step.",
+  "bytes": 255892,
+  "correctedFrom": {
+    "edition": "ia-OnThePriesthood-ocr2-r2",
+    "text": "data/texts/ia-OnThePriesthood-ocr2-r2.txt",
+    "sha256": "b5f016175e1bc8fd4e77c55f2c7fc9b5081bfb102f68f035e812ebc449e1a8c0",
+    "note": "The earlier edition, kept unchanged as the retired edition."
+  },
+  "pageCorrections": {
+    "count": 104,
+    "date": "2026-12-24",
+    "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-24/ia-OnThePriesthood-ocr2-r2.json."
+  }
+}

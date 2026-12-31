@@ -1,0 +1,4081 @@
+{
+  "id": "ia-manualofcatholic01scheiala",
+  "kind": "ocr-transcription",
+  "title": "A manual of Catholic theology; based on Scheeben's \"Dogmatik,\" vol. 1",
+  "author": "Joseph Wilhelm and Thomas B. Scannell, after Matthias Joseph Scheeben",
+  "rights": "Public domain in the USA. First published 1890; the scanned printing is of 1909.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "manualofcatholic01scheiala",
+      "url": "https://archive.org/details/manualofcatholic01scheiala",
+      "year": 1909,
+      "publisher": "London : K. Paul, Trench, Trübner; New York, Benziger Bros.",
+      "ocr": "Tesseract psm 3 on the archive.org page images (iiif.archive.org; 32 blurred pages at full size), compared with the archive.org plain-text OCR (manualofcatholic01scheiala_djvu.txt)",
+      "ocrSha256": "592b99d602d6fba011258c6cce5b7f33913776a4e2c3b60c428bc379e0dfc2dd",
+      "leaves": [
+        7,
+        566
+      ]
+    }
+  ],
+  "method": "Two readings of every page: Tesseract on the Internet Archive page images (positional; 32 blurred pages re-read from the full-size image) and the archive.org plain-text OCR, merged by word alignment; about 3,300 differences between two real words were settled by AI readers looking at whole-line crops of the page image (ledger in docs/research/scheeben-manual-1-2026-12-29/). Margin notes (short labels printed beside the text), running heads and page numbers were removed by their position on the page; the margin notes are kept in a separate list. Then tools/transcribe_scan.py: paragraphs from the scan, words rejoined across line breaks, unique known-word OCR repairs recorded. Title page read from the image; dotted leaders in the printed contents cleaned by rule. 1088 unread names, Latin and Greek forms were checked against the page images and are listed in verifiedWords; 277 garbled forms were corrected from the page image (pageCorrections).",
+  "words": 193619,
+  "unknownWords": 242,
+  "readRate": 0.9988,
+  "flaggedBlocks": 128,
+  "flagged": [
+    {
+      "block": 23,
+      "words": [
+        "Oy"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "ecedact"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "kclad"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "sre"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "ee",
+        "ee"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "ee:"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "ee",
+        "ee",
+        "ee",
+        "ee",
+        "ee",
+        "ee",
+        "ee",
+        "ee"
+      ],
+      "n": 9
+    },
+    {
+      "block": 56,
+      "words": [
+        "ais"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "aoe",
+        "ee",
+        "ee",
+        "iinsameniee"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "ee",
+        "ee",
+        "nr",
+        "és",
+        "ie"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "ws"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "ee..",
+        "ee"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "ee",
+        "ee"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "ee",
+        "ee",
+        "jah"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "ee",
+        "ee",
+        "ee"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "ats"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "ee",
+        "ais"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "Gc",
+        "Ee",
+        "ee"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "rbitrio",
+        "Præscientiæ"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "/ltissiodorensis),"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "theologicophilosophical"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "Divinorum"
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "“Alliacensis,"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "Eichstätt,"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "Princi-",
+        "piorum"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "Perpétuité"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "deTEglise."
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "Thomisticæ),"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "Smnma"
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "Efficaci,"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "Prolegomenis"
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "Subtilis"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "eg.,"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "sm."
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "eg."
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "Prælectiones"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "Ecclésiastique."
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "Théologiques",
+        "Concile"
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "evden:"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "eg."
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "nn."
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "(nn."
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "jurisdictionis)"
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "eg."
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "nn."
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "commoveret"
+      ]
+    },
+    {
+      "block": 481,
+      "words": [
+        "Concile"
+      ]
+    },
+    {
+      "block": 489,
+      "words": [
+        "erratum",
+        "traditum.”]"
+      ]
+    },
+    {
+      "block": 493,
+      "words": [
+        "eg."
+      ]
+    },
+    {
+      "block": 496,
+      "words": [
+        "oa:"
+      ]
+    },
+    {
+      "block": 507,
+      "words": [
+        "creditum"
+      ]
+    },
+    {
+      "block": 516,
+      "words": [
+        "eg."
+      ]
+    },
+    {
+      "block": 531,
+      "words": [
+        "opinionis",
+        "opinionis",
+        "firmæ",
+        "ratæ"
+      ]
+    },
+    {
+      "block": 535,
+      "words": [
+        "Sct?7\"",
+        "Æterni"
+      ]
+    },
+    {
+      "block": 557,
+      "words": [
+        "proximo@);"
+      ]
+    },
+    {
+      "block": 560,
+      "words": [
+        "eg.,",
+        "eg."
+      ]
+    },
+    {
+      "block": 562,
+      "words": [
+        "Prœmium"
+      ]
+    },
+    {
+      "block": 572,
+      "words": [
+        "irreformabiles"
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "eg."
+      ]
+    },
+    {
+      "block": 591,
+      "words": [
+        "eg."
+      ]
+    },
+    {
+      "block": 606,
+      "words": [
+        "nn,"
+      ]
+    },
+    {
+      "block": 610,
+      "words": [
+        "Symbole"
+      ]
+    },
+    {
+      "block": 611,
+      "words": [
+        "aga"
+      ]
+    },
+    {
+      "block": 631,
+      "words": [
+        "cnrtiOtia,"
+      ]
+    },
+    {
+      "block": 633,
+      "words": [
+        "zeugung."
+      ]
+    },
+    {
+      "block": 646,
+      "words": [
+        "capaueads,"
+      ]
+    },
+    {
+      "block": 658,
+      "words": [
+        "eg.,"
+      ]
+    },
+    {
+      "block": 672,
+      "words": [
+        "Pe"
+      ]
+    },
+    {
+      "block": 674,
+      "words": [
+        "Kk",
+        "credulitatts"
+      ]
+    },
+    {
+      "block": 743,
+      "words": [
+        "eg."
+      ]
+    },
+    {
+      "block": 751,
+      "words": [
+        "Fi"
+      ]
+    },
+    {
+      "block": 759,
+      "words": [
+        "eg."
+      ]
+    },
+    {
+      "block": 785,
+      "words": [
+        "sigle"
+      ]
+    },
+    {
+      "block": 787,
+      "words": [
+        "enue:"
+      ]
+    },
+    {
+      "block": 807,
+      "words": [
+        "eg.",
+        "eg."
+      ]
+    },
+    {
+      "block": 808,
+      "words": [
+        "eg."
+      ]
+    },
+    {
+      "block": 830,
+      "words": [
+        "eg."
+      ]
+    },
+    {
+      "block": 839,
+      "words": [
+        "eg."
+      ]
+    },
+    {
+      "block": 854,
+      "words": [
+        "selfdependent,"
+      ]
+    },
+    {
+      "block": 896,
+      "words": [
+        "Wt:"
+      ]
+    },
+    {
+      "block": 912,
+      "words": [
+        "ratiocinatæ,”"
+      ]
+    },
+    {
+      "block": 915,
+      "words": [
+        "(eg."
+      ]
+    },
+    {
+      "block": 922,
+      "words": [
+        "Romiii23*"
+      ]
+    },
+    {
+      "block": 940,
+      "words": [
+        "Travrwv",
+        "Travrwv"
+      ]
+    },
+    {
+      "block": 946,
+      "words": [
+        "subtractus,"
+      ]
+    },
+    {
+      "block": 967,
+      "words": [
+        "eg:"
+      ]
+    },
+    {
+      "block": 976,
+      "words": [
+        "tl."
+      ]
+    },
+    {
+      "block": 983,
+      "words": [
+        "Uniqueare"
+      ]
+    },
+    {
+      "block": 1003,
+      "words": [
+        "Tv."
+      ]
+    },
+    {
+      "block": 1050,
+      "words": [
+        "fahe*"
+      ]
+    },
+    {
+      "block": 1062,
+      "words": [
+        "faciendæ)."
+      ]
+    },
+    {
+      "block": 1108,
+      "words": [
+        "charac-."
+      ]
+    },
+    {
+      "block": 1147,
+      "words": [
+        "paredTkh::"
+      ]
+    },
+    {
+      "block": 1149,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 1169,
+      "words": [
+        "Serapionem"
+      ]
+    },
+    {
+      "block": 1256,
+      "words": [
+        "ACtSV."
+      ]
+    },
+    {
+      "block": 1257,
+      "words": [
+        "Paar:::"
+      ]
+    },
+    {
+      "block": 1277,
+      "words": [
+        "eg."
+      ]
+    },
+    {
+      "block": 1290,
+      "words": [
+        "(eg.",
+        "svSmfleroe);_"
+      ]
+    },
+    {
+      "block": 1292,
+      "words": [
+        "usia"
+      ]
+    },
+    {
+      "block": 1296,
+      "words": [
+        "nn."
+      ]
+    },
+    {
+      "block": 1314,
+      "words": [
+        "sial"
+      ]
+    },
+    {
+      "block": 1346,
+      "words": [
+        "eg."
+      ]
+    },
+    {
+      "block": 1370,
+      "words": [
+        "wb",
+        "wp"
+      ]
+    },
+    {
+      "block": 1396,
+      "words": [
+        "(eg."
+      ]
+    },
+    {
+      "block": 1469,
+      "words": [
+        "selfsufficient,"
+      ]
+    },
+    {
+      "block": 1486,
+      "words": [
+        "ovrwv),"
+      ]
+    },
+    {
+      "block": 1501,
+      "words": [
+        "Cajetanan",
+        "liq,"
+      ]
+    },
+    {
+      "block": 1528,
+      "words": [
+        "Travra,"
+      ]
+    },
+    {
+      "block": 1559,
+      "words": [
+        "/--Gs,50;",
+        "aioli"
+      ]
+    },
+    {
+      "block": 1570,
+      "words": [
+        "eg.",
+        "voa^,"
+      ]
+    },
+    {
+      "block": 1595,
+      "words": [
+        "rela-"
+      ]
+    },
+    {
+      "block": 1596,
+      "words": [
+        "aed"
+      ]
+    },
+    {
+      "block": 1668,
+      "words": [
+        "eg."
+      ]
+    },
+    {
+      "block": 1721,
+      "words": [
+        "aoe"
+      ]
+    },
+    {
+      "block": 1722,
+      "words": [
+        "Schäzler,",
+        "Præternaturali;",
+        "Matignon,",
+        "Étude"
+      ]
+    },
+    {
+      "block": 1751,
+      "words": [
+        "mn"
+      ]
+    },
+    {
+      "block": 1755,
+      "words": [
+        "ie."
+      ]
+    },
+    {
+      "block": 1773,
+      "words": [
+        "eg."
+      ]
+    },
+    {
+      "block": 1780,
+      "words": [
+        "tote"
+      ]
+    },
+    {
+      "block": 1791,
+      "words": [
+        "eg."
+      ]
+    },
+    {
+      "block": 1868,
+      "words": [
+        "¢eg.,"
+      ]
+    },
+    {
+      "block": 1871,
+      "words": [
+        "Eg"
+      ]
+    },
+    {
+      "block": 1905,
+      "words": [
+        "integrâ",
+        "causâ,"
+      ]
+    },
+    {
+      "block": 1946,
+      "words": [
+        "sepa-"
+      ]
+    }
+  ],
+  "corrections": 20,
+  "correctionList": [
+    {
+      "ocr": "Xviil",
+      "reading": "Xviii"
+    },
+    {
+      "ocr": "Cuap",
+      "reading": "Chap"
+    },
+    {
+      "ocr": "Cuap",
+      "reading": "Chap"
+    },
+    {
+      "ocr": "Councii",
+      "reading": "Council"
+    },
+    {
+      "ocr": "Cuap",
+      "reading": "Chap"
+    },
+    {
+      "ocr": "Glan",
+      "reading": "Gian"
+    },
+    {
+      "ocr": "Cuap",
+      "reading": "Chap"
+    },
+    {
+      "ocr": "Cuap",
+      "reading": "Chap"
+    },
+    {
+      "ocr": "Cuap",
+      "reading": "Chap"
+    },
+    {
+      "ocr": "Cuap",
+      "reading": "Chap"
+    },
+    {
+      "ocr": "xxxviil",
+      "reading": "xxxviii"
+    },
+    {
+      "ocr": "Bail",
+      "reading": "Ball"
+    },
+    {
+      "ocr": "Encl",
+      "reading": "End"
+    },
+    {
+      "ocr": "suaded",
+      "reading": "shaded"
+    },
+    {
+      "ocr": "Ueber",
+      "reading": "Heber"
+    },
+    {
+      "ocr": "Rationalistie",
+      "reading": "Rationalistic"
+    },
+    {
+      "ocr": "ixvi",
+      "reading": "lxvi"
+    },
+    {
+      "ocr": "Himsclf",
+      "reading": "Himself"
+    },
+    {
+      "ocr": "cither",
+      "reading": "either"
+    },
+    {
+      "ocr": "seaied",
+      "reading": "sealed"
+    }
+  ],
+  "text": "data/texts/ia-manualofcatholic01scheiala.txt",
+  "sha256": "15460846169c595de95a96db32bf879f13eed5955ef4778108461aa47e65b981",
+  "checked": "2026-12-29",
+  "readGate": {
+    "gate": 0.995,
+    "words": 193619,
+    "unknown": 242,
+    "readRate": 0.9988,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "Tesseract on archive.org page images, merged with archive.org plain-text OCR",
+    "scripts": {
+      "latin": {
+        "words": 193134,
+        "unread": 238,
+        "readRate": 0.9988
+      },
+      "grc": {
+        "words": 473,
+        "unread": 2,
+        "readRate": 0.9958
+      },
+      "heb": {
+        "words": 12,
+        "unread": 0,
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 193029,
+        "unread": 1315,
+        "readByList": 0,
+        "readRate": 0.9932
+      },
+      "fr": {
+        "name": "French",
+        "words": 136,
+        "unread": 12,
+        "readByList": 5,
+        "readRate": 0.9118
+      },
+      "la": {
+        "name": "Latin",
+        "words": 130,
+        "unread": 1,
+        "readByList": 9,
+        "readRate": 0.9923
+      },
+      "it": {
+        "name": "Italian",
+        "words": 2,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.5
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      7,
+      566
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 6,
+    "droppedHeadings": 7,
+    "hyphenCheck": true,
+    "measured": "2026-12-29"
+  },
+  "note": "Scan is the fourth edition, revised (1909); IA catalogue gives 1908-1909.",
+  "verifiedWords": [
+    "",
+    "14",
+    "2",
+    "25",
+    "28",
+    "29",
+    "336",
+    "36",
+    "3–5",
+    "Academicus",
+    "Acts",
+    "Adorability",
+    "Agelli",
+    "Albertini",
+    "Amphilochium",
+    "Ancoratus",
+    "Anglicani",
+    "Animperfect",
+    "Anselmi",
+    "Antecedens",
+    "Antiquitatum",
+    "Antitrinitarians",
+    "Apolli-_",
+    "Appetitu",
+    "Approximative",
+    "Apôtres",
+    "Arboreus",
+    "Arborée",
+    "Arcanum",
+    "Aseity",
+    "Aureolus",
+    "Author",
+    "Averroism",
+    "Baader",
+    "Baianism",
+    "Bannez",
+    "Barnabite",
+    "Batiffol",
+    "Becanus",
+    "Becchetti",
+    "Benaglio",
+    "Berlage",
+    "Bibliques",
+    "Billot",
+    "Billuart",
+    "Boetium",
+    "Bonfrère",
+    "Borgianelli",
+    "Bosizio",
+    "Boyvin",
+    "Bradwardine",
+    "Breviloq",
+    "Breviloquium",
+    "Bridgett",
+    "Bristow",
+    "Brixiensis",
+    "Buckland",
+    "Bérulle",
+    "Cabrol",
+    "Catalani",
+    "Catholique",
+    "Cavellus",
+    "Cellot",
+    "Cf",
+    "Chabod",
+    "Chrismann",
+    "Christianam",
+    "Clichtovée",
+    "Clypeus",
+    "Cochlœus",
+    "Coeffeteau",
+    "Combesis",
+    "Commonitor",
+    "Complutum",
+    "Conceptu",
+    "Concreationism",
+    "Confirma-tions",
+    "Coninck",
+    "Consequens",
+    "Constanti",
+    "Controv",
+    "Controver",
+    "Contzen",
+    "Craisson",
+    "Creante",
+    "Creatione",
+    "Creatricis",
+    "Curiel",
+    "Cæterum",
+    "Damnamus",
+    "Damnatæ",
+    "Dechamps",
+    "Decretalis",
+    "Delict",
+    "Demonstr",
+    "Demuth",
+    "Denzinger",
+    "Desirant",
+    "Diocesana",
+    "Diony",
+    "Dispp",
+    "Disputatæ",
+    "Ditheism",
+    "Divine",
+    "Docens",
+    "Doctoris",
+    "Doctrinale",
+    "Doctrinalibus",
+    "Doctrinalium",
+    "Dogmata",
+    "Dogmatica",
+    "Dogmatico-Scholastica",
+    "Dogmatik",
+    "Dolera",
+    "Dominator",
+    "Dorman",
+    "Driedo",
+    "Drouin",
+    "Duguet",
+    "Délirant",
+    "Ecclus",
+    "Eck",
+    "Eclectica",
+    "Elevante",
+    "Eloah",
+    "Embrun",
+    "Encyc",
+    "Encycl",
+    "Enseignement",
+    "Episco",
+    "Ermland",
+    "Erroribus",
+    "Eunomium",
+    "Eunonium",
+    "Eximius",
+    "Exod",
+    "Fasoli",
+    "Fathership",
+    "Fiaccadori",
+    "Filoque",
+    "First",
+    "Fitzralph",
+    "Forerius",
+    "Forestus",
+    "Franzelin",
+    "FreeActions",
+    "Frohschammer",
+    "Fundam",
+    "Gardiner",
+    "Gcd",
+    "Geibel",
+    "Genesim",
+    "Geogony",
+    "Glauben",
+    "Glossner",
+    "God",
+    "Goldhagen",
+    "Goodness",
+    "Gotti",
+    "Goudin",
+    "Gousset",
+    "Grandin",
+    "Gravissimas",
+    "Gropper",
+    "Grosteste",
+    "Guitmundus",
+    "Gury",
+    "Günther",
+    "Haelion",
+    "Hakadosch",
+    "Hallier",
+    "Haschadai",
+    "Haunold",
+    "He",
+    "Henfield",
+    "Hergenröther",
+    "Herincx",
+    "Hettinger",
+    "Hexahemeron",
+    "Hierarchia",
+    "Hierarchis",
+    "Hiquæus",
+    "His",
+    "HisDivine",
+    "HistrueSon",
+    "Hogstraeten",
+    "Holkot",
+    "Holzammer",
+    "Homoiousios",
+    "Homoousios",
+    "HowfarGod",
+    "Hummelauer",
+    "Hussitas",
+    "Hæresi",
+    "I",
+    "In",
+    "Inconfusibility",
+    "Ineffabilis",
+    "Ineffability",
+    "Ingenerateness",
+    "Ingeniorum",
+    "Institut",
+    "Jacobitis",
+    "Janseniana",
+    "Jansenistic",
+    "Janssen",
+    "Johanneum",
+    "Juenin",
+    "Julianum",
+    "Justificatione",
+    "Justinianus",
+    "Kaulen",
+    "Kilber",
+    "Kirchenlexicon",
+    "Klee",
+    "Kleutgen",
+    "Knabenbaur",
+    "Krat-dha",
+    "Krisper",
+    "Lacensis",
+    "Lacroix",
+    "Lamennais",
+    "Latomus",
+    "Latrocinum",
+    "Launoi",
+    "Laymann",
+    "Lebrun",
+    "Ledesma",
+    "Lefranc",
+    "Lemos",
+    "Liberatore",
+    "Liturgie",
+    "Lomb",
+    "Lorca",
+    "Lorin",
+    "Ludolph",
+    "Lychetus",
+    "Mach",
+    "Malderus",
+    "Maleach",
+    "Malvenda",
+    "Manichæi",
+    "Mansi",
+    "Maratius",
+    "Marialles",
+    "Mariology",
+    "Marre",
+    "Martini",
+    "Martinon",
+    "Maucer",
+    "Memrah",
+    "Missio",
+    "Moderatione",
+    "Moeren",
+    "Molina",
+    "Molinists",
+    "Molloy",
+    "Monarchians",
+    "Moneta",
+    "Monolog",
+    "Monologium",
+    "Montesinos",
+    "Moribusque",
+    "Morinus",
+    "Mornay",
+    "Muzzarelli",
+    "Mysterio",
+    "Nacchiante",
+    "Naclantus",
+    "Nature",
+    "Naturel",
+    "Nefas",
+    "Neverthe",
+    "Nieremberg",
+    "Noguera",
+    "Northcote",
+    "Notions",
+    "Nouet",
+    "Oberndoffer",
+    "Ontologism",
+    "Opstraet",
+    "Opuscc",
+    "Ordinationibus",
+    "Organum",
+    "Osorius",
+    "Oxoniense",
+    "Pallavicini",
+    "Palmieri",
+    "Panoplia",
+    "Parisiensia",
+    "Patripassiani",
+    "Patrizi",
+    "Payva",
+    "Peckham",
+    "Pereyra",
+    "Perez",
+    "Perfec-tionibus",
+    "Perfectionibus",
+    "Personal",
+    "Pesch",
+    "Philosophiam",
+    "Philosophumena",
+    "Photian",
+    "Pianciani",
+    "Pichler",
+    "Pighius",
+    "Pineda",
+    "Platel",
+    "Pneumato",
+    "Pneumatomachi",
+    "Polemica",
+    "Pontificem",
+    "Portiano",
+    "Postilla",
+    "Prado",
+    "Prax",
+    "Pre-existentianism",
+    "Prierias",
+    "Productio",
+    "Profundus",
+    "Progressu",
+    "Promesses",
+    "Proslog",
+    "Proslogium",
+    "Providentissimus",
+    "Provisionis",
+    "Præscriptionibus",
+    "Pss",
+    "Pugio",
+    "Pulleyn",
+    "Quesnelli",
+    "Quodlibeta",
+    "Quodlibetales",
+    "Ravestein",
+    "Redemptor",
+    "Reginaldum",
+    "Relectio",
+    "Religet",
+    "Reparantis",
+    "Replication",
+    "Reusch",
+    "Reynaud",
+    "Roffensis",
+    "Rogacci",
+    "Rom",
+    "Roncaglia",
+    "Ruiz",
+    "Rythm",
+    "Sacramentaria",
+    "Salmant",
+    "Salmanticenses",
+    "Salmanticensis",
+    "Sanscr",
+    "Sanseverino",
+    "Sardagna",
+    "Scannell",
+    "Schadai",
+    "Schechinah",
+    "Scheeben",
+    "Schismatis",
+    "Schmalzgrueber",
+    "Scholasticorum",
+    "Scholliner",
+    "Schrader",
+    "Schwane",
+    "Schwetz",
+    "Secundæ",
+    "Selbstverwirklichung",
+    "Separatis",
+    "Serap",
+    "Serarius",
+    "Seripandus",
+    "Sfrondrati",
+    "Simplicium",
+    "Soardi",
+    "Son",
+    "Speculativa",
+    "Spiratorem",
+    "Sporer",
+    "Staphylus",
+    "Stattler",
+    "Staudenmaier",
+    "Stöckl",
+    "Subordinatianism",
+    "Subordinatians",
+    "Substantiality",
+    "Subtus",
+    "Summæ",
+    "Supern",
+    "Supernaturali",
+    "Surnaturel",
+    "Syllab",
+    "Synodo",
+    "Sæculari",
+    "Sédes",
+    "The",
+    "Theologiam",
+    "Theologicæ",
+    "Theophil",
+    "Theteaching",
+    "This",
+    "Thomistarum",
+    "Thurles",
+    "Théol",
+    "Tiletanus",
+    "Tiphanus",
+    "Tostatus",
+    "Tricassinus",
+    "Trigos",
+    "Trino",
+    "Triplici",
+    "Tritheism",
+    "Tritico",
+    "Triunity",
+    "Turmel",
+    "Unicity",
+    "Unissimus",
+    "Veith",
+    "Vercellone",
+    "Vers",
+    "Viguerius",
+    "Villalpandus",
+    "Vosen",
+    "Waldensis",
+    "Walemburch",
+    "Westermaier",
+    "Wicliffitas",
+    "Widmann",
+    "Wiggers",
+    "Windischmann",
+    "Wirceburgensis",
+    "Wisdom",
+    "Xantes",
+    "Yah",
+    "Ysambert",
+    "Zaccharia",
+    "Zahm",
+    "Zamora",
+    "Zebaoth",
+    "Zelem",
+    "Zizaniorum",
+    "a",
+    "absorbable",
+    "academicorum",
+    "accomodata",
+    "action",
+    "activity",
+    "adequation",
+    "adhærere",
+    "adminis",
+    "admirably",
+    "agendum",
+    "all",
+    "alone",
+    "also",
+    "amining",
+    "an",
+    "analogon",
+    "and",
+    "apertio",
+    "aphoristic",
+    "approbante",
+    "approbatio",
+    "approbatur",
+    "approbavit",
+    "architec",
+    "arrha",
+    "artium",
+    "aseitas",
+    "aspira",
+    "assistentiam",
+    "attaineth",
+    "attestantis",
+    "attri",
+    "be",
+    "beatificans",
+    "beauty",
+    "begrudge",
+    "bhadh",
+    "bhidh",
+    "bilocation",
+    "breathe",
+    "but",
+    "by",
+    "cessio",
+    "cially",
+    "ciency",
+    "ciple",
+    "circuminsessio",
+    "co-exten",
+    "coangustare",
+    "coarctaris",
+    "cohærentia",
+    "coinherence",
+    "compelle",
+    "compendia",
+    "compenetration",
+    "complectendo",
+    "concedere",
+    "condescendens",
+    "conditionatorum",
+    "congruence",
+    "consentient",
+    "consequendam",
+    "consider",
+    "continebat",
+    "controllable",
+    "controversa",
+    "controversis",
+    "coronat",
+    "correctione",
+    "corresponding",
+    "creare",
+    "credere",
+    "crederem",
+    "custodimus",
+    "d'Archéologie",
+    "debuerat",
+    "defectu",
+    "defenditur",
+    "definienda",
+    "definit",
+    "deistic",
+    "demurrer",
+    "describes",
+    "desynonymization",
+    "diffi",
+    "diffidentia",
+    "difformity",
+    "dilataris",
+    "distinguentes",
+    "dity",
+    "divinized",
+    "divinizing",
+    "docetur",
+    "doctrix",
+    "dogmatica",
+    "dogmatico-theological",
+    "ductions",
+    "effi",
+    "ejusmodi",
+    "elatus",
+    "emanationem",
+    "enliveneth",
+    "errasse",
+    "esp",
+    "essentially",
+    "et",
+    "etc",
+    "eventus",
+    "everpresent",
+    "ex",
+    "excitans",
+    "exclusus",
+    "excogitate",
+    "excogitated",
+    "exegetist",
+    "exegetists",
+    "expressing",
+    "expression",
+    "expressions",
+    "external",
+    "extrajudicial",
+    "facientem",
+    "facientes",
+    "facultatem",
+    "falsum",
+    "fection",
+    "fidentia",
+    "fido",
+    "fidus",
+    "filiatio",
+    "for",
+    "formalis",
+    "fruendum",
+    "fruitionis",
+    "fulness",
+    "fundamento",
+    "fungens",
+    "futuribilium",
+    "ganically",
+    "geloben",
+    "genita",
+    "gical",
+    "glauben",
+    "glorificationis",
+    "gress",
+    "handiest",
+    "harmonic",
+    "herence",
+    "hodiernis",
+    "imaze",
+    "immedi",
+    "imperari",
+    "imperviable",
+    "implendo",
+    "imply",
+    "in",
+    "indemonstrability",
+    "ineffability",
+    "infallibilitate",
+    "infinite",
+    "inspirationem",
+    "instructam",
+    "integritas",
+    "intelligibile",
+    "intermediation",
+    "interminabilis",
+    "intransitive",
+    "irreformable",
+    "irrefragabilis",
+    "irreprovable",
+    "is",
+    "itself",
+    "ity",
+    "knowledge",
+    "legitime",
+    "loben",
+    "lubh",
+    "made",
+    "materiaria",
+    "microcosmos",
+    "mirror",
+    "moderne",
+    "monstration",
+    "mothership",
+    "mullions",
+    "munication",
+    "narrower",
+    "negationis",
+    "nothing",
+    "notiones",
+    "nte-Nicene",
+    "nullius",
+    "numquam",
+    "nusquam",
+    "obaudire",
+    "obedien",
+    "of",
+    "operatio",
+    "opinionem",
+    "opprimitur",
+    "or",
+    "originaliter",
+    "osculum",
+    "ought",
+    "out",
+    "outflow",
+    "outflowing",
+    "outwork",
+    "partakers",
+    "paternitas",
+    "patrologists",
+    "pecus",
+    "perceptam",
+    "perfect",
+    "perfection",
+    "perfections",
+    "perfidia",
+    "personales",
+    "personis",
+    "polem",
+    "polemico-historical",
+    "pollere",
+    "ponent",
+    "possessio",
+    "possidendo",
+    "power",
+    "prefer",
+    "prehensible",
+    "principaliter",
+    "pro",
+    "probati",
+    "processio",
+    "procession",
+    "procreated",
+    "procreative",
+    "produc",
+    "productivity",
+    "prolatitium",
+    "promissam",
+    "promulga",
+    "propp",
+    "proprius",
+    "propugnata",
+    "proxi",
+    "proxima",
+    "præcepti",
+    "præsentiam",
+    "pædogogi",
+    "quality",
+    "quattuor",
+    "radiance",
+    "ratiocinantis",
+    "recep",
+    "religionete",
+    "remotionis",
+    "resistitur",
+    "ruach",
+    "rudi",
+    "sanctificatricem",
+    "schadad",
+    "scitum",
+    "self-sufficient",
+    "sense",
+    "sensibiliter",
+    "sensibilium",
+    "separability",
+    "sequutus",
+    "shall",
+    "sibique",
+    "sidered",
+    "solidarities",
+    "solidary",
+    "sometimes",
+    "sopranaturale",
+    "spirare",
+    "spiratio",
+    "spiritus",
+    "splendour",
+    "stantial",
+    "statuat",
+    "subesse",
+    "subsistentia",
+    "substantiality",
+    "subtus",
+    "supernaturality",
+    "superque",
+    "superrational",
+    "superspiritual",
+    "supplicandi",
+    "sustentaris",
+    "sustinendo",
+    "tative",
+    "temerarium",
+    "temporality",
+    "terized",
+    "terms",
+    "that",
+    "the",
+    "theProducts",
+    "them",
+    "themselves",
+    "theolo",
+    "theophanies",
+    "thereby",
+    "thesame",
+    "they",
+    "things",
+    "those",
+    "tial",
+    "tive",
+    "tively",
+    "tivity",
+    "to",
+    "tolate",
+    "totaliter",
+    "tradistinction",
+    "tration",
+    "trauen",
+    "trinitary",
+    "triplication",
+    "ture",
+    "unicity",
+    "universorum",
+    "utenda",
+    "utilizes",
+    "variasse",
+    "venerateth",
+    "vii",
+    "vinculum",
+    "virtus",
+    "vivificans",
+    "when",
+    "which",
+    "wise",
+    "with",
+    "works",
+    "xi",
+    "xliii",
+    "xvii",
+    "xxxiii",
+    "Θείας",
+    "Θειότης",
+    "Θεοπρεπεῖς",
+    "Θεοῦ",
+    "Θεόν",
+    "Θεός",
+    "Κύριος",
+    "Λόγος",
+    "Μύειν",
+    "Οὐχ",
+    "Πίστις",
+    "Πανώνυμε",
+    "Περιχωρεῖν",
+    "Πνεύματος",
+    "Σὺ",
+    "αἰνίγματι",
+    "αἰτία",
+    "αὐτάρκης",
+    "αὐταγαθό-της",
+    "αὐτο-τέλης",
+    "αὐτοσοφία",
+    "αὐτουσία",
+    "αὐτοῖς",
+    "αὐτοῦ",
+    "αὐτόν",
+    "αὐτός",
+    "αὐτὸ",
+    "αὐτὸν",
+    "αὐτῶν",
+    "β",
+    "βλεπομένων",
+    "βλεπόμενον",
+    "γίνεται",
+    "γεγονέναι",
+    "γενεσιάρχης",
+    "γεννᾶσθαι",
+    "γνωρίσματα",
+    "γνωστὸν",
+    "γνόντες",
+    "γραφὴ",
+    "γὰρ",
+    "δαίμων",
+    "δεσπότης",
+    "δι",
+    "διά",
+    "διακριτικά",
+    "διδασκόντες",
+    "διὰ",
+    "δυνάμεις",
+    "δωρεά",
+    "δύναμιν",
+    "δύναμις",
+    "εἰκόνα",
+    "εἰκών",
+    "εἰς",
+    "εὐδοκίαν",
+    "ζωοποιόν",
+    "ζωοποιός",
+    "ζῶσαν",
+    "θελήματος",
+    "θεολογία",
+    "θεωρεῖται",
+    "θεόπνευστος",
+    "καίνωσις",
+    "καθορᾶται",
+    "καθὼς",
+    "καλέσσω",
+    "καλλονῆς",
+    "καλὴν",
+    "καρδιογνωσία",
+    "κατ",
+    "καταλαμβάνειν",
+    "κατηγορήματα",
+    "καὶ",
+    "κηρύξατε",
+    "κοινωνία",
+    "κοινωνοὶ",
+    "κρατεῖν",
+    "κτίζειν",
+    "κτισμάτων",
+    "κυριότητες",
+    "κόλλησις",
+    "κόσμον",
+    "κύριον",
+    "κύριος—(Jude",
+    "λαμβανόμενον",
+    "λογισμοὺς",
+    "λογός",
+    "λόγοι",
+    "λόγος",
+    "μάταιοι",
+    "μένει",
+    "μέχρι",
+    "μακάριος",
+    "μακαριότης",
+    "μεγέθους",
+    "μεταμόρφωσις",
+    "μετοχή",
+    "μηδαμοῦ",
+    "μηδαμῶς",
+    "μονάς",
+    "μονογενής",
+    "μορφή",
+    "μορφωθῇ",
+    "μου",
+    "μυστικά",
+    "μόνον",
+    "μόνος",
+    "μόνῃ",
+    "μὲν",
+    "μὴ",
+    "μῦ",
+    "νηπίοις",
+    "νοούμενα",
+    "νοῦς",
+    "οἰκονομία",
+    "οἰκῶν",
+    "οὐδέν",
+    "οὐκ",
+    "οὐσία",
+    "οὐσίαν",
+    "οὐσιώδεις",
+    "οὗ",
+    "πάθη",
+    "πάντα",
+    "πάντες",
+    "πάντων",
+    "πίστις",
+    "πανεπίσκοπον",
+    "παντελής",
+    "παντοκράτωρ",
+    "πανώνυμος",
+    "παραθήκην",
+    "παραλλαγὴ",
+    "παρὰ",
+    "πατρός",
+    "πατρότης",
+    "πατρὸς",
+    "πείθειν",
+    "πειθέσθαι",
+    "πειθόμενος",
+    "περιχωρεῖν",
+    "περιχώρησις",
+    "πηγάζειν",
+    "πιστευόμενον",
+    "πιστεύειν",
+    "πνευματικὸς",
+    "πνευματικῶς",
+    "πνεῦμα",
+    "πνεῦσις",
+    "ποιήμασι",
+    "ποιητής",
+    "ποιότης",
+    "προβάλλειν",
+    "προβολή",
+    "προβολεύς",
+    "προφορικός",
+    "προχέειν",
+    "πρόοδος",
+    "πρόσωπα",
+    "πᾶν",
+    "πᾶσα",
+    "πᾶσαν",
+    "πᾶσιν",
+    "σοφῶν",
+    "στόματος",
+    "συγκατατίθεσθαι",
+    "συμβολική",
+    "συμμόρφους",
+    "συνάφεια",
+    "συνετῶν",
+    "συστατικά",
+    "σχετική",
+    "τέλεια",
+    "τέλος",
+    "ταυτότης",
+    "τελείωσις—that",
+    "τελειότης",
+    "το",
+    "τοῦ",
+    "τρία",
+    "τρεπτόν",
+    "τριάς",
+    "τροπῆς",
+    "τρόποι",
+    "τυχούσης",
+    "τὴν",
+    "τὸ",
+    "τὸν",
+    "τῆς",
+    "υἱοθεσία",
+    "υἱοῦ",
+    "υἱότης",
+    "φαινομένων",
+    "φανερόν",
+    "φερόμενοι",
+    "φυσική",
+    "φύεσθαι",
+    "φύσεως",
+    "χάρις",
+    "χάρισμα",
+    "χαρίσματα",
+    "χαρακτήρ",
+    "χαρισθέντα",
+    "χωρεῖν",
+    "ψυχικός",
+    "ψυχικὸς",
+    "ψυχὴν",
+    "ἀγάπη",
+    "ἀθρόα",
+    "ἀκλητότον",
+    "ἀκώλυτον",
+    "ἀλήθεια",
+    "ἀλήθειαν",
+    "ἀλλή",
+    "ἀλλήλων",
+    "ἀλληλουχία",
+    "ἀλλοιωτόν",
+    "ἀμόρφου",
+    "ἀναβλύζειν",
+    "ἀναγέννησις",
+    "ἀναλόγως",
+    "ἀνούσιος",
+    "ἀνώνυμος",
+    "ἀξίωμα",
+    "ἀπαράλλακτος",
+    "ἀπαύγασμα",
+    "ἀπιστία",
+    "ἀποδεικτικά",
+    "ἀποδεικτική",
+    "ἀποσκίασμα",
+    "ἀποφυγόντες",
+    "ἀπρόσιτον",
+    "ἀπόρρητα",
+    "ἀπὸ",
+    "ἀρραβών",
+    "ἀρχή",
+    "ἀρχαί",
+    "ἀφθαρσία",
+    "ἀχώρητος",
+    "ἁγίου",
+    "ἁγιαστικήν",
+    "ἄγγελος,—that",
+    "ἄδικος",
+    "ἄλληλα",
+    "ἄνθρωποι",
+    "ἄνθρωπος",
+    "ἅγιον",
+    "ἐγὼ",
+    "ἐδοκίμασαν",
+    "ἐκ",
+    "ἐκπέμπειν",
+    "ἐκπορευόμενον",
+    "ἐκπορεύεσθαι",
+    "ἐκπόρευσις",
+    "ἐκφοιτᾶν",
+    "ἐν",
+    "ἐνέργεια",
+    "ἐνέργειαν",
+    "ἐνεργείας",
+    "ἐνεργουμένη",
+    "ἐνεργῶν",
+    "ἐνετειλάμην",
+    "ἐξ",
+    "ἐξῆλθον",
+    "ἐσμεν",
+    "ἐστιν",
+    "ἐσόπτρου",
+    "ἐών",
+    "ἑνάς",
+    "ἓν",
+    "ἔκπεμψις",
+    "ἔλεγχος",
+    "ἔνι",
+    "ἔννοιαι",
+    "ἕνωσις",
+    "ἡμεῖς",
+    "ἰδεά",
+    "ἰδιότητες",
+    "ἰδιώματα",
+    "ἴδιος",
+    "ὁ",
+    "ὁδηγήσει",
+    "ὁμοίωσιν",
+    "ὁμοίωσις",
+    "ὁμοιούσιος",
+    "ὁμοιότης",
+    "ὁμοούσιον",
+    "ὁμοούσιος",
+    "ὄνομα",
+    "ὄντα",
+    "ὄντων",
+    "ὑπάρξεος",
+    "ὑπέρ",
+    "ὑπακούειν",
+    "ὑπεροχήν",
+    "ὑπερούσιος",
+    "ὑπερτέλης",
+    "ὑπερώνυμος",
+    "ὑποστάσεων",
+    "ὑποστατικά",
+    "ὑπόστασις",
+    "ὑπὸ",
+    "ὕλης",
+    "ὕψιστος",
+    "ῥήσεις"
+  ],
+  "pageCorrections": [
+    {
+      "leaf": "7-9",
+      "page": "title page",
+      "old": "*** START OF THE TRANSCRIPTION ***\nBASED ON SCHEEBEN’S “DOGMATIK” | BY | JOSEPH WILHELM, D.D., PH.D. | AND | THOMAS B: SCANNELL, “DD. | WITH A PREFACE BY | CARDINAL MANNING | VOL. I. | THE SOURCES OF THEOLOGICAL KNOWLEDGE | GOD | CREATION AND THE SUPERNATURAL ORDER | FOURTH EDITION, REVISED | LONDON",
+      "new": "A MANUAL OF CATHOLIC THEOLOGY | BASED ON SCHEEBEN’S “DOGMATIK” | BY | JOSEPH WILHELM, D.D., PH.D. | AND | THOMAS B. SCANNELL, D.D. | WITH A PREFACE BY | CARDINAL MANNING | VOL. I. | THE SOURCES OF THEOLOGICAL KNOWLEDGE | GOD | CREATION AND THE SUPERNATURAL ORDER | FOURTH EDITION, REVISED | LONDON | ",
+      "reader": "Claude, from the page image (title page viewed)"
+    },
+    {
+      "leaf": "13-17",
+      "page": "contents",
+      "old": "dotted-leader garble",
+      "new": "removed runs of junk tokens (17)",
+      "reader": "rule (script)"
+    },
+    {
+      "leaf": 10,
+      "page": "",
+      "old": "aedificavit",
+      "new": "ædificavit",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 13,
+      "page": "",
+      "old": "CuHap",
+      "new": "CHAP.",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 14,
+      "page": "",
+      "old": "Decteck",
+      "new": "Decrees",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 14,
+      "page": "",
+      "old": "ihe",
+      "new": "the",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 17,
+      "page": "",
+      "old": "iypeeaes",
+      "new": "Hypostases",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 7,
+      "page": "",
+      "old": "Sub-stantiality",
+      "new": "SOURCES",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 25,
+      "page": "",
+      "old": "Sancté",
+      "new": "Sancti",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 25,
+      "page": "",
+      "old": "Predestinationis",
+      "new": "Prædestinationis",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 25,
+      "page": "",
+      "old": "ttssiodorensis",
+      "new": "ltissiodorensis",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 35,
+      "page": "",
+      "old": "Ara-bico-aristotelian",
+      "new": "degenerate",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 26,
+      "page": "",
+      "old": "Disputate",
+      "new": "Disputatæ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 26,
+      "page": "",
+      "old": "Theologice",
+      "new": "Theologicæ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 27,
+      "page": "",
+      "old": "Brevzloguzum",
+      "new": "Breviloquium",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 29,
+      "page": "",
+      "old": "Secundce",
+      "new": "Secundæ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 31,
+      "page": "",
+      "old": "Divinoram",
+      "new": "Divinorum",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 32,
+      "page": "",
+      "old": "Dollinger",
+      "new": "Döllinger",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 33,
+      "page": "",
+      "old": "zacensis",
+      "new": "Alliacensis",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 37,
+      "page": "",
+      "old": "Eichstatt",
+      "new": "Eichstätt",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 39,
+      "page": "",
+      "old": "Bonfrére",
+      "new": "Bonfrère",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 40,
+      "page": "",
+      "old": "Controveisy",
+      "new": "Controversy",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 40,
+      "page": "",
+      "old": "Stapletou",
+      "new": "Stapleton",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 29,
+      "page": "",
+      "old": "Aguin",
+      "new": "Aquin",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 29,
+      "page": "",
+      "old": "Incar-natwne",
+      "new": "Virtutibus",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 29,
+      "page": "",
+      "old": "Hypostási",
+      "new": "Potentia",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 50,
+      "page": "",
+      "old": "Sublilis",
+      "new": "Subtilis",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 32,
+      "page": "",
+      "old": "Dollinger",
+      "new": "Döllinger",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 53,
+      "page": "",
+      "old": "Mohler",
+      "new": "Möhler",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 54,
+      "page": "",
+      "old": "Bibliotheque",
+      "new": "Bibliothèque",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 54,
+      "page": "",
+      "old": "Bibliotheque",
+      "new": "Bibliothèque",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 54,
+      "page": "",
+      "old": "Eccléstastique",
+      "new": "Ecclésiastique",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 54,
+      "page": "",
+      "old": "Sacre",
+      "new": "Sacræ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 55,
+      "page": "",
+      "old": "Thtologiques",
+      "new": "Théologiques",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 57,
+      "page": "",
+      "old": "Fcur",
+      "new": "Four",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 66,
+      "page": "",
+      "old": "Sopernatural",
+      "new": "Supernatural",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 71,
+      "page": "",
+      "old": "éuootc10c",
+      "new": "ὁμοούσιος",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 74,
+      "page": "",
+      "old": "CHAREERoTT",
+      "new": "CHAPTER",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 78,
+      "page": "",
+      "old": "Sct",
+      "new": "SECT.",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 27,
+      "page": "",
+      "old": "διδασκόντες",
+      "new": "all",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 88,
+      "page": "",
+      "old": "E^.g-their",
+      "new": "their",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 90,
+      "page": "",
+      "old": "jurisdictionts",
+      "new": "jurisdictionis",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 101,
+      "page": "",
+      "old": "Tt",
+      "new": "It",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 109,
+      "page": "",
+      "old": "atéuaroc",
+      "new": "στόματος",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 110,
+      "page": "",
+      "old": "piioete",
+      "new": "ῥήσεις",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 110,
+      "page": "",
+      "old": "tov",
+      "new": "τοῦ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 111,
+      "page": "",
+      "old": "aysi",
+      "new": "ἡμεῖς",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 111,
+      "page": "",
+      "old": "péxpe",
+      "new": "μέχρι",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 111,
+      "page": "",
+      "old": "Tig",
+      "new": "τῆς",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 111,
+      "page": "",
+      "old": "TvXobone",
+      "new": "τυχούσης",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 113,
+      "page": "",
+      "old": "t7d",
+      "new": "ὑπὸ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 110,
+      "page": "",
+      "old": "tov",
+      "new": "τοῦ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 113,
+      "page": "",
+      "old": "lvetjmarog",
+      "new": "Πνεύματος",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 113,
+      "page": "",
+      "old": "ayiov",
+      "new": "ἁγίου",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 113,
+      "page": "",
+      "old": "pepouevor",
+      "new": "φερόμενοι",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 113,
+      "page": "",
+      "old": "ég",
+      "new": "e.g.",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 119,
+      "page": "",
+      "old": "Catholicce",
+      "new": "Catholicæ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 125,
+      "page": "",
+      "old": "kaAdjv",
+      "new": "καλὴν",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 125,
+      "page": "",
+      "old": "rapabixnv",
+      "new": "παραθήκην",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 129,
+      "page": "",
+      "old": "cyap",
+      "new": "CHAP",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 343,
+      "page": "",
+      "old": "Com-monitorium",
+      "new": "Person",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 141,
+      "page": "",
+      "old": "commumis",
+      "new": "communis",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 142,
+      "page": "",
+      "old": "tv",
+      "new": "IV",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 142,
+      "page": "",
+      "old": "Avernt",
+      "new": "Æterni",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 147,
+      "page": "",
+      "old": "medit",
+      "new": "medii",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 151,
+      "page": "",
+      "old": "Procemium",
+      "new": "Prœmium",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 159,
+      "page": "",
+      "old": "33.—TZhe",
+      "new": "33.—The",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 22,
+      "page": "",
+      "old": "Pœnitentiaria",
+      "new": "Council",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 10,
+      "page": "",
+      "old": "πειθόμενος",
+      "new": "world",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 171,
+      "page": "",
+      "old": "izaxovev",
+      "new": "ὑπακούειν",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 172,
+      "page": "",
+      "old": "Iliszte",
+      "new": "Πίστις",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 176,
+      "page": "",
+      "old": "Divinw",
+      "new": "Divine",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 176,
+      "page": "",
+      "old": "lkemgr",
+      "new": "Being",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 176,
+      "page": "",
+      "old": "knowlhkdge",
+      "new": "knowledge",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 53,
+      "page": "",
+      "old": "Giinther",
+      "new": "Günther",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 197,
+      "page": "",
+      "old": "guerens",
+      "new": "quærens",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 204,
+      "page": "",
+      "old": "Fatth",
+      "new": "Faith",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 208,
+      "page": "",
+      "old": "52.—TZheology",
+      "new": "52.—Theology",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 208,
+      "page": "",
+      "old": "uyuKd",
+      "new": "ψυχικὸς",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 211,
+      "page": "",
+      "old": "Siécle",
+      "new": "Siècle",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 217,
+      "page": "",
+      "old": "yywordy",
+      "new": "γνωστὸν",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 216,
+      "page": "",
+      "old": "yap",
+      "new": "γὰρ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 216,
+      "page": "",
+      "old": "mavtes",
+      "new": "πάντες",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 216,
+      "page": "",
+      "old": "tvOpwro",
+      "new": "ἄνθρωποι",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 217,
+      "page": "",
+      "old": "amd",
+      "new": "ἀπὸ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 217,
+      "page": "",
+      "old": "kédopov",
+      "new": "κόσμον",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 217,
+      "page": "",
+      "old": "Turhuact",
+      "new": "ποιήμασι",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 217,
+      "page": "",
+      "old": "voovmeva",
+      "new": "νοούμενα",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 217,
+      "page": "",
+      "old": "Kabopara",
+      "new": "καθορᾶται",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 217,
+      "page": "",
+      "old": "abrov",
+      "new": "αὐτοῦ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 217,
+      "page": "",
+      "old": "SUvauts",
+      "new": "δύναμις",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 217,
+      "page": "",
+      "old": "Kad",
+      "new": "καὶ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 217,
+      "page": "",
+      "old": "OerdT",
+      "new": "Θειότης",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 217,
+      "page": "",
+      "old": "yvdvtes",
+      "new": "γνόντες",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 217,
+      "page": "",
+      "old": "tiv",
+      "new": "τὸν",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 217,
+      "page": "",
+      "old": "cdv",
+      "new": "Θεόν",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 216,
+      "page": "",
+      "old": "yap",
+      "new": "γὰρ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 219,
+      "page": "",
+      "old": "itsett",
+      "new": "itself",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 222,
+      "page": "",
+      "old": "éodarpov",
+      "new": "ἐσόπτρου",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 222,
+      "page": "",
+      "old": "év",
+      "new": "ἐν",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 222,
+      "page": "",
+      "old": "aiviypare",
+      "new": "αἰνίγματι",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 74,
+      "page": "",
+      "old": "Θεοπρεπεῖς",
+      "new": "for",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 223,
+      "page": "",
+      "old": "Olea",
+      "new": "of",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 86,
+      "page": "",
+      "old": "μυστικά",
+      "new": "blindness",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 224,
+      "page": "",
+      "old": "taepoxiv",
+      "new": "ὑπεροχήν",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 225,
+      "page": "",
+      "old": "ém",
+      "new": "ἔνι",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 225,
+      "page": "",
+      "old": "mdvra",
+      "new": "πάντα",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 225,
+      "page": "",
+      "old": "mévet",
+      "new": "μένει",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 225,
+      "page": "",
+      "old": "40pda",
+      "new": "ἀθρόα",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 225,
+      "page": "",
+      "old": "mdavra",
+      "new": "πάντα",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 225,
+      "page": "",
+      "old": "Sb",
+      "new": "Σὺ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 225,
+      "page": "",
+      "old": "mdvtwy",
+      "new": "πάντων",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 225,
+      "page": "",
+      "old": "TéAos",
+      "new": "τέλος",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 225,
+      "page": "",
+      "old": "mdvTa",
+      "new": "πάντα",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 225,
+      "page": "",
+      "old": "oddér",
+      "new": "οὐδέν",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 225,
+      "page": "",
+      "old": "edv",
+      "new": "ἐών",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 225,
+      "page": "",
+      "old": "mdvta",
+      "new": "πάντα",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 225,
+      "page": "",
+      "old": "Tlavdvupe",
+      "new": "Πανώνυμε",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 225,
+      "page": "",
+      "old": "kudéoow",
+      "new": "καλέσσω",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 225,
+      "page": "",
+      "old": "udvov",
+      "new": "μόνον",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 225,
+      "page": "",
+      "old": "axaAntoror",
+      "new": "ἀκλητότον",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 225,
+      "page": "",
+      "old": "Ovx",
+      "new": "Οὐχ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 10,
+      "page": "",
+      "old": "indemon-strability",
+      "new": "qualities",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 228,
+      "page": "",
+      "old": "pny",
+      "new": "אֱלֹהִים",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 228,
+      "page": "",
+      "old": "iravroKpardtp",
+      "new": "παντοκράτωρ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 228,
+      "page": "",
+      "old": "Dn",
+      "new": "אֱלֹהִים",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 229,
+      "page": "",
+      "old": "ombs",
+      "new": "אֱלֹהִים",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 230,
+      "page": "",
+      "old": "HascJiadai",
+      "new": "Haschadai",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 230,
+      "page": "",
+      "old": "vilioroc",
+      "new": "ὕψιστος",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 53,
+      "page": "",
+      "old": "Giinther",
+      "new": "Günther",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 235,
+      "page": "",
+      "old": "UTEepovatog",
+      "new": "ὑπερούσιος",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 78,
+      "page": "",
+      "old": "ἀνούσιος",
+      "new": "consequently",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 236,
+      "page": "",
+      "old": "TravrfXrj'e",
+      "new": "παντελής",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 55,
+      "page": "",
+      "old": "Self-con-sciousness",
+      "new": "held",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 239,
+      "page": "",
+      "old": "spiritua",
+      "new": "spiritual",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 243,
+      "page": "",
+      "old": "ratiocinate",
+      "new": "ratiocinatæ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 243,
+      "page": "",
+      "old": "guod",
+      "new": "quod",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 243,
+      "page": "",
+      "old": "guod",
+      "new": "quod",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 175,
+      "page": "",
+      "old": "gue",
+      "new": "quæ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 243,
+      "page": "",
+      "old": "cogitart",
+      "new": "cogitari",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 246,
+      "page": "",
+      "old": "65.—TZhe",
+      "new": "65.—The",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 246,
+      "page": "",
+      "old": "wapaAXay",
+      "new": "παραλλαγὴ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 246,
+      "page": "",
+      "old": "tpoThe",
+      "new": "τροπῆς",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 246,
+      "page": "",
+      "old": "atooxiacua",
+      "new": "ἀποσκίασμα",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 254,
+      "page": "",
+      "old": "Ixxxix",
+      "new": "lxxxix",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 256,
+      "page": "",
+      "old": "otKwv",
+      "new": "οἰκῶν",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 256,
+      "page": "",
+      "old": "ctTrpocnrov",
+      "new": "ἀπρόσιτον",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 259,
+      "page": "",
+      "old": "Ineff",
+      "new": "Ineffability",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 261,
+      "page": "",
+      "old": "aay",
+      "new": "foundation",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 262,
+      "page": "",
+      "old": "aA7jQea",
+      "new": "ἀλήθεια",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 228,
+      "page": "",
+      "old": "omnitenens",
+      "new": "finite",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 269,
+      "page": "",
+      "old": "Scrpture",
+      "new": "Scripture",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 270,
+      "page": "",
+      "old": "wavror",
+      "new": "πάντων",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 270,
+      "page": "",
+      "old": "wavrwr",
+      "new": "πάντων",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 222,
+      "page": "",
+      "old": "év",
+      "new": "ἐν",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 270,
+      "page": "",
+      "old": "waow",
+      "new": "πᾶσιν",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 222,
+      "page": "",
+      "old": "év",
+      "new": "ἐν",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 74,
+      "page": "",
+      "old": "proposi-of",
+      "new": "individual",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 7,
+      "page": "",
+      "old": "self-determi-nation",
+      "new": "SOURCES",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 294,
+      "page": "",
+      "old": "charac-creatures",
+      "new": "charac-",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 71,
+      "page": "",
+      "old": "SeEcT",
+      "new": "SECT",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 302,
+      "page": "",
+      "old": "rovidential",
+      "new": "Providential",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 315,
+      "page": "",
+      "old": "Scrapionem",
+      "new": "Serapionem",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 53,
+      "page": "",
+      "old": "Giinther",
+      "new": "Günther",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 10,
+      "page": "",
+      "old": "ἀλληλουχία",
+      "new": "transmission",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 322,
+      "page": "",
+      "old": "udévy",
+      "new": "μόνῃ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 322,
+      "page": "",
+      "old": "apxi",
+      "new": "ἀρχή",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 329,
+      "page": "",
+      "old": "uovoyevrjc",
+      "new": "μονογενής",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 329,
+      "page": "",
+      "old": "tye",
+      "new": "ἐγὼ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 216,
+      "page": "",
+      "old": "yap",
+      "new": "γὰρ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 329,
+      "page": "",
+      "old": "Osov",
+      "new": "Θεοῦ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 329,
+      "page": "",
+      "old": "2ErAPov",
+      "new": "ἐξῆλθον",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 330,
+      "page": "",
+      "old": "Ths",
+      "new": "This",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 332,
+      "page": "",
+      "old": "ov",
+      "new": "οὗ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 113,
+      "page": "",
+      "old": "ég",
+      "new": "e.g.",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 339,
+      "page": "",
+      "old": "Tov",
+      "new": "τοῦ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 341,
+      "page": "",
+      "old": "95.—T7he",
+      "new": "95.—The",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": "various",
+      "page": "",
+      "old": "λογὸς",
+      "new": "λογός",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 348,
+      "page": "",
+      "old": "usta",
+      "new": "usia",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 44,
+      "page": "",
+      "old": "Pneu-matomachi",
+      "new": "three",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 355,
+      "page": "",
+      "old": "ro",
+      "new": "το",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 355,
+      "page": "",
+      "old": "ék",
+      "new": "ἐκ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 110,
+      "page": "",
+      "old": "rov",
+      "new": "τοῦ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 355,
+      "page": "",
+      "old": "watpog",
+      "new": "πατρός",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 355,
+      "page": "",
+      "old": "ék",
+      "new": "ἐκ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 355,
+      "page": "",
+      "old": "Aaufavonevov",
+      "new": "λαμβανόμενον",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 355,
+      "page": "",
+      "old": "TLaTEVOMEVOY",
+      "new": "πιστευόμενον",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 44,
+      "page": "",
+      "old": "Pneu-matomachi",
+      "new": "three",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 10,
+      "page": "",
+      "old": "Pneumato-machi",
+      "new": "world",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 357,
+      "page": "",
+      "old": "Pctav",
+      "new": "Petav",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 359,
+      "page": "",
+      "old": "marpd",
+      "new": "πατρὸς",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 110,
+      "page": "",
+      "old": "tov",
+      "new": "τοῦ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 359,
+      "page": "",
+      "old": "viov",
+      "new": "υἱοῦ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 332,
+      "page": "",
+      "old": "ov",
+      "new": "οὗ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 116,
+      "page": "",
+      "old": "ἔκπεμψις",
+      "new": "even",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 86,
+      "page": "",
+      "old": "προβολεύς",
+      "new": "blindness",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 371,
+      "page": "",
+      "old": "iduipara",
+      "new": "ἰδιώματα",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 371,
+      "page": "",
+      "old": "broorarica",
+      "new": "ὑποστατικά",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 372,
+      "page": "",
+      "old": "versdé",
+      "new": "versâ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 86,
+      "page": "",
+      "old": "ἰδιότητες",
+      "new": "blindness",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 10,
+      "page": "",
+      "old": "συστατικά",
+      "new": "transmitted",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 10,
+      "page": "",
+      "old": "συστατικά",
+      "new": "transmitted",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 376,
+      "page": "",
+      "old": "nappen",
+      "new": "happen",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 378,
+      "page": "",
+      "old": "Mantfestation",
+      "new": "Manifestation",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 9,
+      "page": "",
+      "old": "Liber-itself—that",
+      "new": "Theology",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 383,
+      "page": "",
+      "old": "uc",
+      "new": "produc-",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 381,
+      "page": "",
+      "old": "tatic",
+      "new": "Divine",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 57,
+      "page": "",
+      "old": "substan-nature",
+      "new": "incapable",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 388,
+      "page": "",
+      "old": "tkréurev",
+      "new": "ἐκπέμπειν",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 76,
+      "page": "",
+      "old": "all-pene-trating",
+      "new": "the",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 395,
+      "page": "",
+      "old": "6uoidrTn",
+      "new": "ὁμοιότης",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 395,
+      "page": "",
+      "old": "ovciav",
+      "new": "οὐσίαν",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 395,
+      "page": "",
+      "old": "amapddXaxtoc",
+      "new": "ἀπαράλλακτος",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 396,
+      "page": "",
+      "old": "Tepixwpetv",
+      "new": "περιχωρεῖν",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 396,
+      "page": "",
+      "old": "GAAnXa",
+      "new": "ἄλληλα",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 222,
+      "page": "",
+      "old": "év",
+      "new": "ἐν",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 396,
+      "page": "",
+      "old": "adAi",
+      "new": "ἀλλή-",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 397,
+      "page": "",
+      "old": "aAAHAWY",
+      "new": "ἀλλήλων",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 397,
+      "page": "",
+      "old": "aAAnAa",
+      "new": "ἄλληλα",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 401,
+      "page": "",
+      "old": "Uhom",
+      "new": "Thom.",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 405,
+      "page": "",
+      "old": "Lovel",
+      "new": "Love",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 21,
+      "page": "",
+      "old": "connec-knowledge",
+      "new": "means",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 186,
+      "page": "",
+      "old": "self-glorifica-tion",
+      "new": "motive",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 69,
+      "page": "",
+      "old": "knowfruition",
+      "new": "know-",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 413,
+      "page": "",
+      "old": "TfT",
+      "new": "III",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 355,
+      "page": "",
+      "old": "ék",
+      "new": "ἐκ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 417,
+      "page": "",
+      "old": "pndapod",
+      "new": "μηδαμοῦ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 250,
+      "page": "",
+      "old": "Kat",
+      "new": "καὶ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 417,
+      "page": "",
+      "old": "undauwg",
+      "new": "μηδαμῶς",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 417,
+      "page": "",
+      "old": "dvTwr",
+      "new": "ὄντων",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 417,
+      "page": "",
+      "old": "Ixxvii",
+      "new": "lxxvii",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 417,
+      "page": "",
+      "old": "Ixxxviii",
+      "new": "lxxxviii",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 254,
+      "page": "",
+      "old": "Ixxxix",
+      "new": "lxxxix",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 424,
+      "page": "",
+      "old": "évepyov",
+      "new": "ἐνεργῶν",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 424,
+      "page": "",
+      "old": "ravra",
+      "new": "πάντα",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 222,
+      "page": "",
+      "old": "év",
+      "new": "ἐν",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 270,
+      "page": "",
+      "old": "waow",
+      "new": "πᾶσιν",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 217,
+      "page": "",
+      "old": "abrov",
+      "new": "αὐτοῦ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 424,
+      "page": "",
+      "old": "wai",
+      "new": "καὶ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 424,
+      "page": "",
+      "old": "avrot",
+      "new": "αὐτοῦ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 424,
+      "page": "",
+      "old": "cig",
+      "new": "εἰς",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 424,
+      "page": "",
+      "old": "adrdv",
+      "new": "αὐτὸν",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 424,
+      "page": "",
+      "old": "wavra",
+      "new": "πάντα",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 425,
+      "page": "",
+      "old": "co-opcration",
+      "new": "co-operation",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 426,
+      "page": "",
+      "old": "diy",
+      "new": "I.,",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 424,
+      "page": "",
+      "old": "wavra",
+      "new": "πάντα",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 250,
+      "page": "",
+      "old": "Kat",
+      "new": "καὶ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 332,
+      "page": "",
+      "old": "ov",
+      "new": "οὗ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 440,
+      "page": "",
+      "old": "Ixvii",
+      "new": "lxvii",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 441,
+      "page": "",
+      "old": "nV",
+      "new": "IV",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 339,
+      "page": "",
+      "old": "ek",
+      "new": "ἐκ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 360,
+      "page": "",
+      "old": "narra-ae",
+      "new": "rela-",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 448,
+      "page": "",
+      "old": "cixdva",
+      "new": "εἰκόνα",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 250,
+      "page": "",
+      "old": "kat",
+      "new": "καὶ",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 448,
+      "page": "",
+      "old": "duotwow",
+      "new": "ὁμοίωσιν",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 452,
+      "page": "",
+      "old": "orandeur",
+      "new": "grandeur",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 7,
+      "page": "",
+      "old": "life-prin-ciples",
+      "new": "SOURCES",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 7,
+      "page": "",
+      "old": "distinc-com-tion",
+      "new": "SOURCES",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 480,
+      "page": "",
+      "old": "Yuyny",
+      "new": "ψυχὴν",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 480,
+      "page": "",
+      "old": "Zeéaav",
+      "new": "ζῶσαν",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 481,
+      "page": "",
+      "old": "condelectation",
+      "new": "condelectation—that",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 486,
+      "page": "",
+      "old": "Schazler",
+      "new": "Schäzler",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 486,
+      "page": "",
+      "old": "Etude",
+      "new": "Étude",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 488,
+      "page": "",
+      "old": "peek",
+      "new": "Greek",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 488,
+      "page": "",
+      "old": "vecOa",
+      "new": "φύεσθαι",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": "various",
+      "page": "",
+      "old": "ἁγιαστικὴν",
+      "new": "ἁγιαστικήν",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 492,
+      "page": "",
+      "old": "fpunded",
+      "new": "founded",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 495,
+      "page": "",
+      "old": "xapiopara",
+      "new": "χαρίσματα",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 53,
+      "page": "",
+      "old": "Giinther",
+      "new": "Günther",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 508,
+      "page": "",
+      "old": "cuppdppove",
+      "new": "συμμόρφους",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 513,
+      "page": "",
+      "old": "spher",
+      "new": "sphere",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": "various",
+      "page": "",
+      "old": "ἔνωσις",
+      "new": "ἕνωσις",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 533,
+      "page": "",
+      "old": "éAXAnare",
+      "new": "κόλλησις",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 534,
+      "page": "",
+      "old": "kéAAnaotc",
+      "new": "κόλλησις",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 553,
+      "page": "",
+      "old": "Ephsi",
+      "new": "Eph.",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 556,
+      "page": "",
+      "old": "apOapoia",
+      "new": "ἀφθαρσία",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 556,
+      "page": "",
+      "old": "waxapidrne",
+      "new": "μακαριότης",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 557,
+      "page": "",
+      "old": "separ",
+      "new": "sepa-",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": 566,
+      "page": "",
+      "old": "BaLLantynr",
+      "new": "BALLANTYNE",
+      "reader": "Sonnet reader of the page image"
+    },
+    {
+      "leaf": "whole book",
+      "page": "dashes and doubled semicolons",
+      "old": "dash printed between two words read as a space (409 places); \";;\" (8 places)",
+      "new": "em dash restored where the archive.org reading shows one and the words around it match once in our text; \";;\" made \";\" (ledger: docs/research/scheeben-manual-1-2026-12-29/dash-restorations.json)",
+      "reader": "rule (script), archive.org reading"
+    },
+    {
+      "leaf": "whole book",
+      "page": "dashes checked on the page images",
+      "old": "409 restored dashes read by page readers against the images",
+      "new": "374 confirmed; 31 removed (the dash was a margin mark) and 4 unconfirmed removed; one printed en dash kept (13–16) (ledger: docs/research/scheeben-manual-1-2026-12-29/dash-verification.json)",
+      "reader": "Sonnet page readers, whole page images"
+    },
+    {
+      "leaf": "whole book",
+      "page": "punctuation where the two readings differ",
+      "old": "691 places where Tesseract and the archive reading differ in . , ; : (not quote marks)",
+      "new": "323 changed to the reading the page image shows (357 already matched ours); ledger: docs/research/scheeben-manual-1-2026-12-29/punctuation-fixes.json",
+      "reader": "Sonnet page readers, whole page images"
+    }
+  ]
+}

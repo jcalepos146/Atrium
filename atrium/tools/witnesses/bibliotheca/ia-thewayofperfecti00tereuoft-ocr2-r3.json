@@ -1,0 +1,832 @@
+{
+  "id": "ia-thewayofperfecti00tereuoft-ocr2-r3",
+  "kind": "ocr-transcription",
+  "title": "The way of perfection",
+  "author": "Teresa of Avila",
+  "rights": "Public domain in the USA. First published 1583; the scanned printing is of 1919.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "thewayofperfecti00tereuoft",
+      "url": "https://archive.org/details/thewayofperfecti00tereuoft",
+      "year": 1919,
+      "publisher": "Thomas Baker",
+      "ocr": "thewayofperfecti00tereuoft_djvu.xml",
+      "ocrSha256": "ce378d5e0bdd9e528009deb2cdd1088e655294f8880b377ea4ec3523da2575c6",
+      "leaves": [
+        4,
+        306
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.3.4",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 9659,
+          "tesseract": 211
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 33 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 17 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (211 of 9870 lines).",
+  "words": 86135,
+  "unknownWords": 90,
+  "readRate": 0.999,
+  "flaggedBlocks": 57,
+  "flagged": [
+    {
+      "block": 30,
+      "words": [
+        "Stanbrool("
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "Stanbroof"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "nwnasterios"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "Carmelitas"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "Bollandiana,",
+        "Yanguas.]"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "(Emres",
+        "Te'rese,"
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "derelinquentibus"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "suborn"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "conduft"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "chxiii."
+      ]
+    },
+    {
+      "block": 317,
+      "words": [
+        "'Beatius"
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "Vigilate"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "caelorum.'"
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "imperfedtion."
+      ]
+    },
+    {
+      "block": 412,
+      "words": [
+        "nn."
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "Reliquimus"
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "Soria"
+      ]
+    },
+    {
+      "block": 470,
+      "words": [
+        "struments"
+      ]
+    },
+    {
+      "block": 471,
+      "words": [
+        "espafioles,"
+      ]
+    },
+    {
+      "block": 472,
+      "words": [
+        "'Septies",
+        "resurget.']"
+      ]
+    },
+    {
+      "block": 477,
+      "words": [
+        "molesti"
+      ]
+    },
+    {
+      "block": 499,
+      "words": [
+        "pinnaculum"
+      ]
+    },
+    {
+      "block": 503,
+      "words": [
+        "ministrabit",
+        "capiebas"
+      ]
+    },
+    {
+      "block": 507,
+      "words": [
+        "aratrum,",
+        "aptus"
+      ]
+    },
+    {
+      "block": 508,
+      "words": [
+        "respicis"
+      ]
+    },
+    {
+      "block": 516,
+      "words": [
+        "'Recumbe"
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "Introduxit",
+        "cellam",
+        "vinariam.'"
+      ]
+    },
+    {
+      "block": 553,
+      "words": [
+        "prayertime"
+      ]
+    },
+    {
+      "block": 570,
+      "words": [
+        "siliet"
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "bestiae"
+      ]
+    },
+    {
+      "block": 575,
+      "words": [
+        "subjecisti"
+      ]
+    },
+    {
+      "block": 587,
+      "words": [
+        "sitit",
+        "bibat."
+      ]
+    },
+    {
+      "block": 600,
+      "words": [
+        "loiter"
+      ]
+    },
+    {
+      "block": 610,
+      "words": [
+        "Hermana,",
+        "dos:",
+        "callar",
+        "hablar",
+        "ciencia",
+        "profesa.]"
+      ]
+    },
+    {
+      "block": 620,
+      "words": [
+        "rncepta",
+        "pergitur"
+      ]
+    },
+    {
+      "block": 624,
+      "words": [
+        "fiftion"
+      ]
+    },
+    {
+      "block": 626,
+      "words": [
+        "rapiunt"
+      ]
+    },
+    {
+      "block": 639,
+      "words": [
+        "dominatio"
+      ]
+    },
+    {
+      "block": 653,
+      "words": [
+        "pulsate",
+        "aperietur"
+      ]
+    },
+    {
+      "block": 660,
+      "words": [
+        "oraveris,",
+        "ostio,"
+      ]
+    },
+    {
+      "block": 668,
+      "words": [
+        "impos"
+      ]
+    },
+    {
+      "block": 679,
+      "words": [
+        "pensamiento"
+      ]
+    },
+    {
+      "block": 688,
+      "words": [
+        "perrexeris,",
+        "pergam/]"
+      ]
+    },
+    {
+      "block": 785,
+      "words": [
+        "faciamus"
+      ]
+    },
+    {
+      "block": 787,
+      "words": [
+        "(QLuvres)."
+      ]
+    },
+    {
+      "block": 797,
+      "words": [
+        "clack",
+        "mucbo",
+        "abarca,",
+        "poco",
+        "aprieta"
+      ]
+    },
+    {
+      "block": 826,
+      "words": [
+        "9Rtt.",
+        "ofPerf."
+      ]
+    },
+    {
+      "block": 852,
+      "words": [
+        "cada",
+        "dánosle"
+      ]
+    },
+    {
+      "block": 920,
+      "words": [
+        "erf."
+      ]
+    },
+    {
+      "block": 921,
+      "words": [
+        "nn."
+      ]
+    },
+    {
+      "block": 1005,
+      "words": [
+        "Inadvertent"
+      ]
+    },
+    {
+      "block": 1009,
+      "words": [
+        "ofPerf."
+      ]
+    },
+    {
+      "block": 1010,
+      "words": [
+        "inadvertent",
+        "advertency"
+      ]
+    },
+    {
+      "block": 1020,
+      "words": [
+        "soj£",
+        "nversauon",
+        "rf",
+        "becalise",
+        "yQu",
+        "wU",
+        "pge"
+      ]
+    },
+    {
+      "block": 1021,
+      "words": [
+        "tenuon",
+        "imperfeftions"
+      ]
+    },
+    {
+      "block": 1029,
+      "words": [
+        "'Desiderio",
+        "desideravi",
+        "manducare"
+      ]
+    },
+    {
+      "block": 1034,
+      "words": [
+        "seducimus."
+      ]
+    }
+  ],
+  "corrections": 16,
+  "correctionList": [
+    {
+      "ocr": "spiri",
+      "reading": "spin"
+    },
+    {
+      "ocr": "facl",
+      "reading": "fad"
+    },
+    {
+      "ocr": "Fuentc",
+      "reading": "Fuente"
+    },
+    {
+      "ocr": "Tliey",
+      "reading": "They"
+    },
+    {
+      "ocr": "Fucnte",
+      "reading": "Fuente"
+    },
+    {
+      "ocr": "Perj",
+      "reading": "Peri"
+    },
+    {
+      "ocr": "uusuited",
+      "reading": "unsuited"
+    },
+    {
+      "ocr": "conternplatives",
+      "reading": "contemplatives"
+    },
+    {
+      "ocr": "conternplatives",
+      "reading": "contemplatives"
+    },
+    {
+      "ocr": "cuap",
+      "reading": "chap"
+    },
+    {
+      "ocr": "viji",
+      "reading": "viii"
+    },
+    {
+      "ocr": "eleft",
+      "reading": "cleft"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "dence",
+      "reading": "deuce"
+    },
+    {
+      "ocr": "cuap",
+      "reading": "chap"
+    },
+    {
+      "ocr": "SeLt",
+      "reading": "SeLf"
+    }
+  ],
+  "text": "data/texts/ia-thewayofperfecti00tereuoft-ocr2-r3.txt",
+  "sha256": "cea0aad1e63c4d392bcf3d480d0ce1773fc445099af6831f4b949ce776a2bd63",
+  "checked": "2026-12-24",
+  "handFixes": [
+    {
+      "leaf": 5,
+      "page": null,
+      "ocr": ">^ EDWARDUS ARCHIEP. BIRMINGHAMIENSIS",
+      "reading": "EDWARDUS ARCHIEP. BIRMINGHAMIENSIS"
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "Stanbroof^ Abbey, Worcester.",
+      "reading": "Stanbroof Abbey, Worcester."
+    },
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "p. 199 (Liverpool, 18^.3) ; and later by George Seymour Hollings.",
+      "reading": "p. 199 (Liverpool, 18.3) ; and later by George Seymour Hollings."
+    },
+    {
+      "leaf": 38,
+      "page": null,
+      "ocr": "and his companion, in 167^, and by Canon",
+      "reading": "and his companion, in 167, and by Canon"
+    },
+    {
+      "leaf": 60,
+      "page": null,
+      "ocr": "> Way of Perf. ch. i. 4, 55 ch. xx. 2. Found. ch. i. 5. Rel. ii. 13.",
+      "reading": "Way of Perf. ch. i. 4, 55 ch. xx. 2. Found. ch. i. 5. Rel. ii. 13."
+    },
+    {
+      "leaf": 114,
+      "page": null,
+      "ocr": "Now God deliver us from such wrong rights \\ Do",
+      "reading": "Now God deliver us from such wrong rights Do"
+    },
+    {
+      "leaf": 124,
+      "page": null,
+      "ocr": "{Ascent of Mount Carmel^ bk. i. ch. xiii. 8.)",
+      "reading": "{Ascent of Mount Carmel bk. i. ch. xiii. 8.)"
+    },
+    {
+      "leaf": 129,
+      "page": null,
+      "ocr": "1 Fuente^ ch. xvi. This chapter is omitted in the Valladolid edition",
+      "reading": "1 Fuente ch. xvi. This chapter is omitted in the Valladolid edition"
+    },
+    {
+      "leaf": 144,
+      "page": null,
+      "ocr": "•",
+      "reading": ""
+    },
+    {
+      "leaf": 146,
+      "page": null,
+      "ocr": "^Castle, M. iii. ch. i. 1 1 ; M. iv. ch. ii. 8 ; M. vi. ch. ix. 13-19.",
+      "reading": "Castle, M. iii. ch. i. 1 1 ; M. iv. ch. ii. 8 ; M. vi. ch. ix. 13-19."
+    },
+    {
+      "leaf": 146,
+      "page": null,
+      "ocr": "^Life, Prologue, p. 2; ch. iv. 2. Castle, Preface,",
+      "reading": "Life, Prologue, p. 2; ch. iv. 2. Castle, Preface,"
+    },
+    {
+      "leaf": 147,
+      "page": null,
+      "ocr": "106 THE WAY OF PERFECTION | [cuap. xvi",
+      "reading": "106 THE WAY OF PERFECTION [cuap. xvi"
+    },
+    {
+      "leaf": 195,
+      "page": null,
+      "ocr": "154 THE WAY OF PERFECTION | [cHap. xxvii",
+      "reading": "154 THE WAY OF PERFECTION [cHap. xxvii"
+    },
+    {
+      "leaf": 199,
+      "page": null,
+      "ocr": "1. 'Who art in heaven.^ Where this 'heaven' is. 2. How God",
+      "reading": "1. 'Who art in heaven. Where this 'heaven' is. 2. How God"
+    },
+    {
+      "leaf": 208,
+      "page": null,
+      "ocr": "CHAPTER XXIX.1 •",
+      "reading": "CHAPTER XXIX.1"
+    },
+    {
+      "leaf": 213,
+      "page": null,
+      "ocr": "< HALLOWED BE THY NAME/",
+      "reading": "HALLOWED BE THY NAME/"
+    },
+    {
+      "leaf": 223,
+      "page": null,
+      "ocr": "^Castle, M. iv. ch. i. 8-13. Life, ch. xv. 10; ch. xxx. 19.",
+      "reading": "Castle, M. iv. ch. i. 8-13. Life, ch. xv. 10; ch. xxx. 19."
+    },
+    {
+      "leaf": 277,
+      "page": null,
+      "ocr": "236 THE WAY OF PERFECTION | [cuap. xxxvii",
+      "reading": "236 THE WAY OF PERFECTION [cuap. xxxvii"
+    },
+    {
+      "leaf": 278,
+      "page": null,
+      "ocr": "*Concep^ ch. ii. n, 12. Castle, M. iii. ch. ii. 4, 5. Letter to Don",
+      "reading": "*Concep ch. ii. n, 12. Castle, M. iii. ch. ii. 4, 5. Letter to Don"
+    },
+    {
+      "leaf": 298,
+      "page": null,
+      "ocr": "speak, we dare not do soj£ w ^",
+      "reading": "speak, we dare not do soj£ w"
+    },
+    {
+      "leaf": 298,
+      "page": null,
+      "ocr": "LA, or we speak weU of what^t ^^",
+      "reading": "LA, or we speak well of what^t"
+    },
+    {
+      "leaf": 298,
+      "page": null,
+      "ocr": "8- As for!S, IT, ^ behave in such a way with",
+      "reading": "8- As for!S, IT, behave in such a way with"
+    },
+    {
+      "leaf": 298,
+      "page": null,
+      "ocr": "pleasure in your conversa rf ^",
+      "reading": "pleasure in your conversa rf"
+    },
+    {
+      "leaf": 298,
+      "page": null,
+      "ocr": "frightened and deter ed^om",
+      "reading": "frightened and deter edom"
+    },
+    {
+      "leaf": 298,
+      "page": null,
+      "ocr": "sisters. Although you may be ^ ^^",
+      "reading": "sisters. Although you may be"
+    },
+    {
+      "leaf": 298,
+      "page": null,
+      "ocr": "their conversation is no^wnay ^ yQu wU",
+      "reading": "their conversation is no^wnay yQu wU"
+    },
+    {
+      "leaf": 298,
+      "page": null,
+      "ocr": "them and win ^ ^ and",
+      "reading": "them and win and"
+    },
+    {
+      "leaf": 298,
+      "page": null,
+      "ocr": "%OUT;Stteor Use, sisters, that God ^ > no-are",
+      "reading": "%OUT;Stteor Use, sisters, that God no-are"
+    },
+    {
+      "leaf": 298,
+      "page": null,
+      "ocr": "for9;uchytrining matters as you u pge > ^",
+      "reading": "for9;uchytrining matters as you u pge"
+    },
+    {
+      "leaf": 298,
+      "page": null,
+      "ocr": "courage, or you ^^SeLt to offend God",
+      "reading": "courage, or you SeLt to offend God"
+    },
+    {
+      "leaf": 298,
+      "page": null,
+      "ocr": "pure ^tenuon and a fim^so ^^ for .nstead",
+      "reading": "pure tenuon and a fim^so for .nstead"
+    },
+    {
+      "leaf": 298,
+      "page": null,
+      "ocr": "her of imperfeftions which th ^",
+      "reading": "her of imperfeftions which th"
+    },
+    {
+      "leaf": 298,
+      "page": null,
+      "ocr": "f«^, vol. vi. 37°' n'^' 17",
+      "reading": "f«, vol. vi. 37°' n'' 17"
+    }
+  ],
+  "verifiedWords": [
+    "Bibliofilos",
+    "Carmelitana",
+    "Cuenta",
+    "Damiana",
+    "Escorial",
+    "Excl",
+    "Hieronyma",
+    "Hollings",
+    "Novarola",
+    "Paymaster",
+    "Polutianus",
+    "Ribadavia",
+    "Rubeo",
+    "Soliloquia",
+    "Teutonio",
+    "Vicaress",
+    "publicadas"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 86135,
+    "unknown": 90,
+    "readRate": 0.999,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 9659,
+      "tesseract": 211
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 246
+      },
+      "completeness": {
+        "ocr2Words": 85449,
+        "shortLeaves": [
+          298
+        ],
+        "leavesLostText": [
+          84,
+          228,
+          286,
+          298
+        ],
+        "outputWords": 86135,
+        "ratio": 1.008,
+        "leavesMissingRuns": [
+          298
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 86135,
+        "unread": 90,
+        "readRate": 0.999
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 86067,
+        "unread": 90,
+        "readByList": 0,
+        "readRate": 0.999
+      },
+      "la": {
+        "name": "Latin",
+        "words": 35,
+        "unread": 0,
+        "readByList": 4,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 20,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 13,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "la-vulgate.txt"
+    ],
+    "leavesScored": [
+      4,
+      306
+    ],
+    "omitted": [
+      {
+        "what": "the index",
+        "leaves": [
+          308,
+          312
+        ],
+        "pages": "267-271"
+      }
+    ],
+    "handFixes": 33,
+    "verifiedWords": 17,
+    "foreignWords": {},
+    "measured": "2026-12-17"
+  },
+  "omitted": [
+    {
+      "what": "the index",
+      "leaves": [
+        308,
+        312
+      ],
+      "pages": "267-271"
+    }
+  ],
+  "headingsRestored": {
+    "method": "title blocks read by Unlimited-OCR-2 inserted as their own paragraphs by docs/research/cm-rereads-2026-12/headings/restore_headings.py; no hand text",
+    "counts": {
+      "inserted": 35,
+      "present": 60,
+      "unanchored": 1
+    },
+    "report": "docs/research/cm-rereads-2026-12/headings/ia-thewayofperfecti00tereuoft-ocr2.rep.json"
+  },
+  "headingNote": "Heading order fixed after the build (chapter numbers and titles taken from the Unlimited-OCR-2 page reads; repeated heading lines removed). readRate and words are those of the build before this step.",
+  "bytes": 470935,
+  "correctedFrom": {
+    "edition": "ia-thewayofperfecti00tereuoft-ocr2-r2",
+    "text": "data/texts/ia-thewayofperfecti00tereuoft-ocr2-r2.txt",
+    "sha256": "39029ba19659e673b06d3011f13be954a16d42f3c2a2f0ced8f5e7253f75a0cd",
+    "note": "The earlier edition, kept unchanged as the retired edition."
+  },
+  "pageCorrections": {
+    "count": 72,
+    "date": "2026-12-24",
+    "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-24/ia-thewayofperfecti00tereuoft-ocr2-r2.json."
+  }
+}

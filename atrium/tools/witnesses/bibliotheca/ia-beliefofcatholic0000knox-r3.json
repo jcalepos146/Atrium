@@ -1,0 +1,886 @@
+{
+  "id": "ia-beliefofcatholic0000knox-r3",
+  "kind": "ocr-transcription",
+  "title": "The Belief of Catholics",
+  "author": "Ronald Knox",
+  "rights": "Public domain in the USA. First published 1927; the scanned printing is of 1927.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "beliefofcatholic0000knox",
+      "url": "https://archive.org/details/beliefofcatholic0000knox",
+      "year": 1927,
+      "publisher": "New York ; London : Harper & Bros.",
+      "ocr": "beliefofcatholic0000knox_djvu.xml",
+      "ocrSha256": "29a673375f72c0df2402e54283d3f10082e470dbd2f9a54104d3678809503550",
+      "leaves": [
+        6,
+        257
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 8265,
+          "tesseract": 124
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (124 of 8389 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 68395,
+  "unknownWords": 108,
+  "readRate": 0.9984,
+  "flaggedBlocks": 88,
+  "flagged": [
+    {
+      "block": 19,
+      "words": [
+        "Bullhampton"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "focussing"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "Burgon,",
+        "Mansell,",
+        "Denison,"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "vilified"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "atrophy."
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "dicho-tomies)"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "fraternisation",
+        "Christianities."
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "Christianities"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "foot-faU"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "Niniveh"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Doukhobor."
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "bedizenments,"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "parsonified",
+        "Christianities,",
+        "demarches.",
+        "mumbio-jumbo,"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "Christianities,"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "coxcombry"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "ethno-graphical"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "deliveries"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "Conse-",
+        "3uently,"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "mid^e-aged,"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "memorising"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "charisma"
+      ]
+    },
+    {
+      "block": 95,
+      "words": [
+        "shanghaied"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "Bonald",
+        "non-CathoUc"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "bushman"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "itemised;"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "Dicho-tomising"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "syncretised,"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "distin-euish"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "vagary"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "intransigence,"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "bilateral"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "unfore-hadowed."
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "Hellenised"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "interpolator"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "(Drphic"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "epistolography",
+        "fellow-Chris-tians"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "credential,"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "verifiable"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "obsolescent,"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "charily."
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "enshrine"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "wa-s"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "Thucydidean"
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "first-hand.witnesses."
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "belaud"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "Landgrave"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "Gehenna,"
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "stigmatises",
+        "Christianities,"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "outcrop",
+        "fraternise",
+        "Christianities"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "co-opting",
+        "responsi-bihty,"
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "adjudi-cation,"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "Khalifate",
+        "Lhamas."
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "Judaising",
+        "Judaising"
+      ]
+    },
+    {
+      "block": 302,
+      "words": [
+        "Eucha-tist,"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "whittling"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "familiarise"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "coefficient"
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "malgre"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "numinous",
+        "itemise"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "inhisoffice."
+      ]
+    },
+    {
+      "block": 359,
+      "words": [
+        "volenti",
+        "injuria."
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "Christianities"
+      ]
+    },
+    {
+      "block": 362,
+      "words": [
+        "artificialise"
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "Jansen"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "quandar>\\"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "Umere"
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "demoralise",
+        "gravamen"
+      ]
+    },
+    {
+      "block": 373,
+      "words": [
+        "miraculé"
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "mysterion"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "externalise,"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "stamina,"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "post-baptis-mal"
+      ]
+    },
+    {
+      "block": 399,
+      "words": [
+        "Christianities,",
+        "decries"
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "Circumcellion"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "self-dis-cipline"
+      ]
+    },
+    {
+      "block": 412,
+      "words": [
+        "ignotum"
+      ]
+    },
+    {
+      "block": 414,
+      "words": [
+        "feracious"
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "Christianities,",
+        "fraternisation."
+      ]
+    },
+    {
+      "block": 423,
+      "words": [
+        "Christianities."
+      ]
+    },
+    {
+      "block": 430,
+      "words": [
+        "eundem"
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "penalise"
+      ]
+    },
+    {
+      "block": 435,
+      "words": [
+        "deport"
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "Anabaptism"
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "chieftaincy"
+      ]
+    },
+    {
+      "block": 448,
+      "words": [
+        "bushman"
+      ]
+    },
+    {
+      "block": 449,
+      "words": [
+        "cumbering"
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "Christianities"
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
+        "depopulation"
+      ]
+    }
+  ],
+  "corrections": 52,
+  "correctionList": [
+    {
+      "ocr": "stiU",
+      "reading": "still"
+    },
+    {
+      "ocr": "imorthodox",
+      "reading": "unorthodox"
+    },
+    {
+      "ocr": "dishke",
+      "reading": "dislike"
+    },
+    {
+      "ocr": "inipetus",
+      "reading": "impetus"
+    },
+    {
+      "ocr": "helj",
+      "reading": "heli"
+    },
+    {
+      "ocr": "imconscious",
+      "reading": "unconscious"
+    },
+    {
+      "ocr": "imity",
+      "reading": "unity"
+    },
+    {
+      "ocr": "stiU",
+      "reading": "still"
+    },
+    {
+      "ocr": "dehberately",
+      "reading": "deliberately"
+    },
+    {
+      "ocr": "unreahty",
+      "reading": "unreality"
+    },
+    {
+      "ocr": "membersliip",
+      "reading": "membership"
+    },
+    {
+      "ocr": "frorn",
+      "reading": "from"
+    },
+    {
+      "ocr": "quahty",
+      "reading": "quality"
+    },
+    {
+      "ocr": "foimdation",
+      "reading": "foundation"
+    },
+    {
+      "ocr": "himdred",
+      "reading": "hundred"
+    },
+    {
+      "ocr": "reaUy",
+      "reading": "really"
+    },
+    {
+      "ocr": "behefs",
+      "reading": "beliefs"
+    },
+    {
+      "ocr": "instructiori",
+      "reading": "instruction"
+    },
+    {
+      "ocr": "supernaturaUy",
+      "reading": "supernaturally"
+    },
+    {
+      "ocr": "modems",
+      "reading": "moderns"
+    },
+    {
+      "ocr": "imcreated",
+      "reading": "uncreated"
+    },
+    {
+      "ocr": "stiU",
+      "reading": "still"
+    },
+    {
+      "ocr": "rnuch",
+      "reading": "much"
+    },
+    {
+      "ocr": "whoUy",
+      "reading": "wholly"
+    },
+    {
+      "ocr": "unhke",
+      "reading": "unlike"
+    },
+    {
+      "ocr": "hmit",
+      "reading": "limit"
+    },
+    {
+      "ocr": "pumshment",
+      "reading": "punishment"
+    },
+    {
+      "ocr": "hmited",
+      "reading": "limited"
+    },
+    {
+      "ocr": "impossihile",
+      "reading": "impossibile"
+    },
+    {
+      "ocr": "himdred",
+      "reading": "hundred"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "Lord*s",
+      "reading": "Lords"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "amoimt",
+      "reading": "amount"
+    },
+    {
+      "ocr": "responsibihty",
+      "reading": "responsibility"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "betore",
+      "reading": "before"
+    },
+    {
+      "ocr": "scries",
+      "reading": "series"
+    },
+    {
+      "ocr": "hanal",
+      "reading": "banal"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "plimge",
+      "reading": "plunge"
+    },
+    {
+      "ocr": "exciternent",
+      "reading": "excitement"
+    },
+    {
+      "ocr": "embarrassrnent",
+      "reading": "embarrassment"
+    },
+    {
+      "ocr": "imder",
+      "reading": "under"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "niay",
+      "reading": "may"
+    },
+    {
+      "ocr": "imderstatement",
+      "reading": "understatement"
+    },
+    {
+      "ocr": "trom",
+      "reading": "from"
+    },
+    {
+      "ocr": "stiU",
+      "reading": "still"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "stiU",
+      "reading": "still"
+    }
+  ],
+  "text": "data/texts/ia-beliefofcatholic0000knox-r3.txt",
+  "sha256": "813fec35881f0b64b4e0da6634832941da8c5e6ad6b900fe4ec6249354ab26ab",
+  "checked": "2026-12-25",
+  "readGate": {
+    "gate": 0.995,
+    "words": 68395,
+    "unknown": 108,
+    "readRate": 0.9984,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 8265,
+      "tesseract": 124
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 23
+      },
+      "keptOnly": {
+        "blocks": 0,
+        "linesReplaced": 0,
+        "wordsAdded": 0
+      },
+      "completeness": {
+        "ocr2Words": 68183,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [
+          8
+        ],
+        "outputWords": 68407,
+        "ratio": 1.0033,
+        "leavesMissingRuns": []
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      6,
+      257
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "hyphenCheck": true,
+    "measured": "2026-12-22"
+  },
+  "note": "backlog bl-D002: New York and London: Harper & Brothers, 1927; confirm on the title page",
+  "pageCorrected": {
+    "date": "2026-12-23",
+    "method": "Each page of the text was read against its page image and lines were corrected; a first pass, and some small defects remain. The read-rate figures above were counted again on the corrected text.",
+    "changeLog": "docs/research/page-corrected-2026-12-23/ia-beliefofcatholic0000knox.changelog.json"
+  },
+  "bytes": 399510,
+  "correctedFrom": {
+    "edition": "ia-beliefofcatholic0000knox-r2",
+    "text": "data/texts/ia-beliefofcatholic0000knox-r2.txt",
+    "sha256": "32abf6c525fa2477e97a52845fffde6f76003ec632150506b252aa8c13ad27c3",
+    "note": "The earlier edition, kept unchanged as the retired edition."
+  },
+  "pageCorrections": {
+    "count": 5,
+    "date": "2026-12-25",
+    "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-24/ia-beliefofcatholic0000knox-r2.json."
+  }
+}

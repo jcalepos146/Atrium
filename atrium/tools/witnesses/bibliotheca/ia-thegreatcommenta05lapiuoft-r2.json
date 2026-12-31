@@ -1,0 +1,1772 @@
+{
+  "id": "ia-thegreatcommenta05lapiuoft-r2",
+  "kind": "ocr-transcription",
+  "title": "The Great commentary of Cornelius à Lapide",
+  "author": "Cornelius a Lapide",
+  "rights": "Public domain in the USA. First published 1887; the scanned printing is of 1887.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "thegreatcommenta05lapiuoft",
+      "url": "https://archive.org/details/thegreatcommenta05lapiuoft",
+      "year": 1887,
+      "publisher": "London: John Hodges",
+      "ocr": "thegreatcommenta05lapiuoft_djvu.xml",
+      "ocrSha256": "0a1e650184022e62da7fcb52d125327330d4743b085e3ff86a1b99c0e00da8bc",
+      "leaves": [
+        10,
+        431
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 14893,
+          "tesseract": 141
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 4 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (141 of 15034 lines).",
+  "words": 164804,
+  "unknownWords": 312,
+  "readRate": 0.9981,
+  "flaggedBlocks": 241,
+  "flagged": [
+    {
+      "block": 14,
+      "words": [
+        "Manningford",
+        "Eales,",
+        "Warminster,",
+        "Addlestone,"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "monogam.}"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "(Prczm."
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "Hebraizes",
+        "Grecizes"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "credituros),"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "inceptive",
+        "inceptive"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "fipZaiv."
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "Clictovaeus,"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Nonnus",
+        "Panopolitanus,",
+        "Nonnus"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "Rabbin,"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "Jansen,",
+        "Barradi"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "Musculus,",
+        "Bullinger,",
+        "Brentius,",
+        "Marloratus"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "Jonchanon"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "baptizest"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "Bethabara,"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "Ethiopic"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "Nonnus"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "impassibly"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "Prax.)"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "Nonnus."
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "Nonnus",
+        "sunthronos"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "vb»"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "(principaUm)"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "Hermog.},"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "Nonnus,"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "CEcumenius"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "Jansen"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "Vatablus"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "Calio\\"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "rsxita"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "(Adhort."
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "metalliferous"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "beforetime"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "Ethiopic"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "idiomatuni)"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "personaliter."
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "conjoins",
+        "causative"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "Impassibilis."
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "(existentem).",
+        "(subsistentem}."
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "saxrivuffsv,"
+      ]
+    },
+    {
+      "block": 233,
+      "words": [
+        "Urim",
+        "Thummim,"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "'Ucayf,"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "chen",
+        "chen."
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "Jansen,"
+      ]
+    },
+    {
+      "block": 247,
+      "words": [
+        "tachath,",
+        "avri"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "(avr/)",
+        "(amVwog)"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "HoXnos.",
+        "substant.']"
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "hoart"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "Bethabara,",
+        "Bethabara",
+        "Bethabara"
+      ]
+    },
+    {
+      "block": 283,
+      "words": [
+        "Hebrceis],"
+      ]
+    },
+    {
+      "block": 284,
+      "words": [
+        "Epiphan."
+      ]
+    },
+    {
+      "block": 286,
+      "words": [
+        "Nonnus"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "apvos,"
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "Jansen,"
+      ]
+    },
+    {
+      "block": 297,
+      "words": [
+        "Nonnus"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "Nonnus,"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "Rabban,"
+      ]
+    },
+    {
+      "block": 317,
+      "words": [
+        "Jehoshua"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "Espenaeus,"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "Cananite."
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "Jansen"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "Treuga,"
+      ]
+    },
+    {
+      "block": 344,
+      "words": [
+        "Vatablus"
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "Jansen."
+      ]
+    },
+    {
+      "block": 384,
+      "words": [
+        "Tybus,",
+        "Gerasa",
+        "Cibyris"
+      ]
+    },
+    {
+      "block": 387,
+      "words": [
+        "Ruperti,"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "Cananite"
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "vupfa.",
+        "nuptics,",
+        "obnubere,",
+        "innuba,"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "Geel,"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "Ghana,"
+      ]
+    },
+    {
+      "block": 393,
+      "words": [
+        "Cananite,"
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "ephah,"
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "Nonnus:"
+      ]
+    },
+    {
+      "block": 430,
+      "words": [
+        "transitu,",
+        "Jansen."
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "Ruperti."
+      ]
+    },
+    {
+      "block": 442,
+      "words": [
+        "Vilalpandus"
+      ]
+    },
+    {
+      "block": 443,
+      "words": [
+        "mu"
+      ]
+    },
+    {
+      "block": 489,
+      "words": [
+        "Abibo,"
+      ]
+    },
+    {
+      "block": 490,
+      "words": [
+        "Ruperti"
+      ]
+    },
+    {
+      "block": 500,
+      "words": [
+        "avuDsv"
+      ]
+    },
+    {
+      "block": 531,
+      "words": [
+        "Ubiquitarian"
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "saraph,"
+      ]
+    },
+    {
+      "block": 561,
+      "words": [
+        "SiciL,"
+      ]
+    },
+    {
+      "block": 565,
+      "words": [
+        "Bethshan,"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "Salumius,",
+        "Hebraicis."
+      ]
+    },
+    {
+      "block": 570,
+      "words": [
+        "Iovdaiov,",
+        "Nonnus,"
+      ]
+    },
+    {
+      "block": 575,
+      "words": [
+        "paranymph"
+      ]
+    },
+    {
+      "block": 589,
+      "words": [
+        "tffydymv,"
+      ]
+    },
+    {
+      "block": 592,
+      "words": [
+        "substantiality?"
+      ]
+    },
+    {
+      "block": 604,
+      "words": [
+        "Sychar,"
+      ]
+    },
+    {
+      "block": 657,
+      "words": [
+        "gelise"
+      ]
+    },
+    {
+      "block": 659,
+      "words": [
+        "Omri"
+      ]
+    },
+    {
+      "block": 660,
+      "words": [
+        "Emmor",
+        "Dinah,"
+      ]
+    },
+    {
+      "block": 663,
+      "words": [
+        "fundo,",
+        "Shechemites,",
+        "Ruperti"
+      ]
+    },
+    {
+      "block": 665,
+      "words": [
+        "imi"
+      ]
+    },
+    {
+      "block": 669,
+      "words": [
+        "Nonnus"
+      ]
+    },
+    {
+      "block": 694,
+      "words": [
+        "unquenchably,"
+      ]
+    },
+    {
+      "block": 704,
+      "words": [
+        "Nonnus"
+      ]
+    },
+    {
+      "block": 705,
+      "words": [
+        "fornicatrix:"
+      ]
+    },
+    {
+      "block": 711,
+      "words": [
+        "Jaddi,",
+        "Sanballat,",
+        "Sanballat.",
+        "Sanballat"
+      ]
+    },
+    {
+      "block": 714,
+      "words": [
+        "mincha,"
+      ]
+    },
+    {
+      "block": 729,
+      "words": [
+        "scription"
+      ]
+    },
+    {
+      "block": 759,
+      "words": [
+        "artizan."
+      ]
+    },
+    {
+      "block": 762,
+      "words": [
+        "Nonnus"
+      ]
+    },
+    {
+      "block": 783,
+      "words": [
+        "Bethesda,"
+      ]
+    },
+    {
+      "block": 788,
+      "words": [
+        "steppeth"
+      ]
+    },
+    {
+      "block": 830,
+      "words": [
+        "Ruperti,"
+      ]
+    },
+    {
+      "block": 836,
+      "words": [
+        "Nethinims"
+      ]
+    },
+    {
+      "block": 838,
+      "words": [
+        "Hebrais).",
+        "Bethesda",
+        "Bethchesda,"
+      ]
+    },
+    {
+      "block": 840,
+      "words": [
+        "aadewruv;",
+        "aridorum,"
+      ]
+    },
+    {
+      "block": 843,
+      "words": [
+        "eratdffffsro"
+      ]
+    },
+    {
+      "block": 861,
+      "words": [
+        "Nonnus"
+      ]
+    },
+    {
+      "block": 874,
+      "words": [
+        "quillity:"
+      ]
+    },
+    {
+      "block": 876,
+      "words": [
+        "idv,"
+      ]
+    },
+    {
+      "block": 878,
+      "words": [
+        "exceptive,"
+      ]
+    },
+    {
+      "block": 884,
+      "words": [
+        "Arium,"
+      ]
+    },
+    {
+      "block": 904,
+      "words": [
+        "Jansen,"
+      ]
+    },
+    {
+      "block": 909,
+      "words": [
+        "reduplicative",
+        "causative"
+      ]
+    },
+    {
+      "block": 920,
+      "words": [
+        "neeman,"
+      ]
+    },
+    {
+      "block": 921,
+      "words": [
+        "prolepsis",
+        "proclaimest"
+      ]
+    },
+    {
+      "block": 928,
+      "words": [
+        "Moraliter,"
+      ]
+    },
+    {
+      "block": 945,
+      "words": [
+        "Beraeans"
+      ]
+    },
+    {
+      "block": 947,
+      "words": [
+        "causative"
+      ]
+    },
+    {
+      "block": 984,
+      "words": [
+        "whereinto"
+      ]
+    },
+    {
+      "block": 1036,
+      "words": [
+        "denarii"
+      ]
+    },
+    {
+      "block": 1040,
+      "words": [
+        "Nonnus"
+      ]
+    },
+    {
+      "block": 1044,
+      "words": [
+        "remainedst"
+      ]
+    },
+    {
+      "block": 1046,
+      "words": [
+        "igydfysfa,"
+      ]
+    },
+    {
+      "block": 1048,
+      "words": [
+        "Massalians,",
+        "Euchites,"
+      ]
+    },
+    {
+      "block": 1056,
+      "words": [
+        "affordest,"
+      ]
+    },
+    {
+      "block": 1062,
+      "words": [
+        "wroughtest"
+      ]
+    },
+    {
+      "block": 1063,
+      "words": [
+        "declarest"
+      ]
+    },
+    {
+      "block": 1064,
+      "words": [
+        "scamaim,"
+      ]
+    },
+    {
+      "block": 1070,
+      "words": [
+        "transelements,"
+      ]
+    },
+    {
+      "block": 1073,
+      "words": [
+        "sistit"
+      ]
+    },
+    {
+      "block": 1077,
+      "words": [
+        "Digniacensis,"
+      ]
+    },
+    {
+      "block": 1087,
+      "words": [
+        "(perdam),"
+      ]
+    },
+    {
+      "block": 1088,
+      "words": [
+        "huguv,",
+        "Qiuouv"
+      ]
+    },
+    {
+      "block": 1089,
+      "words": [
+        "aorist",
+        "junctive,"
+      ]
+    },
+    {
+      "block": 1099,
+      "words": [
+        "limmude."
+      ]
+    },
+    {
+      "block": 1101,
+      "words": [
+        "Predest.",
+        "requiteth"
+      ]
+    },
+    {
+      "block": 1114,
+      "words": [
+        "Jansen",
+        "Ruardus",
+        "Casanus",
+        "Hesselius,",
+        "Castillus"
+      ]
+    },
+    {
+      "block": 1115,
+      "words": [
+        "(erroneum}."
+      ]
+    },
+    {
+      "block": 1121,
+      "words": [
+        "Castillus,",
+        "Euch."
+      ]
+    },
+    {
+      "block": 1122,
+      "words": [
+        "Cabillon"
+      ]
+    },
+    {
+      "block": 1124,
+      "words": [
+        "Capharnaites"
+      ]
+    },
+    {
+      "block": 1125,
+      "words": [
+        "forewarn"
+      ]
+    },
+    {
+      "block": 1128,
+      "words": [
+        "Capharnaites",
+        "(debuissef)"
+      ]
+    },
+    {
+      "block": 1135,
+      "words": [
+        "Quirin.",
+        "Milev.\\"
+      ]
+    },
+    {
+      "block": 1140,
+      "words": [
+        "conjoins"
+      ]
+    },
+    {
+      "block": 1141,
+      "words": [
+        "sav"
+      ]
+    },
+    {
+      "block": 1142,
+      "words": [
+        "(Celest."
+      ]
+    },
+    {
+      "block": 1143,
+      "words": [
+        "Ruperti"
+      ]
+    },
+    {
+      "block": 1144,
+      "words": [
+        "Evagrias,"
+      ]
+    },
+    {
+      "block": 1145,
+      "words": [
+        "Ruperti,"
+      ]
+    },
+    {
+      "block": 1146,
+      "words": [
+        "Diligend."
+      ]
+    },
+    {
+      "block": 1149,
+      "words": [
+        "Catechet."
+      ]
+    },
+    {
+      "block": 1154,
+      "words": [
+        "commingle"
+      ]
+    },
+    {
+      "block": 1155,
+      "words": [
+        "Cryil,",
+        "andconsumedbyman,"
+      ]
+    },
+    {
+      "block": 1157,
+      "words": [
+        "chile"
+      ]
+    },
+    {
+      "block": 1158,
+      "words": [
+        "chile,"
+      ]
+    },
+    {
+      "block": 1160,
+      "words": [
+        "chile,"
+      ]
+    },
+    {
+      "block": 1168,
+      "words": [
+        "Jansen,"
+      ]
+    },
+    {
+      "block": 1174,
+      "words": [
+        "Capharnaites,"
+      ]
+    },
+    {
+      "block": 1178,
+      "words": [
+        "Capharnaites."
+      ]
+    },
+    {
+      "block": 1182,
+      "words": [
+        "Capharnaites",
+        "Capharnaites"
+      ]
+    },
+    {
+      "block": 1183,
+      "words": [
+        "Capharnaites,"
+      ]
+    },
+    {
+      "block": 1184,
+      "words": [
+        "Capharnaites"
+      ]
+    },
+    {
+      "block": 1200,
+      "words": [
+        "Capharnaites"
+      ]
+    },
+    {
+      "block": 1205,
+      "words": [
+        "Jwvroj,"
+      ]
+    },
+    {
+      "block": 1207,
+      "words": [
+        "prascrip."
+      ]
+    },
+    {
+      "block": 1208,
+      "words": [
+        "Nonnus,"
+      ]
+    },
+    {
+      "block": 1275,
+      "words": [
+        "Conopea",
+        "Abulensis",
+        "cxwonqyia,",
+        "Bacchanalian"
+      ]
+    },
+    {
+      "block": 1291,
+      "words": [
+        "estrayed"
+      ]
+    },
+    {
+      "block": 1305,
+      "words": [
+        "Jansen"
+      ]
+    },
+    {
+      "block": 1313,
+      "words": [
+        "Nonnus."
+      ]
+    },
+    {
+      "block": 1325,
+      "words": [
+        "Jansen"
+      ]
+    },
+    {
+      "block": 1336,
+      "words": [
+        "Pammacheus)"
+      ]
+    },
+    {
+      "block": 1353,
+      "words": [
+        "TJie",
+        "Nonnus."
+      ]
+    },
+    {
+      "block": 1358,
+      "words": [
+        "Elkoshite",
+        "Elkosh,"
+      ]
+    },
+    {
+      "block": 1430,
+      "words": [
+        "Consen.",
+        "Studitem.)"
+      ]
+    },
+    {
+      "block": 1441,
+      "words": [
+        "Jansen"
+      ]
+    },
+    {
+      "block": 1445,
+      "words": [
+        "Zucr.",
+        "multifold"
+      ]
+    },
+    {
+      "block": 1455,
+      "words": [
+        "phy"
+      ]
+    },
+    {
+      "block": 1460,
+      "words": [
+        "Eutycheans,"
+      ]
+    },
+    {
+      "block": 1468,
+      "words": [
+        "Adrichoniuus"
+      ]
+    },
+    {
+      "block": 1487,
+      "words": [
+        "credite\""
+      ]
+    },
+    {
+      "block": 1489,
+      "words": [
+        "Nonnus"
+      ]
+    },
+    {
+      "block": 1505,
+      "words": [
+        "Jansen,"
+      ]
+    },
+    {
+      "block": 1515,
+      "words": [
+        "(Perke.",
+        "Avoth."
+      ]
+    },
+    {
+      "block": 1517,
+      "words": [
+        "Hagarenes,"
+      ]
+    },
+    {
+      "block": 1520,
+      "words": [
+        "Jansen,"
+      ]
+    },
+    {
+      "block": 1526,
+      "words": [
+        "Petib."
+      ]
+    },
+    {
+      "block": 1528,
+      "words": [
+        "Quadr.,",
+        "Adimantum"
+      ]
+    },
+    {
+      "block": 1537,
+      "words": [
+        "Nonnus.",
+        "Cainian"
+      ]
+    },
+    {
+      "block": 1546,
+      "words": [
+        "Septuag.)"
+      ]
+    },
+    {
+      "block": 1556,
+      "words": [
+        "promulged"
+      ]
+    },
+    {
+      "block": 1567,
+      "words": [
+        "Jansen,"
+      ]
+    },
+    {
+      "block": 1619,
+      "words": [
+        "Cedonius",
+        "Celedonius"
+      ]
+    },
+    {
+      "block": 1624,
+      "words": [
+        "befal"
+      ]
+    },
+    {
+      "block": 1629,
+      "words": [
+        "Messodamus,",
+        "Barlaam"
+      ]
+    },
+    {
+      "block": 1635,
+      "words": [
+        "Sabbaticus,"
+      ]
+    },
+    {
+      "block": 1636,
+      "words": [
+        "schalach."
+      ]
+    },
+    {
+      "block": 1638,
+      "words": [
+        "Quinctilian"
+      ]
+    },
+    {
+      "block": 1639,
+      "words": [
+        "Adrichomius"
+      ]
+    },
+    {
+      "block": 1640,
+      "words": [
+        "Siloach"
+      ]
+    },
+    {
+      "block": 1652,
+      "words": [
+        "obtestation"
+      ]
+    },
+    {
+      "block": 1657,
+      "words": [
+        "weighest"
+      ]
+    },
+    {
+      "block": 1660,
+      "words": [
+        "Jansen."
+      ]
+    },
+    {
+      "block": 1664,
+      "words": [
+        "operantis,"
+      ]
+    },
+    {
+      "block": 1676,
+      "words": [
+        "Clictoveus,"
+      ]
+    },
+    {
+      "block": 1678,
+      "words": [
+        "Theophy-"
+      ]
+    },
+    {
+      "block": 1679,
+      "words": [
+        "Jansen"
+      ]
+    },
+    {
+      "block": 1741,
+      "words": [
+        "ragoisiay,"
+      ]
+    },
+    {
+      "block": 1742,
+      "words": [
+        "subtil"
+      ]
+    },
+    {
+      "block": 1743,
+      "words": [
+        "Barchochebas,"
+      ]
+    },
+    {
+      "block": 1754,
+      "words": [
+        "Pastorali},",
+        "Eugenium\\",
+        "Pastoribus"
+      ]
+    },
+    {
+      "block": 1761,
+      "words": [
+        "Honoratuni)."
+      ]
+    },
+    {
+      "block": 1777,
+      "words": [
+        "(custodiam)",
+        "(Pirke",
+        "Avoth."
+      ]
+    },
+    {
+      "block": 1785,
+      "words": [
+        "Villalpandus,"
+      ]
+    },
+    {
+      "block": 1791,
+      "words": [
+        "Cryil,"
+      ]
+    },
+    {
+      "block": 1810,
+      "words": [
+        "Bethabara,",
+        "Bethabara,"
+      ]
+    },
+    {
+      "block": 1859,
+      "words": [
+        "graveclothes;"
+      ]
+    },
+    {
+      "block": 1878,
+      "words": [
+        "Pagninus,"
+      ]
+    },
+    {
+      "block": 1887,
+      "words": [
+        "Nonnus"
+      ]
+    },
+    {
+      "block": 1888,
+      "words": [
+        "Cretensis"
+      ]
+    },
+    {
+      "block": 1906,
+      "words": [
+        "Soldurii"
+      ]
+    },
+    {
+      "block": 1907,
+      "words": [
+        "Bethabara;"
+      ]
+    },
+    {
+      "block": 1908,
+      "words": [
+        "Bethabara,"
+      ]
+    },
+    {
+      "block": 1920,
+      "words": [
+        "hendiadys."
+      ]
+    },
+    {
+      "block": 1931,
+      "words": [
+        "(Infremuit]"
+      ]
+    },
+    {
+      "block": 1932,
+      "words": [
+        "Nonnus"
+      ]
+    },
+    {
+      "block": 1937,
+      "words": [
+        "(turbavit"
+      ]
+    },
+    {
+      "block": 1944,
+      "words": [
+        "rwerentia,"
+      ]
+    },
+    {
+      "block": 1945,
+      "words": [
+        "Cretensis"
+      ]
+    },
+    {
+      "block": 1947,
+      "words": [
+        "(compatitur},"
+      ]
+    },
+    {
+      "block": 1970,
+      "words": [
+        "Nonnus,"
+      ]
+    },
+    {
+      "block": 1989,
+      "words": [
+        "Camithus;"
+      ]
+    },
+    {
+      "block": 2001,
+      "words": [
+        "Adrichomius",
+        "Cherith,"
+      ]
+    },
+    {
+      "block": 2004,
+      "words": [
+        "Pezcho,"
+      ]
+    },
+    {
+      "block": 2005,
+      "words": [
+        "Jansen."
+      ]
+    }
+  ],
+  "corrections": 24,
+  "correctionList": [
+    {
+      "ocr": "sicuf",
+      "reading": "sicut"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Verbuni",
+      "reading": "Verbum"
+    },
+    {
+      "ocr": "Chaldzans",
+      "reading": "Chaldæans"
+    },
+    {
+      "ocr": "Manichzans",
+      "reading": "Manichæans"
+    },
+    {
+      "ocr": "dwellcst",
+      "reading": "dwellest"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "foimt",
+      "reading": "fount"
+    },
+    {
+      "ocr": "spiri",
+      "reading": "spin"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Biit",
+      "reading": "But"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Chrysostorn",
+      "reading": "Chrysostom"
+    },
+    {
+      "ocr": "Chanty",
+      "reading": "Charity"
+    },
+    {
+      "ocr": "dence",
+      "reading": "deuce"
+    },
+    {
+      "ocr": "bora",
+      "reading": "hora"
+    },
+    {
+      "ocr": "Naarnan",
+      "reading": "Naaman"
+    },
+    {
+      "ocr": "syna",
+      "reading": "syria"
+    },
+    {
+      "ocr": "Borrorneo",
+      "reading": "Borromeo"
+    },
+    {
+      "ocr": "lxxxil",
+      "reading": "lxxxii"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "coun",
+      "reading": "conn"
+    }
+  ],
+  "text": "data/texts/ia-thegreatcommenta05lapiuoft-r2.txt",
+  "sha256": "3cbf5e809f66163b49dcdec6c8415e12826d9a226b1f550846243b1f39fec6e3",
+  "checked": "2026-12-23",
+  "handFixes": [
+    {
+      "leaf": 62,
+      "page": null,
+      "ocr": "does not suit the meaning of the Greek ἀντι, which signifies succession,",
+      "reading": "does not suit the meaning of the Greek ἀντὶ, which signifies succession,"
+    },
+    {
+      "leaf": 108,
+      "page": null,
+      "ocr": "north ἄρχιρος, for the south μεσημβρία, which four letters form Adam’s",
+      "reading": "north ἄρκτος, for the south μεσημβρία, which four letters form Adam’s"
+    },
+    {
+      "leaf": 147,
+      "page": null,
+      "ocr": "Thou perchance wouldst have asked, Greek, σὺ ἄν ἡπησας αὐτον, i.e.,",
+      "reading": "Thou perchance wouldst have asked, Greek, σὺ ἄν ἤτησας αὐτον, i.e.,"
+    },
+    {
+      "leaf": 265,
+      "page": null,
+      "ocr": "Ver. 62.—Jesus knowing in Himself, Greek, ἐν ἐαυτῷ, Syriac, in",
+      "reading": "Ver. 62.—Jesus knowing in Himself, Greek, ἐν ἑαυτῷ, Syriac, in"
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 164804,
+    "unknown": 312,
+    "readRate": 0.9981,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 14893,
+      "tesseract": 141
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 324
+      },
+      "completeness": {
+        "ocr2Words": 164189,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "outputWords": 164804,
+        "ratio": 1.0037,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 164750,
+        "unread": 312,
+        "readRate": 0.9981
+      },
+      "grc": {
+        "words": 54,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 164750,
+        "unread": 312,
+        "readByList": 0,
+        "readRate": 0.9981
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      10,
+      431
+    ],
+    "omitted": [],
+    "handFixes": 4,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-22"
+  },
+  "note": "Title page: The Great Commentary of Cornelius a Lapide, translated by Thomas W. Mossman, 1887 (S. John's Gospel). Series advertisements before the title page and library stamps after the last page are left out.",
+  "bytes": 908500,
+  "correctedFrom": {
+    "edition": "ia-thegreatcommenta05lapiuoft",
+    "text": "data/texts/ia-thegreatcommenta05lapiuoft.txt",
+    "sha256": "96301f83e6971c2d01a7fb01eafecf3747ade9a30e9bdac82fb3b2debe60977f",
+    "note": "The earlier edition, kept unchanged as the retired edition."
+  },
+  "pageCorrections": {
+    "count": 16,
+    "date": "2026-12-23",
+    "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-23/ia-thegreatcommenta05lapiuoft.json."
+  }
+}

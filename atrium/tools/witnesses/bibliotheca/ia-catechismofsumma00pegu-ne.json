@@ -1,0 +1,121 @@
+{
+ "id": "ia-catechismofsumma00pegu-ne",
+ "kind": "ocr-transcription",
+ "title": "Catechism Of The Summa Theologica",
+ "author": "Thomas Pègues, O.P.",
+ "rights": "Public domain in the USA. First published 1922; the scanned printing is of 1922.",
+ "rightsBasis": "pd-date",
+ "volumes": [
+  {
+   "identifier": "catechismofsumma00pegu",
+   "url": "https://archive.org/details/catechismofsumma00pegu",
+   "year": 1922,
+   "publisher": "London : Burns, Oates and Washbourne",
+   "ocr": "catechismofsumma00pegu_djvu.xml",
+   "ocrSha256": "74cb2b7e169803f278bad2000b4c34047784ca955236fa6b9b6916508047ca44"
+  }
+ ],
+ "method": "OCR-2 page reading: each page image read block by block by the OCR-2 engine; running heads, page numbers and library stamps dropped; footnotes kept apart as notes after the paragraph; headings kept; words rejoined across line breaks. Not a manual proofread.",
+ "words": 91815,
+ "unknownWords": 43,
+ "readRate": 0.9995,
+ "text": "data/texts/ia-catechismofsumma00pegu-ne.txt",
+ "sha256": "a53e74db46d783b61e1362184aa47411c81019993d3bc451408b5bfbcdae689d",
+ "checked": "2026-12-23",
+ "readGate": {
+  "gate": 0.995,
+  "words": 91815,
+  "unknown": 44,
+  "readRate": 0.9995,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5464,
+   "tesseract": 57
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 15
+   },
+   "completeness": {
+    "ocr2Words": 47545,
+    "shortLeaves": [],
+    "leavesLostText": [
+     106
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 47852,
+    "ratio": 1.0065,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 91815,
+    "unread": 44,
+    "readRate": 0.9995
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 91815,
+    "unread": 44,
+    "readByList": 0,
+    "readRate": 0.9995
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "ocrHints": {
+   "lang": "eng",
+   "year": 1908,
+   "script": "antiqua"
+  },
+  "leavesScored": [
+   4,
+   209
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": [
+    "Digitized^by the Internet Archive"
+   ]
+  },
+  "omitted": [
+   {
+    "what": "the index",
+    "leaves": [
+     210,
+     214
+    ],
+    "pages": "185-187"
+   }
+  ],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 55,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ }
+}

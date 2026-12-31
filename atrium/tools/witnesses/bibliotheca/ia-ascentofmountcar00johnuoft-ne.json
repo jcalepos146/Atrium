@@ -1,0 +1,128 @@
+{
+ "id": "ia-ascentofmountcar00johnuoft-ne",
+ "kind": "ocr-transcription",
+ "title": "The Ascent Of Mount Carmel",
+ "author": "Saint John of the Cross",
+ "rights": "Public domain in the USA. First published 1618; the scanned printing is of 1922.",
+ "rightsBasis": "pd-date",
+ "volumes": [
+  {
+   "identifier": "ascentofmountcar00johnuoft",
+   "url": "https://archive.org/details/ascentofmountcar00johnuoft",
+   "year": 1922,
+   "publisher": "Thomas Baker",
+   "ocr": "ascentofmountcar00johnuoft_djvu.xml",
+   "ocrSha256": "fe915c8d51d69dff6bda1284e7e9910f78c891799c502397cd90ae718480c476"
+  }
+ ],
+ "method": "OCR-2 page reading: each page image read block by block by the OCR-2 engine; running heads, page numbers and library stamps dropped; footnotes kept apart as notes after the paragraph; headings kept; words rejoined across line breaks. Not a manual proofread.",
+ "words": 111652,
+ "unknownWords": 87,
+ "readRate": 0.9992,
+ "text": "data/texts/ia-ascentofmountcar00johnuoft-ne.txt",
+ "sha256": "4175022afc305615e80a13066eeac23c6deb5545ed28a26d79768acd5d693325",
+ "checked": "2026-12-23",
+ "readGate": {
+  "gate": 0.995,
+  "words": 111652,
+  "unknown": 87,
+  "readRate": 0.9992,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5464,
+   "tesseract": 57
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 15
+   },
+   "completeness": {
+    "ocr2Words": 47545,
+    "shortLeaves": [],
+    "leavesLostText": [
+     106
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 47852,
+    "ratio": 1.0065,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 111652,
+    "unread": 87,
+    "readRate": 0.9992
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 111648,
+    "unread": 87,
+    "readByList": 0,
+    "readRate": 0.9992
+   },
+   "fr": {
+    "name": "French",
+    "words": 4,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "ocrHints": {
+   "lang": "eng",
+   "year": 1908,
+   "script": "antiqua"
+  },
+  "leavesScored": [
+   4,
+   209
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": [
+    "Digitized^by the Internet Archive"
+   ]
+  },
+  "omitted": [
+   {
+    "what": "the index",
+    "leaves": [
+     210,
+     214
+    ],
+    "pages": "185-187"
+   }
+  ],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 55,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ }
+}

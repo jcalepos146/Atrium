@@ -1,0 +1,1034 @@
+{
+  "id": "ia-dli-ernet-476361-essays",
+  "kind": "ocr-transcription",
+  "title": "Essays and Addresses on the Philosophy of Religion (First Series)",
+  "author": "Friedrich von Hügel",
+  "rights": "Public domain in the USA. First published 1921; the scanned printing is of 1921.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "dli.ernet.476361",
+      "url": "https://archive.org/details/dli.ernet.476361",
+      "year": 1921,
+      "publisher": "J. M. Dent and Sons Ltd. New York",
+      "ocr": "dli.ernet.476361_djvu.xml",
+      "ocrSha256": "e72c240e050ee3515cf19d16d56015ed0ab646f4d6f20aa8938acf11e2657005",
+      "leaves": [
+        2,
+        329
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 12790,
+          "tesseract": 294
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (294 of 13084 lines).",
+  "words": 118848,
+  "unknownWords": 111,
+  "readRate": 0.9991,
+  "flaggedBlocks": 72,
+  "flagged": [
+    {
+      "block": 19,
+      "words": [
+        "Aldine"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "paedagogic"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "sodety",
+        "ameng",
+        "pcssibly"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "CcEnobiam"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "archseological"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "rehgicn,"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "excdus,",
+        "prcstitution"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "ccnclusion;"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "iEsthctic"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "tompared"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "Sdmmtliche"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "Gcd;",
+        "Sdmmtliche"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "Sámmtliche"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "paedagogic"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "EncycL",
+        "nth"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "Bessuet"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "paean"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "Ixxiii,),"
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "Csesarea"
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "Ged"
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "ao."
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "cnce"
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "encyclopaedic",
+        "tkt",
+        "manysidedly",
+        "manysidedly"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "considerabh",
+        "Afte:",
+        "comparec"
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "Englisl"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "fulbess,\""
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "eaucation,"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "iij^^"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "Paganisfe",
+        "|jjhieved",
+        "sidferil^^,",
+        "hjypor",
+        "qOhe",
+        "twd^",
+        "’^^ersuasion",
+        "pra"
+      ],
+      "n": 11
+    },
+    {
+      "block": 278,
+      "words": [
+        "Csesarea",
+        "Peraea:"
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "Ceisumf"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "Gcspels"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "narian"
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "onesided",
+        "tinuously"
+      ]
+    },
+    {
+      "block": 302,
+      "words": [
+        "fom"
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "Catholidsm,"
+      ]
+    },
+    {
+      "block": 309,
+      "words": [
+        "lifef*'"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "aeternitatis*"
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "superordination"
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "naivest"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "Soziah",
+        "lehren,"
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "proponderance"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "superworldly"
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "manysided,"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "Supematuie*"
+      ]
+    },
+    {
+      "block": 415,
+      "words": [
+        "intrinsi-"
+      ]
+    },
+    {
+      "block": 423,
+      "words": [
+        "arcse,",
+        "Gottingen,"
+      ]
+    },
+    {
+      "block": 425,
+      "words": [
+        "(Grosse),"
+      ]
+    },
+    {
+      "block": 446,
+      "words": [
+        "td"
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "Gcd",
+        "frcm"
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
+        "ihe"
+      ]
+    },
+    {
+      "block": 470,
+      "words": [
+        "sixiiilar",
+        "clcsely"
+      ]
+    },
+    {
+      "block": 475,
+      "words": [
+        "IdealWard,"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "wellnigh"
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "Assfi,"
+      ]
+    },
+    {
+      "block": 514,
+      "words": [
+        "transsubjective"
+      ]
+    },
+    {
+      "block": 521,
+      "words": [
+        "carlies"
+      ]
+    },
+    {
+      "block": 524,
+      "words": [
+        "Rea"
+      ]
+    },
+    {
+      "block": 535,
+      "words": [
+        "Jewisl",
+        "characte"
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "Soren,"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "TheWorld"
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "Transsubjective"
+      ]
+    },
+    {
+      "block": 595,
+      "words": [
+        "Transsubjective",
+        "Wcllhauscn,"
+      ]
+    },
+    {
+      "block": 596,
+      "words": [
+        "AbstraetTime,"
+      ]
+    },
+    {
+      "block": 598,
+      "words": [
+        "Wcrnle,",
+        "Wettc,",
+        "Windclband,",
+        "jectivc",
+        "Diano-",
+        "ctics"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "[mmortality:"
+      ]
+    },
+    {
+      "block": 669,
+      "words": [
+        "mpartiality,",
+        "mportance",
+        "icarnation,"
+      ]
+    },
+    {
+      "block": 671,
+      "words": [
+        "iclusiveness,",
+        "istincts,",
+        "istitutional"
+      ]
+    },
+    {
+      "block": 718,
+      "words": [
+        "humar"
+      ]
+    },
+    {
+      "block": 727,
+      "words": [
+        "plexes,"
+      ]
+    },
+    {
+      "block": 730,
+      "words": [
+        "developmei",
+        "functioi"
+      ]
+    },
+    {
+      "block": 800,
+      "words": [
+        "transsubjective",
+        "ities;"
+      ]
+    }
+  ],
+  "corrections": 112,
+  "correctionList": [
+    {
+      "ocr": "Reahty",
+      "reading": "Reality"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "bnngs",
+      "reading": "brings"
+    },
+    {
+      "ocr": "Greometry",
+      "reading": "Geometry"
+    },
+    {
+      "ocr": "ncher",
+      "reading": "richer"
+    },
+    {
+      "ocr": "Frands",
+      "reading": "Frauds"
+    },
+    {
+      "ocr": "hmited",
+      "reading": "limited"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "behef",
+      "reading": "belief"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "Pohtics",
+      "reading": "Politics"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "behef",
+      "reading": "belief"
+    },
+    {
+      "ocr": "behef",
+      "reading": "belief"
+    },
+    {
+      "ocr": "behefs",
+      "reading": "beliefs"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "childhke",
+      "reading": "childlike"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "cntically",
+      "reading": "critically"
+    },
+    {
+      "ocr": "reahties",
+      "reading": "realities"
+    },
+    {
+      "ocr": "dehcate",
+      "reading": "delicate"
+    },
+    {
+      "ocr": "Reahty",
+      "reading": "Reality"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "quahties",
+      "reading": "qualities"
+    },
+    {
+      "ocr": "quahties",
+      "reading": "qualities"
+    },
+    {
+      "ocr": "reahties",
+      "reading": "realities"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "behef",
+      "reading": "belief"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Rehgion",
+      "reading": "Religion"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "rehgions",
+      "reading": "religions"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "Rehgion",
+      "reading": "Religion"
+    },
+    {
+      "ocr": "apphcations",
+      "reading": "applications"
+    },
+    {
+      "ocr": "estabhshed",
+      "reading": "established"
+    },
+    {
+      "ocr": "xxxvil",
+      "reading": "xxxvii"
+    },
+    {
+      "ocr": "Supernaturc",
+      "reading": "Supernature"
+    },
+    {
+      "ocr": "Greorge",
+      "reading": "George"
+    },
+    {
+      "ocr": "Rehgion",
+      "reading": "Religion"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "hving",
+      "reading": "living"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "strorigest",
+      "reading": "strongest"
+    },
+    {
+      "ocr": "Chalccdon",
+      "reading": "Chalcedon"
+    },
+    {
+      "ocr": "froni",
+      "reading": "from"
+    },
+    {
+      "ocr": "Rehgion",
+      "reading": "Religion"
+    },
+    {
+      "ocr": "Rehgion",
+      "reading": "Religion"
+    },
+    {
+      "ocr": "Rehgion",
+      "reading": "Religion"
+    },
+    {
+      "ocr": "Rehgion",
+      "reading": "Religion"
+    },
+    {
+      "ocr": "meamng",
+      "reading": "meaning"
+    },
+    {
+      "ocr": "Rehgion",
+      "reading": "Religion"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "reahty",
+      "reading": "reality"
+    },
+    {
+      "ocr": "Grospel",
+      "reading": "Gospel"
+    },
+    {
+      "ocr": "Supemature",
+      "reading": "Supernature"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "equahty",
+      "reading": "equality"
+    },
+    {
+      "ocr": "outhnes",
+      "reading": "outlines"
+    },
+    {
+      "ocr": "Pauhne",
+      "reading": "Pauline"
+    },
+    {
+      "ocr": "Pohtics",
+      "reading": "Politics"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "Infimte",
+      "reading": "Infinite"
+    },
+    {
+      "ocr": "reahty",
+      "reading": "reality"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "impossibihty",
+      "reading": "impossibility"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "personahty",
+      "reading": "personality"
+    },
+    {
+      "ocr": "usiially",
+      "reading": "usually"
+    },
+    {
+      "ocr": "Supemature",
+      "reading": "Supernature"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "Grood",
+      "reading": "Good"
+    },
+    {
+      "ocr": "lifc",
+      "reading": "life"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "reahty",
+      "reading": "reality"
+    },
+    {
+      "ocr": "reheves",
+      "reading": "relieves"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "Reahty",
+      "reading": "Reality"
+    },
+    {
+      "ocr": "supematurally",
+      "reading": "supernaturally"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Greorge",
+      "reading": "George"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "ehminating",
+      "reading": "eliminating"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "Apostohc",
+      "reading": "Apostolic"
+    },
+    {
+      "ocr": "Supemature",
+      "reading": "Supernature"
+    },
+    {
+      "ocr": "Gahleo",
+      "reading": "Galileo"
+    },
+    {
+      "ocr": "behef",
+      "reading": "belief"
+    },
+    {
+      "ocr": "Rehgion",
+      "reading": "Religion"
+    },
+    {
+      "ocr": "Chnstianity",
+      "reading": "Christianity"
+    },
+    {
+      "ocr": "Jesiis",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "ascctical",
+      "reading": "ascetical"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "liimself",
+      "reading": "himself"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "tactual",
+      "reading": "factual"
+    },
+    {
+      "ocr": "cither",
+      "reading": "either"
+    },
+    {
+      "ocr": "supematurally",
+      "reading": "supernaturally"
+    },
+    {
+      "ocr": "Arcopagite",
+      "reading": "Areopagite"
+    },
+    {
+      "ocr": "Dcsiderius",
+      "reading": "Desiderius"
+    },
+    {
+      "ocr": "Fenclon",
+      "reading": "Fenelon"
+    },
+    {
+      "ocr": "Christ*s",
+      "reading": "Christs"
+    },
+    {
+      "ocr": "Millcnnarianism",
+      "reading": "Millennarianism"
+    },
+    {
+      "ocr": "Trocltsch",
+      "reading": "Troeltsch"
+    }
+  ],
+  "text": "data/texts/ia-dli-ernet-476361-essays.txt",
+  "sha256": "ba8372dd78d4fb8ba66a73db85a793fbf9911e6712f143ae84b444ac55a57428",
+  "checked": "2026-12-22",
+  "readGate": {
+    "gate": 0.995,
+    "words": 118848,
+    "unknown": 111,
+    "readRate": 0.9991,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 12790,
+      "tesseract": 294
+    },
+    "scripts": {
+      "latin": {
+        "words": 118848,
+        "unread": 111,
+        "readRate": 0.9991
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 118812,
+        "unread": 111,
+        "readByList": 0,
+        "readRate": 0.9991
+      },
+      "fr": {
+        "name": "French",
+        "words": 17,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 12,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "de": {
+        "name": "German",
+        "words": 8,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      2,
+      329
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-22"
+  },
+  "note": "First published 1921 (London: J. M. Dent & Sons Ltd.; New York: E. P. Dutton & Co. Inc.). The scanned copy is the 1949 Dent reprint of the same 1921 text."
+}

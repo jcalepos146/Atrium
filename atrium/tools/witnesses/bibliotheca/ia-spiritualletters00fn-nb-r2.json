@@ -1,0 +1,622 @@
+{
+  "id": "ia-spiritualletters00fn-nb-r2",
+  "kind": "ocr-transcription",
+  "title": "Spiritual Letters of Archbishop Fénelon: Letters to Women",
+  "author": "François de Fénelon",
+  "rights": "Public domain in the USA. First published 1877; the scanned printing is of 1877.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "spiritualletters00fn",
+      "url": "https://archive.org/details/spiritualletters00fn",
+      "year": 1877,
+      "publisher": "London : Rivington's",
+      "ocr": "spiritualletters00fn_djvu.xml",
+      "ocrSha256": "837e2e4d6192ee1ae8d0b730635519f64c8a3485c9035ab483bbe19b26f4677a",
+      "leaves": [
+        0,
+        319
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.3.4",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7700,
+          "tesseract": 290
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (290 of 7990 lines).",
+  "words": 69137,
+  "unknownWords": 81,
+  "readRate": 0.9988,
+  "flaggedBlocks": 54,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "':Hyf",
+        "rj^",
+        "Digitized'",
+        "Consortium"
+      ]
+    },
+    {
+      "block": 2,
+      "words": [
+        "dxJ^"
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "2Djcforli,",
+        "eTambriUee"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "Beauvilliers."
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "Comtesse",
+        "Gramont."
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "Gramont's"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "Comtesse",
+        "Montberon"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "Risbourg."
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "LXXiy."
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "cm.",
+        "Chevreuse,",
+        "Montemart.",
+        "(Douairiere)",
+        "Montemart"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "wellnigh"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "wateredst"
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "requirest"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "wellnigh"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "Gramont",
+        "Gramont",
+        "Dangeau",
+        "\"Comtesse,",
+        "Comtesse,"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "impa-"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "Sabliere."
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "Ixii."
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "Gramont,"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "Gramont,"
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "scarify"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "Montberon,"
+      ]
+    },
+    {
+      "block": 286,
+      "words": [
+        "Entretiens"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "Mdlle...."
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "engrossment"
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "makeweight."
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "Interieur:'^",
+        "Louvigny."
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "fidgetty;"
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "OiSY,"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "bonbons:"
+      ]
+    },
+    {
+      "block": 404,
+      "words": [
+        "retenir",
+        "vaut,\""
+      ]
+    },
+    {
+      "block": 414,
+      "words": [
+        "Montberon"
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "prickles."
+      ]
+    },
+    {
+      "block": 426,
+      "words": [
+        "fervency"
+      ]
+    },
+    {
+      "block": 452,
+      "words": [
+        "edifies.\""
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "edifies."
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "earthliness"
+      ]
+    },
+    {
+      "block": 565,
+      "words": [
+        "Olier",
+        "{consentir",
+        "sentir)."
+      ]
+    },
+    {
+      "block": 577,
+      "words": [
+        "arrear"
+      ]
+    },
+    {
+      "block": 630,
+      "words": [
+        "fidgetiness."
+      ]
+    },
+    {
+      "block": 634,
+      "words": [
+        "sentir,",
+        "consentir.\""
+      ]
+    },
+    {
+      "block": 664,
+      "words": [
+        "Chevreuse"
+      ]
+    },
+    {
+      "block": 673,
+      "words": [
+        "Henriette",
+        "Beauvilliers,",
+        "Montemart."
+      ]
+    },
+    {
+      "block": 685,
+      "words": [
+        "OcL"
+      ]
+    },
+    {
+      "block": 733,
+      "words": [
+        "munity"
+      ]
+    },
+    {
+      "block": 757,
+      "words": [
+        "^^joyeusetesj'^"
+      ]
+    },
+    {
+      "block": 773,
+      "words": [
+        "girdedst",
+        "walkedst"
+      ]
+    },
+    {
+      "block": 780,
+      "words": [
+        "honteux."
+      ]
+    },
+    {
+      "block": 791,
+      "words": [
+        "ulcerated"
+      ]
+    },
+    {
+      "block": 830,
+      "words": [
+        "^cts"
+      ]
+    },
+    {
+      "block": 846,
+      "words": [
+        "Ixxiii."
+      ]
+    },
+    {
+      "block": 888,
+      "words": [
+        "JWGld'W"
+      ]
+    },
+    {
+      "block": 891,
+      "words": [
+        "Wi",
+        "Salignac"
+      ]
+    },
+    {
+      "block": 893,
+      "words": [
+        "enelon,",
+        "cois",
+        "Salignac",
+        "Mothe-,",
+        "enelon"
+      ]
+    }
+  ],
+  "corrections": 35,
+  "correctionList": [
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "simphcity",
+      "reading": "simplicity"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Sepf",
+      "reading": "Sept"
+    },
+    {
+      "ocr": "humihating",
+      "reading": "humiliating"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "hirn",
+      "reading": "him"
+    },
+    {
+      "ocr": "shght",
+      "reading": "slight"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "wiUingly",
+      "reading": "willingly"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    }
+  ],
+  "text": "data/texts/ia-spiritualletters00fn-nb-r2.txt",
+  "sha256": "7415d1d56e3354793b513c335e04e1242d28972dfae324c5ee8d5e628716ec10",
+  "checked": "2026-12-24",
+  "readGate": {
+    "gate": 0.995,
+    "words": 69137,
+    "unknown": 81,
+    "readRate": 0.9988,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7700,
+      "tesseract": 290
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 12
+      },
+      "completeness": {
+        "ocr2Words": 69154,
+        "shortLeaves": [
+          3
+        ],
+        "leavesLostText": [
+          3,
+          9,
+          14,
+          15
+        ],
+        "outputWords": 69137,
+        "ratio": 0.9998,
+        "leavesMissingRuns": [
+          3
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 69137,
+        "unread": 81,
+        "readRate": 0.9988
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 69119,
+        "unread": 75,
+        "readByList": 0,
+        "readRate": 0.9989
+      },
+      "fr": {
+        "name": "French",
+        "words": 18,
+        "unread": 6,
+        "readByList": 0,
+        "readRate": 0.6667
+      }
+    },
+    "languageLists": [
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "la-vulgate.txt"
+    ],
+    "leavesScored": [
+      0,
+      319
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-19"
+  },
+  "bytes": 385650,
+  "correctedFrom": {
+    "edition": "ia-spiritualletters00fn-nb",
+    "text": "data/texts/ia-spiritualletters00fn-nb.txt",
+    "sha256": "1d3e40b17fe787ce71bb6f7f504e381a13d48a9ee11a12db437050bb7c693693",
+    "note": "The earlier edition, kept unchanged as the retired edition."
+  },
+  "pageCorrections": {
+    "count": 3,
+    "date": "2026-12-24",
+    "method": "Scan stamp or junk text removed; no wording changed. Ledger: docs/research/page-corrections-2026-12-24/ia-spiritualletters00fn-nb.json."
+  }
+}

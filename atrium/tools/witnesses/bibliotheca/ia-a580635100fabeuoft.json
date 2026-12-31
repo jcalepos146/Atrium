@@ -1,0 +1,2302 @@
+{
+ "id": "ia-a580635100fabeuoft",
+ "kind": "ocr-transcription",
+ "title": "The Foot of the Cross",
+ "author": "Frederick William Faber",
+ "rights": "Public domain in the USA. First published 1858; the scanned printing is of 1858.",
+ "rightsBasis": "pd-date",
+ "volumes": [
+  {
+   "identifier": "a580635100fabeuoft",
+   "url": "https://archive.org/details/a580635100fabeuoft",
+   "year": 1858,
+   "publisher": "London : T. Richardson",
+   "ocr": "a580635100fabeuoft_djvu.xml",
+   "ocrSha256": "34395bf4e18677d5e0d9c34b7327db32dc7d4e041a591725ca37ed33d794604c",
+   "leaves": [
+    0,
+    515
+   ],
+   "secondOcr": {
+    "engine": "tesseract 5.5.0",
+    "langs": "eng+lat",
+    "scale": 1,
+    "lineChoices": {
+     "archive.org": 17705,
+     "tesseract": 121
+    }
+   }
+  }
+ ],
+ "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (121 of 17826 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+ "words": 159912,
+ "unknownWords": 792,
+ "readRate": 0.995,
+ "flaggedBlocks": 262,
+ "flagged": [
+  {
+   "block": 6,
+   "words": [
+    "compassa",
+    "penetrare"
+   ]
+  },
+  {
+   "block": 53,
+   "words": [
+    "ry",
+    "bs"
+   ]
+  },
+  {
+   "block": 55,
+   "words": [
+    "Pe,"
+   ]
+  },
+  {
+   "block": 60,
+   "words": [
+    "dejecting",
+    "steppe"
+   ]
+  },
+  {
+   "block": 62,
+   "words": [
+    "lifegiving",
+    "tearlike"
+   ]
+  },
+  {
+   "block": 63,
+   "words": [
+    "ee",
+    "ee",
+    "eae"
+   ]
+  },
+  {
+   "block": 66,
+   "words": [
+    "palmlike",
+    "arborescent"
+   ]
+  },
+  {
+   "block": 68,
+   "words": [
+    "accuracies,",
+    "Sienat",
+    "dolour"
+   ]
+  },
+  {
+   "block": 70,
+   "words": [
+    "Novatum",
+    "Sinischalchi,",
+    "Revelat.",
+    "Birgitta."
+   ]
+  },
+  {
+   "block": 71,
+   "words": [
+    "tae",
+    "ee",
+    "ee!"
+   ]
+  },
+  {
+   "block": 76,
+   "words": [
+    "extatic"
+   ]
+  },
+  {
+   "block": 77,
+   "words": [
+    "dolour;",
+    "amarissima!"
+   ]
+  },
+  {
+   "block": 79,
+   "words": [
+    "enhancements"
+   ]
+  },
+  {
+   "block": 85,
+   "words": [
+    "extatic"
+   ]
+  },
+  {
+   "block": 87,
+   "words": [
+    "deranges"
+   ]
+  },
+  {
+   "block": 89,
+   "words": [
+    "decyphered"
+   ]
+  },
+  {
+   "block": 92,
+   "words": [
+    "eran",
+    "eee",
+    "Bea"
+   ]
+  },
+  {
+   "block": 98,
+   "words": [
+    "saltest"
+   ]
+  },
+  {
+   "block": 99,
+   "words": [
+    "wellspring"
+   ]
+  },
+  {
+   "block": 100,
+   "words": [
+    "setae",
+    "sania",
+    "Ptr",
+    "ike",
+    "ee"
+   ]
+  },
+  {
+   "block": 102,
+   "words": [
+    "tela",
+    "bea",
+    "Rar",
+    "gh.",
+    "yee",
+    "ee",
+    "atl",
+    "ee"
+   ],
+   "n": 16
+  },
+  {
+   "block": 103,
+   "words": [
+    "immortified,",
+    "immortified",
+    "distinguishably,"
+   ]
+  },
+  {
+   "block": 104,
+   "words": [
+    "ee",
+    "eae",
+    "sitet",
+    "oa",
+    "tt",
+    "Pues",
+    "folie",
+    "rete"
+   ]
+  },
+  {
+   "block": 110,
+   "words": [
+    "ees)",
+    "Pe",
+    "Sahl",
+    "ie",
+    "Geach",
+    "Unk",
+    "eB",
+    "Bae"
+   ],
+   "n": 12
+  },
+  {
+   "block": 113,
+   "words": [
+    "eee",
+    "az",
+    "“espe",
+    "Sk",
+    "ee",
+    "“ake",
+    "oy",
+    "ek"
+   ],
+   "n": 20
+  },
+  {
+   "block": 119,
+   "words": [
+    "suffocate,"
+   ]
+  },
+  {
+   "block": 121,
+   "words": [
+    "Agreda,",
+    "Emmerich.",
+    "extatic",
+    "queenliest"
+   ]
+  },
+  {
+   "block": 126,
+   "words": [
+    "commingle"
+   ]
+  },
+  {
+   "block": 128,
+   "words": [
+    "centu-"
+   ]
+  },
+  {
+   "block": 133,
+   "words": [
+    "Gianius"
+   ]
+  },
+  {
+   "block": 135,
+   "words": [
+    "agas,"
+   ]
+  },
+  {
+   "block": 136,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 141,
+   "words": [
+    "perilling"
+   ]
+  },
+  {
+   "block": 144,
+   "words": [
+    "Agredan",
+    "ee"
+   ]
+  },
+  {
+   "block": 147,
+   "words": [
+    "venturous"
+   ]
+  },
+  {
+   "block": 157,
+   "words": [
+    "ee",
+    "ee",
+    "epee",
+    "eee",
+    "ee"
+   ]
+  },
+  {
+   "block": 159,
+   "words": [
+    "extasy"
+   ]
+  },
+  {
+   "block": 162,
+   "words": [
+    "dolour."
+   ]
+  },
+  {
+   "block": 163,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 166,
+   "words": [
+    "familiarise",
+    "unwieldly"
+   ]
+  },
+  {
+   "block": 167,
+   "words": [
+    "weariful"
+   ]
+  },
+  {
+   "block": 168,
+   "words": [
+    "dolour,",
+    "extasy,"
+   ]
+  },
+  {
+   "block": 170,
+   "words": [
+    "ulcerate.",
+    "ruinam"
+   ]
+  },
+  {
+   "block": 173,
+   "words": [
+    "dolour.",
+    "dolour."
+   ]
+  },
+  {
+   "block": 175,
+   "words": [
+    "dolour",
+    "affix"
+   ]
+  },
+  {
+   "block": 178,
+   "words": [
+    "dolour,"
+   ]
+  },
+  {
+   "block": 179,
+   "words": [
+    "dolour,",
+    "insurgency"
+   ]
+  },
+  {
+   "block": 180,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 181,
+   "words": [
+    "dolour.",
+    "dolour"
+   ]
+  },
+  {
+   "block": 185,
+   "words": [
+    "undersong,"
+   ]
+  },
+  {
+   "block": 191,
+   "words": [
+    "heavenliest"
+   ]
+  },
+  {
+   "block": 192,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 193,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 197,
+   "words": [
+    "ee",
+    "ee",
+    "sah",
+    "ee",
+    "ee",
+    "ee"
+   ]
+  },
+  {
+   "block": 198,
+   "words": [
+    "figtrees,"
+   ]
+  },
+  {
+   "block": 200,
+   "words": [
+    "ee",
+    "ee",
+    "ee",
+    "ee",
+    "ls"
+   ]
+  },
+  {
+   "block": 203,
+   "words": [
+    "hee",
+    "ee",
+    "Maeg",
+    "emt",
+    "ramtene",
+    "Ee",
+    "gOS",
+    "ey"
+   ],
+   "n": 10
+  },
+  {
+   "block": 204,
+   "words": [
+    "branchless"
+   ]
+  },
+  {
+   "block": 205,
+   "words": [
+    "Ry",
+    "iy",
+    "dolour",
+    "dolour,"
+   ]
+  },
+  {
+   "block": 208,
+   "words": [
+    "dolour."
+   ]
+  },
+  {
+   "block": 209,
+   "words": [
+    "dolour",
+    "Nicephorous",
+    "Barradius",
+    "dolour",
+    "dolour",
+    "dolour."
+   ]
+  },
+  {
+   "block": 210,
+   "words": [
+    "dolour."
+   ]
+  },
+  {
+   "block": 211,
+   "words": [
+    "dolour,"
+   ]
+  },
+  {
+   "block": 213,
+   "words": [
+    "dolour."
+   ]
+  },
+  {
+   "block": 214,
+   "words": [
+    "trustit,",
+    "tothe",
+    "Itis",
+    "northwind"
+   ]
+  },
+  {
+   "block": 215,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 217,
+   "words": [
+    "deific",
+    "unfrightenedness"
+   ]
+  },
+  {
+   "block": 220,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 221,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 222,
+   "words": [
+    "extasy,",
+    "dolour"
+   ]
+  },
+  {
+   "block": 224,
+   "words": [
+    "ee"
+   ]
+  },
+  {
+   "block": 225,
+   "words": [
+    "Transylvania."
+   ]
+  },
+  {
+   "block": 226,
+   "words": [
+    "irresistingly"
+   ]
+  },
+  {
+   "block": 227,
+   "words": [
+    "savagest"
+   ]
+  },
+  {
+   "block": 228,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 231,
+   "words": [
+    "pensile"
+   ]
+  },
+  {
+   "block": 232,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 233,
+   "words": [
+    "dolour.",
+    "hateless,"
+   ]
+  },
+  {
+   "block": 234,
+   "words": [
+    "Pe",
+    "ee",
+    "ee",
+    "ee",
+    "ee"
+   ]
+  },
+  {
+   "block": 236,
+   "words": [
+    "dolour,",
+    "dolour",
+    "dolour."
+   ]
+  },
+  {
+   "block": 237,
+   "words": [
+    "dolour",
+    "dolour,",
+    "beautifies"
+   ]
+  },
+  {
+   "block": 238,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 240,
+   "words": [
+    "Exquimaux,"
+   ]
+  },
+  {
+   "block": 243,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 244,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 245,
+   "words": [
+    "loamy",
+    "usin",
+    "oureternalhome."
+   ]
+  },
+  {
+   "block": 246,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 247,
+   "words": [
+    "dolour",
+    "Augustinianess,",
+    "unconformedly.",
+    "dolour",
+    "hastiest",
+    "shyest,"
+   ]
+  },
+  {
+   "block": 249,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 251,
+   "words": [
+    "dolour,"
+   ]
+  },
+  {
+   "block": 255,
+   "words": [
+    "dolour,",
+    "dolour,",
+    "dolour,",
+    "dolour,"
+   ]
+  },
+  {
+   "block": 256,
+   "words": [
+    "Goma",
+    "tad."
+   ]
+  },
+  {
+   "block": 257,
+   "words": [
+    "Pyke",
+    "ier,"
+   ]
+  },
+  {
+   "block": 264,
+   "words": [
+    "eee",
+    "Phew",
+    "Cer",
+    "ee",
+    "ee",
+    "ee",
+    "ee",
+    "ieee"
+   ],
+   "n": 9
+  },
+  {
+   "block": 265,
+   "words": [
+    "annealed"
+   ]
+  },
+  {
+   "block": 266,
+   "words": [
+    "sgn",
+    "aMiec",
+    "iy",
+    "Pe"
+   ]
+  },
+  {
+   "block": 269,
+   "words": [
+    "ee",
+    "ee",
+    "ee",
+    "ee",
+    "ee,",
+    "ee"
+   ]
+  },
+  {
+   "block": 271,
+   "words": [
+    "“xe"
+   ]
+  },
+  {
+   "block": 276,
+   "words": [
+    "dolour,",
+    "Bojano,",
+    "dolour,",
+    "dolour",
+    "dolour"
+   ]
+  },
+  {
+   "block": 277,
+   "words": [
+    "Ottobre"
+   ]
+  },
+  {
+   "block": 278,
+   "words": [
+    "Agreda",
+    "dolour"
+   ]
+  },
+  {
+   "block": 279,
+   "words": [
+    "dolour,",
+    "extasies"
+   ]
+  },
+  {
+   "block": 280,
+   "words": [
+    "superadd.",
+    "superadditions"
+   ]
+  },
+  {
+   "block": 282,
+   "words": [
+    "dolour,",
+    "dolour",
+    "dolour.",
+    "condense",
+    "toconceivethem.",
+    "dolour."
+   ]
+  },
+  {
+   "block": 283,
+   "words": [
+    "ee",
+    "ee",
+    "eae",
+    "ee",
+    "ica",
+    "eee",
+    "ee",
+    "dolour;"
+   ]
+  },
+  {
+   "block": 284,
+   "words": [
+    "extasy,"
+   ]
+  },
+  {
+   "block": 285,
+   "words": [
+    "dolour,",
+    "dolour",
+    "unbosoming"
+   ]
+  },
+  {
+   "block": 286,
+   "words": [
+    "teeta",
+    "ie",
+    "iy",
+    "Rae",
+    "rf",
+    "gi:",
+    "ie",
+    "Rea"
+   ],
+   "n": 11
+  },
+  {
+   "block": 288,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 289,
+   "words": [
+    "dolour."
+   ]
+  },
+  {
+   "block": 290,
+   "words": [
+    "dolour,",
+    "Gojos."
+   ]
+  },
+  {
+   "block": 291,
+   "words": [
+    "dolour",
+    "dolour.",
+    "dolour"
+   ]
+  },
+  {
+   "block": 292,
+   "words": [
+    "dolour.",
+    "dolour,"
+   ]
+  },
+  {
+   "block": 293,
+   "words": [
+    "dolour,",
+    "brokenheartedly,"
+   ]
+  },
+  {
+   "block": 294,
+   "words": [
+    "Agreda"
+   ]
+  },
+  {
+   "block": 295,
+   "words": [
+    "dolour",
+    "ee",
+    "ee",
+    "ee",
+    "Ey",
+    "ee",
+    "ee",
+    "ee"
+   ],
+   "n": 9
+  },
+  {
+   "block": 298,
+   "words": [
+    "dolour",
+    "slumberous"
+   ]
+  },
+  {
+   "block": 299,
+   "words": [
+    "dolour",
+    "dolour"
+   ]
+  },
+  {
+   "block": 300,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 301,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 303,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 304,
+   "words": [
+    "undermost,"
+   ]
+  },
+  {
+   "block": 308,
+   "words": [
+    "dolour.",
+    "dolour.,",
+    "dolour",
+    "dolour"
+   ]
+  },
+  {
+   "block": 309,
+   "words": [
+    "byegone"
+   ]
+  },
+  {
+   "block": 310,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 315,
+   "words": [
+    "dolour",
+    "dolour",
+    "dolour",
+    "dolour",
+    "dolour,",
+    "dolour",
+    "Agreda"
+   ]
+  },
+  {
+   "block": 317,
+   "words": [
+    "dolour,",
+    "starriness",
+    "whitefaced",
+    "dolour."
+   ]
+  },
+  {
+   "block": 318,
+   "words": [
+    "Tateraitabe",
+    "agra,"
+   ]
+  },
+  {
+   "block": 320,
+   "words": [
+    "brokenheartedness"
+   ]
+  },
+  {
+   "block": 324,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 325,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 329,
+   "words": [
+    "dolour",
+    "dolour",
+    "dolour"
+   ]
+  },
+  {
+   "block": 330,
+   "words": [
+    "dolour,",
+    "palpitations",
+    "extasy.",
+    "ee",
+    "ee",
+    "ee"
+   ]
+  },
+  {
+   "block": 331,
+   "words": [
+    "dolour",
+    "uncompanioned.",
+    "RRs",
+    "iad",
+    "ie",
+    "Suet",
+    "ek",
+    "wes"
+   ],
+   "n": 18
+  },
+  {
+   "block": 333,
+   "words": [
+    "dolour,",
+    "dolour.",
+    "perturb"
+   ]
+  },
+  {
+   "block": 335,
+   "words": [
+    "gf",
+    "ee",
+    "Pe",
+    "ew",
+    "ee",
+    "tah",
+    "eae",
+    "eae"
+   ],
+   "n": 10
+  },
+  {
+   "block": 338,
+   "words": [
+    "dolour,"
+   ]
+  },
+  {
+   "block": 340,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 341,
+   "words": [
+    "dolour,"
+   ]
+  },
+  {
+   "block": 342,
+   "words": [
+    "dolour."
+   ]
+  },
+  {
+   "block": 344,
+   "words": [
+    "deathbell"
+   ]
+  },
+  {
+   "block": 346,
+   "words": [
+    "ee",
+    "ee",
+    "ee",
+    "eee",
+    "equalities"
+   ]
+  },
+  {
+   "block": 348,
+   "words": [
+    "dolour."
+   ]
+  },
+  {
+   "block": 349,
+   "words": [
+    "dolour,",
+    "dolour,"
+   ]
+  },
+  {
+   "block": 350,
+   "words": [
+    "dolour,",
+    "dolour",
+    "ees,",
+    "iby",
+    "eee",
+    "aap)",
+    "cee),",
+    "Uo"
+   ],
+   "n": 17
+  },
+  {
+   "block": 352,
+   "words": [
+    "dolour",
+    "dolour"
+   ]
+  },
+  {
+   "block": 353,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 354,
+   "words": [
+    "ee",
+    "ig:",
+    "ict"
+   ]
+  },
+  {
+   "block": 358,
+   "words": [
+    "dolour",
+    "dolour",
+    "dolour"
+   ]
+  },
+  {
+   "block": 360,
+   "words": [
+    "ee"
+   ]
+  },
+  {
+   "block": 363,
+   "words": [
+    "dolour."
+   ]
+  },
+  {
+   "block": 365,
+   "words": [
+    "bloodvessel"
+   ]
+  },
+  {
+   "block": 366,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 371,
+   "words": [
+    "dolour,"
+   ]
+  },
+  {
+   "block": 372,
+   "words": [
+    "dolour;",
+    "dolour"
+   ]
+  },
+  {
+   "block": 377,
+   "words": [
+    "dieeing"
+   ]
+  },
+  {
+   "block": 381,
+   "words": [
+    "Yetsoit"
+   ]
+  },
+  {
+   "block": 382,
+   "words": [
+    "extasy,"
+   ]
+  },
+  {
+   "block": 383,
+   "words": [
+    "dolour",
+    "incomprehensibly"
+   ]
+  },
+  {
+   "block": 384,
+   "words": [
+    "dolour",
+    "profusest"
+   ]
+  },
+  {
+   "block": 386,
+   "words": [
+    "extatic"
+   ]
+  },
+  {
+   "block": 387,
+   "words": [
+    "dolour",
+    "prickles"
+   ]
+  },
+  {
+   "block": 388,
+   "words": [
+    "Personless",
+    "eee",
+    "eg",
+    "Eg",
+    "Rc",
+    "pte",
+    "ee",
+    "iY?"
+   ],
+   "n": 14
+  },
+  {
+   "block": 390,
+   "words": [
+    "fatherliness",
+    "ieee",
+    "ee",
+    "BoM.)"
+   ]
+  },
+  {
+   "block": 392,
+   "words": [
+    "apn"
+   ]
+  },
+  {
+   "block": 393,
+   "words": [
+    "dolour,",
+    "dolour,"
+   ]
+  },
+  {
+   "block": 394,
+   "words": [
+    "dolour,",
+    "dolour,",
+    "dolour",
+    "dolour"
+   ]
+  },
+  {
+   "block": 395,
+   "words": [
+    "Pe",
+    "eae",
+    "ee",
+    "eee",
+    "ee",
+    "sg",
+    "eee",
+    "eee"
+   ],
+   "n": 26
+  },
+  {
+   "block": 398,
+   "words": [
+    "dolour",
+    "wellknown"
+   ]
+  },
+  {
+   "block": 401,
+   "words": [
+    "dolour.",
+    "dolour",
+    "dolour,",
+    "shepherdless"
+   ]
+  },
+  {
+   "block": 402,
+   "words": [
+    "dolour",
+    "dolour,"
+   ]
+  },
+  {
+   "block": 404,
+   "words": [
+    "eee",
+    "etnias",
+    "-ns",
+    "Mie",
+    "oa",
+    "ie"
+   ]
+  },
+  {
+   "block": 405,
+   "words": [
+    "dolour,"
+   ]
+  },
+  {
+   "block": 407,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 408,
+   "words": [
+    "dolour",
+    "ers,",
+    "Vee",
+    "Ieee",
+    "eet",
+    "aan",
+    "ee",
+    "teehee"
+   ],
+   "n": 10
+  },
+  {
+   "block": 409,
+   "words": [
+    "splendoribus",
+    "dolour"
+   ]
+  },
+  {
+   "block": 411,
+   "words": [
+    "profusest"
+   ]
+  },
+  {
+   "block": 413,
+   "words": [
+    "eae",
+    "Tega",
+    "Ceeaiy",
+    "eeageee",
+    "Deen",
+    "dh"
+   ]
+  },
+  {
+   "block": 415,
+   "words": [
+    "dolour",
+    "dolour",
+    "crucifies"
+   ]
+  },
+  {
+   "block": 419,
+   "words": [
+    "ee",
+    "eee",
+    "ey",
+    "saat",
+    "ee",
+    "ee",
+    "Epes",
+    "Sscant"
+   ],
+   "n": 12
+  },
+  {
+   "block": 422,
+   "words": [
+    "muffle"
+   ]
+  },
+  {
+   "block": 423,
+   "words": [
+    "imbed",
+    "ee",
+    "ee",
+    "ee",
+    "ee",
+    "eta"
+   ]
+  },
+  {
+   "block": 424,
+   "words": [
+    "gh",
+    "Ht"
+   ]
+  },
+  {
+   "block": 428,
+   "words": [
+    "dolour.",
+    "ata"
+   ]
+  },
+  {
+   "block": 435,
+   "words": [
+    "dolour,"
+   ]
+  },
+  {
+   "block": 436,
+   "words": [
+    "dolour;",
+    "dolour"
+   ]
+  },
+  {
+   "block": 439,
+   "words": [
+    "ws"
+   ]
+  },
+  {
+   "block": 447,
+   "words": [
+    "dolour.",
+    "dolour"
+   ]
+  },
+  {
+   "block": 448,
+   "words": [
+    "suf-",
+    "ficient",
+    "pulselike"
+   ]
+  },
+  {
+   "block": 449,
+   "words": [
+    "ie",
+    "Agreda"
+   ]
+  },
+  {
+   "block": 450,
+   "words": [
+    "ee",
+    "Cee"
+   ]
+  },
+  {
+   "block": 453,
+   "words": [
+    "extatic"
+   ]
+  },
+  {
+   "block": 454,
+   "words": [
+    "figleaves"
+   ]
+  },
+  {
+   "block": 456,
+   "words": [
+    "extatic"
+   ]
+  },
+  {
+   "block": 457,
+   "words": [
+    "dolour",
+    "dolour,",
+    "manipulates",
+    "forthshadowing",
+    "dolour.",
+    "dolour,",
+    "dolour"
+   ]
+  },
+  {
+   "block": 458,
+   "words": [
+    "dolour,",
+    "dolour,"
+   ]
+  },
+  {
+   "block": 460,
+   "words": [
+    "atl,",
+    "ie",
+    "eae",
+    "Cre)",
+    "sete",
+    "stec",
+    "ee",
+    "Zz"
+   ],
+   "n": 9
+  },
+  {
+   "block": 461,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 462,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 464,
+   "words": [
+    "drossy"
+   ]
+  },
+  {
+   "block": 465,
+   "words": [
+    "dolour",
+    "queenlike",
+    "condense"
+   ]
+  },
+  {
+   "block": 466,
+   "words": [
+    "dolour."
+   ]
+  },
+  {
+   "block": 467,
+   "words": [
+    "dolour,",
+    "dolour,"
+   ]
+  },
+  {
+   "block": 468,
+   "words": [
+    "dolour,",
+    "dolour,-",
+    "Aah}"
+   ]
+  },
+  {
+   "block": 470,
+   "words": [
+    "dolour,",
+    "abstrusest",
+    "dolour,"
+   ]
+  },
+  {
+   "block": 471,
+   "words": [
+    "reparatory",
+    "dolour,"
+   ]
+  },
+  {
+   "block": 472,
+   "words": [
+    "dolour.",
+    "dovelike"
+   ]
+  },
+  {
+   "block": 473,
+   "words": [
+    "dolour.",
+    "dolour.",
+    "dolour",
+    "Fae",
+    "Rh",
+    "eee",
+    "ee",
+    "eae"
+   ],
+   "n": 19
+  },
+  {
+   "block": 477,
+   "words": [
+    "ais",
+    "adel"
+   ]
+  },
+  {
+   "block": 482,
+   "words": [
+    "mufile"
+   ]
+  },
+  {
+   "block": 483,
+   "words": [
+    "wi",
+    "ee",
+    "eee",
+    "eee",
+    "ie",
+    "MeoRas",
+    "Ry",
+    "nyt"
+   ],
+   "n": 15
+  },
+  {
+   "block": 485,
+   "words": [
+    "heavenliest."
+   ]
+  },
+  {
+   "block": 487,
+   "words": [
+    "Rete",
+    "ee"
+   ]
+  },
+  {
+   "block": 490,
+   "words": [
+    "maternities"
+   ]
+  },
+  {
+   "block": 499,
+   "words": [
+    "intothetomb!",
+    "orphanhood",
+    "husbandless,"
+   ]
+  },
+  {
+   "block": 502,
+   "words": [
+    "ee",
+    "ee",
+    "Bs"
+   ]
+  },
+  {
+   "block": 504,
+   "words": [
+    "tase",
+    "aoa"
+   ]
+  },
+  {
+   "block": 506,
+   "words": [
+    "indistinguishably",
+    "submerge,"
+   ]
+  },
+  {
+   "block": 507,
+   "words": [
+    "nightwind.",
+    "fj"
+   ]
+  },
+  {
+   "block": 508,
+   "words": [
+    "dolour",
+    "dolour,",
+    "dolour",
+    "yy",
+    "ki;"
+   ]
+  },
+  {
+   "block": 510,
+   "words": [
+    "gn",
+    "dolour,"
+   ]
+  },
+  {
+   "block": 511,
+   "words": [
+    "dolour",
+    "dolour,",
+    "dolour,",
+    "dolour",
+    "dolour",
+    "ahs",
+    "cea"
+   ]
+  },
+  {
+   "block": 512,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 513,
+   "words": [
+    "dolour,",
+    "dolour",
+    "dolour.",
+    "dolour,",
+    "peti"
+   ]
+  },
+  {
+   "block": 516,
+   "words": [
+    "dolour,",
+    "dolour"
+   ]
+  },
+  {
+   "block": 517,
+   "words": [
+    "dolour,"
+   ]
+  },
+  {
+   "block": 518,
+   "words": [
+    "dolour,"
+   ]
+  },
+  {
+   "block": 519,
+   "words": [
+    "dolour",
+    "dolour"
+   ]
+  },
+  {
+   "block": 520,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 521,
+   "words": [
+    "dolour",
+    "dolour,"
+   ]
+  },
+  {
+   "block": 522,
+   "words": [
+    "dolour",
+    "‘pondence"
+   ]
+  },
+  {
+   "block": 523,
+   "words": [
+    "els",
+    "bling.",
+    "Dolour,"
+   ]
+  },
+  {
+   "block": 525,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 526,
+   "words": [
+    "uncreaturelike",
+    "uncreaturelike",
+    "fice,",
+    "dolour.",
+    "uncompanioned",
+    "dolour",
+    "ee",
+    "ee"
+   ],
+   "n": 12
+  },
+  {
+   "block": 527,
+   "words": [
+    "dolour",
+    "dolour,"
+   ]
+  },
+  {
+   "block": 528,
+   "words": [
+    "dolour,"
+   ]
+  },
+  {
+   "block": 531,
+   "words": [
+    "dolour,",
+    "dolour",
+    "dolour,"
+   ]
+  },
+  {
+   "block": 532,
+   "words": [
+    "dolour."
+   ]
+  },
+  {
+   "block": 533,
+   "words": [
+    "dolour"
+   ]
+  },
+  {
+   "block": 535,
+   "words": [
+    "dolour",
+    "dolour,"
+   ]
+  },
+  {
+   "block": 537,
+   "words": [
+    "todoso."
+   ]
+  },
+  {
+   "block": 545,
+   "words": [
+    "Peet",
+    "ety",
+    "mh:",
+    "Uo"
+   ]
+  },
+  {
+   "block": 546,
+   "words": [
+    "redemptress,"
+   ]
+  },
+  {
+   "block": 555,
+   "words": [
+    "Himalay,"
+   ]
+  },
+  {
+   "block": 556,
+   "words": [
+    "ee",
+    "ee",
+    "ee"
+   ]
+  },
+  {
+   "block": 557,
+   "words": [
+    "Ie",
+    "saa",
+    "treo",
+    "Ocak",
+    "ee",
+    "eee",
+    "ee",
+    "td"
+   ]
+  },
+  {
+   "block": 558,
+   "words": [
+    "cribable"
+   ]
+  },
+  {
+   "block": 559,
+   "words": [
+    "insepara-",
+    "ble",
+    "fullgrown",
+    "dolour"
+   ]
+  },
+  {
+   "block": 560,
+   "words": [
+    "everflowing"
+   ]
+  },
+  {
+   "block": 562,
+   "words": [
+    "extasies,"
+   ]
+  },
+  {
+   "block": 563,
+   "words": [
+    "extatic"
+   ]
+  },
+  {
+   "block": 565,
+   "words": [
+    "eae",
+    "Uitte",
+    "pe",
+    "eee",
+    "Nh",
+    "Sle",
+    "ik",
+    "Sree"
+   ],
+   "n": 14
+  },
+  {
+   "block": 572,
+   "words": [
+    "reciprocation",
+    "Nev,"
+   ]
+  },
+  {
+   "block": 578,
+   "words": [
+    "primest",
+    "doctress"
+   ]
+  },
+  {
+   "block": 579,
+   "words": [
+    "ee",
+    "eee",
+    "ie",
+    "ee",
+    "Novatum"
+   ]
+  },
+  {
+   "block": 584,
+   "words": [
+    "supernaturalize",
+    "pti",
+    "bcd",
+    "Bhat",
+    "slat",
+    "fae",
+    "nS",
+    "eal"
+   ],
+   "n": 11
+  },
+  {
+   "block": 586,
+   "words": [
+    "addict"
+   ]
+  },
+  {
+   "block": 587,
+   "words": [
+    "Sinischalch,"
+   ]
+  },
+  {
+   "block": 595,
+   "words": [
+    "ee",
+    "ee",
+    "eee"
+   ]
+  },
+  {
+   "block": 599,
+   "words": [
+    "Ais",
+    "hee",
+    "Veep.",
+    "ote",
+    "mae"
+   ]
+  },
+  {
+   "block": 600,
+   "words": [
+    "ete",
+    "mn"
+   ]
+  },
+  {
+   "block": 604,
+   "words": [
+    "outstretches."
+   ]
+  }
+ ],
+ "corrections": 32,
+ "correctionList": [
+  {
+   "ocr": "Feit",
+   "reading": "Felt"
+  },
+  {
+   "ocr": "Siew",
+   "reading": "Slew"
+  },
+  {
+   "ocr": "aint",
+   "reading": "ant"
+  },
+  {
+   "ocr": "fone",
+   "reading": "tone"
+  },
+  {
+   "ocr": "shalf",
+   "reading": "shalt"
+  },
+  {
+   "ocr": "eruel",
+   "reading": "cruel"
+  },
+  {
+   "ocr": "Teli",
+   "reading": "Tell"
+  },
+  {
+   "ocr": "Baie",
+   "reading": "Bale"
+  },
+  {
+   "ocr": "suddeuly",
+   "reading": "suddenly"
+  },
+  {
+   "ocr": "seldoni",
+   "reading": "seldom"
+  },
+  {
+   "ocr": "eatch",
+   "reading": "catch"
+  },
+  {
+   "ocr": "niary",
+   "reading": "mary"
+  },
+  {
+   "ocr": "bloud",
+   "reading": "blond"
+  },
+  {
+   "ocr": "coutemplations",
+   "reading": "contemplations"
+  },
+  {
+   "ocr": "baie",
+   "reading": "bale"
+  },
+  {
+   "ocr": "sean",
+   "reading": "scan"
+  },
+  {
+   "ocr": "couid",
+   "reading": "could"
+  },
+  {
+   "ocr": "tlie",
+   "reading": "the"
+  },
+  {
+   "ocr": "erosses",
+   "reading": "crosses"
+  },
+  {
+   "ocr": "cach",
+   "reading": "each"
+  },
+  {
+   "ocr": "eveu",
+   "reading": "even"
+  },
+  {
+   "ocr": "j",
+   "reading": ";"
+  },
+  {
+   "ocr": "bave",
+   "reading": "have"
+  },
+  {
+   "ocr": "bave",
+   "reading": "have"
+  },
+  {
+   "ocr": "eould",
+   "reading": "could"
+  },
+  {
+   "ocr": "Jolin",
+   "reading": "John"
+  },
+  {
+   "ocr": "Jolin",
+   "reading": "John"
+  },
+  {
+   "ocr": "eame",
+   "reading": "came"
+  },
+  {
+   "ocr": "eould",
+   "reading": "could"
+  },
+  {
+   "ocr": "arehers",
+   "reading": "archers"
+  },
+  {
+   "ocr": "weari",
+   "reading": "wean"
+  },
+  {
+   "ocr": "Tarai",
+   "reading": "Tara"
+  }
+ ],
+ "text": "data/texts/ia-a580635100fabeuoft.txt",
+ "sha256": "ab028dd7b0a8a457b8b852629b2a6a48a2f3db429f56258396493b3dd24a1d07",
+ "checked": "2026-12-23",
+ "readGate": {
+  "gate": 0.995,
+  "words": 159912,
+  "unknown": 793,
+  "readRate": 0.995,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 17705,
+   "tesseract": 121
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 127
+   },
+   "completeness": {
+    "ocr2Words": 158069,
+    "shortLeaves": [
+     507
+    ],
+    "leavesLostText": [
+     11,
+     507,
+     510
+    ],
+    "leavesOutOfOrder": [
+     43,
+     145,
+     247,
+     263,
+     292,
+     320,
+     351,
+     368,
+     370,
+     436,
+     457,
+     483,
+     507
+    ],
+    "outputWords": 160541,
+    "ratio": 1.0156,
+    "leavesMissingRuns": [
+     507
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 159912,
+    "unread": 793,
+    "readRate": 0.995
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 159900,
+    "unread": 793,
+    "readByList": 0,
+    "readRate": 0.995
+   },
+   "la": {
+    "name": "Latin",
+    "words": 8,
+    "unread": 0,
+    "readByList": 2,
+    "readRate": 1.0
+   },
+   "it": {
+    "name": "Italian",
+    "words": 3,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   },
+   "es": {
+    "name": "Spanish",
+    "words": 1,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   515
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 7,
+  "droppedHeadings": 1,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "note": "backlog bl-D079: London: Thomas Richardson and Son, 1858; confirm on the title page"
+}

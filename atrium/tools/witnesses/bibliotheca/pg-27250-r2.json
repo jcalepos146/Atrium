@@ -1,0 +1,43 @@
+{
+  "id": "pg-27250-r2",
+  "kind": "public-domain-text",
+  "title": "What I Saw in America",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1922",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/whatisawinameric00chesuoft",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-27250-r2",
+  "derivedFrom": {
+    "edition": "pg-27250",
+    "text": "data/texts/pg-27250.txt",
+    "sha256": "ff9a27bf3d1b9a18467ad07cf1ca4938e1aa6b3fe839a5b8520030cfaa3873b8",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "ff9a27bf3d1b9a18467ad07cf1ca4938e1aa6b3fe839a5b8520030cfaa3873b8",
+  "iaWitness": {
+    "identifier": "whatisawinameric00chesuoft",
+    "url": "https://archive.org/details/whatisawinameric00chesuoft",
+    "year": 1922,
+    "publisher": "London: Hodder and Stoughton, 1922",
+    "ocrSha256": "e62819c76d864944d67040d7b0bead2369b9aedd7eac1ca9fe36448f2470fe59",
+    "titlePageLeaf": 5,
+    "printingNote": "London: Hodder and Stoughton, 1922. Title page MCMXXII."
+  },
+  "collation": {
+    "agreement": 0.9832,
+    "agreementHyphensJoined": null,
+    "sourceWords": 91411,
+    "wordCoverage": null,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-27250.json"
+  },
+  "sourceNotice": "WHAT I SAW IN AMERICA\n\nBY\n\nG. K. CHESTERTON\n\nHODDER AND STOUGHTON\n\nLIMITED LONDON\n\nMCMXXII\n\nPrinted in Great Britain by T. and A. CONSTABLE LTD. at the Edinburgh\nUniversity Press\n\n\n\n\n_Contents_\n\n                                    PAGE\n\nWHAT IS AMERICA?                       1\n\nA MEDITATION IN A NEW YORK HOTEL      19\n\nA MEDITATION IN BROADWAY              33\n\nIRISH AND OTHER INTERVIEWERS          47\n\nSOME AMERICAN CITIES                  63\n\nIN THE AMERICAN COUNTRY               80\n\nTHE AMERICAN BUSINESS MAN             97\n\nPRESIDENTS AND PROBLEMS              121\n\nPROHIBITION IN FACT AND FANCY        145\n\nFADS AND PUBLIC OPINION              163\n\nTHE EXTRAORDINARY AMERICAN           182\n\nTHE REPUBLICAN IN THE RUINS          195\n\nIS THE ATLANTIC NARROWING?           208\n\nLINCOLN AND LOST CAUSES              222\n\nWELLS AND THE WORLD STATE            235\n\nA NEW MARTIN CHUZZLEWIT              253\n\nTHE SPIRIT OF AMERICA                267\n\nTHE SPIRIT OF ENGLAND                281\n\nTHE FUTURE OF DEMOCRACY              295\n\n\n\n\n_What is America?_\n\n\nI have never managed to lose my old conviction that travel narrows the\nmind. At least a man must make a double effort of moral humility and\nimaginative energy to prevent it from narrowing his mind. Indeed there\nis something touching and even tragic about the thought of the\nthoughtless tourist, who might have stayed at home loving Laplanders,\nembracing Chinamen, and clasping Patagonians to his heart in Hampstead\nor Surbiton, but for his b",
+  "removedFromBody": [
+    "Produced by Irma Spehar, Martin Pettit and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries)",
+    "End of Project Gutenberg's What I Saw in America, by G. K. Chesterton"
+  ],
+  "sha256": "a3661c81c5e5edf6f55494405c6c255f25e0a623757a75fe8daac40bc2a0eaa8",
+  "bytes": 511714,
+  "checked": "2026-12-22"
+}

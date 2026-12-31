@@ -1,0 +1,432 @@
+{
+  "id": "ebible-dra-judges-r2",
+  "kind": "public-domain-text",
+  "title": "The Book of Judges (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/JDG01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Book of\nJudges\n\nJudges 1\n\n1 After the death of Josue the children of Israel consulted the Lord, saying: Who shall go up before us against the Chanaanite, and shall be the leader of the war?\n\n2 And the Lord said: Juda shall go up: behold I have delivered the land into his hands.\n\n3 And Juda said to Simeon his brother: Come up with me into my lot, and fight against the Chanaanite, that I also may go along with thee into thy lot. And Simeon went with him.\n\n4 And Juda went up, and the Lord delivered the Chanaanite, and the Pherezite into their hands: and they slew of them in Bezec ten thousand men.\n\n5 And they found Adonibezec in Bezec, and fought against him, and they defeated the Chanaanite, and the Pherezite.\n\n6 And Adonibezec fled: and they pursued after him and took him, and cut off his fingers and toes.\n\n7 And Adonibezec said: Seventy kings having their fingers and toes cut off, gathered up the leavings of the meat under my table: as I have done, so hath God requited me. And they brought him to Jerusalem, and he died there.\n\n8 And the children of Juda besieging Jerusalem, took it, and put it to the sword, and set the whole city on fire.\n\n9 And afterwards they went down and fought against the Chanaanite, who dwelt in the mountains, and in the south, and in the plains.\n\n10 And Juda going forward against the Chanaanite, that dwelt in Hebron (the name whereof was in former times Cariath-Arbe) slew Sesai, and Ahiman, and Tholmai:\n\n11 And departing from thence he went to the ",
+  "sourceFileSha256": "4626eaa50ce73217d8aae3c2b70ce8074a6991b5d57f4f828b20430eae5342bb",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/JDG01.htm",
+      "sha256": "f6fad4a17b3bfee8f7772110cd2803dcadfb2cbe68f6997b76e720321329c37d",
+      "file": "data/sources/html-pages/ebible-dra-judges/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDG02.htm",
+      "sha256": "9a52f59695bbcf54ad3b6507b51aa68715b9a8ab49dc67676cb7c11f455da424",
+      "file": "data/sources/html-pages/ebible-dra-judges/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDG03.htm",
+      "sha256": "5412ac6145695d2bdd4120e509879caeacd32e9387e9750ea0c68f1ae336ec7a",
+      "file": "data/sources/html-pages/ebible-dra-judges/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDG04.htm",
+      "sha256": "aba8e8ba26872fa887ffe2e5acd1d3a9b9068759daeaf62c2a27b2ce5432fd1e",
+      "file": "data/sources/html-pages/ebible-dra-judges/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDG05.htm",
+      "sha256": "53625dbc8d0f40dac02b0f4067bbf60e3643c04259e67b8b69de555c65a1ea4f",
+      "file": "data/sources/html-pages/ebible-dra-judges/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDG06.htm",
+      "sha256": "85e9c97eab2763f390334e6373262f281d3a86cc5bda38fb0bd43bacedad7d77",
+      "file": "data/sources/html-pages/ebible-dra-judges/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDG07.htm",
+      "sha256": "5ac86c5c301d23cad6234e48cc6f1f4915bd66fdcb5544677409f2aa4e74cad3",
+      "file": "data/sources/html-pages/ebible-dra-judges/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDG08.htm",
+      "sha256": "2f41bc632c7385003dc48fb11518fadafc9e55a0439b608b0c7d3f9d4291b93f",
+      "file": "data/sources/html-pages/ebible-dra-judges/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDG09.htm",
+      "sha256": "05f411c73fd1c3cb19670064e3318738b2c24dd8eff5b8b543346d67d0ac9cb1",
+      "file": "data/sources/html-pages/ebible-dra-judges/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDG10.htm",
+      "sha256": "4103748aee742106b87ccc5f007c9e49507952af8cf359e2b579aa358435e9e1",
+      "file": "data/sources/html-pages/ebible-dra-judges/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDG11.htm",
+      "sha256": "36fda7e220cd40ad6f1191d933165b45ecd20a593994b2a7f90e8924f6948508",
+      "file": "data/sources/html-pages/ebible-dra-judges/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDG12.htm",
+      "sha256": "46a530ddc2c0e3ee82a7c87fae6b969876928760e9e6c7544e328273317c119d",
+      "file": "data/sources/html-pages/ebible-dra-judges/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDG13.htm",
+      "sha256": "589cd62f84222704909e7201653df891a35bf63b94677cbec48bf9b31f96f6e2",
+      "file": "data/sources/html-pages/ebible-dra-judges/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDG14.htm",
+      "sha256": "64828d4e1f6673e0adaf71c77c36bcf000782ebdb03d99f7b374ab2a20e67e22",
+      "file": "data/sources/html-pages/ebible-dra-judges/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDG15.htm",
+      "sha256": "eb888a62dc85ca42ea35f5a932b4371d8fa3a7abb356c861be06828448823f01",
+      "file": "data/sources/html-pages/ebible-dra-judges/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDG16.htm",
+      "sha256": "3e4468fdff100415e5a431c7e9635394b0886fe28870a4ccaac7120524eefcc1",
+      "file": "data/sources/html-pages/ebible-dra-judges/16.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDG17.htm",
+      "sha256": "2c11ec192fcf75896a524768bc159f7634d1eda7833f666c7b5436b5567147d1",
+      "file": "data/sources/html-pages/ebible-dra-judges/17.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDG18.htm",
+      "sha256": "8a409bff0bb0ab00e8b0e041997459022da14961fe7788d58a575c118e95834e",
+      "file": "data/sources/html-pages/ebible-dra-judges/18.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDG19.htm",
+      "sha256": "43525d3740466217dc37e53beceffbb3685ea3d72d42126db44d9a9c58944b61",
+      "file": "data/sources/html-pages/ebible-dra-judges/19.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDG20.htm",
+      "sha256": "e35c36d1aed0049b252cb11f42352654f77181a6b007a271117dbf2acbd9a1c0",
+      "file": "data/sources/html-pages/ebible-dra-judges/20.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/JDG21.htm",
+      "sha256": "13bcaec4b55c106a63ee785ca738a3415bc3317522ed97c9d0d7d5b0f07a98ab",
+      "file": "data/sources/html-pages/ebible-dra-judges/21.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 18633,
+    "unknown": 87,
+    "readRate": 0.9953,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Abelmahula",
+    "Abesan",
+    "Ablinoem",
+    "Accho",
+    "Achazib",
+    "Ahalab",
+    "Ahialon",
+    "Ahiman",
+    "Aialon",
+    "Amalech",
+    "Aphec",
+    "Baalberith",
+    "Baalthamar",
+    "Balac",
+    "Bera",
+    "Berith",
+    "Bersabee",
+    "Bethanath",
+    "Bethanites",
+    "Bethsames",
+    "Bethsamites",
+    "Bethsetta",
+    "Cadumim",
+    "Camon",
+    "Cetron",
+    "Chamos",
+    "Cinites",
+    "Cisoii",
+    "Dabir",
+    "Dor",
+    "Emath",
+    "Emor",
+    "Ephraimite",
+    "Gaas",
+    "Haber’s",
+    "Helba",
+    "Hethim",
+    "Hobab",
+    "Illel",
+    "Jaban",
+    "Jabin’s",
+    "Jeblaam",
+    "Jegbaa",
+    "Jether",
+    "Jezrael",
+    "Lapidoth",
+    "Lebona",
+    "Lechi",
+    "Lord’s",
+    "Mennith",
+    "Merome",
+    "Meroz",
+    "Naalol",
+    "Nepbtali",
+    "Nobe",
+    "Pharathon",
+    "Pharathonite",
+    "Ramathlechi",
+    "Salebim",
+    "Samson’s",
+    "Scibboleth",
+    "Seirath",
+    "Sellnim",
+    "Selmon",
+    "Sephaath",
+    "Sephor",
+    "Sesai",
+    "Sibboleth",
+    "Sorec",
+    "Tebbath",
+    "Thamnathite",
+    "Thamnathsare",
+    "Thamnatlia",
+    "Thanac",
+    "Thanach",
+    "Tholmai",
+    "Zabulonite",
+    "armourbearer",
+    "buryingplace",
+    "fastenest",
+    "king’s",
+    "man’s",
+    "passedst",
+    "plattest",
+    "son’s",
+    "stone’s",
+    "workman’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "BOOK OF JUDGES.",
+      "to": "BOOK OF RUTH.",
+      "words": 22661,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    },
+    "printingNote": "Title page read on the home PC, 2026-12-20: Benziger Brothers, New York, Cincinnati, and Chicago; Dublin: M. H. Gill & Son; Denvir approbation; no year printed. 1899 is the archive.org catalogue date only."
+  },
+  "collation": {
+    "sourceWords": 19272,
+    "scanWords": 22661,
+    "matchedWords": 18701,
+    "agreement": 0.9704,
+    "sampleDifferences": [
+      {
+        "source": "the book of judges",
+        "scan": "book of judges"
+      },
+      {
+        "source": "of josue the children of israel consulted",
+        "scan": "of josue the chil dren of israel consulted"
+      },
+      {
+        "source": "consulted the lord saying who shall go",
+        "scan": "consulted the lord say ing who shall go"
+      },
+      {
+        "source": "and the lord delivered the chanaanite and",
+        "scan": "and the lord de livered the chanaanite and"
+      },
+      {
+        "source": "and toes cut off gathered up the",
+        "scan": "and toes cut oft gathered up the"
+      },
+      {
+        "source": "that shall take cariath sepher and lay",
+        "scan": "that shall take caiiath sepher and lay"
+      },
+      {
+        "source": "wife 13 and othoniel the son of",
+        "scan": "wife 13 and otnoniel the son of"
+      },
+      {
+        "source": "said to her what aileth thee 15 but",
+        "scan": "said to her w hat ailetb thee 15 but"
+      },
+      {
+        "source": "with simeon his brother and they together",
+        "scan": "with simeon his bro ther and they together"
+      },
+      {
+        "source": "together defeated the chanaanites that dwelt in",
+        "scan": "together defeated the chanaa nites that dwelt in"
+      },
+      {
+        "source": "city was called horma that is anathema",
+        "scan": "city was called horraa that is anathema"
+      },
+      {
+        "source": "of the valley because they had many",
+        "scan": "of the valley be cause they had many"
+      },
+      {
+        "source": "benjamin did not destroy the jebusites that",
+        "scan": "benjamin did not de stroy the jebusites that"
+      },
+      {
+        "source": "the lord was with them 23 for",
+        "scan": "the lord was witli them 23 for"
+      },
+      {
+        "source": "when he had shewn them they smote",
+        "scan": "when he had shown them they smote"
+      },
+      {
+        "source": "villages nor the inhabitants of dor and",
+        "scan": "villages nor the in habitants of dor and"
+      },
+      {
+        "source": "and would not destroy them 29 ephraim",
+        "scan": "and would not de stroy them 29 ephraim"
+      },
+      {
+        "source": "not slay the chanaanite that dwelt in",
+        "scan": "not slay the cha naanite that dwelt in"
+      },
+      {
+        "source": "and became their tributaries 31 aser also",
+        "scan": "and became their tri butaries 31 aser also"
+      },
+      {
+        "source": "accho and of sidon of ahalab and",
+        "scan": "accho and of s idon of ahalab and"
+      },
+      {
+        "source": "midst of the chanaanites the inhabitants of",
+        "scan": "midst of the cha naanites the inhabitants of"
+      },
+      {
+        "source": "slay them 33 nephtali also destroyed not",
+        "scan": "slay them 33 hjephtali also destroyed not"
+      },
+      {
+        "source": "destroyed not the inhabitants of bethsames and",
+        "scan": "destroyed not the inhabi tants of bethsames and"
+      },
+      {
+        "source": "the chanaanites the inhabitants of the land",
+        "scan": "the chanaanites the inhajjitaiits of the land"
+      },
+      {
+        "source": "amorrhite straitened the children of dan in",
+        "scan": "amorrhite straitened the chil dren of dan in"
+      },
+      {
+        "source": "tributary to him 36 and the border",
+        "scan": "tributary to him 86 and the border"
+      },
+      {
+        "source": "your fathers and i promised that i",
+        "scan": "your fathers and 1 promised that i"
+      },
+      {
+        "source": "make a league with the inhabitants of",
+        "scan": "make a league wdth the inhabitants of"
+      },
+      {
+        "source": "the lord and they served baalim 12",
+        "scan": "the lord and tliey served baalim 12"
+      },
+      {
+        "source": "to anger 13 forsaking him and serving",
+        "scan": "chap iii 13 forsaldng him and serving"
+      },
+      {
+        "source": "being angry against israel delivered them into",
+        "scan": "being angry against is rael delivered them into"
+      },
+      {
+        "source": "the hands of plunderers who took them",
+        "scan": "the hands of plun derers who took them"
+      },
+      {
+        "source": "dwelt round about neither could they stand",
+        "scan": "dwelt round about nei ther could they stand"
+      },
+      {
+        "source": "up judges to deliver them from the",
+        "scan": "up judges to de liver them from the"
+      },
+      {
+        "source": "of those that oppressed them but they",
+        "scan": "of those that op pressed them but they"
+      },
+      {
+        "source": "them they quickly forsook the way in",
+        "scan": "them they quickly for sook the way in"
+      },
+      {
+        "source": "of the afflicted and delivered them from",
+        "scan": "of the afflicted ana delivered them from"
+      },
+      {
+        "source": "inventions and the stubborn way by which",
+        "scan": "inventions and the stub born way by which"
+      },
+      {
+        "source": "fathers and hath despised to hearken to",
+        "scan": "fathers and hath de spised to hearken to"
+      },
+      {
+        "source": "kept it or not 23 the lord",
+        "scan": "kept it or no 23 the lord"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "2a568836d7ca49c5703086c7c05c95481810cb38ff79117cb86d51428ba45212",
+  "bytes": 100714,
+  "checked": "2026-12-24",
+  "text": "data/texts/ebible-dra-judges-r2.txt",
+  "correctedFrom": "ebible-dra-judges",
+  "typoCorrections": [
+    {
+      "old": "Ablinoem",
+      "new": "Abinoem",
+      "place": "judges line 223"
+    },
+    {
+      "old": "Cisoii",
+      "new": "Cison",
+      "place": "judges line 291"
+    },
+    {
+      "old": "Joss",
+      "new": "Joas",
+      "place": "judges line 379"
+    },
+    {
+      "old": "beads",
+      "new": "heads",
+      "place": "judges line 505"
+    }
+  ],
+  "typoCorrectionMethod": "Each word was found by matching the words around it in both Internet Archive scans of the Douay-Rheims Bible (holybibletransla00denv, 1899; holybibletransla00soui, 1912); both OCR texts print the same word, which differs from the eBible text. Not checked against the page images. Ledger: data/sources/ebible-dra-judges-r2.json (typoCorrections)."
+}

@@ -1,0 +1,922 @@
+{
+  "id": "ia-minorworksofstte00tere-nb-r3",
+  "kind": "ocr-transcription",
+  "title": "The Minor Works of St. Teresa",
+  "author": "St. Teresa of Jesus",
+  "rights": "Public domain in the USA. First published 1913; the scanned printing is of 1913.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "minorworksofstte00tere",
+      "url": "https://archive.org/details/minorworksofstte00tere",
+      "year": 1913,
+      "publisher": "London, T. Baker",
+      "ocr": "minorworksofstte00tere_djvu.xml",
+      "ocrSha256": "ab1283d11399d00f2e7980b5b55b4ecdd97380003c32687a78da2f8ed95c79bb",
+      "leaves": [
+        0,
+        329
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.3.4",
+        "langs": "eng",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 8539,
+          "tesseract": 181
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 167 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.3.4, eng) was run on the scan's page images and its reading taken for a line only where it read more words (181 of 8720 lines).",
+  "words": 70273,
+  "unknownWords": 91,
+  "readRate": 0.9987,
+  "flaggedBlocks": 72,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "mlttSTi.",
+        "iiLsiy",
+        "cJL"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "tt"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "austerest"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "excedéis,",
+        "quererte,"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "Oy"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "(Euvres",
+        "Térése,"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "veláis,",
+        "Oy"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "Encamación"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "mió."
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "mí."
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "cedéis."
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "naci."
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "porqué",
+        "veléis",
+        "José"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "Quién",
+        "trajo",
+        "acá,"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "veláis"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "graciosamente']"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "Guvres,"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "Gillcw,"
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "Térèse",
+        "Nouvellement",
+        "déchaussé."
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "Nada"
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "nací."
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "corazón"
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "excedéis!"
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "tenéis."
+      ]
+    },
+    {
+      "block": 404,
+      "words": [
+        "qué",
+        "veléis."
+      ]
+    },
+    {
+      "block": 414,
+      "words": [
+        "Quién",
+        "trajo",
+        "acá,"
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "qué"
+      ]
+    },
+    {
+      "block": 468,
+      "words": [
+        "militáis."
+      ]
+    },
+    {
+      "block": 524,
+      "words": [
+        "veláis."
+      ]
+    },
+    {
+      "block": 537,
+      "words": [
+        "quién"
+      ]
+    },
+    {
+      "block": 563,
+      "words": [
+        "Llórente,"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "Llórente,"
+      ]
+    },
+    {
+      "block": 578,
+      "words": [
+        "Niño"
+      ]
+    },
+    {
+      "block": 595,
+      "words": [
+        "Llórente,"
+      ]
+    },
+    {
+      "block": 652,
+      "words": [
+        "Nada"
+      ]
+    },
+    {
+      "block": 685,
+      "words": [
+        "Encarnación"
+      ]
+    },
+    {
+      "block": 688,
+      "words": [
+        "Sella"
+      ]
+    },
+    {
+      "block": 689,
+      "words": [
+        "Sella"
+      ]
+    },
+    {
+      "block": 703,
+      "words": [
+        "{(Eiivres",
+        "Tárese,"
+      ]
+    },
+    {
+      "block": 705,
+      "words": [
+        "José"
+      ]
+    },
+    {
+      "block": 707,
+      "words": [
+        "(CEuvres,"
+      ]
+    },
+    {
+      "block": 723,
+      "words": [
+        "Año"
+      ]
+    },
+    {
+      "block": 729,
+      "words": [
+        "Menéndez"
+      ]
+    },
+    {
+      "block": 770,
+      "words": [
+        "aufereiur"
+      ]
+    },
+    {
+      "block": 783,
+      "words": [
+        "Delicice"
+      ]
+    },
+    {
+      "block": 800,
+      "words": [
+        "bibat."
+      ]
+    },
+    {
+      "block": 804,
+      "words": [
+        "Gústate"
+      ]
+    },
+    {
+      "block": 830,
+      "words": [
+        "sheddedst"
+      ]
+    },
+    {
+      "block": 846,
+      "words": [
+        "Gústate"
+      ]
+    },
+    {
+      "block": 871,
+      "words": [
+        "qucsrain"
+      ]
+    },
+    {
+      "block": 876,
+      "words": [
+        "adhcsret"
+      ]
+    },
+    {
+      "block": 887,
+      "words": [
+        "cemulatio.]"
+      ]
+    },
+    {
+      "block": 895,
+      "words": [
+        "Spera"
+      ]
+    },
+    {
+      "block": 910,
+      "words": [
+        "Osculeiur",
+        "ósculo"
+      ]
+    },
+    {
+      "block": 951,
+      "words": [
+        "maravedí?"
+      ]
+    },
+    {
+      "block": 1006,
+      "words": [
+        "Mérida),"
+      ]
+    },
+    {
+      "block": 1032,
+      "words": [
+        "blandientur",
+        "consolabor"
+      ]
+    },
+    {
+      "block": 1051,
+      "words": [
+        "guituri"
+      ]
+    },
+    {
+      "block": 1052,
+      "words": [
+        "Introdtixit"
+      ]
+    },
+    {
+      "block": 1058,
+      "words": [
+        "siluarum,"
+      ]
+    },
+    {
+      "block": 1218,
+      "words": [
+        "Peñaranda,"
+      ]
+    },
+    {
+      "block": 1221,
+      "words": [
+        "Huesear,"
+      ]
+    },
+    {
+      "block": 1232,
+      "words": [
+        "despides.",
+        "auferas",
+        "despides."
+      ]
+    },
+    {
+      "block": 1235,
+      "words": [
+        "despides,"
+      ]
+    },
+    {
+      "block": 1248,
+      "words": [
+        "Jaén,"
+      ]
+    },
+    {
+      "block": 1258,
+      "words": [
+        "Peregrinación"
+      ]
+    },
+    {
+      "block": 1266,
+      "words": [
+        "Peregrinación"
+      ]
+    },
+    {
+      "block": 1268,
+      "words": [
+        "Peregrinación"
+      ]
+    },
+    {
+      "block": 1300,
+      "words": [
+        "Peregrinación,"
+      ]
+    },
+    {
+      "block": 1389,
+      "words": [
+        "Incarnacion,"
+      ]
+    },
+    {
+      "block": 1411,
+      "words": [
+        "Huesear,"
+      ]
+    },
+    {
+      "block": 1428,
+      "words": [
+        "José"
+      ]
+    }
+  ],
+  "corrections": 40,
+  "correctionList": [
+    {
+      "ocr": "swain",
+      "reading": "swan"
+    },
+    {
+      "ocr": "Casfle",
+      "reading": "Castle"
+    },
+    {
+      "ocr": "feehngs",
+      "reading": "feelings"
+    },
+    {
+      "ocr": "hmits",
+      "reading": "limits"
+    },
+    {
+      "ocr": "BoUandists",
+      "reading": "Bollandists"
+    },
+    {
+      "ocr": "oider",
+      "reading": "older"
+    },
+    {
+      "ocr": "timics",
+      "reading": "tunics"
+    },
+    {
+      "ocr": "Dubhn",
+      "reading": "Dublin"
+    },
+    {
+      "ocr": "easement",
+      "reading": "casement"
+    },
+    {
+      "ocr": "Wliereby",
+      "reading": "Whereby"
+    },
+    {
+      "ocr": "bhssful",
+      "reading": "blissful"
+    },
+    {
+      "ocr": "dehght",
+      "reading": "delight"
+    },
+    {
+      "ocr": "wliile",
+      "reading": "while"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "Obhvion",
+      "reading": "Oblivion"
+    },
+    {
+      "ocr": "Swain",
+      "reading": "Swan"
+    },
+    {
+      "ocr": "Pascual",
+      "reading": "Paschal"
+    },
+    {
+      "ocr": "hmbs",
+      "reading": "limbs"
+    },
+    {
+      "ocr": "pubhshed",
+      "reading": "published"
+    },
+    {
+      "ocr": "xxjv",
+      "reading": "xxiv"
+    },
+    {
+      "ocr": "siiit",
+      "reading": "suit"
+    },
+    {
+      "ocr": "qiioniam",
+      "reading": "quoniam"
+    },
+    {
+      "ocr": "tihi",
+      "reading": "tibi"
+    },
+    {
+      "ocr": "inflarne",
+      "reading": "inflame"
+    },
+    {
+      "ocr": "hked",
+      "reading": "liked"
+    },
+    {
+      "ocr": "humihty",
+      "reading": "humility"
+    },
+    {
+      "ocr": "concerriing",
+      "reading": "concerning"
+    },
+    {
+      "ocr": "hstens",
+      "reading": "listens"
+    },
+    {
+      "ocr": "pubhshed",
+      "reading": "published"
+    },
+    {
+      "ocr": "sufterings",
+      "reading": "sufferings"
+    },
+    {
+      "ocr": "dehghts",
+      "reading": "delights"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "Opuse",
+      "reading": "Opusc"
+    },
+    {
+      "ocr": "arnica",
+      "reading": "amica"
+    },
+    {
+      "ocr": "soiils",
+      "reading": "souls"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "inforniations",
+      "reading": "informations"
+    },
+    {
+      "ocr": "siich",
+      "reading": "such"
+    },
+    {
+      "ocr": "hfetime",
+      "reading": "lifetime"
+    },
+    {
+      "ocr": "djligently",
+      "reading": "diligently"
+    }
+  ],
+  "text": "data/texts/ia-minorworksofstte00tere-nb-r3.txt",
+  "sha256": "156cb9732b218eea882a930e35089fb5ca05c010e769016852dfef4c2281aefd",
+  "checked": "2026-12-25",
+  "verifiedWords": [
+    "Alcalde",
+    "Anastasio",
+    "Andrade",
+    "Arbizo",
+    "Arizafa",
+    "Avisos",
+    "Batuecas",
+    "Bibliograph",
+    "Brasil",
+    "Caminemos",
+    "Caravaca",
+    "Carme",
+    "Casilda",
+    "Cerralvo",
+    "Circumdederunt",
+    "Coccino",
+    "Coghlan",
+    "Consuegra",
+    "Contreras",
+    "Cordobilla",
+    "Cuerva",
+    "Cupping",
+    "Cyprien",
+    "Dantisco",
+    "Debora",
+    "Dichoso",
+    "Dominguillo",
+    "Escorial",
+    "Esposo",
+    "Excl",
+    "Exclam",
+    "Existimo",
+    "Fulcite",
+    "Generalissima",
+    "Glose",
+    "Guadalajara",
+    "Guiges",
+    "Guigues",
+    "Hermana",
+    "Hieronyma",
+    "Hoy",
+    "Jara",
+    "Kendal",
+    "Laiz",
+    "Leyva",
+    "Lleva",
+    "Llorent",
+    "Ludovisi",
+    "Mancera",
+    "Manzanedo",
+    "Maravillas",
+    "Marcelino",
+    "Margarita",
+    "Mariano",
+    "Meliora",
+    "Menga",
+    "Millini",
+    "Nieves",
+    "Paymaster",
+    "Pelayo",
+    "Peregrinaciones",
+    "Perez",
+    "Poulain",
+    "Pues",
+    "Rojas",
+    "Serrano",
+    "Sevilla",
+    "Soberano",
+    "Soria",
+    "Stanbrook",
+    "Teresiano",
+    "Teresita",
+    "Teutonio",
+    "Todos",
+    "Transverberation",
+    "Traspontina",
+    "Vejamen",
+    "Vertiendo",
+    "Vic",
+    "Villanueva",
+    "Vuestro",
+    "Yanguas",
+    "Zanbeccari",
+    "amadora",
+    "arbore",
+    "aspireth",
+    "auriga",
+    "blandiatur",
+    "brasier",
+    "buscarte",
+    "cantet",
+    "cellam",
+    "confitebor",
+    "consolabimini",
+    "conturbas",
+    "cravest",
+    "crea",
+    "crestfallen",
+    "d'oraison",
+    "delection",
+    "descanso",
+    "desideraveram",
+    "dichosa",
+    "dilatasti",
+    "doncella",
+    "enamelling",
+    "enamorado",
+    "entregué",
+    "epigraph",
+    "espirituales",
+    "estrella",
+    "facerem",
+    "floribus",
+    "fuera",
+    "gallejo",
+    "genua",
+    "gozo",
+    "guerrero",
+    "hemorrhage",
+    "hermosura",
+    "humiliatum",
+    "ibimus",
+    "incolatus",
+    "incomprehensibilia",
+    "intrasti",
+    "laboratis",
+    "lacrymatus",
+    "llanto",
+    "llorando",
+    "meliora",
+    "mortuary",
+    "mueve",
+    "nuptialem",
+    "nuptiali",
+    "obumbrabit",
+    "onerati",
+    "padecer",
+    "pensamiento",
+    "plateas",
+    "plaudite",
+    "pledgest",
+    "portabimini",
+    "prolongatus",
+    "protectione",
+    "providest",
+    "quarantaine",
+    "redimir",
+    "reficiam",
+    "respiratory",
+    "revelabitur",
+    "sabroso",
+    "sangre",
+    "sedi",
+    "songstress",
+    "stipate",
+    "suscitavi",
+    "tasselled",
+    "turbe",
+    "tween",
+    "usquequo",
+    "vencido",
+    "vestem",
+    "vinariam",
+    "vivir",
+    "waneth",
+    "zagala",
+    "ángeles"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 70273,
+    "unknown": 91,
+    "readRate": 0.9987,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 8539,
+      "tesseract": 181
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 30
+      },
+      "completeness": {
+        "ocr2Words": 78113,
+        "shortLeaves": [
+          317
+        ],
+        "leavesLostText": [
+          1,
+          9,
+          317
+        ],
+        "outputWords": 70273,
+        "ratio": 0.8996,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 70273,
+        "unread": 91,
+        "readRate": 0.9987
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 70075,
+        "unread": 83,
+        "readByList": 0,
+        "readRate": 0.9988
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 80,
+        "unread": 2,
+        "readByList": 0,
+        "readRate": 0.975
+      },
+      "la": {
+        "name": "Latin",
+        "words": 64,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.9844
+      },
+      "fr": {
+        "name": "French",
+        "words": 54,
+        "unread": 5,
+        "readByList": 0,
+        "readRate": 0.9074
+      }
+    },
+    "languageLists": [
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "la-vulgate.txt"
+    ],
+    "leavesScored": [
+      0,
+      329
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 167,
+    "foreignWords": {},
+    "measured": "2026-12-19"
+  },
+  "bytes": 395198,
+  "correctedFrom": {
+    "edition": "ia-minorworksofstte00tere-nb-r2",
+    "text": "data/texts/ia-minorworksofstte00tere-nb-r2.txt",
+    "sha256": "f2e2bbdb5ee5ccbdcf7fbb367007311e98eb9171dc3b0f40555a1133fd032eb5",
+    "note": "The earlier edition, kept unchanged as the retired edition."
+  },
+  "pageCorrections": {
+    "count": 14,
+    "date": "2026-12-25",
+    "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-24/ia-minorworksofstte00tere-nb-r2.json."
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "id": "ebible-dra-osee-r2",
+  "kind": "public-domain-text",
+  "title": "The Prophecy of Osee (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/HOS01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Book of\nHosea\n\nHosea 1\n\n1 The word of the Lord, that came to Osee the son of Beeri, in the days of Ozias, Joathan, Achaz, and Ezechias kings of Juda, and in the days of Jeroboam the son of Joas king of Israel.\n\n2 The beginning of the Lord’s speaking by Osse: and the Lord said to Osee: Go, take thee a wife of fornications, and have of her children of fornications: for the land by fornication shall depart from the Lord.\n\n3 So he went, and took Gomer the daughter of Debelaim: and she conceived and bore him a son.\n\n4 And the Lord said to him: Call his name Jezrahel: for yet a little while, and I will visit the blood of Jezrahel upon the house of Jehu, and I will cause to cease the kingdom of the house of Israel.\n\n5 And in that day I will break in pieces the bow of Israel in the valley of Jezrahel.\n\n6 And she conceived again, and bore a daughter, and he said to him: Call her name, Without mercy: for I will not add any more to have mercy on the house of Israel, but I will utterly forget them.\n\n7 And I will have mercy on the house of Juda, and I will save them by the Lord their God: and I will not save them by bow, nor by sword, nor by battle, nor by horses, nor by horsemen.\n\n8 And she weaned her that was called Without mercy. And she conceived, and bore a son.\n\n9 And he said: Call his name, Not my people: for you are not my people, and I will not be yours.\n\n10 And the number of the children of Israel shall be as the sand of the sea, that is without measure, and shall not be num",
+  "sourceFileSha256": "916afc9aeb64096991e6e55646115ef841335d2537d75fdad4ffcb94647ac048",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/HOS01.htm",
+      "sha256": "6cccd9089fdcf600c41c472f77fc6293bffdca2a87f37156d00e526c89e92ca3",
+      "file": "data/sources/html-pages/ebible-dra-osee/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HOS02.htm",
+      "sha256": "a9b7b9c739cf91ded01db8f47888f8efd3dfd042130e7df418252a2acfe407ca",
+      "file": "data/sources/html-pages/ebible-dra-osee/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HOS03.htm",
+      "sha256": "55bffa9c00fb720d85cc1a064b40707a9cf17c90d6b45804a5b93714c868be3b",
+      "file": "data/sources/html-pages/ebible-dra-osee/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HOS04.htm",
+      "sha256": "e35482bff91f1275066753b05024126adc84899d058f949505883d4e45465caf",
+      "file": "data/sources/html-pages/ebible-dra-osee/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HOS05.htm",
+      "sha256": "0fa9d47063e6fca3676fa36e5ac8a53589a988e22935001fce2fb93a93524640",
+      "file": "data/sources/html-pages/ebible-dra-osee/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HOS06.htm",
+      "sha256": "5fd95651041303a6f5041586ee494f827f01f9a012c97e7627f55df9936da4a9",
+      "file": "data/sources/html-pages/ebible-dra-osee/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HOS07.htm",
+      "sha256": "8b713f70259d02ef3e2fe5f4dbee58f782e9c958b5e20b20fa57844823b5160f",
+      "file": "data/sources/html-pages/ebible-dra-osee/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HOS08.htm",
+      "sha256": "879aa8681e07f7ec6324f6251e88b28176389223ef8242bbd319a435ebd9ad8c",
+      "file": "data/sources/html-pages/ebible-dra-osee/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HOS09.htm",
+      "sha256": "d436213dc7c34b430ab296536b90b54f4b9225ff1b0cf0b555d33af5ffe76b46",
+      "file": "data/sources/html-pages/ebible-dra-osee/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HOS10.htm",
+      "sha256": "4486af7b42b828ae414a20666dd21fc2c6bdb0dfee839acc0fd7a6287fe16060",
+      "file": "data/sources/html-pages/ebible-dra-osee/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HOS11.htm",
+      "sha256": "62769c6c09f63e593fe43e9d9b59f14469755f6c4cc1ff8b155dc4ac1bc8a2ca",
+      "file": "data/sources/html-pages/ebible-dra-osee/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HOS12.htm",
+      "sha256": "0fef23e6c096bd6ede0191c8cdecbc4a23b38f8df3d52dd926e899fd38d19c86",
+      "file": "data/sources/html-pages/ebible-dra-osee/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HOS13.htm",
+      "sha256": "efd65d30239061f77661ce92f98423ceec2742c78f7a7c93139f0f9150924baf",
+      "file": "data/sources/html-pages/ebible-dra-osee/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/HOS14.htm",
+      "sha256": "91fb35a63c6473f70cdb52dbdbbf9f50cd681bccfb10be80657f8366ec4d8bfc",
+      "file": "data/sources/html-pages/ebible-dra-osee/14.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 5341,
+    "unknown": 9,
+    "readRate": 0.9983,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Achor",
+    "Baali",
+    "Beeri",
+    "Debelaim",
+    "Osse",
+    "cornet",
+    "cornfloor",
+    "lion’s",
+    "man’s"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "PEOPHECY OF OSEE.",
+      "to": "PROPHECY OF JOEL.",
+      "words": 7044,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    },
+    "printingNote": "Title page read on the home PC, 2026-12-20: Benziger Brothers, New York, Cincinnati, and Chicago; Dublin: M. H. Gill & Son; Denvir approbation; no year printed. 1899 is the archive.org catalogue date only."
+  },
+  "collation": {
+    "sourceWords": 5553,
+    "scanWords": 7044,
+    "matchedWords": 5346,
+    "agreement": 0.9627,
+    "sampleDifferences": [
+      {
+        "source": "the book of hosea hosea",
+        "scan": "saviour was the first in the order of time among"
+      },
+      {
+        "source": "ozias joathan achaz and ezechias kings of",
+        "scan": "ozias joathan achaz a ci ezechias kings of"
+      },
+      {
+        "source": "lords speaking by osse and the lord",
+        "scan": "lords speaking by osee and the lord"
+      },
+      {
+        "source": "to osee go take thee a wife",
+        "scan": "to osee go uke thee a wife"
+      },
+      {
+        "source": "fornications and have of her children of",
+        "scan": "fornications and have ot her children of"
+      },
+      {
+        "source": "bore a daughter and he said to him",
+        "scan": "bore a daughter andhe said to him"
+      },
+      {
+        "source": "will not add any more to have mercy",
+        "scan": "will not add anymore to have mercy"
+      },
+      {
+        "source": "not my people it shall be said",
+        "scan": "not my people ft shall be said"
+      },
+      {
+        "source": "shall be gathered together and they shall",
+        "scan": "shall be gathered to gether and they shall"
+      },
+      {
+        "source": "your mother judge her because she is",
+        "scan": "your mother judge aer because she is"
+      },
+      {
+        "source": "am not her husband let her put",
+        "scan": "am not her hus band let her put"
+      },
+      {
+        "source": "mercy on her children for they are",
+        "scan": "mercy on her chil dren for they are"
+      },
+      {
+        "source": "the children of fornications 5 for their mother",
+        "scan": "the children of fornica tions 6 for their mother"
+      },
+      {
+        "source": "mother hath committed fornication she that conceived",
+        "scan": "mother hath committed forni cation she that conceived"
+      },
+      {
+        "source": "will go after my lovers that give",
+        "scan": "will go after iny lovers that give"
+      },
+      {
+        "source": "to my first husband because it was",
+        "scan": "to my first hus band because it was"
+      },
+      {
+        "source": "no man shall deliver her out of",
+        "scan": "no man shall de liver her out of"
+      },
+      {
+        "source": "new moons her sabbaths and all her",
+        "scan": "new moons her sab baths and all her"
+      },
+      {
+        "source": "her 13 and i will visit upon",
+        "scan": "her 13 and 1 will visit upon"
+      },
+      {
+        "source": "out with her earrings and with her",
+        "scan": "out with her ear rings and with her"
+      },
+      {
+        "source": "will give her vinedressers out of the",
+        "scan": "will give her vine dressers out of the"
+      },
+      {
+        "source": "her youth and according to the days",
+        "scan": "her youth and ac cording to the days"
+      },
+      {
+        "source": "in that day i will make a",
+        "scan": "in that day 1 will make a"
+      },
+      {
+        "source": "will make a covenant with them with",
+        "scan": "will make a cove nant with them with"
+      },
+      {
+        "source": "and i will destroy the bow and",
+        "scan": "and i will de stroy the bow and"
+      },
+      {
+        "source": "the land and i will make them",
+        "scan": "the land and 1 will make them"
+      },
+      {
+        "source": "make them sleep secure 19 and i",
+        "scan": "make them sleep se cure 19 and i"
+      },
+      {
+        "source": "to me in justice and judgment and",
+        "scan": "to me in jus tice and judgment and"
+      },
+      {
+        "source": "faith and thou shalt know that i",
+        "scan": "faith and thou shall know that i"
+      },
+      {
+        "source": "shall hear the core and the wine",
+        "scan": "shall hear the corn and the wine"
+      },
+      {
+        "source": "jezrahel 23 and i will sow her",
+        "scan": "jezrahel 23 and 1 will sow her"
+      },
+      {
+        "source": "mercy 24 and i will say to",
+        "scan": "mercy 24 and 1 will say to"
+      },
+      {
+        "source": "art my god hosea 3 1 and the",
+        "scan": "art my god y rom 9 25 1 peter 2"
+      },
+      {
+        "source": "friend and an adulteress as the lord",
+        "scan": "friend and an adultress as the lord"
+      },
+      {
+        "source": "grapes 2 and i bought her to",
+        "scan": "grapes 2 and 1 bought her to"
+      },
+      {
+        "source": "barley 3 and i said to her",
+        "scan": "barley 3 and 1 said to her"
+      },
+      {
+        "source": "shalt wait for me many days thou",
+        "scan": "shalt wait for mo many days thou"
+      },
+      {
+        "source": "not play the harlot and thou shalt",
+        "scan": "not play the har lot and thou shalt"
+      },
+      {
+        "source": "ephod and without theraphim 5 and after",
+        "scan": "ephod and without theraphira 5 and after"
+      },
+      {
+        "source": "contradict the priest 5 and thou shalt",
+        "scan": "contradict the priest 6 and thou shalt"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "3a2b225cd57e3835e974c15093c6b2763afc17372218e1995fcfea741e20aefb",
+  "bytes": 29678,
+  "checked": "2026-12-24",
+  "text": "data/texts/ebible-dra-osee-r2.txt",
+  "correctedFrom": "ebible-dra-osee",
+  "typoCorrections": [
+    {
+      "old": "snail",
+      "new": "shall",
+      "place": "osee line 409"
+    }
+  ],
+  "typoCorrectionMethod": "Each word was found by matching the words around it in both Internet Archive scans of the Douay-Rheims Bible (holybibletransla00denv, 1899; holybibletransla00soui, 1912); both OCR texts print the same word, which differs from the eBible text. Not checked against the page images. Ledger: data/sources/ebible-dra-osee-r2.json (typoCorrections)."
+}

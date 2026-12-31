@@ -1,0 +1,292 @@
+{
+  "id": "ia-manualforinterio00grouiala",
+  "kind": "ocr-transcription",
+  "title": "Manual for Interior Souls",
+  "author": "Jean Nicolas Grou",
+  "rights": "Public domain in the USA. First published 1890; the scanned printing is of 1890.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "manualforinterio00grouiala",
+      "url": "https://archive.org/details/manualforinterio00grouiala",
+      "year": 1890,
+      "publisher": "London : S. Anselms Society",
+      "ocr": "manualforinterio00grouiala_djvu.xml",
+      "ocrSha256": "53d6338142517ffd71329c7b0aae124d9082e1daf0db19a3ca4aff7b3e12e274",
+      "leaves": [
+        0,
+        447
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 13604,
+          "tesseract": 61
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (61 of 13665 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 120366,
+  "unknownWords": 30,
+  "readRate": 0.9998,
+  "flaggedBlocks": 18,
+  "flagged": [
+    {
+      "block": 6,
+      "words": [
+        "Suthwarcensis"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "Grou"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "L'Ami",
+        "Grou"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "Grou",
+        "Mousson",
+        "Grou",
+        "Leclaire",
+        "Tiree"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "Grou",
+        "Grou",
+        "forme"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "Grou",
+        "Aufroy",
+        "Pratique"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "Godmade"
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "outflow"
+      ]
+    },
+    {
+      "block": 608,
+      "words": [
+        "brutalise"
+      ]
+    },
+    {
+      "block": 738,
+      "words": [
+        "jumentum"
+      ]
+    },
+    {
+      "block": 782,
+      "words": [
+        "familiarise"
+      ]
+    },
+    {
+      "block": 793,
+      "words": [
+        "despoilment"
+      ]
+    },
+    {
+      "block": 956,
+      "words": [
+        "specu",
+        "Jation"
+      ]
+    },
+    {
+      "block": 1080,
+      "words": [
+        "crucifies"
+      ]
+    },
+    {
+      "block": 1102,
+      "words": [
+        "despoilment"
+      ]
+    },
+    {
+      "block": 1131,
+      "words": [
+        "infantium",
+        "lactentium",
+        "perfecisti"
+      ]
+    },
+    {
+      "block": 1158,
+      "words": [
+        "Grou"
+      ]
+    },
+    {
+      "block": 1165,
+      "words": [
+        "qucero"
+      ]
+    }
+  ],
+  "corrections": 6,
+  "correctionList": [
+    {
+      "ocr": "Eucharistie",
+      "reading": "Eucharistic"
+    },
+    {
+      "ocr": "suffercth",
+      "reading": "suffereth"
+    },
+    {
+      "ocr": "w^hich",
+      "reading": "which"
+    },
+    {
+      "ocr": "conies",
+      "reading": "comes"
+    },
+    {
+      "ocr": "conies",
+      "reading": "comes"
+    },
+    {
+      "ocr": "unnm",
+      "reading": "unum"
+    }
+  ],
+  "text": "data/texts/ia-manualforinterio00grouiala.txt",
+  "sha256": "42139a867693dcba2d07d663e219f52e7c63263cdd0c2a73dc54a6cf16e7693e",
+  "checked": "2026-12-29",
+  "readGate": {
+    "gate": 0.995,
+    "words": 120366,
+    "unknown": 30,
+    "readRate": 0.9998,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 13604,
+      "tesseract": 61
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 14
+      },
+      "completeness": {
+        "ocr2Words": 123446,
+        "shortLeaves": [
+          435
+        ],
+        "leavesLostText": [
+          0,
+          9,
+          435,
+          441
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 121038,
+        "ratio": 0.9805,
+        "leavesMissingRuns": [
+          9,
+          435,
+          441
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 121038,
+        "unread": 39,
+        "readRate": 0.9997
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 120991,
+        "unread": 39,
+        "readByList": 0,
+        "readRate": 0.9997
+      },
+      "fr": {
+        "name": "French",
+        "words": 34,
+        "unread": 0,
+        "readByList": 2,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 14,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      447
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 76,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-29"
+  },
+  "note": "backlog bl-D067: London: S. Anselm's Society, 1890; confirm on the title page",
+  "pageCheck": {
+    "checked": "2026-12-28",
+    "ledger": "docs/research/page-corrections-2026-12-29/ia-manualforinterio00grouiala.ledger.csv",
+    "notes": "docs/research/page-corrections-2026-12-29/ia-manualforinterio00grouiala.notes.md"
+  }
+}
