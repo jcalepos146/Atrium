@@ -1,0 +1,564 @@
+{
+  "id": "ia-blessededmundcam00guin",
+  "kind": "ocr-transcription",
+  "title": "Blessed Edmund Campion",
+  "author": "Louise Imogen Guiney",
+  "rights": "Public domain in the USA. First published 1908; the scanned printing is of 1908.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "blessededmundcam00guin",
+      "url": "https://archive.org/details/blessededmundcam00guin",
+      "year": 1908,
+      "publisher": "New York, Benziger Brothers",
+      "ocr": "blessededmundcam00guin_djvu.xml",
+      "ocrSha256": "c272dde75689b9b1ea19440923c84e2fba440d342acb511cc72ee7a24399669d",
+      "leaves": [
+        2,
+        215
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4914,
+          "tesseract": 64
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 118 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (64 of 4978 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 32155,
+  "unknownWords": 46,
+  "readRate": 0.9986,
+  "flaggedBlocks": 36,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "Wicholas",
+        "Camm,"
+      ]
+    },
+    {
+      "block": 4,
+      "words": [
+        "mhii"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "Jmprtmatur:"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "Artndelensts"
+      ]
+    },
+    {
+      "block": 8,
+      "words": [
+        "ii^i^mn:",
+        "v^uffii"
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "Canipiani",
+        "Anglue"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "tojacep."
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "Chey-ney's"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "Proc-torate",
+        "eiglit-years-old"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "Stanihurst's"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Holinshed's"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "Cheyney's"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "prophetique,^^"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "com-mander-in-chief"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "Mer-curianus,"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "Cam-panus,",
+        "Briinn,"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "praemunire,"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "Cam-pianus."
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "Innsbriick,"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "Avella-nedo,",
+        "affec-"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "Sherwin's"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "roleSy"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "Decern",
+        "Propositce",
+        "Hcvresi"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "Worth-ingtons,"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "Decern"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "Walsinghamand"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "Decern"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "Alen^on,",
+        "Alen9on"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "Crownas"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "afifec-tion,"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "Decern"
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "Wicholas",
+        "Camm,"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "Martindale,"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "Camm,"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "Stix"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "BRimiDONOl"
+      ]
+    }
+  ],
+  "corrections": 24,
+  "correctionList": [
+    {
+      "ocr": "Generaiis",
+      "reading": "Generalis"
+    },
+    {
+      "ocr": "w^ere",
+      "reading": "were"
+    },
+    {
+      "ocr": "w^hereby",
+      "reading": "whereby"
+    },
+    {
+      "ocr": "know^ing",
+      "reading": "knowing"
+    },
+    {
+      "ocr": "w^ay,",
+      "reading": "way,"
+    },
+    {
+      "ocr": "ow^n",
+      "reading": "own"
+    },
+    {
+      "ocr": "w^e",
+      "reading": "we"
+    },
+    {
+      "ocr": "w^ay",
+      "reading": "way"
+    },
+    {
+      "ocr": "w^ife's",
+      "reading": "wife's"
+    },
+    {
+      "ocr": "w^hite;",
+      "reading": "white;"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "beliold",
+      "reading": "behold"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "w^atchful",
+      "reading": "watchful"
+    },
+    {
+      "ocr": "w^avering",
+      "reading": "wavering"
+    },
+    {
+      "ocr": "w^ith",
+      "reading": "with"
+    },
+    {
+      "ocr": "w^eight;",
+      "reading": "weight;"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "w^ere",
+      "reading": "were"
+    },
+    {
+      "ocr": "w^ithout",
+      "reading": "without"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "wilier",
+      "reading": "willer"
+    },
+    {
+      "ocr": "Czsar",
+      "reading": "Cæsar"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    }
+  ],
+  "text": "data/texts/ia-blessededmundcam00guin.txt",
+  "sha256": "7e3144e7437c7edc7073161ce0d097c90bad47de2e5bde8a3549bc51f00c6858",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Academico",
+    "Acquaviva",
+    "Afterclaps",
+    "Agazzario",
+    "Aiguebelle",
+    "Anglicized",
+    "Avellanedo",
+    "Barnewall",
+    "Barnewalls",
+    "Bavand",
+    "Bedloe",
+    "Belmont",
+    "Blainscough",
+    "Boemeland",
+    "Bombino",
+    "Briant",
+    "Brinkley",
+    "Bristow",
+    "Broadgates",
+    "Burghley",
+    "Calvindom",
+    "Campanus",
+    "Campianus",
+    "Charke",
+    "Cheyney",
+    "Claudine",
+    "Colleton",
+    "Collington",
+    "Delahays",
+    "Desperata",
+    "Didiot",
+    "Donabate",
+    "Downham",
+    "Effingham",
+    "Felton",
+    "Filby",
+    "Foxe",
+    "Froggy",
+    "Geraldine",
+    "Gesualdi",
+    "Ghest",
+    "Gravesend",
+    "Gunne",
+    "Harpesfield",
+    "Harrowden",
+    "Hebraist",
+    "Holinshed",
+    "Hopton",
+    "Hunsdon",
+    "Juvene",
+    "Knowles",
+    "Leman",
+    "Maurienne",
+    "Mayne",
+    "Mildmay",
+    "Norreys",
+    "Nowell",
+    "Orton",
+    "Paleotto",
+    "Paschall",
+    "Pibush",
+    "Pierrepoint",
+    "Pounde",
+    "Puritanizing",
+    "Rackmaster",
+    "Robsart",
+    "Roehampton",
+    "Seminarian",
+    "Serrano",
+    "Sheldonian",
+    "Sherwin",
+    "Sledd",
+    "Smerwick",
+    "Stanihurst",
+    "Stanihursts",
+    "Stonor",
+    "Strype",
+    "Thirsk",
+    "Thoresby",
+    "Tregian",
+    "Uxenden",
+    "Westcountryman",
+    "Wray",
+    "Wynge",
+    "Yate",
+    "bail",
+    "bemired",
+    "betideth",
+    "buckram",
+    "concensus",
+    "daredevil",
+    "deliquesce",
+    "devotaries",
+    "espial",
+    "expatriation",
+    "flounce",
+    "flyleaf",
+    "gentlewomen",
+    "grato",
+    "hangable",
+    "hugger-mugger",
+    "ingeniose",
+    "joyfullest",
+    "libellum",
+    "manse",
+    "onsetter",
+    "parboil",
+    "philippic",
+    "physicking",
+    "purplish",
+    "quenchless",
+    "radieux",
+    "royst",
+    "runagates",
+    "shovelled",
+    "sweete",
+    "unpurchasable",
+    "whittle"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 32373,
+    "unknown": 46,
+    "readRate": 0.9986,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4914,
+      "tesseract": 64
+    },
+    "scripts": {
+      "latin": {
+        "words": 32373,
+        "unread": 46,
+        "readRate": 0.9986
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 32393,
+        "unread": 46,
+        "readByList": 0,
+        "readRate": 0.9986
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      2,
+      215
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 118,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "Title page: New York, Cincinnati, Chicago: Benziger Brothers, 1908; imprimatur 14 January 1908.",
+  "pageCheck": {
+    "date": "2026-12-30",
+    "leaves": [
+      26,
+      33,
+      34,
+      40,
+      66,
+      73,
+      86,
+      105,
+      150,
+      167
+    ],
+    "wordsRead": 1786,
+    "wordErrorsFound": 2,
+    "rate": 0.9989,
+    "method": "Ten leaves spread through the book read in full against the page images by a second reader (no OCR); errors found were fixed; ledger docs/research/passing20-2026-12-30/blessededmundcam00guin.json"
+  }
+}
