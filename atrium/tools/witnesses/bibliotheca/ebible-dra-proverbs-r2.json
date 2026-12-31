@@ -1,0 +1,424 @@
+{
+  "id": "ebible-dra-proverbs-r2",
+  "kind": "public-domain-text",
+  "title": "The Book of Proverbs (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/PRO01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Proverbs\n\nProverbs 1\n\n1 The parables of Solomon, the son of David, king of Israel.\n\n2 To know wisdom, and instruction:\n\n3 To understand the words of prudence: and to receive the instruction of doctrine, justice, and judgment, and equity:\n\n4 To give subtilty to little ones, to the young man knowledge and understanding.\n\n5 A wise man shall hear and shall be wiser: and he that understandeth, shall possess governments.\n\n6 He shall understand a parable, and the interpretation, the words of the wise, and their mysterious sayings.\n\n7 The fear of the Lord is the beginning of wisdom. Fools despise wisdom and instruction.\n\n8 My son, hear the instruction of thy father, and forsake not the law of thy mother:\n\n9 That grace may be added to thy head, and a chain of gold to thy neck.\n\n10 My son, if sinners shall entice thee, consent not to them.\n\n11 If they shall say: Come with us, let us lie in wait for blood, let us hide snares for the innocent without cause:\n\n12 Let us swallow him up alive like hell, and whole as one that goeth down into the pit.\n\n13 We shall find all precious substance, we shall fill our houses with spoils.\n\n14 Cast in thy lot with us, let us all have one purse.\n\n15 My son, walk not thou with them, restrain thy foot from their paths.\n\n16 For their feet run to evil, and make haste to shed blood.\n\n17 But a net is spread in vain before the eyes of them that have wings.\n\n18 And they themselves lie in wait for their own blood, and practise deceits against their own souls.",
+  "sourceFileSha256": "9bf2539a0c2553599eb75062a6b569dc7a46f7f2218b421ed55c67cdb4f766cc",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/PRO01.htm",
+      "sha256": "075ab824f6f09e655ebfeaedc89cadc1c873a7678a2a580985afeceecd5b9999",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO02.htm",
+      "sha256": "20397edcde81aadad15300e2fb9896ce9fb29cf69a8963896423a13c352d5975",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO03.htm",
+      "sha256": "90a1cc52b347672b9d4515e540a1045ba7112d7f2fe9d7738b0858fbf7dafec5",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO04.htm",
+      "sha256": "294ad71074e8216b3f964fbd6eeac8a0bbe188a61e7ef35991e962acbc926855",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO05.htm",
+      "sha256": "dacda9b0b5e5842693d1070a20f5f02fdaf92e2882a5b6298dfe8b6a63b5ae2a",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO06.htm",
+      "sha256": "c62b614b3b1d537198cdc3fbd90837e3a058b1d2143dc095fc86e9442fc8ff5e",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO07.htm",
+      "sha256": "4c5a7a1825b16e5b2896e415be12388d3a3194e90d39a76ae3983837856adff7",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO08.htm",
+      "sha256": "f3a4eb2fa2e54b2d678dc86619fc5cf144c53ba08407b0f64fac67568d38824e",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO09.htm",
+      "sha256": "eece2808d7f0ec2dc97e89854062c215a4c46fe368e41cb656e1b44a029b69a0",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO10.htm",
+      "sha256": "1e8ea3008f7062603e7d0d5f3e054562b57c0ff71d8c033532e756f127ad97b4",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO11.htm",
+      "sha256": "9293ff251b8796ca1bba4e0e4861938c069cc9f1b7314a6b04cbf9f86ff8db8d",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO12.htm",
+      "sha256": "1f4f2fa1f7eace575533209b7cff21a288b58da7c02a99380a433039b9c28e98",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO13.htm",
+      "sha256": "fcdbb66cb4284297e8ae55315693e17bf529ee2dc332d69f291beef187d67432",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO14.htm",
+      "sha256": "5b4f9a29a2cbe8e277e57c58f6d836bc377b843f261a8fa721c37166a79cb9a3",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO15.htm",
+      "sha256": "f21b928918ccc88a8a7f4252fab7e771b487305b204dae021fb550cd2406a1d3",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO16.htm",
+      "sha256": "f4c503f7e7740d8e73040faa59831e1b400c1dd52e505a310dec7ed06d614fcf",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/16.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO17.htm",
+      "sha256": "2529c4126eadca81a4a08105f7a02dcdcbdfaeae324a02423023298992f958fe",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/17.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO18.htm",
+      "sha256": "af5417a954163106ab6203500a69e435392053d41e07115e3faae5246a33a5ba",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/18.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO19.htm",
+      "sha256": "7dc818e6834abbbbd1740564d6132809ea9d069814836cba5a136f979d819bfd",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/19.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO20.htm",
+      "sha256": "2fb1b34e7083c52ef5216e9023d28c1be96f5e1c147a3c29eddf237531901fd0",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/20.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO21.htm",
+      "sha256": "16f4bc7a498b305e23ed1463696bf7caeaa399692222c9a679f0a4efbcb16e0a",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/21.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO22.htm",
+      "sha256": "fb1798ba02b9d39f1b2c88bf6da474b7e5ee9903b45c25c830b9f9200581da56",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/22.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO23.htm",
+      "sha256": "f3d04a8aa1f7362d3ab2337ae2d587b9930bd7ee79695939d566a8eecedd2ca0",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/23.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO24.htm",
+      "sha256": "e8ba2e7d789c00b65f3e7dd96fdd8853b5193865021efaa1612225c702e055a0",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/24.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO25.htm",
+      "sha256": "da4212d5112361eedd81145f9af0740ebe8a485e59a56d1e007eafbff44b905e",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/25.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO26.htm",
+      "sha256": "0f60cd3bfe9762359e7bc262a4dc91cb4d4d01fdff8de5ceea604cd152a12823",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/26.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO27.htm",
+      "sha256": "1d73e488fa4a21cb8a6ec190136eb69400f99b6e671df5ebe0e4fb227260d7ad",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/27.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO28.htm",
+      "sha256": "2ac679b465ee3c51cb0ca2f258b6afe35ffd33bdb0e3e3ea39aff6039938fc39",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/28.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO29.htm",
+      "sha256": "0e656d085c720941ab6818aaf2e90db0cb9a58c007d24d3f202d6c5e5128c2b7",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/29.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO30.htm",
+      "sha256": "6edfb72aca7174d8633f9276c9f6547ea4b60051788351888baf82c9a431f1ab",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/30.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/PRO31.htm",
+      "sha256": "45da4d466b21f12522c1961cab65353cbf1d4b55c3912470d8a9f61648a03614",
+      "file": "data/sources/html-pages/ebible-dra-proverbs/31.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 15717,
+    "unknown": 39,
+    "readRate": 0.9975,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Chanaanite",
+    "Children’s",
+    "Cis",
+    "beep",
+    "brother’s",
+    "bubbleth",
+    "chaseth",
+    "deferreth",
+    "dissembleth",
+    "frameth",
+    "fretteth",
+    "gaineth",
+    "grindeth",
+    "harlot’s",
+    "heapeth",
+    "horseleech",
+    "issueth",
+    "king’s",
+    "laugheth",
+    "maintaineth",
+    "meddleth",
+    "merchant’s",
+    "neighbour’s",
+    "publisheth",
+    "rendereth",
+    "rolleth",
+    "runnest",
+    "seeps",
+    "snorteth",
+    "softeneth",
+    "squeezeth",
+    "stellio",
+    "straineth",
+    "supplanteth",
+    "supporteth",
+    "suppresseth",
+    "sweeteneth",
+    "swine’s",
+    "upholdeth"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "This hook is so called, because it consists of wise",
+      "to": "ECCLESIASTES. This Book is called Ecclesiastes",
+      "words": 18114,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    },
+    "printingNote": "Title page read on the home PC, 2026-12-20: Benziger Brothers, New York, Cincinnati, and Chicago; Dublin: M. H. Gill & Son; Denvir approbation; no year printed. 1899 is the archive.org catalogue date only."
+  },
+  "collation": {
+    "sourceWords": 16663,
+    "scanWords": 18114,
+    "matchedWords": 16093,
+    "agreement": 0.9658,
+    "sampleDifferences": [
+      {
+        "source": "the proverbs proverbs 1 1 the parables of",
+        "scan": "of the proverbs an exhortation to flee the company of"
+      },
+      {
+        "source": "the son of david king of israel",
+        "scan": "the son of da l vid king of israel"
+      },
+      {
+        "source": "and judgment and equity 4 to give",
+        "scan": "and judgment and eq uity 4 to give"
+      },
+      {
+        "source": "and shall be wiser and he that",
+        "scan": "and shall be wis er and he that"
+      },
+      {
+        "source": "the words of the wise and their",
+        "scan": "the words of tlie wise and their"
+      },
+      {
+        "source": "despise wisdom and instruction 8 my son",
+        "scan": "despise wisdom and in struction 8 my son"
+      },
+      {
+        "source": "instruction of thy father and forsake not",
+        "scan": "instruction of thy fa ther and forsake not"
+      },
+      {
+        "source": "shall entice thee consent not to them",
+        "scan": "shall entice thee con sent not to them"
+      },
+      {
+        "source": "have one purse 15 my son walk",
+        "scan": "have one purse 16 my son walk"
+      },
+      {
+        "source": "thou with them restrain thy foot from",
+        "scan": "thou with them re strain thy foot from"
+      },
+      {
+        "source": "from their paths 16 for their feet",
+        "scan": "from their paths 10 for their feet"
+      },
+      {
+        "source": "deceits against their own souls 19 so",
+        "scan": "deceits against their ow n souls 19 so"
+      },
+      {
+        "source": "19 so the wage of every covetous",
+        "scan": "19 so the ways of every covetous"
+      },
+      {
+        "source": "themselves and the unwise hate knowledge 23",
+        "scan": "themselves and the un wise hate knowledge 23"
+      },
+      {
+        "source": "turn ye at my reproof behold i",
+        "scan": "turn ye at ray reproof behold i"
+      },
+      {
+        "source": "and you refused i stretched out my",
+        "scan": "and you refused 1 stretched out my"
+      },
+      {
+        "source": "have neglected my reprehensions 26 i also",
+        "scan": "have neglected my reprehensiv ns 26 1 also"
+      },
+      {
+        "source": "my reprehensions 26 i also will laugh",
+        "scan": "reprehensiv ns 26 1 also will laugh"
+      },
+      {
+        "source": "tribulation and distress shall come upon you",
+        "scan": "tribulation and distress shau come upon you"
+      },
+      {
+        "source": "upon you 28 then shall they call",
+        "scan": "upon you 28 tlien shall they call"
+      },
+      {
+        "source": "hated instruction and received not the fear",
+        "scan": "hated instruction and receive not the fear"
+      },
+      {
+        "source": "the lord 30 nor consented to my",
+        "scan": "the lord 30 hi or consented to my"
+      },
+      {
+        "source": "my counsel but despised all my reproof",
+        "scan": "my counsel but de spised all my reproof"
+      },
+      {
+        "source": "fools shall destroy them 33 but he",
+        "scan": "fools shall destroy tliem 33 but he"
+      },
+      {
+        "source": "prudence 3 for if thou shalt call",
+        "scan": "prudence 3 for it thou shalt call"
+      },
+      {
+        "source": "for wisdom and incline thy heart to",
+        "scan": "for wisdom and in cline thy heart to"
+      },
+      {
+        "source": "salvation of the righteous and protect them",
+        "scan": "salvation of the righ teous and protect them"
+      },
+      {
+        "source": "that walk in simplicity 8 keeping the",
+        "scan": "that walk in simpli city 8 keeping the"
+      },
+      {
+        "source": "of justice and guarding the ways of",
+        "scan": "of justice and guard ing the ways of"
+      },
+      {
+        "source": "paths of the just 21 for they",
+        "scan": "paths of the iust 21 for they"
+      },
+      {
+        "source": "and thou shalt and grace and good",
+        "scan": "and thou shalt find grace and good"
+      },
+      {
+        "source": "grace and good understanding before god and",
+        "scan": "grace and good un derstanding before god and"
+      },
+      {
+        "source": "god and men 5 have confidence in",
+        "scan": "god and men 6 have confidence in"
+      },
+      {
+        "source": "thy steps 7 i be not wise",
+        "scan": "thy steps 7 be not wise"
+      },
+      {
+        "source": "lord loveth he chastiseth and as a",
+        "scan": "lord loveth he chas tiseth and as a"
+      },
+      {
+        "source": "hath founded the earth hath established the",
+        "scan": "hath founded the eaith hath established the"
+      },
+      {
+        "source": "the heavens by prudence 20 by his",
+        "scan": "the heavens by pru dence 20 by his"
+      },
+      {
+        "source": "come again and tomorrow i will give",
+        "scan": "come again and to morrow i will give"
+      },
+      {
+        "source": "a man without cause when he hath",
+        "scan": "a man without caus when he hath"
+      },
+      {
+        "source": "possess glory the promotion of fools is",
+        "scan": "possess glory the pro motion of fools is"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "522d7b1a53f02ed3c2511cd834b1646f9828f6778099f0ec8d3be5565a6875e5",
+  "bytes": 87789,
+  "checked": "2026-12-24",
+  "text": "data/texts/ebible-dra-proverbs-r2.txt",
+  "correctedFrom": "ebible-dra-proverbs",
+  "typoCorrections": [
+    {
+      "old": "wage",
+      "new": "ways",
+      "place": "proverbs line 50"
+    },
+    {
+      "old": "seeps",
+      "new": "steps",
+      "place": "proverbs line 1104"
+    }
+  ],
+  "typoCorrectionMethod": "Each word was found by matching the words around it in both Internet Archive scans of the Douay-Rheims Bible (holybibletransla00denv, 1899; holybibletransla00soui, 1912); both OCR texts print the same word, which differs from the eBible text. Not checked against the page images. Ledger: data/sources/ebible-dra-proverbs-r2.json (typoCorrections)."
+}

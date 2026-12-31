@@ -1,0 +1,40 @@
+{
+  "id": "pg-31184-r2",
+  "kind": "public-domain-text",
+  "title": "Poems",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1915",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/poemschesterton00chesiala",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-31184-r2",
+  "derivedFrom": {
+    "edition": "pg-31184",
+    "text": "data/texts/pg-31184.txt",
+    "sha256": "fae94330f05b87ea7f6af453bde13ebad351df7cdb2ca7bf003270cba7a7083c",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "fae94330f05b87ea7f6af453bde13ebad351df7cdb2ca7bf003270cba7a7083c",
+  "iaWitness": {
+    "identifier": "poemschesterton00chesiala",
+    "url": "https://archive.org/details/poemschesterton00chesiala",
+    "year": 1916,
+    "publisher": "New York: John Lane Company, 1916",
+    "ocrSha256": "9789e87c81be4129bbd3f941ba217f9e4f4ee1680b17858d4edb1029fd6be050",
+    "titlePageLeaf": 7,
+    "printingNote": "New York: John Lane Company, 1916. Title page MCMXVI."
+  },
+  "collation": {
+    "agreement": 0.9949,
+    "agreementHyphensJoined": null,
+    "sourceWords": 17342,
+    "wordCoverage": null,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-31184.json"
+  },
+  "sourceNotice": "POEMS\n\nby\n\nG.K. CHESTERTON\n\nNEW YORK\n\n1916\n\n\n\n\nBY THE SAME AUTHOR\n\nThe Napoleon of Notting Hill: A Romance. With illustrations by Graham\nRobertson.\n\nHeretics.\n\nOrthodoxy.\n\nAll Things Considered.\n\nGeorge Bernard Shaw. An illustrated biography.\n\nThe Ball and the Cross.\n\nThe Ballad of the White Horse.\n\nThe Innocence of Father Brown. Illustrated.\n\nThe Wisdom of Father Brown.\n\nManalive.\n\nThe Flying Inn.\n\nJOHN LANE COMPANY PUBLISHERS NEW YORK\n\n\n\n\nCONTENTS\n\n\nTHREE DEDICATIONS\n\nTO EDMUND CLERIHEW BENTLEY\nTO HILAIRE BELLOC\nTO M. E. W.\n\nWAR POEMS\n\nLEPANTO\nTHE MARCH OF THE BLACK MOUNTAIN 1913\nBLESSED ARE THE PEACEMAKERS\nTHE WIFE OF FLANDERS\nTHE CRUSADER RETURNS FROM CAPTIVITY\n\nLOVE POEMS\n\nGLENCOE\nLOVE'S TRAPPIST\nCONFESSIONAL\nMUSIC\nTHE DELUGE\nTHE STRANGE MUSIC\nTHE GREAT MINIMUM\nTHE MORTAL ANSWERS\nA MARRIAGE SONG\nBAY COMBE\n\nRELIGIOUS POEMS\n\nTHE WISE MEN\nTHE HOUSE OF CHRISTMAS\nA SONG OF GIFTS TO GOD\nTHE KINGDOM OF HEAVEN\nA HYMN FOR THE CHURCH MILITANT\nTHE BEATIFIC VISION\nTHE TRUCE OF CHRISTMAS\nA HYMN\nA CHRISTMAS SONG FOR THREE GUILDS\nTHE NATIVITY\nA CHILD OF THE SNOWS\nA WORD\n\nRHYMES FOR THE TIMES\n\nANTICHRIST, OR THE REUNION OF CHRISTENDOM: AN ODE\nTHE REVOLUTIONIST, OR LINES TO A STATESMAN\nTHE SHAKESPEARE MEMORIAL\nTHE HORRIBLE HISTORY OF JONES\nTHE NEW FREETHINKER\nIN MEMORIAM P.D.\nSONNET WITH THE COMPLIMENTS OF THE SEASON\nA SONG OF SWORDS\nA SONG OF DEFEAT\nSONNET\nAFRICA\nTHE DEAD HERO\nAN ELECTION ECHO\nTHE SONG OF THE WHEELS\nTHE SECRET PEOPLE\n\nMISCELLANEOUS POEMS\n\nL",
+  "removedFromBody": [],
+  "sha256": "17ce795e7a7ab0d5a1971e42f1a78804f1cd9c3be8f4ff865a7a3f7ea0b8ce68",
+  "bytes": 104394,
+  "checked": "2026-12-22"
+}

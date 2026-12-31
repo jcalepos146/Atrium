@@ -1,0 +1,736 @@
+{
+  "id": "ia-letterstoascepti00balmuoft-ne",
+  "kind": "ocr-transcription",
+  "title": "LETTERS TO A SCEPTIC ON RELIGIOUS MATTERS",
+  "author": "Jaime Balmes",
+  "rights": "Public domain in the USA. First published 1846 (Spanish; this English translation 1875); the scanned printing is of 1875.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "letterstoascepti00balmuoft",
+      "url": "https://archive.org/details/letterstoascepti00balmuoft",
+      "year": 1875,
+      "publisher": "Dublin : William B. Kelly",
+      "ocr": "letterstoascepti00balmuoft_djvu.xml",
+      "ocrSha256": "225404b25404afc52897e56351f4928ed74512ffc5a577abee0ae7ee9539f6bd",
+      "leaves": [
+        6,
+        339
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 10122,
+          "tesseract": 81
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (81 of 10203 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 90128,
+  "unknownWords": 107,
+  "readRate": 0.9988,
+  "flaggedBlocks": 88,
+  "flagged": [
+    {
+      "block": 7,
+      "words": [
+        "Sevigne,"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "ideology"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Condillac,"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "Condillac."
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "pyrrhonic",
+        "cavillations."
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "ideology"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "cavillations,"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "eventuality"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "gangrene"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "dispirit"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "inoculation"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "preterition"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "ligion;"
+      ]
+    },
+    {
+      "block": 111,
+      "words": [
+        "circumnavigation",
+        "Elcano,",
+        "Magellan?",
+        "propel"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "prescind"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "ence"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "prurience,"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "whirl'd"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "Rhadamantus"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "heav'n;"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "Pirithoiis"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "Thiseus,",
+        "Phlegias"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "pleas'd,"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "inspir'd"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "Saturnian"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "Jouffroy,"
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "Jouffroy"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "Jouffroy"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "Saturnius,",
+        "Orphites,",
+        "Archontici,"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "Melecionites,"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "prurience"
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "Papebroche,",
+        "Holsten,"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "panygeric;"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "effervescence,"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "Scaevola"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "abbacies"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "vassalage"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "ricketty"
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "ergotist;"
+      ]
+    },
+    {
+      "block": 286,
+      "words": [
+        "crestfallen"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "conquerer's"
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "Volney",
+        "La-Mettrie",
+        "Destutt-Tracy,",
+        "Cabanis,",
+        "Condillac,"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "Fontanelle,"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "Bonald."
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "Stagira",
+        "Stael,"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "Lerminier"
+      ]
+    },
+    {
+      "block": 310,
+      "words": [
+        "Rhin,"
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "actualise"
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "ideology"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "actualise",
+        "actualise"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "actualised,"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "objectivised,",
+        "objectivise"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "Piazzi,"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "gratulenter",
+        "exstitise"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "Euthyphron,"
+      ]
+    },
+    {
+      "block": 350,
+      "words": [
+        "trans-Pyreneean"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "tetrical"
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "suffocates",
+        "Christianities"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "incredulists"
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "tantalises"
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "utilities."
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "prescinding"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "prescind"
+      ]
+    },
+    {
+      "block": 404,
+      "words": [
+        "prescinding",
+        "perorating,"
+      ]
+    },
+    {
+      "block": 411,
+      "words": [
+        "prescinding"
+      ]
+    },
+    {
+      "block": 428,
+      "words": [
+        "cavillations"
+      ]
+    },
+    {
+      "block": 430,
+      "words": [
+        "suppositon"
+      ]
+    },
+    {
+      "block": 467,
+      "words": [
+        "compenetration"
+      ]
+    },
+    {
+      "block": 473,
+      "words": [
+        "compenetration,"
+      ]
+    },
+    {
+      "block": 474,
+      "words": [
+        "Prescinding"
+      ]
+    },
+    {
+      "block": 487,
+      "words": [
+        "vacillated"
+      ]
+    },
+    {
+      "block": 488,
+      "words": [
+        "prescind"
+      ]
+    },
+    {
+      "block": 490,
+      "words": [
+        "prescind"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "prescinding"
+      ]
+    },
+    {
+      "block": 497,
+      "words": [
+        "prescind"
+      ]
+    },
+    {
+      "block": 511,
+      "words": [
+        "prejudicies,"
+      ]
+    },
+    {
+      "block": 515,
+      "words": [
+        "Augusine,"
+      ]
+    },
+    {
+      "block": 516,
+      "words": [
+        "decimosexto,"
+      ]
+    },
+    {
+      "block": 519,
+      "words": [
+        "thematised"
+      ]
+    },
+    {
+      "block": 525,
+      "words": [
+        "prescind."
+      ]
+    },
+    {
+      "block": 551,
+      "words": [
+        "Samostanians,"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "rancorous"
+      ]
+    },
+    {
+      "block": 575,
+      "words": [
+        "procomunal",
+        "molecules"
+      ]
+    },
+    {
+      "block": 583,
+      "words": [
+        "amphibious"
+      ]
+    },
+    {
+      "block": 588,
+      "words": [
+        "reglamentary,"
+      ]
+    },
+    {
+      "block": 606,
+      "words": [
+        "incredulists,"
+      ]
+    },
+    {
+      "block": 612,
+      "words": [
+        "beautifies;"
+      ]
+    },
+    {
+      "block": 614,
+      "words": [
+        "creamy"
+      ]
+    }
+  ],
+  "corrections": 18,
+  "correctionList": [
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "himselt",
+      "reading": "himself"
+    },
+    {
+      "ocr": "terrn",
+      "reading": "term"
+    },
+    {
+      "ocr": "ultriccs",
+      "reading": "ultrices"
+    },
+    {
+      "ocr": "pondcre",
+      "reading": "pondere"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Spairi",
+      "reading": "Spain"
+    },
+    {
+      "ocr": "tliere",
+      "reading": "there"
+    },
+    {
+      "ocr": "dccus",
+      "reading": "decus"
+    },
+    {
+      "ocr": "tmiversal",
+      "reading": "universal"
+    },
+    {
+      "ocr": "mystjc",
+      "reading": "mystic"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "applicatious",
+      "reading": "applications"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "nnnc",
+      "reading": "nunc"
+    }
+  ],
+  "text": "data/texts/ia-letterstoascepti00balmuoft-ne.txt",
+  "sha256": "144c544d64578b26fdc973d9315ec929f87ccc1db2d54a33df6faf903d094ffa",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 90128,
+    "unknown": 107,
+    "readRate": 0.9988,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 10122,
+      "tesseract": 81
+    },
+    "scripts": {
+      "latin": {
+        "words": 90128,
+        "unread": 107,
+        "readRate": 0.9988
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "la": {
+        "name": "Latin",
+        "words": 90128,
+        "unread": 107,
+        "readByList": 73,
+        "readRate": 0.9988
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "language": {
+      "allowed": [
+        "la"
+      ],
+      "source": "secondOcr.langs"
+    },
+    "leavesScored": [
+      6,
+      339
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "pageCheck": {
+    "checked": "2026-12-28",
+    "changes": 367,
+    "fromPageImages": 141,
+    "rejoinedSplitWords": 226,
+    "ledger": "docs/research/page-corrections-2026-12-28/ia-letterstoascepti00balmuoft-ne.ledger.json",
+    "method": "The PC text was compared word by word with a second reading (tesseract, English) of every page image from archive.org (leaves 6 to 339). Every place the two disagreed was looked at on the page image as a whole line, and only changes the printed line shows were made: stray specks read as letters or marks, dropped or misread letters, words split at line ends, the contents page numbers, a few Latin words, missing letter numbers and headings. Words the printing itself spells oddly were left as printed.",
+    "notChecked": "Words where both readings agree were not looked at again, so this is a comparison, not a proofread."
+  }
+}

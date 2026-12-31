@@ -1,0 +1,953 @@
+{
+  "id": "ia-regoledellavitam00cheruoft-ne",
+  "kind": "ocr-transcription",
+  "title": "REGOLE DELLA VITA MATRIMONIALE",
+  "author": "Cherubino da Siena",
+  "rights": "Public domain in the USA. First published 1888; the scanned printing is of 1888.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "regoledellavitam00cheruoft",
+      "url": "https://archive.org/details/regoledellavitam00cheruoft",
+      "year": 1888,
+      "publisher": "Bologna: Fava e Garagnani",
+      "ocr": "regoledellavitam00cheruoft_djvu.xml",
+      "ocrSha256": "433309993095a199772eb998cbad895b5d021fed6a54b0736be75d34b6c6ae6f",
+      "leaves": [
+        8,
+        144
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "ita+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3154,
+          "tesseract": 160
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 95 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 207 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, ita+lat) was run on the scan's page images and its reading taken for a line only where it read more words (160 of 3314 lines).",
+  "words": 18725,
+  "unknownWords": 1,
+  "readRate": 0.9999,
+  "flaggedBlocks": 1,
+  "flagged": [
+    {
+      "block": 69,
+      "words": [
+        "sdimèn-ticasi"
+      ]
+    }
+  ],
+  "corrections": 4,
+  "correctionList": [
+    {
+      "ocr": "easa",
+      "reading": "casa"
+    },
+    {
+      "ocr": "tanien",
+      "reading": "tamen"
+    },
+    {
+      "ocr": "Sauto",
+      "reading": "Santo"
+    },
+    {
+      "ocr": "sauto",
+      "reading": "santo"
+    }
+  ],
+  "text": "data/texts/ia-regoledellavitam00cheruoft-ne.txt",
+  "sha256": "bea300f6c74bf143421bb1c444896903c9bd3f9b538af76604440b33825b93bb",
+  "checked": "2026-12-22",
+  "handFixes": [
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "Zamhrini. Nessuno io credo che mai",
+      "reading": "Zambrini. Nessuno io credo che mai"
+    },
+    {
+      "leaf": 9,
+      "page": null,
+      "ocr": "bino da Siena, edite dallo Zamlrrini",
+      "reading": "bino da Siena, edite dallo Zambrini"
+    },
+    {
+      "leaf": 9,
+      "page": null,
+      "ocr": "rella sua Albina, come 4erzo e la-",
+      "reading": "rella sua Albina, come terzo e la-"
+    },
+    {
+      "leaf": 9,
+      "page": null,
+      "ocr": "lo Zambì'ini in animo di ristampar-",
+      "reading": "lo Zambrini in animo di ristampar-"
+    },
+    {
+      "leaf": 9,
+      "page": null,
+      "ocr": "le; poiché per la pturezza della fa-",
+      "reading": "le; poiché per la purezza della fa-"
+    },
+    {
+      "leaf": 11,
+      "page": null,
+      "ocr": "di confronto, dallo Zamhrini intra-",
+      "reading": "di confronto, dallo Zambrini intra-"
+    },
+    {
+      "leaf": 11,
+      "page": null,
+      "ocr": "diligenza, si fece ndunque su tutte",
+      "reading": "diligenza, si fece adunque su tutte"
+    },
+    {
+      "leaf": 12,
+      "page": null,
+      "ocr": "» siccome afferma il Fahricio ». E",
+      "reading": "» siccome afferma il Fabricio ». E"
+    },
+    {
+      "leaf": 12,
+      "page": null,
+      "ocr": "per verità il Fahricio , a pag. 344",
+      "reading": "per verità il Fabricio , a pag. 344"
+    },
+    {
+      "leaf": 12,
+      "page": null,
+      "ocr": "Fahricio si adduce V autorità del",
+      "reading": "Fabricio si adduce V autorità del"
+    },
+    {
+      "leaf": 13,
+      "page": null,
+      "ocr": "dizj e ragioni diìnostra potersi, o",
+      "reading": "dizj e ragioni dimostra potersi, o"
+    },
+    {
+      "leaf": 14,
+      "page": null,
+      "ocr": "piane, che allegato già dagli Accaxle-",
+      "reading": "piane, che allegato già dagli Accade-"
+    },
+    {
+      "leaf": 15,
+      "page": null,
+      "ocr": "occoì'rono a uno per uno tutti i •",
+      "reading": "occorrono a uno per uno tutti i •"
+    },
+    {
+      "leaf": 16,
+      "page": null,
+      "ocr": "consideri, aweì'tirà eziandio la non",
+      "reading": "consideri, avvertirà eziandio la non"
+    },
+    {
+      "leaf": 16,
+      "page": null,
+      "ocr": "il senteìiziare, che ci avete autorità",
+      "reading": "il sentenziare, che ci avete autorità"
+    },
+    {
+      "leaf": 19,
+      "page": null,
+      "ocr": "ìnatrimonio non avesse alt^o fine",
+      "reading": "matrimonio non avesse alt^o fine"
+    },
+    {
+      "leaf": 20,
+      "page": null,
+      "ocr": "vi sarebbe oggidì molto da aggimi-",
+      "reading": "vi sarebbe oggidì molto da aggiun-"
+    },
+    {
+      "leaf": 20,
+      "page": null,
+      "ocr": "gere., molto da togliere, moltissimo",
+      "reading": "gere, molto da togliere, moltissimo"
+    },
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "Qiificatione et honore. Del quale par-",
+      "reading": "ctificatione et honore. Del quale par-"
+    },
+    {
+      "leaf": 36,
+      "page": null,
+      "ocr": "rito, così ancora non è lecito a ninno",
+      "reading": "rito, così ancora non è lecito a niuno"
+    },
+    {
+      "leaf": 38,
+      "page": null,
+      "ocr": "cosa che sia olfesa di Dio, danna-",
+      "reading": "cosa che sia offesa di Dio, danna-"
+    },
+    {
+      "leaf": 42,
+      "page": null,
+      "ocr": "tenuto alla mosrlie.",
+      "reading": "tenuto alla moglie."
+    },
+    {
+      "leaf": 43,
+      "page": null,
+      "ocr": "ma timorazione; la seconda, famuìa-",
+      "reading": "ma timorazione; la seconda, famula-"
+    },
+    {
+      "leaf": 45,
+      "page": null,
+      "ocr": "dre. E però dice il gloriosissimo le-",
+      "reading": "dre. E però dice il gloriosissimo Ie-"
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "rito, si chiama arivinonizìone; cioè",
+      "reading": "rito, si chiama ammonizione; cioè"
+    },
+    {
+      "leaf": 50,
+      "page": null,
+      "ocr": "che il tuo marito da fede; e abillo",
+      "reading": "che il tuo marito da fede; e abbilo"
+    },
+    {
+      "leaf": 53,
+      "page": null,
+      "ocr": "in primo grado , così tu gli se' atììne",
+      "reading": "in primo grado , così tu gli se' affine"
+    },
+    {
+      "leaf": 55,
+      "page": null,
+      "ocr": "stano. Il tuo marito forse s'afiatica,",
+      "reading": "stano. Il tuo marito forse s'affatica,"
+    },
+    {
+      "leaf": 66,
+      "page": null,
+      "ocr": "pei'occhè così è tenuta. Questo co-",
+      "reading": "perocchè così è tenuta. Questo co-"
+    },
+    {
+      "leaf": 71,
+      "page": null,
+      "ocr": "rei fare una mercatanzla di letame e",
+      "reading": "rei fare una mercatanzia di letame e"
+    },
+    {
+      "leaf": 71,
+      "page": null,
+      "ocr": "La prima regola è chiamata m-",
+      "reading": "La prima regola è chiamata in-"
+    },
+    {
+      "leaf": 71,
+      "page": null,
+      "ocr": "tenzioìiaìe ; la quale insegna per che",
+      "reading": "tenzionale; la quale insegna per che"
+    },
+    {
+      "leaf": 76,
+      "page": null,
+      "ocr": "lo glorioso leronimo: se la persona,",
+      "reading": "lo glorioso Ieronimo: se la persona,"
+    },
+    {
+      "leaf": 76,
+      "page": null,
+      "ocr": "detto Dottore leronimo, e lo divino",
+      "reading": "detto Dottore Ieronimo, e lo divino"
+    },
+    {
+      "leaf": 81,
+      "page": null,
+      "ocr": "lo glorioso leronimo. Sopra questo",
+      "reading": "lo glorioso Ieronimo. Sopra questo"
+    },
+    {
+      "leaf": 83,
+      "page": null,
+      "ocr": "il glorioso leronimo , dicendo così :",
+      "reading": "il glorioso Ieronimo , dicendo così :"
+    },
+    {
+      "leaf": 84,
+      "page": null,
+      "ocr": "lo atto matriraoniale ; ora quanto",
+      "reading": "lo atto matrimoniale ; ora quanto"
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "a mente, fìgliuol mio dilettissimo, e",
+      "reading": "a mente, figliuol mio dilettissimo, e"
+    },
+    {
+      "leaf": 91,
+      "page": null,
+      "ocr": "matrimoniale, dice il glorioso lero-",
+      "reading": "matrimoniale, dice il glorioso Iero-"
+    },
+    {
+      "leaf": 96,
+      "page": null,
+      "ocr": "fanno tante «ibalderie, che senza fallo",
+      "reading": "fanno tante ribalderie, che senza fallo"
+    },
+    {
+      "leaf": 97,
+      "page": null,
+      "ocr": "turale generazione, détte e mise nel",
+      "reading": "turale generazione, dètte e mise nel"
+    },
+    {
+      "leaf": 97,
+      "page": null,
+      "ocr": "quali détte questo officio di generare,",
+      "reading": "quali dètte questo officio di generare,"
+    },
+    {
+      "leaf": 101,
+      "page": null,
+      "ocr": "che fìngano e mostrino non si av-",
+      "reading": "che fingano e mostrino non si av-"
+    },
+    {
+      "leaf": 103,
+      "page": null,
+      "ocr": "vere queste cose, awegna che ab-",
+      "reading": "vere queste cose, avvegna che ab-"
+    },
+    {
+      "leaf": 108,
+      "page": null,
+      "ocr": "lo glorioso leronimo, e ancora lo di-",
+      "reading": "lo glorioso Ieronimo, e ancora lo di-"
+    },
+    {
+      "leaf": 111,
+      "page": null,
+      "ocr": "questa medesima cagiune. Onde duo",
+      "reading": "questa medesima cagione. Onde duo"
+    },
+    {
+      "leaf": 113,
+      "page": null,
+      "ocr": "come dice il glorioso leronimo , la",
+      "reading": "come dice il glorioso Ieronimo , la"
+    },
+    {
+      "leaf": 114,
+      "page": null,
+      "ocr": "sta come deverebbe stare la femmina.",
+      "reading": "sta come doverebbe stare la femmina."
+    },
+    {
+      "leaf": 115,
+      "page": null,
+      "ocr": "vergogno non solum predicarlo e seri-",
+      "reading": "vergogno non solum predicarlo e scri-"
+    },
+    {
+      "leaf": 129,
+      "page": null,
+      "ocr": "concubina e riioglie! e quando gli",
+      "reading": "concubina e moglie! e quando gli"
+    },
+    {
+      "leaf": 137,
+      "page": null,
+      "ocr": "mortalmente. E avvenga ehe sia te-",
+      "reading": "mortalmente. E avvenga che sia te-"
+    },
+    {
+      "leaf": 139,
+      "page": null,
+      "ocr": "mato Regola di vita matriinonialì; ,",
+      "reading": "mato Regola di vita matrimoniale; ,"
+    },
+    {
+      "leaf": 140,
+      "page": null,
+      "ocr": "nellì detti delli Dottori e delli sacri",
+      "reading": "nelli detti delli Dottori e delli sacri"
+    },
+    {
+      "leaf": 9,
+      "page": null,
+      "ocr": "qui spedalmente nominare le Regole",
+      "reading": "qui specialmente nominare le Regole"
+    },
+    {
+      "leaf": 20,
+      "page": null,
+      "ocr": "se pure a tanto eì-ano inai arrivate.",
+      "reading": "se pure a tanto erano mai arrivate."
+    },
+    {
+      "leaf": 24,
+      "page": null,
+      "ocr": "Frate Clier ubino o manca o eccede.",
+      "reading": "Frate Cherubino o manca o eccede."
+    },
+    {
+      "leaf": 125,
+      "page": null,
+      "ocr": "dare; e se pure esse ingrà-sidano , si",
+      "reading": "dare; e se pure esse ingràvidano, si"
+    },
+    {
+      "leaf": 11,
+      "page": null,
+      "ocr": "nota è la seguente: « I passati A e-'",
+      "reading": "nota è la seguente: « I passati Ac-"
+    },
+    {
+      "leaf": 16,
+      "page": null,
+      "ocr": "già dissi, divisò di metter^lo in pub-",
+      "reading": "già dissi, divisò di metterlo in pub-"
+    },
+    {
+      "leaf": 16,
+      "page": null,
+      "ocr": "blico e di fame un tometto della",
+      "reading": "blico e di farne un tometto della"
+    },
+    {
+      "leaf": 12,
+      "page": null,
+      "ocr": "huendogli non solo i trattati della",
+      "reading": "buendogli non solo i trattati della"
+    },
+    {
+      "leaf": 66,
+      "page": null,
+      "ocr": "nioniale reddizione pacifica ; cioè",
+      "reading": "moniale reddizione pacifica ; cioè"
+    },
+    {
+      "leaf": 21,
+      "page": null,
+      "ocr": "non di meno scusa e pei-dono Frate",
+      "reading": "non di meno scusa e perdono Frate"
+    },
+    {
+      "leaf": 45,
+      "page": null,
+      "ocr": "A-dam, cioè che Adam comandassi, ed",
+      "reading": "Adam, cioè che Adam comandassi, ed"
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "delle parti ama , e l' alti-a no. Tu",
+      "reading": "delle parti ama , e l’altra no. Tu"
+    },
+    {
+      "leaf": 31,
+      "page": null,
+      "ocr": "animali sanza ragione e sanza intel-",
+      "reading": "animali sanza ragione e sanza intel-"
+    },
+    {
+      "leaf": 55,
+      "page": null,
+      "ocr": "vargli, nettargli e procurargli; e fa",
+      "reading": "vargli, nettargli e procurargli; e fa"
+    },
+    {
+      "leaf": 65,
+      "page": null,
+      "ocr": "cretale contro a quelli ignoranti, li",
+      "reading": "cretale contro a quelli ignoranti, li"
+    },
+    {
+      "leaf": 103,
+      "page": null,
+      "ocr": "moniale debbono osservare, si chiama",
+      "reading": "moniale debbono osservare, si chiama"
+    },
+    {
+      "leaf": 111,
+      "page": null,
+      "ocr": "da questa indiscreta inconsiderata",
+      "reading": "da questa indiscreta inconsiderata"
+    },
+    {
+      "leaf": 117,
+      "page": null,
+      "ocr": "e la moglie si debbono cordialmente",
+      "reading": "e la moglie si debbono cordialmente"
+    },
+    {
+      "leaf": 130,
+      "page": null,
+      "ocr": "Ottavo modo.",
+      "reading": "Ottavo modo."
+    },
+    {
+      "leaf": 44,
+      "page": null,
+      "ocr": "eh' era obbediente al suo marito. Così",
+      "reading": "ch' era obbediente al suo marito. Così"
+    },
+    {
+      "leaf": 55,
+      "page": null,
+      "ocr": "eh' essi ubbidiscano a quella, proprio",
+      "reading": "ch' essi ubbidiscano a quella, proprio"
+    },
+    {
+      "leaf": 58,
+      "page": null,
+      "ocr": "eh' ella vive; non t' è lecito avere",
+      "reading": "ch' ella vive; non t' è lecito avere"
+    },
+    {
+      "leaf": 58,
+      "page": null,
+      "ocr": "eh' egli vive. Non t' é lecito ancora",
+      "reading": "ch' egli vive. Non t' é lecito ancora"
+    },
+    {
+      "leaf": 90,
+      "page": null,
+      "ocr": "eh' è ben fatto in questi duo tempi",
+      "reading": "ch' è ben fatto in questi duo tempi"
+    },
+    {
+      "leaf": 35,
+      "page": null,
+      "ocr": "La seconda cosa , eh' è tenuto lo",
+      "reading": "La seconda cosa , ch' è tenuto lo"
+    },
+    {
+      "leaf": 37,
+      "page": null,
+      "ocr": "delle parole malvagie eh' essa disse ,",
+      "reading": "delle parole malvagie ch' essa disse ,"
+    },
+    {
+      "leaf": 41,
+      "page": null,
+      "ocr": "come a te medesimo. Pensa eh' ella,",
+      "reading": "come a te medesimo. Pensa ch' ella,"
+    },
+    {
+      "leaf": 46,
+      "page": null,
+      "ocr": "fa quello eh' esso ti dice. Imperoc-",
+      "reading": "fa quello ch' esso ti dice. Imperoc-"
+    },
+    {
+      "leaf": 47,
+      "page": null,
+      "ocr": "a Cristo eh' è suo capo, così la mo-",
+      "reading": "a Cristo ch' è suo capo, così la mo-"
+    },
+    {
+      "leaf": 47,
+      "page": null,
+      "ocr": "rito, eh' è suo capo secondo la sen-",
+      "reading": "rito, ch' è suo capo secondo la sen-"
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "tale cosa fate eh' è peccato ; priegovi,",
+      "reading": "tale cosa fate ch' è peccato ; priegovi,"
+    },
+    {
+      "leaf": 53,
+      "page": null,
+      "ocr": "mentre eh' egli viverà sopra la terra.",
+      "reading": "mentre ch' egli viverà sopra la terra."
+    },
+    {
+      "leaf": 58,
+      "page": null,
+      "ocr": "che uno marito, mentre eh' esso vive.",
+      "reading": "che uno marito, mentre ch' esso vive."
+    },
+    {
+      "leaf": 79,
+      "page": null,
+      "ocr": "s' inebriasse, certo è eh' egli pecche-",
+      "reading": "s' inebriasse, certo è ch' egli pecche-"
+    },
+    {
+      "leaf": 79,
+      "page": null,
+      "ocr": "mento di Dio , più presto eh' essere",
+      "reading": "mento di Dio , più presto ch' essere"
+    },
+    {
+      "leaf": 85,
+      "page": null,
+      "ocr": "cendo , arai parte delli beni eh' ella",
+      "reading": "cendo , arai parte delli beni ch' ella"
+    },
+    {
+      "leaf": 85,
+      "page": null,
+      "ocr": "impedire tanto bene eh' ella farebbe ;",
+      "reading": "impedire tanto bene ch' ella farebbe ;"
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "sertare la creatura eh' è nel ventre,",
+      "reading": "sertare la creatura ch' è nel ventre,"
+    },
+    {
+      "leaf": 94,
+      "page": null,
+      "ocr": "sione , acciò eh' egli per non peccare",
+      "reading": "sione , acciò ch' egli per non peccare"
+    },
+    {
+      "leaf": 125,
+      "page": null,
+      "ocr": "essi; ma principalmente acciò eh' essi",
+      "reading": "essi; ma principalmente acciò ch' essi"
+    },
+    {
+      "leaf": 134,
+      "page": null,
+      "ocr": "si vogliono salvare, clie faccino come",
+      "reading": "si vogliono salvare, che faccino come"
+    },
+    {
+      "leaf": 141,
+      "page": null,
+      "ocr": "r altra. Il quale Signore, trino e uno,",
+      "reading": "l’ altra. Il quale Signore, trino e uno,"
+    }
+  ],
+  "verifiedWords": [
+    "Accademici",
+    "Cherubinus",
+    "Debbila",
+    "Dicoti",
+    "Iesù",
+    "Lassala",
+    "Moises",
+    "Razzolini",
+    "Respondono",
+    "Scherebbe",
+    "Vuolse",
+    "Waddingo",
+    "abachista",
+    "abbominabile",
+    "abbominabilissime",
+    "abbominamento",
+    "abusione",
+    "addanno",
+    "addimandono",
+    "addomandale",
+    "adiutorio",
+    "adorassino",
+    "adversione",
+    "ajutorio",
+    "allattazione",
+    "amerebbono",
+    "ammendono",
+    "amorosanze",
+    "aranno",
+    "aspet",
+    "astenendo",
+    "attribuiscasi",
+    "bestemiassi",
+    "breviazione",
+    "cademici",
+    "caderebbono",
+    "calzamenti",
+    "commerzio",
+    "complacenzia",
+    "concepere",
+    "conciosia",
+    "concupiscenzia",
+    "confèssatene",
+    "congiugnere",
+    "congiugnersi",
+    "congiugnerti",
+    "congiugnesi",
+    "congiungessino",
+    "congiunghino",
+    "conjugata",
+    "conjugate",
+    "conscienzia",
+    "conscienziata",
+    "conscienziato",
+    "conseguitare",
+    "continenzia",
+    "contraere",
+    "contraessino",
+    "corressela",
+    "coscienzia",
+    "credino",
+    "cubili",
+    "damnificati",
+    "dannificativa",
+    "debbigli",
+    "defunctus",
+    "desponsazione",
+    "desvia",
+    "desvianti",
+    "desviare",
+    "dicagli",
+    "difettuosa",
+    "difficultà",
+    "disajuto",
+    "disconcia",
+    "dislaudata",
+    "disonestade",
+    "disonestarsi",
+    "domandassino",
+    "donisi",
+    "doverebbono",
+    "educatione",
+    "eleganzia",
+    "escomunicati",
+    "escusa",
+    "escusata",
+    "escusati",
+    "esfrenatamente",
+    "esèrcitano",
+    "famulazione",
+    "fragilitade",
+    "furare",
+    "gastigamento",
+    "gastigata",
+    "gloriosae",
+    "gravidazioni",
+    "gravidezza",
+    "ignoranzia",
+    "illibazione",
+    "imbriacare",
+    "imbriachezza",
+    "impedizione",
+    "indebilitare",
+    "infermano",
+    "infermitade",
+    "infirmitade",
+    "ingràvidano",
+    "inonestade",
+    "inonestamente",
+    "inoneste",
+    "inonesto",
+    "insufficienzia",
+    "invalitudine",
+    "iscomunicati",
+    "juridica",
+    "lassami",
+    "lassarlo",
+    "lassarti",
+    "lattare",
+    "lavorasselo",
+    "lettissima",
+    "levàtevene",
+    "loquuta",
+    "losamente",
+    "luridica",
+    "matrimonio",
+    "misterii",
+    "mogliere",
+    "mollificative",
+    "morbidare",
+    "nascenza",
+    "necessitade",
+    "negligenzia",
+    "nutricargli",
+    "nutricati",
+    "obbedienzia",
+    "obviarlo",
+    "odoramento",
+    "onestade",
+    "onorazione",
+    "opericciuola",
+    "orresco",
+    "osservanzia",
+    "osservassino",
+    "paratamente",
+    "partino",
+    "passari",
+    "peccharai",
+    "peccheria",
+    "peccono",
+    "perdino",
+    "piacessiti",
+    "piglin",
+    "pigliono",
+    "pretermettersi",
+    "priegovi",
+    "prosperitade",
+    "provedendogli",
+    "provedendola",
+    "provedergli",
+    "provederà",
+    "provedi",
+    "provedila",
+    "pudenzia",
+    "ragguardano",
+    "reconciliato",
+    "reprensione",
+    "respondono",
+    "respondoti",
+    "rimasene",
+    "rispondevono",
+    "sacratissime",
+    "santitade",
+    "santoli",
+    "sappiendosi",
+    "sbigottiscomi",
+    "scaturagine",
+    "sconciarsi",
+    "sdimenticate",
+    "seminasselo",
+    "seminazione",
+    "sopradota",
+    "sottomettonsi",
+    "spesevi",
+    "stultis",
+    "suffocare",
+    "suffocarsi",
+    "suscezione",
+    "sustentare",
+    "sustentazione",
+    "sàppitene",
+    "timorazione",
+    "tirassino",
+    "toccassino",
+    "tometto",
+    "truovano",
+    "truovi",
+    "truovo",
+    "truovono",
+    "ubbidiscigli",
+    "usassino",
+    "vasellamenti",
+    "vengasi",
+    "viduale",
+    "viverebbono",
+    "volessino",
+    "vorrebbonla"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 18725,
+    "unknown": 1,
+    "readRate": 0.9999,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (ita+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3154,
+      "tesseract": 160
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 39
+      },
+      "completeness": {
+        "ocr2Words": 24901,
+        "shortLeaves": [
+          48
+        ],
+        "leavesLostText": [],
+        "outputWords": 18725,
+        "ratio": 0.752,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 18725,
+        "unread": 1,
+        "readRate": 0.9999
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "it": {
+        "name": "Italian",
+        "words": 18366,
+        "unread": 1,
+        "readByList": 5430,
+        "readRate": 0.9999
+      },
+      "fr": {
+        "name": "French",
+        "words": 308,
+        "unread": 0,
+        "readByList": 95,
+        "readRate": 1.0
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 45,
+        "unread": 0,
+        "readByList": 14,
+        "readRate": 1.0
+      },
+      "pt": {
+        "name": "Portuguese",
+        "words": 4,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 2,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "ocrHints": {
+      "lang": "ita",
+      "year": 1900
+    },
+    "leavesScored": [
+      8,
+      144
+    ],
+    "omitted": [],
+    "handFixes": 95,
+    "verifiedWords": 208,
+    "foreignWords": {},
+    "hyphenCheck": true,
+    "measured": "2026-12-22"
+  },
+  "note": "Title page (leaf 4): Regole della vita matrimoniale di Frate Cherubino da Siena, ristampate per cura di Francesco Zambrini e di Carlo Negroni, Bologna, Tipi Fava e Garagnani, MDCCCLXXXVIII (1888), edition of 202 numbered copies. A 15th-century text reprinted in 1888; the editors preface, the text and the index are included."
+}

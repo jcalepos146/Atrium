@@ -1,0 +1,42 @@
+{
+  "id": "pg-20897-r2",
+  "kind": "public-domain-text",
+  "title": "A Short History of England",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1917",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/shorthistoryofen0000ches",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-20897-r2",
+  "derivedFrom": {
+    "edition": "pg-20897",
+    "text": "data/texts/pg-20897.txt",
+    "sha256": "c98dd2ed66cae95f60d7c3b62b8942143fa631e022e1f7310c4d873452bddf56",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "c98dd2ed66cae95f60d7c3b62b8942143fa631e022e1f7310c4d873452bddf56",
+  "iaWitness": {
+    "identifier": "shorthistoryofen0000ches",
+    "url": "https://archive.org/details/shorthistoryofen0000ches",
+    "year": 1917,
+    "publisher": "London: Chatto and Windus, 1917",
+    "ocrSha256": "dcf7f7892f642dcbe92567c1726b1eae3df09f2336498fff72e8519553c1e292",
+    "titlePageLeaf": 5,
+    "printingNote": "London: Chatto and Windus, 1917. Title page MCMXVII."
+  },
+  "collation": {
+    "agreement": 0.9895,
+    "agreementHyphensJoined": null,
+    "sourceWords": 60999,
+    "wordCoverage": null,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-20897.json"
+  },
+  "sourceNotice": "Note: Images of the original pages are available through\n      Internet Archive/Canadian Libraries. See\n      http://www.archive.org/details/ashorthistory00chesuoft\n\n\n\n\n\nA SHORT HISTORY OF ENGLAND\n\nby\n\nG. K. CHESTERTON\n\n\n\n\n\n\n\nLondon\nChatto & Windus\nMCMXVII\n\nPrinted in England by\nWilliam Clowes and Sons, Limited,\nLondon and Beccles.\nAll rights reserved\n\n\n\n\nCONTENTS\n\n                                         PAGE\n    I. INTRODUCTION                          1\n\n   II. THE PROVINCE OF BRITAIN               6\n\n  III. THE AGE OF LEGENDS                   19\n\n   IV. THE DEFEAT OF THE BARBARIANS         30\n\n    V. ST. EDWARD AND THE NORMAN KINGS      43\n\n   VI. THE AGE OF THE CRUSADES              58\n\n  VII. THE PROBLEM OF THE PLANTAGENETS      71\n\n VIII. THE MEANING OF MERRY ENGLAND         86\n\n   IX. NATIONALITY AND THE FRENCH WARS     104\n\n    X. THE WAR OF THE USURPERS             119\n\n   XI. THE REBELLION OF THE RICH           133\n\n  XII. SPAIN AND THE SCHISM OF NATIONS     151\n\n XIII. THE AGE OF THE PURITANS             163\n\n  XIV. THE TRIUMPH OF THE WHIGS            179\n\n   XV. THE WAR WITH THE GREAT REPUBLICS    195\n\n  XVI. ARISTOCRACY AND THE DISCONTENTS     209\n\n XVII. THE RETURN OF THE BARBARIAN         223\n\nXVIII. CONCLUSION                          238\n\n\n\n\nA SHORT HISTORY OF ENGLAND\n\n\n\n\nI\n\nINTRODUCTION\n\n\nIt will be very reasonably asked why I should consent, though upon a\nsort of challenge, to write even a popular essay in English history, who\nmake no pretence to particul",
+  "removedFromBody": [
+    "E-text prepared by Sigal Alon, Martin Pettit, and the Project Gutenberg Online Distributed Proofreading Team (http://www.pgdp.net) from digital material generously made available by Internet Archive/Canadian Libraries (http://www.archive.org/details/toronto)"
+  ],
+  "sha256": "fd515a6be16ee1c6dbdfd5ac65f34ad29a7616e4064ca0e6a2a22cba2cf09221",
+  "bytes": 345588,
+  "checked": "2026-12-22"
+}

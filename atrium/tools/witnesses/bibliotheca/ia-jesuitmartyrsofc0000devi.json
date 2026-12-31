@@ -1,0 +1,857 @@
+{
+  "id": "ia-jesuitmartyrsofc0000devi",
+  "kind": "ocr-transcription",
+  "title": "The Jesuit Martyrs of Canada; Together with the Martyrs Slain in the Mohawk Valley",
+  "author": "E. J. Devine, S.J.",
+  "rights": "Public domain in the USA. First published 1925; the scanned printing is of 1925.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "jesuitmartyrsofc0000devi",
+      "url": "https://archive.org/details/jesuitmartyrsofc0000devi",
+      "year": 1925,
+      "publisher": "Toronto : Canadian Messenger",
+      "ocr": "jesuitmartyrsofc0000devi_djvu.xml",
+      "ocrSha256": "9201ddc2037e99f521d64a6a8c1574f11813f30f9640dd8318f8fcd91ebbfddd",
+      "leaves": [
+        10,
+        272
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7154,
+          "tesseract": 225
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (225 of 7379 lines).",
+  "words": 58197,
+  "unknownWords": 140,
+  "readRate": 0.9976,
+  "flaggedBlocks": 107,
+  "flagged": [
+    {
+      "block": 17,
+      "words": [
+        "Liegeois,",
+        "Rdle",
+        "Germandiere"
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "Rene"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "RocneMoNTEIX:"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "invad,"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "OEuvresde"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "timony"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "Lrethicn"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "abnegnation"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "trpnrh.",
+        "erous",
+        "Abendoe,"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "wilh"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "dela"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "wrar"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "independance"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "Jonquiere,",
+        "atCaughnawaga"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "thesacrifices"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "BREBKl'F,"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "Breboeuf"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "urgingtheintervention"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "laboursVHe"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "afteran"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "notwithstandig"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "setfoot"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "nationand"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "sionaries",
+        "ofthe",
+        "succes¬",
+        "notone"
+      ]
+    },
+    {
+      "block": 111,
+      "words": [
+        "stre",
+        "ngth."
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "nour"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "Ashbeds,",
+        "abun¬"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "notwhat"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "patiencein"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "thatdutyfrom"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "ycung"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "membersofthe"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "tkHehad",
+        "Lalement,"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "theyoung"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "leagueslong,"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "SAcARD."
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "Atlast",
+        "afterhis",
+        "ahundred",
+        "ofprayer,"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "Towship",
+        "Lalement"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "Iroquoishad",
+        "Cahiague,2"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "Lalement"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "ofthe"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "hewas"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "Ossossane",
+        "Teonaostaye"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "Moveover,"
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "perillous",
+        "hs"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "lingustic"
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "Thejourney"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "withFathers",
+        "Chastellainand"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "Brebeufare"
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "Gama-"
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "Thisinstitution,"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "perillous"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "localitie"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "doino-"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "Ghaumonot"
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "Taenaostaye"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "Chastellain"
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "seventeelh"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "menand"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "establishedthemselves",
+        "Isiar-"
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "Ossossane"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "neighbouringtribes."
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "pluced"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "Lozere,",
+        "Lozere"
+      ]
+    },
+    {
+      "block": 309,
+      "words": [
+        "kne",
+        "wtheir"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "wherabouts"
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "sucess",
+        "wouldhave"
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "Ghabanel,"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "Chastellain",
+        "hadjust"
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "wretchand"
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "Rlessed"
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "Assasinaled"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "openedin"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "authoritiesat",
+        "Quebecthe"
+      ]
+    },
+    {
+      "block": 356,
+      "words": [
+        "Jesuitmis-"
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "firstdays"
+      ]
+    },
+    {
+      "block": 360,
+      "words": [
+        "teen",
+        "Rene"
+      ]
+    },
+    {
+      "block": 374,
+      "words": [
+        "genuis"
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "ofthe"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "Montinagny,"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "BLessen"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "IVIartyr,"
+      ]
+    },
+    {
+      "block": 399,
+      "words": [
+        "thencefoward"
+      ]
+    },
+    {
+      "block": 401,
+      "words": [
+        "enthusiam"
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "andbring",
+        "backsupplies"
+      ]
+    },
+    {
+      "block": 423,
+      "words": [
+        "betweenthem,"
+      ]
+    },
+    {
+      "block": 424,
+      "words": [
+        "itwere,"
+      ]
+    },
+    {
+      "block": 425,
+      "words": [
+        "spentin",
+        "thisfashion",
+        "throught"
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "inthe"
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "venera-"
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "ble"
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "medecine",
+        "medecine,"
+      ]
+    },
+    {
+      "block": 446,
+      "words": [
+        "coveredjhim"
+      ]
+    },
+    {
+      "block": 447,
+      "words": [
+        "missio",
+        "ns"
+      ]
+    },
+    {
+      "block": 449,
+      "words": [
+        "Godfor"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "mu",
+        "til"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "Tionontoguen,"
+      ]
+    },
+    {
+      "block": 462,
+      "words": [
+        "assasinated."
+      ]
+    },
+    {
+      "block": 464,
+      "words": [
+        "Theee"
+      ]
+    },
+    {
+      "block": 466,
+      "words": [
+        "Mokawk"
+      ]
+    },
+    {
+      "block": 467,
+      "words": [
+        "Jeande"
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "ofthe"
+      ]
+    },
+    {
+      "block": 487,
+      "words": [
+        "thatnot"
+      ]
+    },
+    {
+      "block": 488,
+      "words": [
+        "tianity"
+      ]
+    },
+    {
+      "block": 489,
+      "words": [
+        "Avere"
+      ]
+    },
+    {
+      "block": 496,
+      "words": [
+        "Rreve"
+      ]
+    },
+    {
+      "block": 502,
+      "words": [
+        "ofthe",
+        "wdiatis"
+      ]
+    }
+  ],
+  "corrections": 20,
+  "correctionList": [
+    {
+      "ocr": "Noue",
+      "reading": "None"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "Ilis",
+      "reading": "Ills"
+    },
+    {
+      "ocr": "Ilis",
+      "reading": "Ills"
+    },
+    {
+      "ocr": "Noue",
+      "reading": "None"
+    },
+    {
+      "ocr": "Noue",
+      "reading": "None"
+    },
+    {
+      "ocr": "himselt",
+      "reading": "himself"
+    },
+    {
+      "ocr": "Noue",
+      "reading": "None"
+    },
+    {
+      "ocr": "Uuronia",
+      "reading": "Huronia"
+    },
+    {
+      "ocr": "Ilis",
+      "reading": "Ills"
+    },
+    {
+      "ocr": "hlood",
+      "reading": "blood"
+    },
+    {
+      "ocr": "lgnace",
+      "reading": "ignace"
+    },
+    {
+      "ocr": "Deurn",
+      "reading": "Deum"
+    },
+    {
+      "ocr": "Clcv",
+      "reading": "Clev"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "iear",
+      "reading": "lear"
+    },
+    {
+      "ocr": "lroquois",
+      "reading": "iroquois"
+    },
+    {
+      "ocr": "cliap",
+      "reading": "chap"
+    },
+    {
+      "ocr": "Brcbeuf",
+      "reading": "Brebeuf"
+    },
+    {
+      "ocr": "ferocions",
+      "reading": "ferocious"
+    }
+  ],
+  "text": "data/texts/ia-jesuitmartyrsofc0000devi.txt",
+  "sha256": "4af0ed736533341660c6c733f4a31b16947c45fd67d353e95d1f80c9c037477e",
+  "checked": "2026-12-22",
+  "readGate": {
+    "gate": 0.995,
+    "words": 58197,
+    "unknown": 140,
+    "readRate": 0.9976,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7154,
+      "tesseract": 225
+    },
+    "scripts": {
+      "latin": {
+        "words": 58197,
+        "unread": 140,
+        "readRate": 0.9976
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 58163,
+        "unread": 138,
+        "readByList": 0,
+        "readRate": 0.9976
+      },
+      "fr": {
+        "name": "French",
+        "words": 34,
+        "unread": 2,
+        "readByList": 0,
+        "readRate": 0.9412
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      10,
+      272
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-22"
+  }
+}

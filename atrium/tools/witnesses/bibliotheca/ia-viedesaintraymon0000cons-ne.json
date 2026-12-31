@@ -1,0 +1,2453 @@
+{
+ "id": "ia-viedesaintraymon0000cons-ne",
+ "kind": "ocr-transcription",
+ "title": "Vie de Saint Raymond de Pennafort, troisième général de l'Ordre de Saint-Dominique",
+ "author": "J. Constant",
+ "rights": "Public domain in the USA. First published 1888; the scanned printing is of 1888.",
+ "rightsBasis": "pd-date",
+ "volumes": [
+  {
+   "identifier": "viedesaintraymon0000cons",
+   "url": "https://archive.org/details/viedesaintraymon0000cons",
+   "year": 1888,
+   "publisher": "Paris : Gaume",
+   "ocr": "viedesaintraymon0000cons_djvu.xml",
+   "ocrSha256": "09eed2491160f053c58eab6707b66702c45fbfd897c9d18dd1bffcdf7ef9384d",
+   "leaves": [
+    6,
+    85
+   ],
+   "secondOcr": {
+    "engine": "tesseract 5.5.0",
+    "langs": "fra+lat",
+    "scale": 1,
+    "lineChoices": {
+     "tesseract": 173,
+     "archive.org": 2138
+    }
+   }
+  }
+ ],
+ "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 205 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 32 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, fra+lat) was run on the scan's page images and its reading taken for a line only where it read more words (173 of 2311 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps). Where the Internet Archive OCR skipped text, 18 blocks were taken whole from Unlimited-OCR-2's reading of the same page images, adding 343 words (keepOcr2Only). The hosted text is the text of the home-PC build (commit 89ea1fdd, 99.59%, sha256 dd6249cd9cee9e60bbfe495f656edc38f1d2184794051163bd7bd345fa6e6522) plus the page-spot fixes listed in pageSpotFixes: places and headings the Dec 23 pass settled from whole page images, each read by two independent readers who had not seen the OCR and who agreed, and five line-end and page-turn joins made by script and listed with them, 30 single-word fixes (spacing, accents, letters) where Tesseract on the same page read the corrected word and are listed with the readers 'Tesseract agrees', and 29 further line-end splits rejoined by script without supplying any word (listed with leaf null and the readers 'mechanical rejoin of a line-end split, no word supplied'; one of them moves a footnote that had interrupted a sentence to follow its paragraph). This record's readGate was measured on the home-PC text and was not re-measured on the hosted text; the home PC later rescored the previous hosted text (rescoreDec23), and the present text, with 29 more split pieces rejoined, has not been rescored.",
+ "words": 16800,
+ "unknownWords": 69,
+ "readRate": 0.9959,
+ "flaggedBlocks": 47,
+ "flagged": [
+  {
+   "block": 11,
+   "words": [
+    "nr"
+   ]
+  },
+  {
+   "block": 25,
+   "words": [
+    "intellec-du"
+   ]
+  },
+  {
+   "block": 29,
+   "words": [
+    "providen-tielet"
+   ]
+  },
+  {
+   "block": 31,
+   "words": [
+    "rosité",
+    "ceptait",
+    "gieuses."
+   ]
+  },
+  {
+   "block": 32,
+   "words": [
+    "quiatti-rent"
+   ]
+  },
+  {
+   "block": 44,
+   "words": [
+    "nirent",
+    "bolonaise.",
+    "mn."
+   ]
+  },
+  {
+   "block": 47,
+   "words": [
+    "expi-raient"
+   ]
+  },
+  {
+   "block": 48,
+   "words": [
+    "bénédic-ns"
+   ]
+  },
+  {
+   "block": 56,
+   "words": [
+    "nou-d'aller"
+   ]
+  },
+  {
+   "block": 59,
+   "words": [
+    "béné-dictions",
+    "degrâce"
+   ]
+  },
+  {
+   "block": 61,
+   "words": [
+    "rrecueillir"
+   ]
+  },
+  {
+   "block": 62,
+   "words": [
+    "js",
+    "malheu-",
+    "causeexcommuniée",
+    "lap-prochait"
+   ]
+  },
+  {
+   "block": 73,
+   "words": [
+    "dévait-il",
+    "Hilarem",
+    "datorem",
+    "domi-nicaine,issu"
+   ]
+  },
+  {
+   "block": 75,
+   "words": [
+    "quipré-para,",
+    "gouvernalepre-mier."
+   ]
+  },
+  {
+   "block": 77,
+   "words": [
+    "néreuse"
+   ]
+  },
+  {
+   "block": 78,
+   "words": [
+    "commen-",
+    "arro-\""
+   ]
+  },
+  {
+   "block": 83,
+   "words": [
+    "Diégo"
+   ]
+  },
+  {
+   "block": 86,
+   "words": [
+    "mença"
+   ]
+  },
+  {
+   "block": 87,
+   "words": [
+    "pa-eillement"
+   ]
+  },
+  {
+   "block": 88,
+   "words": [
+    "rieure"
+   ]
+  },
+  {
+   "block": 89,
+   "words": [
+    "équi-"
+   ]
+  },
+  {
+   "block": 94,
+   "words": [
+    "siin-signe"
+   ]
+  },
+  {
+   "block": 96,
+   "words": [
+    "conte-naïent"
+   ]
+  },
+  {
+   "block": 98,
+   "words": [
+    "wolu-me,"
+   ]
+  },
+  {
+   "block": 105,
+   "words": [
+    "désignè-="
+   ]
+  },
+  {
+   "block": 116,
+   "words": [
+    "Fran-çais",
+    "Raymondne"
+   ]
+  },
+  {
+   "block": 118,
+   "words": [
+    "dissipantes"
+   ]
+  },
+  {
+   "block": 120,
+   "words": [
+    "espoirde"
+   ]
+  },
+  {
+   "block": 124,
+   "words": [
+    "Funiculus",
+    "rumpi-tur."
+   ]
+  },
+  {
+   "block": 125,
+   "words": [
+    "assu-"
+   ]
+  },
+  {
+   "block": 126,
+   "words": [
+    "prin-cipes"
+   ]
+  },
+  {
+   "block": 128,
+   "words": [
+    "prète"
+   ]
+  },
+  {
+   "block": 130,
+   "words": [
+    "_vironne.",
+    "infli-."
+   ]
+  },
+  {
+   "block": 134,
+   "words": [
+    "d’hé-roisme"
+   ]
+  },
+  {
+   "block": 137,
+   "words": [
+    "tamé",
+    "Monçon"
+   ]
+  },
+  {
+   "block": 138,
+   "words": [
+    "atten-k"
+   ]
+  },
+  {
+   "block": 141,
+   "words": [
+    "L'OUs",
+    "dessté-moignages"
+   ]
+  },
+  {
+   "block": 144,
+   "words": [
+    "Cantabre"
+   ]
+  },
+  {
+   "block": 148,
+   "words": [
+    "achevêque"
+   ]
+  },
+  {
+   "block": 150,
+   "words": [
+    "chré-:"
+   ]
+  },
+  {
+   "block": 153,
+   "words": [
+    "Ximénès."
+   ]
+  },
+  {
+   "block": 157,
+   "words": [
+    "par-tageajent",
+    "étran-.",
+    "pälir."
+   ]
+  },
+  {
+   "block": 162,
+   "words": [
+    "eneffet,",
+    "d’es-quisser"
+   ]
+  },
+  {
+   "block": 163,
+   "words": [
+    "goùt"
+   ]
+  },
+  {
+   "block": 168,
+   "words": [
+    "vintenta-cher"
+   ]
+  },
+  {
+   "block": 172,
+   "words": [
+    "s'ar-rèter,"
+   ]
+  },
+  {
+   "block": 174,
+   "words": [
+    "Phumble",
+    "l'Éipiphanie,"
+   ]
+  }
+ ],
+ "corrections": 4,
+ "correctionList": [
+  {
+   "ocr": "Jemiui",
+   "reading": "Jemini"
+  },
+  {
+   "ocr": "quait",
+   "reading": "quat"
+  },
+  {
+   "ocr": "lement",
+   "reading": "lenient"
+  },
+  {
+   "ocr": "j",
+   "reading": ";"
+  }
+ ],
+ "text": "data/texts/ia-viedesaintraymon0000cons-ne.txt",
+ "sha256": "eb0717f36788afdf14f3a4c75447e4119aae64002340aaf72128b8e3accde3aa",
+ "checked": "2026-12-23",
+ "handFixes": [
+  {
+   "leaf": 6,
+   "page": null,
+   "ocr": "Troisième général de l'Ordre de Naint-Dominique",
+   "reading": "Troisième général de l'Ordre de Saint-Dominique"
+  },
+  {
+   "leaf": 6,
+   "page": null,
+   "ocr": "des Frères Précheurs",
+   "reading": "des Frères Prêcheurs"
+  },
+  {
+   "leaf": 9,
+   "page": null,
+   "ocr": "Ajoutez que beaucoup de lecteurs s'arrans",
+   "reading": "Ajoutez que beaucoup de lecteurs s'arran-"
+  },
+  {
+   "leaf": 9,
+   "page": null,
+   "ocr": "l'atteindre, les circuits d’un voyage scientifi",
+   "reading": "l'atteindre, les circuits d'un voyage scientifi-"
+  },
+  {
+   "leaf": 12,
+   "page": null,
+   "ocr": "comme son ainé, aux plus hautes destinées de",
+   "reading": "comme son aîné, aux plus hautes destinées de"
+  },
+  {
+   "leaf": 13,
+   "page": null,
+   "ocr": "d’un de ses comtes avec la famille royale d'Avas",
+   "reading": "d'un de ses comtes avec la famille royale d'Ara-"
+  },
+  {
+   "leaf": 13,
+   "page": null,
+   "ocr": "L'Espagne mahométane fut, en eflet, pen",
+   "reading": "L'Espagne mahométane fut, en effet, pen-"
+  },
+  {
+   "leaf": 13,
+   "page": null,
+   "ocr": "civilisation, et de la plus haute culture intellec=",
+   "reading": "civilisation, et de la plus haute culture intellec-"
+  },
+  {
+   "leaf": 13,
+   "page": null,
+   "ocr": "Romains et les derniers abandonnés à l'inva=",
+   "reading": "Romains et les derniers abandonnés à l'inva-"
+  },
+  {
+   "leaf": 13,
+   "page": null,
+   "ocr": "sion, y recueilirent, à son profit, tous les",
+   "reading": "sion, y recueillirent, à son profit, tous les"
+  },
+  {
+   "leaf": 14,
+   "page": null,
+   "ocr": "au-dessus de l’envie, attirait et enchaïinait, au-",
+   "reading": "au-dessus de l'envie, attirait et enchaînait, au-"
+  },
+  {
+   "leaf": 15,
+   "page": null,
+   "ocr": "rosité naturelle d’une belle âme s'allie aux ins",
+   "reading": "rosité naturelle d'une belle âme s'allie aux ins-"
+  },
+  {
+   "leaf": 15,
+   "page": null,
+   "ocr": "ceplait pour prix de ses leçons que l'amitié, et.",
+   "reading": "ceptait pour prix de ses leçons que l'amitié, et"
+  },
+  {
+   "leaf": 15,
+   "page": null,
+   "ocr": "tout au plus, avec elle, les applaudissementsde",
+   "reading": "tout au plus, avec elle, les applaudissements de"
+  },
+  {
+   "leaf": 15,
+   "page": null,
+   "ocr": "privilège lui était dû. C'est lui qui brille le plus sur laMliste",
+   "reading": "privilège lui était dû. C'est lui qui brille le plus sur la liste"
+  },
+  {
+   "leaf": 15,
+   "page": null,
+   "ocr": "religieuses. Le début génereux de ces hommes, la carrière toute",
+   "reading": "gieuses. Le début généreux de ces hommes, la carrière toute"
+  },
+  {
+   "leaf": 15,
+   "page": null,
+   "ocr": "nouvelle qu’ils embrassaient, les posaient en quelquesorte en",
+   "reading": "nouvelle qu'ils embrassaient, les posaient en quelque sorte en"
+  },
+  {
+   "leaf": 15,
+   "page": null,
+   "ocr": "descendent avec une puissance immense. Ils étaientsoumis",
+   "reading": "descendent avec une puissance immense. Ils étaient soumis"
+  },
+  {
+   "leaf": 15,
+   "page": null,
+   "ocr": "à la loi qui régil les fleuves:-ceux qui arrosent Je plus de",
+   "reading": "à la loi qui régit les fleuves: ceux qui arrosent le plus de"
+  },
+  {
+   "leaf": 16,
+   "page": null,
+   "ocr": "extrème pour tous ceux qui l’approchaient, et",
+   "reading": "extrême pour tous ceux qui l'approchaient, et"
+  },
+  {
+   "leaf": 19,
+   "page": null,
+   "ocr": "x siècle. Il avait alors vingt-cinq ans etMil",
+   "reading": "xiiie siècle. Il avait alors vingt-cinq ans et il"
+  },
+  {
+   "leaf": 19,
+   "page": null,
+   "ocr": "de ces déclins passagers. Elle était à cette épo=",
+   "reading": "de ces déclins passagers. Elle était à cette épo-"
+  },
+  {
+   "leaf": 19,
+   "page": null,
+   "ocr": "dit pas ce que lui coüta ce mensonge; mais ce",
+   "reading": "dit pas ce que lui coûta ce mensonge; mais ce"
+  },
+  {
+   "leaf": 20,
+   "page": null,
+   "ocr": "is irent des textes, et ils eurent, entre ces mains",
+   "reading": "nirent des textes, et ils eurent, entre ces mains"
+  },
+  {
+   "leaf": 20,
+   "page": null,
+   "ocr": "versité bolonaise. Maîtres et élèves y recurent",
+   "reading": "versité bolonaise. Maîtres et élèves y reçurent"
+  },
+  {
+   "leaf": 20,
+   "page": null,
+   "ocr": "En ee de temps Bologne vit ce que Barcelone",
+   "reading": "En peu de temps Bologne vit ce que Barcelone"
+  },
+  {
+   "leaf": 20,
+   "page": null,
+   "ocr": "deur jusque-là sans exemple, aux leçons du",
+   "reading": "ardeur jusque-là sans exemple, aux leçons du"
+  },
+  {
+   "leaf": 20,
+   "page": null,
+   "ocr": "Eos ladimiration avec le savoir et n'y",
+   "reading": "rapportait l'admiration avec le savoir et n'y"
+  },
+  {
+   "leaf": 21,
+   "page": null,
+   "ocr": "entoura de son amour un talent à la fois si éelaz",
+   "reading": "entoura de son amour un talent à la fois si écla-"
+  },
+  {
+   "leaf": 21,
+   "page": null,
+   "ocr": "patrie. Pour prévenir ce malheur, le conseiïlde",
+   "reading": "patrie. Pour prévenir ce malheur, le conseil de"
+  },
+  {
+   "leaf": 21,
+   "page": null,
+   "ocr": "Parmi ces derniers, les préférés de sa bienfai=",
+   "reading": "Parmi ces derniers, les préférés de sa bienfai-"
+  },
+  {
+   "leaf": 21,
+   "page": null,
+   "ocr": "à reprendre les talents que leur a départisdla",
+   "reading": "à reprendre les talents que leur a départis la"
+  },
+  {
+   "leaf": 22,
+   "page": null,
+   "ocr": "“E seni impqsa. Nous verrons quels fruits l’Église",
+   "reading": "s'en imposa. Nous verrons quels fruits l'Église"
+  },
+  {
+   "leaf": 22,
+   "page": null,
+   "ocr": "irera de cette faute de la jeunesse de notre 1",
+   "reading": "tirera de cette faute de la jeunesse de notre"
+  },
+  {
+   "leaf": 22,
+   "page": null,
+   "ocr": "ir le retour pour des affections ue 4",
+   "reading": "vouloir le retour pour des affections qu'on"
+  },
+  {
+   "leaf": 22,
+   "page": null,
+   "ocr": "uloir l': amour sans vouloir l'estime, iC ESI",
+   "reading": "vouloir l'amour sans vouloir l'estime, compagne"
+  },
+  {
+   "leaf": 23,
+   "page": null,
+   "ocr": "d'auditeurs: et d’applaudissements, Francoïs",
+   "reading": "d'auditeurs et d'applaudissements, François"
+  },
+  {
+   "leaf": 23,
+   "page": null,
+   "ocr": "monde. Les applaudissements du dehors expi=",
+   "reading": "monde. Les applaudissements du dehors expi-"
+  },
+  {
+   "leaf": 25,
+   "page": null,
+   "ocr": "bonheur d’y voir Hyacinthe et Ceslas, autressers",
+   "reading": "bonheur d'y voir Hyacinthe et Ceslas, autres ser-"
+  },
+  {
+   "leaf": 25,
+   "page": null,
+   "ocr": "viteurs si nobles et si généreux qu'envoyait Ma",
+   "reading": "viteurs si nobles et si généreux qu'envoyait la"
+  },
+  {
+   "leaf": 25,
+   "page": null,
+   "ocr": "vingt ans. Et comment eùût-il omis de s’en sous",
+   "reading": "vingt ans. Et comment eût-il omis de s'en sou-"
+  },
+  {
+   "leaf": 26,
+   "page": null,
+   "ocr": "de chement fondées; il fallait les soutenir avant de",
+   "reading": "chement fondées; il fallait les soutenir avant de"
+  },
+  {
+   "leaf": 26,
+   "page": null,
+   "ocr": "Hé hèrent.",
+   "reading": "triomphèrent."
+  },
+  {
+   "leaf": 26,
+   "page": null,
+   "ocr": "| er autant de cœurs dévoiés que la",
+   "reading": "abandonner autant de cœurs dévoués que la"
+  },
+  {
+   "leaf": 27,
+   "page": null,
+   "ocr": "d’hospitalité et d’'hommages, Barcelone n'avaits",
+   "reading": "d'hospitalité et d'hommages, Barcelone n'avait-"
+  },
+  {
+   "leaf": 27,
+   "page": null,
+   "ocr": "conservait-elle pas, malgré son propre oubliet",
+   "reading": "conservait-elle pas, malgré son propre oubli et"
+  },
+  {
+   "leaf": 27,
+   "page": null,
+   "ocr": "sa longue absence? Enfin n’avait-elle pas àvsa",
+   "reading": "sa longue absence? Enfin n'avait-elle pas à sa"
+  },
+  {
+   "leaf": 27,
+   "page": null,
+   "ocr": "pas sûr qu'elles l’eussent déterminé. Parmiceux",
+   "reading": "pas sûr qu'elles l'eussent déterminé. Parmi ceux"
+  },
+  {
+   "leaf": 27,
+   "page": null,
+   "ocr": "d’hommages apportés de si loin à ses pieds, l'aïda",
+   "reading": "d'hommages apportés de si loin à ses pieds, l'aida"
+  },
+  {
+   "leaf": 27,
+   "page": null,
+   "ocr": "ne regardàt son moindre signal. comme ‘une",
+   "reading": "ne regardât son moindre signal comme une"
+  },
+  {
+   "leaf": 27,
+   "page": null,
+   "ocr": "L'évèque partit donc de Bologne, et quelques",
+   "reading": "L'évêque partit donc de Bologne, et quelques"
+  },
+  {
+   "leaf": 30,
+   "page": null,
+   "ocr": "jentôt prévôt du chapitre de sa cathédrale.",
+   "reading": "bientôt prévôt du chapitre de sa cathédrale."
+  },
+  {
+   "leaf": 30,
+   "page": null,
+   "ocr": "mmée. n ne songea plus qu \"à ion ser",
+   "reading": "renommée. Il ne songea plus qu'à bien remplir"
+  },
+  {
+   "leaf": 30,
+   "page": null,
+   "ocr": "duité et du zèle à ceux dont l’évêque lui",
+   "reading": "l'assiduité et du zèle à ceux dont l'évêque lui"
+  },
+  {
+   "leaf": 31,
+   "page": null,
+   "ocr": "sublime mystère de la maternité divine n'obte=",
+   "reading": "sublime mystère de la maternité divine n'obte-"
+  },
+  {
+   "leaf": 33,
+   "page": null,
+   "ocr": "pas manqué d'aller visiter souvent les compa=",
+   "reading": "pas manqué d'aller visiter souvent les compa-"
+  },
+  {
+   "leaf": 33,
+   "page": null,
+   "ocr": "avec une force qui l’étonnait, et il lui fallaitsse",
+   "reading": "avec une force qui l'étonnait, et il lui fallait se"
+  },
+  {
+   "leaf": 33,
+   "page": null,
+   "ocr": "ses, et des espérances dont personne alors nleüt",
+   "reading": "ses, et des espérances dont personne alors n'eût"
+  },
+  {
+   "leaf": 34,
+   "page": null,
+   "ocr": "ecueillir les fruits immédiats. Marie ne tarda",
+   "reading": "recueillir les fruits immédiats. Marie ne tarda"
+  },
+  {
+   "leaf": 34,
+   "page": null,
+   "ocr": "évait passer sur bien des têtes et quile consti- :",
+   "reading": "devait passer sur bien des têtes et qui le consti-"
+  },
+  {
+   "leaf": 35,
+   "page": null,
+   "ocr": "d’Innocent pour l’Aragon etson jeune prince-Or,",
+   "reading": "d'Innocent pour l'Aragon et son jeune prince. Or,"
+  },
+  {
+   "leaf": 35,
+   "page": null,
+   "ocr": "lances de son évéque, son principal dessein était",
+   "reading": "tances de son évêque, son principal dessein était"
+  },
+  {
+   "leaf": 35,
+   "page": null,
+   "ocr": "ses répugnances, malgré des dégoüts chaque",
+   "reading": "ses répugnances, malgré des dégoûts chaque"
+  },
+  {
+   "leaf": 37,
+   "page": null,
+   "ocr": "chaines; bien des fois, son cœur avait saignéà",
+   "reading": "chaînes; bien des fois, son cœur avait saigné à"
+  },
+  {
+   "leaf": 38,
+   "page": null,
+   "ocr": "ennemis, il eùt beaucoup mieux aimé user du",
+   "reading": "ennemis, il eût beaucoup mieux aimé user du"
+  },
+  {
+   "leaf": 38,
+   "page": null,
+   "ocr": "fisent pas, parmalheur, à faire évanouir les diffi-",
+   "reading": "fisent pas, par malheur, à faire évanouir les diffi-"
+  },
+  {
+   "leaf": 39,
+   "page": null,
+   "ocr": "attendait donc sa réalisation; rien encorenela",
+   "reading": "attendait donc sa réalisation; rien encore ne la"
+  },
+  {
+   "leaf": 39,
+   "page": null,
+   "ocr": "dirent de sa bouche ce qu'ils croyaient venirdlui",
+   "reading": "dirent de sa bouche ce qu'ils croyaient venir lui"
+  },
+  {
+   "leaf": 40,
+   "page": null,
+   "ocr": "4 Nolasque reçut, des mains de notre saint, les",
+   "reading": "Nolasque reçut, des mains de notre saint, les"
+  },
+  {
+   "leaf": 40,
+   "page": null,
+   "ocr": "_ dévait-il faire? Donner tout, se donner lui-",
+   "reading": "devait-il faire? Donner tout, se donner lui-"
+  },
+  {
+   "leaf": 40,
+   "page": null,
+   "ocr": "_ Hilarem datorem diligit Deus. Le roi d'Aragon",
+   "reading": "Hilarem datorem diligit Deus. Le roi d'Aragon"
+  },
+  {
+   "leaf": 41,
+   "page": null,
+   "ocr": "para, qui cultiva, qui faconna, par sa conduite",
+   "reading": "para, qui cultiva, qui façonna, par sa conduite"
+  },
+  {
+   "leaf": 41,
+   "page": null,
+   "ocr": "céder à HORS IIT. Il pritle nom de se",
+   "reading": "céder à Honorius III. Il prit le nom de Gré-"
+  },
+  {
+   "leaf": 41,
+   "page": null,
+   "ocr": "plus qu'ailleurs, il rencontrait des espéranceset",
+   "reading": "plus qu'ailleurs, il rencontrait des espérances et"
+  },
+  {
+   "leaf": 41,
+   "page": null,
+   "ocr": "néreuseson oncle Innocent IL. Il y avait à peine",
+   "reading": "néreuse son oncle Innocent III. Il y avait à peine"
+  },
+  {
+   "leaf": 41,
+   "page": null,
+   "ocr": "goire l’espéra, et il ne fut pas longtemps sansde",
+   "reading": "goire l'espéra, et il ne fut pas longtemps sans le"
+  },
+  {
+   "leaf": 41,
+   "page": null,
+   "ocr": "Il régnait depuis deux ans, et il ne faisaittque",
+   "reading": "Il régnait depuis deux ans, et il ne faisait que"
+  },
+  {
+   "leaf": 42,
+   "page": null,
+   "ocr": "| ond fut dans toutes les bouches. Jean",
+   "reading": "Raymond fut dans toutes les bouches. Jean"
+  },
+  {
+   "leaf": 42,
+   "page": null,
+   "ocr": "de V'islamisme ou les irruptions plus récentes",
+   "reading": "de l'islamisme ou les irruptions plus récentes"
+  },
+  {
+   "leaf": 42,
+   "page": null,
+   "ocr": "pour les pays où elle était préchée et où son",
+   "reading": "pour les pays où elle était prêchée et où son"
+  },
+  {
+   "leaf": 43,
+   "page": null,
+   "ocr": "corde du Père des fidèles l’avait confiée. Ondla",
+   "reading": "corde du Père des fidèles l'avait confiée. On la"
+  },
+  {
+   "leaf": 43,
+   "page": null,
+   "ocr": "deux foyers de corruption et d’erreur : linfh=",
+   "reading": "deux foyers de corruption et d'erreur: l'infi-"
+  },
+  {
+   "leaf": 43,
+   "page": null,
+   "ocr": "et l'hérisie. On eût dit une suprême",
+   "reading": "délité et l'hérésie. On eût dit une suprême"
+  },
+  {
+   "leaf": 43,
+   "page": null,
+   "ocr": "ses frontières, l’envahissaient sourdementet",
+   "reading": "ses frontières, l'envahissaient sourdement et"
+  },
+  {
+   "leaf": 44,
+   "page": null,
+   "ocr": "_ prècheur qui n'y füt initié. Don Diégo en avait",
+   "reading": "prêcheur qui n'y fût initié. Don Diégo en avait"
+  },
+  {
+   "leaf": 44,
+   "page": null,
+   "ocr": "instruit le Ci les lépats du Languedoc.",
+   "reading": "instruit le premier les légats du Languedoc."
+  },
+  {
+   "leaf": 44,
+   "page": null,
+   "ocr": "trefois par l’évèque au découragement des",
+   "reading": "autrefois par l'évêque au découragement des"
+  },
+  {
+   "leaf": 44,
+   "page": null,
+   "ocr": "emiers ennemis de l’hérésie.",
+   "reading": "premiers ennemis de l'hérésie."
+  },
+  {
+   "leaf": 44,
+   "page": null,
+   "ocr": "ver, et l'éloquénce muette de ses vertus les ren-",
+   "reading": "ver, et l'éloquence muette de ses vertus les ren-"
+  },
+  {
+   "leaf": 45,
+   "page": null,
+   "ocr": "goire IX comme le principal auteur dé tout",
+   "reading": "goire IX comme le principal auteur de tout"
+  },
+  {
+   "leaf": 45,
+   "page": null,
+   "ocr": "menca d'en éprouver les résistances; et ces",
+   "reading": "mença d'en éprouver les résistances; et ces"
+  },
+  {
+   "leaf": 46,
+   "page": null,
+   "ocr": "amitié. À peine, en eflet, était-il de retour à",
+   "reading": "amitié. A peine, en effet, était-il de retour à"
+  },
+  {
+   "leaf": 46,
+   "page": null,
+   "ocr": "Jègue. Il dit tout ce qu'il n'avait cessé d’admi-",
+   "reading": "lègue. Il dit tout ce qu'il n'avait cessé d'admi-"
+  },
+  {
+   "leaf": 46,
+   "page": null,
+   "ocr": "1 ques. Combien un tel hétune ne serait-il pas",
+   "reading": "ques. Combien un tel homme ne serait-il pas"
+  },
+  {
+   "leaf": 46,
+   "page": null,
+   "ocr": "connu à Grégoire IX. Comment l’eüt-il ignoré ?",
+   "reading": "connu à Grégoire IX. Comment l'eût-il ignoré?"
+  },
+  {
+   "leaf": 47,
+   "page": null,
+   "ocr": "des dignités qu'elle fuyait. Il craignaït d'autant",
+   "reading": "des dignités qu'elle fuyait. Il craignait d'autant"
+  },
+  {
+   "leaf": 47,
+   "page": null,
+   "ocr": "rieure à tout ce qu'il pourrait lui offrir. Ray=",
+   "reading": "rieure à tout ce qu'il pourrait lui offrir. Ray-"
+  },
+  {
+   "leaf": 47,
+   "page": null,
+   "ocr": "mond reçut bientôt un bref qui le mandaïtà",
+   "reading": "mond reçut bientôt un bref qui le mandait à"
+  },
+  {
+   "leaf": 47,
+   "page": null,
+   "ocr": "jouit. Il lut, dans cette extrème bienveillance,",
+   "reading": "jouit. Il lut, dans cette extrême bienveillance,"
+  },
+  {
+   "leaf": 47,
+   "page": null,
+   "ocr": "truire tout ce qui pouvait lui rester de doute Sur",
+   "reading": "truire tout ce qui pouvait lui rester de doute sur"
+  },
+  {
+   "leaf": 47,
+   "page": null,
+   "ocr": "pelain du pape et grand pénitencier de lÉglise",
+   "reading": "pelain du pape et grand pénitencier de l'Église"
+  },
+  {
+   "leaf": 48,
+   "page": null,
+   "ocr": "alait à la charge actuelle d’auditeur de causes",
+   "reading": "valait à la charge actuelle d'auditeur de causes"
+  },
+  {
+   "leaf": 48,
+   "page": null,
+   "ocr": "- du Sacré-Paiais. Mais un honneur plus grand",
+   "reading": "du Sacré-Palais. Mais un honneur plus grand"
+  },
+  {
+   "leaf": 48,
+   "page": null,
+   "ocr": "_ goire le choisit pour son confesseur.",
+   "reading": "goire le choisit pour son confesseur."
+  },
+  {
+   "leaf": 48,
+   "page": null,
+   "ocr": "centre fécond d'action vaste et puissanté que ce",
+   "reading": "centre fécond d'action vaste et puissante que ce"
+  },
+  {
+   "leaf": 48,
+   "page": null,
+   "ocr": "_ versel du monde, ne dispose-t-il pas du plus puis-",
+   "reading": "versel du monde, ne dispose-t-il pas du plus puis-"
+  },
+  {
+   "leaf": 49,
+   "page": null,
+   "ocr": "pourtant, jusqu’à ce jour, la Providence nélui",
+   "reading": "pourtant, jusqu'à ce jour, la Providence ne lui"
+  },
+  {
+   "leaf": 49,
+   "page": null,
+   "ocr": "face. C’est le lingot que leurs veines recèlentet",
+   "reading": "face. C'est le lingot que leurs veines recèlent et"
+  },
+  {
+   "leaf": 50,
+   "page": null,
+   "ocr": "_ naïent les canons des derniers conciles et les",
+   "reading": "naient les canons des derniers conciles et les"
+  },
+  {
+   "leaf": 51,
+   "page": null,
+   "ocr": "parfaite. Les décrélales n'y sont pas rapport",
+   "reading": "parfaite. Les décrétales n'y sont pas rapportées"
+  },
+  {
+   "leaf": 52,
+   "page": null,
+   "ocr": "conservé une admiration aussi-üdele. Peut-étre",
+   "reading": "conservé une admiration aussi?idèle. Peut-être"
+  },
+  {
+   "leaf": 53,
+   "page": null,
+   "ocr": "Grégoire IX était nonagénaire. Il craïgnait",
+   "reading": "Grégoire IX était nonagénaire. Il craignait"
+  },
+  {
+   "leaf": 54,
+   "page": null,
+   "ocr": "celle que les àmes nobles craignent le plus d’em-",
+   "reading": "celle que les âmes nobles craignent le plus d'em-"
+  },
+  {
+   "leaf": 54,
+   "page": null,
+   "ocr": "faveur qui püt passer, sinon à ses yeux, au",
+   "reading": "faveur qui pût passer, sinon à ses yeux, au"
+  },
+  {
+   "leaf": 55,
+   "page": null,
+   "ocr": "qu'il les avait rèvés la solitude et l’oubli, au",
+   "reading": "qu'il les avait rêvés la solitude et l'oubli, au"
+  },
+  {
+   "leaf": 55,
+   "page": null,
+   "ocr": "lui permirent bientôt d’entremèler à ses orai=",
+   "reading": "lui permirent bientôt d'entremêler à ses orai-"
+  },
+  {
+   "leaf": 56,
+   "page": null,
+   "ocr": "Side le NR Deere de placer ce nouveau",
+   "reading": "de le satisfaire, heureux de placer ce nouveau"
+  },
+  {
+   "leaf": 56,
+   "page": null,
+   "ocr": "4 humilité le Ein le plus sensible qui la püt k",
+   "reading": "humilité le coup le plus sensible qui la pût"
+  },
+  {
+   "leaf": 58,
+   "page": null,
+   "ocr": "’ Justum deduxit per vias rectas et osten-",
+   "reading": "Justum deduxit per vias rectas et osten-"
+  },
+  {
+   "leaf": 58,
+   "page": null,
+   "ocr": "D iernement général de l'Ordre : on s’occupa",
+   "reading": "gouvernement général de l'Ordre: on s'occupa"
+  },
+  {
+   "leaf": 58,
+   "page": null,
+   "ocr": "_ verent partagées, en nombre égal, entre Albert",
+   "reading": "vèrent partagées, en nombre égal, entre Albert"
+  },
+  {
+   "leaf": 58,
+   "page": null,
+   "ocr": "__ çais le second. Ce partage suspendit plusieurs",
+   "reading": "çais le second. Ce partage suspendit plusieurs"
+  },
+  {
+   "leaf": 58,
+   "page": null,
+   "ocr": "_ semblée. Pour en sortir, les frères allèrent prier",
+   "reading": "semblée. Pour en sortir, les frères allèrent prier"
+  },
+  {
+   "leaf": 59,
+   "page": null,
+   "ocr": "elle était d’un beau marbre blanc, marquée çàet",
+   "reading": "elle était d'un beau marbre blanc, marquée çà et"
+  },
+  {
+   "leaf": 60,
+   "page": null,
+   "ocr": "se défièrentpas assez des ruses de son humilité.",
+   "reading": "se défièrent pas assez des ruses de son humilité."
+  },
+  {
+   "leaf": 60,
+   "page": null,
+   "ocr": "aussiinhabiles, les suprèmes intérêts de l'Ordre.",
+   "reading": "aussi inhabiles, les suprêmes intérêts de l'Ordre."
+  },
+  {
+   "leaf": 60,
+   "page": null,
+   "ocr": "_ pirait sut donner tant de persuasion à sa parole",
+   "reading": "pirait sut donner tant de persuasion à sa parole"
+  },
+  {
+   "leaf": 61,
+   "page": null,
+   "ocr": "acceptée. La chose ne fut pas plus tót fa",
+   "reading": "acceptée. La chose ne fut pas plus tôt faite qu'on"
+  },
+  {
+   "leaf": 61,
+   "page": null,
+   "ocr": "s'en repentit. On cassa les définitew",
+   "reading": "s'en repentit. On cassa les définiteurs qui"
+  },
+  {
+   "leaf": 61,
+   "page": null,
+   "ocr": "et l'élection d’un successeur vint lui en garan",
+   "reading": "et l'élection d'un successeur vint lui en garantir"
+  },
+  {
+   "leaf": 61,
+   "page": null,
+   "ocr": "ralat n'avait duré que deux ans. Mais un",
+   "reading": "ralat n'avait duré que deux ans. Mais un zèle"
+  },
+  {
+   "leaf": 61,
+   "page": null,
+   "ocr": "relevé la discipline partout où elle se relàächaïit,",
+   "reading": "relevé la discipline partout où elle se relâchait,"
+  },
+  {
+   "leaf": 61,
+   "page": null,
+   "ocr": "cherchassent, à travers l'ombre du € cloîtr",
+   "reading": "cherchassent, à travers l'ombre du cloître, le"
+  },
+  {
+   "leaf": 61,
+   "page": null,
+   "ocr": "Fe NE onéreuses et ee",
+   "reading": "commissions onéreuses et dissipantes qui les"
+  },
+  {
+   "leaf": 62,
+   "page": null,
+   "ocr": "_ glise d'Espagne, et s'y voir investi jusqu'à sa",
+   "reading": "glise d'Espagne, et s'y voir investi jusqu'à sa"
+  },
+  {
+   "leaf": 62,
+   "page": null,
+   "ocr": "L Cependant le saint hômme venait d’être dé-",
+   "reading": "Cependant le saint homme venait d'être dé-"
+  },
+  {
+   "leaf": 63,
+   "page": null,
+   "ocr": "quait la paternité. Tout Frère-Prècheur regar-",
+   "reading": "quait la paternité. Tout Frère-Prêcheur regar-"
+  },
+  {
+   "leaf": 63,
+   "page": null,
+   "ocr": "difficilement. Funiculus triplex difficile rumpe",
+   "reading": "difficilement. Funiculus triplex difficile rumpi-"
+  },
+  {
+   "leaf": 63,
+   "page": null,
+   "ocr": "vait pas oublié Pierre Nolasque et sa jeune fa",
+   "reading": "vait pas oublié Pierre Nolasque et sa jeune fa-"
+  },
+  {
+   "leaf": 63,
+   "page": null,
+   "ocr": "confirma le nouvel Ordre. Quand il se vitrendu",
+   "reading": "confirma le nouvel Ordre. Quand il se vit rendu"
+  },
+  {
+   "leaf": 63,
+   "page": null,
+   "ocr": "à sa patrie, avec une vieillesse qui lui en assus",
+   "reading": "à sa patrie, avec une vieillesse qui lui en assu-"
+  },
+  {
+   "leaf": 64,
+   "page": null,
+   "ocr": "_ vre de leur commune sollicitude. Tous deux",
+   "reading": "vre de leur commune sollicitude. Tous deux"
+  },
+  {
+   "leaf": 64,
+   "page": null,
+   "ocr": "_ gues. Ce fut probablement pendant l’une d'elles",
+   "reading": "gues. Ce fut probablement pendant l'une d'elles"
+  },
+  {
+   "leaf": 64,
+   "page": null,
+   "ocr": "#4 rable Frère Pierre Nolasque.",
+   "reading": "rable Frère Pierre Nolasque."
+  },
+  {
+   "leaf": 64,
+   "page": null,
+   "ocr": "_ «Que le Seigneur tout-puissant prète l'oreille",
+   "reading": "«Que le Seigneur tout-puissant prête l'oreille"
+  },
+  {
+   "leaf": 65,
+   "page": null,
+   "ocr": "qui vous est confié; que vous ne vous lassiezpas",
+   "reading": "qui vous est confié; que vous ne vous lassiez pas"
+  },
+  {
+   "leaf": 65,
+   "page": null,
+   "ocr": "mérite reconnu ne restàt pas plus longtemps",
+   "reading": "mérite reconnu ne restât pas plus longtemps"
+  },
+  {
+   "leaf": 65,
+   "page": null,
+   "ocr": "prie, très cher Père, et n’attribuez rien dece",
+   "reading": "prie, très cher Père, et n'attribuez rien de ce"
+  },
+  {
+   "leaf": 66,
+   "page": null,
+   "ocr": "le trop haut emploi auquelon m'avait élevé, etc. »",
+   "reading": "le trop haut emploi auquel on m'avait élevé, etc.»"
+  },
+  {
+   "leaf": 66,
+   "page": null,
+   "ocr": "témoigné ses supérieurs, il était prèt à cesser",
+   "reading": "témoigné ses supérieurs, il était prêt à cesser"
+  },
+  {
+   "leaf": 67,
+   "page": null,
+   "ocr": "venaient réchauffer leur piété aux ardears de",
+   "reading": "venaient réchauffer leur piété aux ardeurs de"
+  },
+  {
+   "leaf": 68,
+   "page": null,
+   "ocr": "éminemment chaste qui püt mériter à ses Frères",
+   "reading": "éminemment chaste qui pût mériter à ses Frères"
+  },
+  {
+   "leaf": 68,
+   "page": null,
+   "ocr": "3 jeünes et toutes les abstinences de sa regle. Or,",
+   "reading": "jeûnes et toutes les abstinences de sa règle. Or,"
+  },
+  {
+   "leaf": 69,
+   "page": null,
+   "ocr": "attendait son retour pour faire la plus magnifi=",
+   "reading": "attendait son retour pour faire la plus magnifi-"
+  },
+  {
+   "leaf": 69,
+   "page": null,
+   "ocr": "que de ses conquêtes et mériter ce surnom glo=",
+   "reading": "que de ses conquêtes et mériter ce surnom glo-"
+  },
+  {
+   "leaf": 69,
+   "page": null,
+   "ocr": "tamé déjà dans plus d’une expédition. Mais il",
+   "reading": "tamé déjà dans plus d'une expédition. Mais"
+  },
+  {
+   "leaf": 70,
+   "page": null,
+   "ocr": "_ rassemblés, l’un à Monçon et l’autre à Tarra-",
+   "reading": "rassemblés, l'un à Monçon et l'autre à Tarra-"
+  },
+  {
+   "leaf": 71,
+   "page": null,
+   "ocr": "sur l’infidélité, des provinces qui lui avaïent",
+   "reading": "sur l'infidélité, des provinces qui lui avaient"
+  },
+  {
+   "leaf": 71,
+   "page": null,
+   "ocr": "il lui faHait, pour avancer, arracher, devant elle”",
+   "reading": "il lui fallait, pour avancer, arracher, devant elle,"
+  },
+  {
+   "leaf": 71,
+   "page": null,
+   "ocr": "que le Cantabre visité par saint Jacques. Il fals",
+   "reading": "que le Cantabre visité par saint Jacques. Il fal-"
+  },
+  {
+   "leaf": 73,
+   "page": null,
+   "ocr": "suite achevèque de Tolède (1).",
+   "reading": "suite achevêque de Tolède (1)."
+  },
+  {
+   "leaf": 73,
+   "page": null,
+   "ocr": "versions qui s’opérèrent alors. Raymond yeut",
+   "reading": "versions qui s'opérèrent alors. Raymond y eut"
+  },
+  {
+   "leaf": 74,
+   "page": null,
+   "ocr": "purunoraate ans apres sa mort, le concile de",
+   "reading": "Quarante ans après sa mort, le concile de"
+  },
+  {
+   "leaf": 74,
+   "page": null,
+   "ocr": "_ nellement les heureux fruits. Afin de lui donner",
+   "reading": "nellement les heureux fruits. Afin de lui donner"
+  },
+  {
+   "leaf": 75,
+   "page": null,
+   "ocr": "fois qu’à mesure qu'elle a grandi, le nomMde",
+   "reading": "fois qu'à mesure qu'elle a grandi, le nom de"
+  },
+  {
+   "leaf": 75,
+   "page": null,
+   "ocr": "Ximénès. Il employa sa haute influence à encourager",
+   "reading": "Ximénès. Il employa sa haute influence à encou-"
+  },
+  {
+   "leaf": 75,
+   "page": null,
+   "ocr": "ünrent'si bien le sceptre et porterent si haut la",
+   "reading": "tinrent si bien le sceptre et portèrent si haut la"
+  },
+  {
+   "leaf": 76,
+   "page": null,
+   "ocr": "l'ambition ou l’avarice faisait toutela conversion.",
+   "reading": "l'ambition ou l'avarice faisait toute la conversion."
+  },
+  {
+   "leaf": 76,
+   "page": null,
+   "ocr": ". lobligeait di se couvrir, la rendait plus dange-",
+   "reading": "l'obligeait de se couvrir, la rendait plus dange-"
+  },
+  {
+   "leaf": 76,
+   "page": null,
+   "ocr": "T ononca ces exils. On regrettait Les trésors",
+   "reading": "prononça ces exils. On regrettait les trésors"
+  },
+  {
+   "leaf": 76,
+   "page": null,
+   "ocr": "_ l'éclat de l’or ne fasse pälir. Ils mettraient tout à",
+   "reading": "l'éclat de l'or ne fasse pâlir. Ils mettraient tout à"
+  },
+  {
+   "leaf": 77,
+   "page": null,
+   "ocr": "levaient vers elle avec amour. On diraït que",
+   "reading": "levaient vers elle avec amour. On dirait que"
+  },
+  {
+   "leaf": 77,
+   "page": null,
+   "ocr": "et vertus, tout existe là plus que nullepart",
+   "reading": ".et vertus, tout existe là plus que nulle part"
+  },
+  {
+   "leaf": 77,
+   "page": null,
+   "ocr": "limputation contraire était un mensonge, \"on",
+   "reading": "l'imputation contraire était un mensonge, on"
+  },
+  {
+   "leaf": 77,
+   "page": null,
+   "ocr": "lui dut son pays, peut-être le plus signaléde",
+   "reading": "lui dut son pays, peut-être le plus signalé de"
+  },
+  {
+   "leaf": 78,
+   "page": null,
+   "ocr": "_ Devrait-on, eneffet, avoir besoin d'autre chose",
+   "reading": "Devrait-on, en effet, avoir besoin d'autre chose"
+  },
+  {
+   "leaf": 78,
+   "page": null,
+   "ocr": ". sibilité froide de celui qui le porta, à un goût",
+   "reading": "sibilité froide de celui qui le porta, à un goùt"
+  },
+  {
+   "leaf": 78,
+   "page": null,
+   "ocr": "farouche pour les tortures et pour les béchérs: ?",
+   "reading": "farouche pour les tortures et pour les bûchers?"
+  },
+  {
+   "leaf": 79,
+   "page": null,
+   "ocr": "défendre contre les témoignages accablantsde",
+   "reading": "défendre contre les témoignages accablants de"
+  },
+  {
+   "leaf": 79,
+   "page": null,
+   "ocr": "sans cesse la foule païenne dont 1] convoitaitles",
+   "reading": "sans cesse la foule païenne dont il convoitait les"
+  },
+  {
+   "leaf": 79,
+   "page": null,
+   "ocr": "âmes. Le fanatisme lui eüt-il conquis de tels",
+   "reading": "âmes. Le fanatisme lui eût-il conquis de tels"
+  },
+  {
+   "leaf": 79,
+   "page": null,
+   "ocr": "est passé en usage de s’en servir. Jamaisilnen",
+   "reading": "est passé en usage de s'en servir. Jamais il ne"
+  },
+  {
+   "leaf": 79,
+   "page": null,
+   "ocr": "l'ont surpris que d’autres en apportent ètles",
+   "reading": "l'ont surpris que d'autres en apportent à les"
+  },
+  {
+   "leaf": 80,
+   "page": null,
+   "ocr": "eul vice de Jacques : il n’en fut pas toujours",
+   "reading": "seul vice de Jacques: il n'en fut pas toujours"
+  },
+  {
+   "leaf": 81,
+   "page": null,
+   "ocr": "cher sa vie. Avec plus de chasteté il eùtétéde",
+   "reading": "cher sa vie. Avec plus de chasteté il eût été le"
+  },
+  {
+   "leaf": 81,
+   "page": null,
+   "ocr": "saint Ferdinand de l’Aragon. Il déchut decette",
+   "reading": "saint Ferdinand de l'Aragon. Il déchut de cette"
+  },
+  {
+   "leaf": 81,
+   "page": null,
+   "ocr": "gloire. Vainqueur de tant d’ennemis, ilmeut",
+   "reading": "gloire. Vainqueur de tant d'ennemis, il n'eut"
+  },
+  {
+   "leaf": 81,
+   "page": null,
+   "ocr": "signe de la croix et se pose d’un pied hardiPuis",
+   "reading": "signe de la croix et se pose d'un pied hardi. Puis"
+  },
+  {
+   "leaf": 82,
+   "page": null,
+   "ocr": "_esquif glisse sur l’onde et diéparatt bientôt aux",
+   "reading": "esquif glisse sur l'onde et disparaît bientôt aux"
+  },
+  {
+   "leaf": 82,
+   "page": null,
+   "ocr": "i illard : c'est l’âge où l'amitié a loute sa",
+   "reading": "vieillard: c'est l'âge où l'amitié a toute sa"
+  },
+  {
+   "leaf": 83,
+   "page": null,
+   "ocr": "que le cœur du prince n'avait pas méconnumet",
+   "reading": "que le cœur du prince n'avait pas méconnu et"
+  },
+  {
+   "leaf": 83,
+   "page": null,
+   "ocr": "grand âge, à passer en Italie pour négociermle",
+   "reading": "grand âge, à passer en Italie pour négocier le"
+  },
+  {
+   "leaf": 83,
+   "page": null,
+   "ocr": "n'y réussit pas, mais l'affaire du mariagemen",
+   "reading": "n'y réussit pas, mais l'affaire du mariage n'en"
+  },
+  {
+   "leaf": 83,
+   "page": null,
+   "ocr": "tous les désastres qui en naitraient. HMjetaït",
+   "reading": "tous les désastres qui en naîtraient. Il jetait"
+  },
+  {
+   "leaf": 83,
+   "page": null,
+   "ocr": "son terme. Raymond l’aperçut avant dehat",
+   "reading": "son terme. Raymond l'aperçut avant de l'at-"
+  },
+  {
+   "leaf": 83,
+   "page": null,
+   "ocr": "pour se préparer, par la retraite et la prièresà",
+   "reading": "pour se préparer, par la retraite et la prière, à"
+  },
+  {
+   "leaf": 83,
+   "page": null,
+   "ocr": "roi et la reine de Castille se trouvaient'alors",
+   "reading": "roi et la reine de Castille se trouvaient alors"
+  },
+  {
+   "leaf": 84,
+   "page": null,
+   "ocr": "Eaions qui régnaient entre les deux cours les",
+   "reading": "lations qui régnaient entre les deux cours les"
+  },
+  {
+   "leaf": 84,
+   "page": null,
+   "ocr": "_ de Phumble religieux. |",
+   "reading": "de l'humble religieux."
+  },
+  {
+   "leaf": 84,
+   "page": null,
+   "ocr": "4 ladie assistèrent à ses funérailles. Elles eurent",
+   "reading": "ladie assistèrent à ses funérailles. Elles eurent"
+  },
+  {
+   "leaf": 84,
+   "page": null,
+   "ocr": "saint et, bientôt, près'de son tombeau. Il est",
+   "reading": "saint et, bientôt, près de son tombeau. Il est"
+  },
+  {
+   "leaf": 85,
+   "page": null,
+   "ocr": "Der il pas ce qu ilyade plus i incsses",
+   "reading": "devait-il pas ce qu'il y a de plus insigne dans la"
+  },
+  {
+   "leaf": 85,
+   "page": null,
+   "ocr": "humiliat exaltabitur : Celui qui sers",
+   "reading": "humiliat exaltabitur: Celui qui s'abaisse sera"
+  },
+  {
+   "leaf": 44,
+   "page": null,
+   "ocr": "Il y avait done, de toutes parts, bien du mal",
+   "reading": "Il y avait done, de toutes parts, bien du mal"
+  },
+  {
+   "leaf": 6,
+   "page": null,
+   "ocr": "NAINE RALMOND DE PEXNARORT",
+   "reading": "SAINT-RAYMOND DE PENNAFORT"
+  }
+ ],
+ "pageSpotFixes": [
+  {
+   "leaf": 6,
+   "old": "GAUME ET Ci, ÉDITEURS",
+   "new": "PARIS\n\nGAUME ET Cie, ÉDITEURS",
+   "why": "title page"
+  },
+  {
+   "leaf": 34,
+   "old": "Pierre IF, vainqueur des infidèles dans plus js de bienfaits immenses. d'un EE était allé",
+   "new": "Pierre II, vainqueur des infidèles dans plus d'un combat, était allé",
+   "why": "page reading"
+  },
+  {
+   "leaf": 34,
+   "old": "d’Innocent INT la",
+   "new": "d’Innocent III la",
+   "why": "numeral"
+  },
+  {
+   "leaf": 34,
+   "old": "qu’eût en- (core portée",
+   "new": "qu’eût encore portée",
+   "why": "line-end hyphen, page reading"
+  },
+  {
+   "leaf": 34,
+   "old": "le malheu- reux] prince",
+   "new": "le malheureux prince",
+   "why": "line-end hyphen, page reading"
+  },
+  {
+   "leaf": 34,
+   "old": "de la causeexcommuniée",
+   "new": "de la cause excommuniée",
+   "why": "missing space, page reading"
+  },
+  {
+   "leaf": 56,
+   "old": "Herbe mineurs. ne s'était ai de le satisfaire, heureux de placer ce nouveau lien. entre",
+   "new": "frères mineurs. Grégoire s'était empressé de le satisfaire, heureux de placer ce nouveau lien entre",
+   "why": "page reading; sentence start on leaf 55 still marked"
+  },
+  {
+   "leaf": 81,
+   "old": "compagnon\"stupé= et l'appelle",
+   "new": "compagnon stupéfait et l'appelle",
+   "why": "'fait' is first word of leaf 82"
+  },
+  {
+   "leaf": 82,
+   "old": "Celui-ci tremble n'ose quitter la rive. Aussitôt un vent se a et enfle",
+   "new": "Celui-ci tremble et n'ose quitter la rive. Aussitôt un vent se lève et enfle",
+   "why": "leaf 82 top lines, two readers"
+  },
+  {
+   "leaf": 63,
+   "old": "n'a= vait pas",
+   "new": "n'avait pas",
+   "why": "printed n'a-/vait"
+  },
+  {
+   "leaf": 22,
+   "old": "À Il ne paraît pas avoir été aussi insensible aux Il ne paraît",
+   "new": "Il ne paraît",
+   "why": "duplicate opening removed"
+  },
+  {
+   "leaf": 64,
+   "old": "assu- DE SON ÉLÉVATION AU GÉNÉRALAT A SA MORT. 61\n\n_rait",
+   "new": "assu-\n\n_rait",
+   "why": "next page's running head removed (join across page turn kept as the PC marks it)"
+  },
+  {
+   "leaf": 30,
+   "old": "[Note: + IS Foy]\n\n",
+   "new": "",
+   "why": "noise, page has no note"
+  },
+  {
+   "leaf": 40,
+   "old": "[Note: di 51 1# 4 # É: MERE]\n\n",
+   "new": "",
+   "why": "noise, no footnote on checked pages (leaf 40 has only head, number, signature)"
+  },
+  {
+   "leaf": 64,
+   "old": "assu-\n\n_rait",
+   "new": "assurait",
+   "why": "hyphen at page turn joined"
+  },
+  {
+   "leaf": null,
+   "old": "\n\nSAT. y des Lt fa Dés EN t a ri UE nr 5",
+   "new": "",
+   "why": "noise block after Avis (not page-read; no words)"
+  },
+  {
+   "leaf": null,
+   "old": "\n\nDS AE ES",
+   "new": "",
+   "why": "noise block (not page-read; no words)"
+  },
+  {
+   "leaf": null,
+   "old": " el RL L 4 ë V ge",
+   "new": "",
+   "why": "noise fragment inside a paragraph"
+  },
+  {
+   "leaf": null,
+   "old": "\n\nDE SON ÉLÉVATION AU GÉNÉRALAT À SA MORT. 73",
+   "new": "",
+   "why": "standalone running head, printed p. 73"
+  },
+  {
+   "leaf": null,
+   "old": "Que dévait-il faire",
+   "new": "Que devait-il faire",
+   "why": "typo from the PC text; reading follows the sense, flagged for the next page check"
+  },
+  {
+   "leaf": 55,
+   "old": "frères”etdes frères mineurs",
+   "new": "frères et des frères mineurs",
+   "why": "leaf 55 (printed p.52) bottom lines read by two blind readers: \"...de grand pénitencier en faveur de ses frères et\"; leaf 56 starts \"des frères mineurs\""
+  },
+  {
+   "kind": "page-turn",
+   "old": "hors de la portée d’un\n\nVI\n\npublic considérable",
+   "new": "hors de la portée d’un public considérable",
+   "why": "Avis: split at page turn, page number VI removed"
+  },
+  {
+   "kind": "page-turn",
+   "old": "un peu guelfes,\"\n\nparaissaient",
+   "new": "un peu guelfes,\" paraissaient",
+   "why": "split at page turn"
+  },
+  {
+   "kind": "page-turn",
+   "old": "Ce fut Ray-\n\nmond",
+   "new": "Ce fut Raymond",
+   "why": "word split at page turn"
+  },
+  {
+   "kind": "page-turn",
+   "old": "arro-\"\n\ndes pleurs",
+   "new": "arro-\" des pleurs",
+   "why": "split at page turn; a syllable after 'arro-' may be lost (arrosée?), left marked"
+  },
+  {
+   "kind": "page-turn",
+   "old": "C'était pour rendre,\n\nit 4 1e il est",
+   "new": "C'était pour rendre, it 4 1e il est",
+   "why": "split at page turn; residue 'it 4 1e' left marked"
+  },
+  {
+   "kind": "page-turn",
+   "old": "abdi- EPA\n\nquat",
+   "new": "abdi- EPA quat",
+   "why": "split at page turn; 'EPA' noise left marked"
+  },
+  {
+   "kind": "page-turn",
+   "old": "ses murs;\n\naucune main",
+   "new": "ses murs; aucune main",
+   "why": "split at page turn"
+  },
+  {
+   "kind": "page-turn",
+   "old": "accordées;\n\njusqu’à leur mort il leur fut donné d’en jouir et.\n\nde goûter",
+   "new": "accordées; jusqu’à leur mort il leur fut donné d’en jouir et de goûter",
+   "why": "split at page turn; stray '.' after 'et' removed (sense)"
+  },
+  {
+   "leaf": 12,
+   "old": "\n\nDE SAINT RAYMOND DE PENXAFORT\n\nCHAPITRE PREMIER",
+   "new": "\n\nVIE\n\nDE SAINT RAYMOND DE PENNAFORT\n\nCHAPITRE PREMIER",
+   "why": "half-title restored, OCR PENXAFORT",
+   "kind": "heading",
+   "readers": "two blind readers agree"
+  },
+  {
+   "leaf": 12,
+   "old": "Aimez la justice, juges de la terre, (Sagesse, ©. 1, v. 1.)",
+   "new": "Aimez la justice, juges de la terre. (Sagesse, c. I, v. 1.)",
+   "why": "epigraph reference",
+   "kind": "heading",
+   "readers": "two blind readers agree"
+  },
+  {
+   "leaf": 30,
+   "old": "\n\n- DEPUIS LE RETOUR DE SAINT RAYMOND A BARCELONE\n\nQui se humiliat exaltabitur.\n\nCelui qui s’humilie sera élevé (S. Luc, c. xvi, v. 9.)",
+   "new": "\n\nCHAPITRE II\n\nDEPUIS LE RETOUR DE SAINT RAYMOND A BARCELONE\n\nJUSQU’A SON ÉLÉVATION AU GÉNÉRALAT\n\nQui se humiliat exaltabitur.\n\nCelui qui s’humilie sera élevé. (S. Luc, c. XVII, v. 9.)",
+   "why": "chapter II heading, two lines had been lost",
+   "kind": "heading",
+   "readers": "two blind readers agree"
+  },
+  {
+   "leaf": null,
+   "old": "\n\nJUSQU’A SA MORT\n\nJustum deduxit",
+   "new": "\n\nCHAPITRE III\n\nDEPUIS L’ÉLÉVATION DE SAINT RAYMOND AU GÉNÉRALAT\n\nJUSQU’A SA MORT\n\nJustum deduxit",
+   "why": "chapter III heading (page image 0059, two blind readers)",
+   "kind": "heading",
+   "readers": "two blind readers agree"
+  },
+  {
+   "leaf": 84,
+   "old": "jour de l'Éipiphanie",
+   "new": "jour de l'Épiphanie",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 84,
+   "old": "de Phumble religieux",
+   "new": "de l’humble religieux",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 17,
+   "old": "étaithpas pour",
+   "new": "était pas pour",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 19,
+   "old": "L’histoirene dit",
+   "new": "L’histoire ne dit",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 55,
+   "old": "l’exercicemodéré du",
+   "new": "l’exercice modéré du",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 62,
+   "old": "tout espoirde jamais",
+   "new": "tout espoir de jamais",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 60,
+   "old": "Raymondne fut",
+   "new": "Raymond ne fut",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 41,
+   "old": "ouvrit pourses premiers",
+   "new": "ouvrit pour ses premiers",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 41,
+   "old": "il portases regards",
+   "new": "il porta ses regards",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 15,
+   "old": "quiatti-rent",
+   "new": "qui attirent",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 41,
+   "old": "libre etpur,sà une",
+   "new": "libre et pur, à une",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 21,
+   "old": "la dime,sets les",
+   "new": "la dime, et les",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 23,
+   "old": "les assaults des faveurs",
+   "new": "les assauts des faveurs",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 63,
+   "old": "par les assaults que",
+   "new": "par les assauts que",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 65,
+   "old": "elle-mème des cieux",
+   "new": "elle-même des cieux",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 78,
+   "old": "un goùt farouche",
+   "new": "un goût farouche",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 23,
+   "old": "d’apôz tres",
+   "new": "d’apôtres",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 78,
+   "old": "Devrait-on, eneffet,",
+   "new": "Devrait-on, en effet,",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 83,
+   "old": "avee l'Infant",
+   "new": "avec l'Infant",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 15,
+   "old": "vainqueurs des armées infideles",
+   "new": "vainqueurs des armées infidèles",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 37,
+   "old": "vaisseaux infideles",
+   "new": "vaisseaux infidèles",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 50,
+   "old": "conte-naïent les canons",
+   "new": "contenaient les canons",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 79,
+   "old": "un relicf",
+   "new": "un relief",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 34,
+   "old": "seul alors rrecueillir",
+   "new": "seul alors recueillir",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 24,
+   "old": "l’enceinté du",
+   "new": "l’enceinte du",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 73,
+   "old": "menent nécessa",
+   "new": "mènent nécessa",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 12,
+   "old": "qu'au-eun pays",
+   "new": "qu'aucun pays",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 51,
+   "old": "qu’en wolu-me,",
+   "new": "qu’en volume,",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 31,
+   "old": "civilisé.ÆEn face",
+   "new": "civilisé. En face",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 58,
+   "old": "le prenier successeur",
+   "new": "le premier successeur",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": null,
+   "old": "expi-raient",
+   "new": "expiraient",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "béné-dictions",
+   "new": "bénédictions",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "domi-nicaine",
+   "new": "dominicaine",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "tire-rait",
+   "new": "tirerait",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "diver-gentes",
+   "new": "divergentes",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "Fran-çais",
+   "new": "Français",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "É-. glise",
+   "new": "Église",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "prin-cipes",
+   "new": "principes",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "infli-. ger",
+   "new": "infliger",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "se-.. rait",
+   "new": "serait",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "étran-. ger",
+   "new": "étranger",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "es-quisser",
+   "new": "esquisser",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "atten-k dre",
+   "new": "attendre",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "l'at-l'atteindre",
+   "new": "l'atteindre",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "s'ar-rèter",
+   "new": "s'arrêter",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "providen-tielet",
+   "new": "providentiel et",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "con-fiéd’abord",
+   "new": "confié d’abord",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "lap-prochait",
+   "new": "l’approchait",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "quipré-para",
+   "new": "qui prépara",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "gouvernalepre-mier",
+   "new": "gouverna le premier",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "dominicaine,issu",
+   "new": "dominicaine, issu",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "d'au- L tres",
+   "new": "d'autres",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "en- E core",
+   "new": "encore",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "équi- Le Ty valait",
+   "new": "équivalait",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "abdi- EPA quat la",
+   "new": "abdiquât la",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "dé- … truire",
+   "new": "détruire",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "des- … cendit",
+   "new": "descendit",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "lui- … même",
+   "new": "lui-même",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "tous les pays chré-\n\n[Note: (1) ...]\n\ntiens purent",
+   "new": "tous les pays chrétiens purent (note (1) now follows this paragraph)",
+   "why": "line-end split rejoined, no word supplied; the footnote that interrupted the sentence moved to follow the paragraph",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  }
+ ],
+ "hostedText": {
+  "basis": "The home-PC text (commit 89ea1fdd) plus the pageSpotFixes of December 23, 2026 (two independent readers on whole page images, page-turn joins, noise removals); one header sentence updated to say so. On December 23 a second round added 30 word-level fixes (pageSpotFixes entries with readers 'Tesseract agrees'): each was settled only where Tesseract on the same page image read the corrected word. On December 23 a third round rejoined 29 line-end splits (for example expi-raient to expiraient), mechanically and without supplying any word, and moved the footnote '(1) La vie de saint Thomas ...' from the middle of the sentence 'tous les pays chrétiens purent en recueillir les bienfaits' to follow that paragraph; these are pageSpotFixes entries with leaf null.",
+  "pcTextSha256": "dd6249cd9cee9e60bbfe495f656edc38f1d2184794051163bd7bd345fa6e6522",
+  "pcTextFile": "docs/research/raymond-penafort-2026-12/text.txt",
+  "pageSpotLog": "docs/research/raymond-penafort-2026-12/page-spot-log.json",
+  "hostedSha256": "eb0717f36788afdf14f3a4c75447e4119aae64002340aaf72128b8e3accde3aa",
+  "readGateMeasuredOn": "the home-PC text; not re-measured on the hosted text, which differs from it by the fixes in pageSpotFixes. The hosted text of the 30 Tesseract-agreed fixes (sha256 20c1ccd7e57faa5da6366d88e8486ec6019b671cf0688460e389da7bd12ccf09) was rescored by the home PC on Dec 23 2026 (see rescoreDec23); the present text, with 29 more split pieces rejoined, has not been rescored.",
+  "notFixed": [
+   "Innocent LIT (leaf 34; Tesseract reads II, not III, so no reader agrees yet)",
+   "Cétait (leaf 41; Tesseract reads Ctétait)",
+   "degrâce, dessté-moignages and mémes (no page image of the leaf, or Tesseract does not read the corrected form)",
+   "accent slips Tesseract reads the same as the OCR (extrème, évèque x3, empècher, pälir, achevêque, l'eùt, d'ètre, désignè-rent), which may be printed that way",
+   "1e il est vrai",
+   "infideles (third place, leaf 80s, garbled)",
+   "other residual OCR slips that no page reader has yet seen"
+  ],
+  "previousHostedSha256": "20c1ccd7e57faa5da6366d88e8486ec6019b671cf0688460e389da7bd12ccf09"
+ },
+ "verifiedWords": [
+  "Balbeza",
+  "Navas",
+  "Nolasque",
+  "Réginald",
+  "Septimanie",
+  "cendit",
+  "cile",
+  "cilement",
+  "compulsation",
+  "cution",
+  "deduxit",
+  "dédalesques",
+  "glise",
+  "goire",
+  "gon",
+  "humiliat",
+  "ibérien",
+  "miliarité",
+  "nirait",
+  "pendance",
+  "pléant",
+  "rable",
+  "relle",
+  "reux",
+  "saient",
+  "sence",
+  "senta",
+  "sesseurs",
+  "trigue",
+  "truire",
+  "verains",
+  "vre"
+ ],
+ "readGate": {
+  "gate": 0.995,
+  "words": 16800,
+  "unknown": 69,
+  "readRate": 0.9959,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (fra+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "tesseract": 173,
+   "archive.org": 2138
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 107
+   },
+   "keptOnly": {
+    "blocks": 18,
+    "linesReplaced": 196,
+    "wordsAdded": 343
+   },
+   "completeness": {
+    "ocr2Words": 16322,
+    "shortLeaves": [],
+    "leavesLostText": [],
+    "leavesOutOfOrder": [
+     24,
+     34,
+     61,
+     76
+    ],
+    "outputWords": 16800,
+    "ratio": 1.0293,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 16800,
+    "unread": 69,
+    "readRate": 0.9959
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "fr": {
+    "name": "French",
+    "words": 16790,
+    "unread": 69,
+    "readByList": 3472,
+    "readRate": 0.9959
+   },
+   "es": {
+    "name": "Spanish",
+    "words": 4,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   },
+   "it": {
+    "name": "Italian",
+    "words": 3,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   },
+   "la": {
+    "name": "Latin",
+    "words": 3,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "ocrHints": {
+   "lang": "fra",
+   "year": 1888
+  },
+  "leavesScored": [
+   6,
+   85
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 205,
+  "verifiedWords": 32,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-22"
+ },
+ "note": "Constant's Life of Saint Raymond of Pennafort, from the Année Dominicaine, with the publishers' notice (Paris: Gaume et Cie, 1888, 3 rue de l'Abbaye). Title page on leaf 6; the body ends on leaf 85 (FIN); leaf 86 is the table of contents and leaves 88 onward are the publisher's catalogue, left out. Footnotes are printed in the text where the OCR set them.",
+ "rescoreDec23": {
+  "scoredText": "the previous hosted text",
+  "sha256": "20c1ccd7e57faa5da6366d88e8486ec6019b671cf0688460e389da7bd12ccf09",
+  "readRate": 0.99499,
+  "readRatePercent": "99.499%",
+  "words": 16767,
+  "unread": 84,
+  "scoring": "French scoring",
+  "source": "the home PC, Dec 23 2026",
+  "note": "This is the score of the previous bytes (sha256 above). The current hosted text has 29 more split pieces rejoined and has not been rescored, so the stated score belongs to the previous text. readGate above is the home-PC measurement and is unchanged."
+ }
+}

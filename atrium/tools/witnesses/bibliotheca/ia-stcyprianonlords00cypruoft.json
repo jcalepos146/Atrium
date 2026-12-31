@@ -1,0 +1,393 @@
+{
+ "id": "ia-stcyprianonlords00cypruoft",
+ "kind": "ocr-transcription",
+ "title": "St. Cyprian on the Lord's Prayer",
+ "author": "tr. T. Herbert Bindley",
+ "rights": "Public domain in the USA. First published 1914; the scanned printing is of 1914 (the title page prints 1914).",
+ "rightsBasis": "pd-date",
+ "volumes": [
+  {
+   "identifier": "stcyprianonlords00cypruoft",
+   "url": "https://archive.org/details/stcyprianonlords00cypruoft",
+   "year": 1914,
+   "publisher": "London [etc.] Society for promoting Christian knowledge; New York, E. S. Gorham",
+   "ocr": "stcyprianonlords00cypruoft_djvu.xml",
+   "ocrSha256": "c5c1aaf43a1297650e188feaba418d40c43f79c0d6ae1525a69e544286e7cb45",
+   "leaves": [
+    0,
+    111
+   ],
+   "secondOcr": {
+    "engine": "tesseract 5.5.0",
+    "langs": "eng+lat",
+    "scale": 1,
+    "lineChoices": {
+     "archive.org": 2892,
+     "tesseract": 49
+    }
+   }
+  }
+ ],
+ "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (49 of 2941 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps). Cleaned by hand for hosting (Dec 26 2026, every edit logged): library stamps, title pages, the printed index and the S.P.C.K. publisher's lists and stamp cut; 24 footnotes glued into body sentences lifted out as [Note:] blocks and the sentences joined; split notes rejoined and notes set after the paragraphs that carry their markers; body paragraphs wrapped as notes unwrapped; a few marks and digits read from the page images corrected (no words supplied apart from a closing \"1887).\" in one note); no OCR run on this pass.",
+ "words": 16180,
+ "unknownWords": 67,
+ "readRate": 0.9959,
+ "flaggedBlocks": 33,
+ "flagged": [
+  {
+   "block": 3,
+   "words": [
+    "commentandi",
+    "Quanquam",
+    "hincvolumen",
+    "aptissimum",
+    "scripserit;",
+    "consequens",
+    "detraxit",
+    "Commonitory"
+   ]
+  },
+  {
+   "block": 5,
+   "words": [
+    "anticipatorily"
+   ]
+  },
+  {
+   "block": 9,
+   "words": [
+    "Biblica,"
+   ]
+  },
+  {
+   "block": 12,
+   "words": [
+    "Karthage)",
+    "catechumenate",
+    "Caecilianus.",
+    "Caecilian,"
+   ]
+  },
+  {
+   "block": 13,
+   "words": [
+    "Hieronym.",
+    "oratoriam",
+    "doceret",
+    "Carthagini.\""
+   ]
+  },
+  {
+   "block": 18,
+   "words": [
+    "Karthage,"
+   ]
+  },
+  {
+   "block": 20,
+   "words": [
+    "Karthage"
+   ]
+  },
+  {
+   "block": 21,
+   "words": [
+    "Karthage,"
+   ]
+  },
+  {
+   "block": 25,
+   "words": [
+    "Karthage",
+    "Karthage"
+   ]
+  },
+  {
+   "block": 26,
+   "words": [
+    "\"Respondere"
+   ]
+  },
+  {
+   "block": 27,
+   "words": [
+    "Macrianus,"
+   ]
+  },
+  {
+   "block": 28,
+   "words": [
+    "Karthage",
+    "Proc."
+   ]
+  },
+  {
+   "block": 29,
+   "words": [
+    "Caesariani",
+    "distraint"
+   ]
+  },
+  {
+   "block": 30,
+   "words": [
+    "honestior,",
+    "Karthage",
+    "Karthage,",
+    "Karthage"
+   ]
+  },
+  {
+   "block": 38,
+   "words": [
+    "profitemur",
+    "debitoribus"
+   ]
+  },
+  {
+   "block": 40,
+   "words": [
+    "Bobiensis",
+    "Sanday,"
+   ]
+  },
+  {
+   "block": 42,
+   "words": [
+    "plerisque",
+    "magisque",
+    "orantibus",
+    "plerique",
+    "faciamus"
+   ]
+  },
+  {
+   "block": 51,
+   "words": [
+    "inferri",
+    "orant",
+    "codicibus",
+    "patiaris",
+    "graeco",
+    "nusquam"
+   ]
+  },
+  {
+   "block": 53,
+   "words": [
+    "embolismus"
+   ]
+  },
+  {
+   "block": 56,
+   "words": [
+    "Hort,"
+   ]
+  },
+  {
+   "block": 66,
+   "words": [
+    "rov"
+   ]
+  },
+  {
+   "block": 67,
+   "words": [
+    "Kapdias,"
+   ]
+  },
+  {
+   "block": 69,
+   "words": [
+    "Levamus"
+   ]
+  },
+  {
+   "block": 74,
+   "words": [
+    "jubilance"
+   ]
+  },
+  {
+   "block": 76,
+   "words": [
+    "(Hort"
+   ]
+  },
+  {
+   "block": 80,
+   "words": [
+    "Cyprianesque."
+   ]
+  },
+  {
+   "block": 131,
+   "words": [
+    "Ixvii.",
+    "[Ixviii."
+   ]
+  },
+  {
+   "block": 151,
+   "words": [
+    "abluimus",
+    "abluimus"
+   ]
+  },
+  {
+   "block": 215,
+   "words": [
+    "Vindicabuntur:",
+    "judicabunt)"
+   ]
+  },
+  {
+   "block": 245,
+   "words": [
+    "subtil"
+   ]
+  },
+  {
+   "block": 283,
+   "words": [
+    "awaiteth."
+   ]
+  },
+  {
+   "block": 305,
+   "words": [
+    "seemliness,"
+   ]
+  },
+  {
+   "block": 309,
+   "words": [
+    "daemoniacs,",
+    "stupifies"
+   ]
+  }
+ ],
+ "corrections": 2,
+ "correctionList": [
+  {
+   "ocr": "vovv",
+   "reading": "vow"
+  },
+  {
+   "ocr": "Wliat",
+   "reading": "What"
+  }
+ ],
+ "text": "data/texts/ia-stcyprianonlords00cypruoft.txt",
+ "sha256": "557ec86958de83ffbf3e8e59fa22f32ac439abc5588bec5770f4122385d7b42e",
+ "checked": "2026-12-23",
+ "readGate": {
+  "gate": 0.995,
+  "words": 16180,
+  "unknown": 67,
+  "readRate": 0.9959,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 2892,
+   "tesseract": 49
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 14
+   },
+   "completeness": {
+    "ocr2Words": 22473,
+    "shortLeaves": [
+     106
+    ],
+    "leavesLostText": [
+     5,
+     84,
+     106
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 19975,
+    "ratio": 0.8888,
+    "leavesMissingRuns": [
+     84,
+     106
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 16180,
+    "unread": 67,
+    "readRate": 0.9959
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 16150,
+    "unread": 65,
+    "readByList": 0,
+    "readRate": 0.996
+   },
+   "la": {
+    "name": "Latin",
+    "words": 25,
+    "unread": 2,
+    "readByList": 3,
+    "readRate": 0.92
+   },
+   "de": {
+    "name": "German",
+    "words": 5,
+    "unread": 0,
+    "readByList": 4,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   111
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 7,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "note": "Printing: St. Cyprian on the Lord's Prayer, an English translation with introduction by T. Herbert Bindley (Early Church Classics; London: Society for Promoting Christian Knowledge; New York: Edwin S. Gorham). The title page prints 1914 (read on the page image, leaf 7). Public domain in the USA by date.",
+ "nearMiss": {
+  "floor": 0.99,
+  "readRate": 0.9959,
+  "namesCountedAsRead": 0.9978,
+  "basis": "Dec 24, 2026: Micah kept 99.5% as the general bar; the coordinator's reading allows a complete, readable book at 99.0% or better to be hosted with a short note. Of the 67 unread words, 31 are capitalised names; the rest are mostly Latin, Italian and early spellings. Three page turns, the title page and the start and end of the text were checked against the page images and the scan debris was cut (log in docs/research/near-miss-2026-12-23/). Not a manual proofread.",
+  "checked": "2026-12-23"
+ }
+}

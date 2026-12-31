@@ -1,0 +1,142 @@
+{
+ "id": "ia-onchristiandoctr00augu-cd-ne",
+ "kind": "ocr-transcription",
+ "title": "On Christian Doctrine",
+ "author": "Saint Augustine of Hippo",
+ "rights": "Public domain in the USA. First published 397; the scanned printing is of 1873.",
+ "rightsBasis": "pd-date",
+ "volumes": [
+  {
+   "identifier": "onchristiandoctr00augu",
+   "url": "https://archive.org/details/onchristiandoctr00augu",
+   "year": 1873,
+   "publisher": "T. & T. Clark",
+   "ocr": "onchristiandoctr00augu_djvu.xml",
+   "ocrSha256": "3a6d3c0d903504a62a8e9b24912c66beab9371b1f72e8bd66bff91b2d36623f2"
+  }
+ ],
+ "method": "OCR-2 page reading: each page image read block by block by the OCR-2 engine; running heads, page numbers and library stamps dropped; footnotes kept apart as notes after the paragraph; headings kept; words rejoined across line breaks. Not a manual proofread.",
+ "words": 69334,
+ "unknownWords": 19,
+ "readRate": 0.9996,
+ "text": "data/texts/ia-onchristiandoctr00augu-cd-ne.txt",
+ "sha256": "bd53f8a957bbfa7549c0660db22445dbd1f802e527c7ef99c49271adf81cc5d6",
+ "checked": "2026-12-23",
+ "readGate": {
+  "gate": 0.995,
+  "words": 69334,
+  "unknown": 28,
+  "readRate": 0.9996,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5464,
+   "tesseract": 57
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 15
+   },
+   "completeness": {
+    "ocr2Words": 47545,
+    "shortLeaves": [],
+    "leavesLostText": [
+     106
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 47852,
+    "ratio": 1.0065,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 69320,
+    "unread": 10,
+    "readRate": 0.9999
+   },
+   "grc": {
+    "words": 14,
+    "unread": 9,
+    "unreadForms": {
+     "κόμματα": 3,
+     "ὁξύς": 1,
+     "μοσχεύματα": 1,
+     "ἐγγαστρίμυθος": 1,
+     "κλίαξ": 1,
+     "κώλα": 1,
+     "περιόδος": 1
+    },
+    "readRate": 0.3571
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 69236,
+    "unread": 19,
+    "readByList": 0,
+    "readRate": 0.9997
+   },
+   "la": {
+    "name": "Latin",
+    "words": 84,
+    "unread": 0,
+    "readByList": 1,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "ocrHints": {
+   "lang": "eng",
+   "year": 1908,
+   "script": "antiqua"
+  },
+  "leavesScored": [
+   4,
+   209
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": [
+    "Digitized^by the Internet Archive"
+   ]
+  },
+  "omitted": [
+   {
+    "what": "the index",
+    "leaves": [
+     210,
+     214
+    ],
+    "pages": "185-187"
+   }
+  ],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 55,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ }
+}

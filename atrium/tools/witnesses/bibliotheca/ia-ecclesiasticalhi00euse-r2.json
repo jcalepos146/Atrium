@@ -1,0 +1,8781 @@
+{
+  "id": "ia-ecclesiasticalhi00euse-r2",
+  "kind": "ocr-transcription",
+  "title": "The ecclesiastical history of Eusebius Pamphilus, bishop of Cesarea, in Palestine",
+  "author": "Eusebius of Caesarea",
+  "rights": "Public domain in the USA. First published 325; the scanned printing is of 1856.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "ecclesiasticalhi00euse",
+      "url": "https://archive.org/details/ecclesiasticalhi00euse",
+      "year": 1856,
+      "publisher": "Thomas N. Stanford",
+      "ocr": "ecclesiasticalhi00euse_djvu.xml",
+      "ocrSha256": "51e3d7e140f08ae2217f46a2f1ceab464189bc690f9d61232ee848c3873418f0",
+      "leaves": [
+        8,
+        558
+      ],
+      "leafRanges": [
+        [
+          8,
+          45
+        ],
+        [
+          50,
+          158
+        ],
+        [
+          161,
+          478
+        ],
+        [
+          492,
+          558
+        ]
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 17544,
+          "tesseract": 975
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 906 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 92 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (975 of 18519 lines).",
+  "words": 187741,
+  "unknownWords": 536,
+  "readRate": 0.9971,
+  "flaggedBlocks": 276,
+  "flagged": [
+    {
+      "block": 29,
+      "words": [
+        "Therapeuta,"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "(vsQ«.)"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "insurrectionary"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Carpoeratcs,"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "Vittius"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "Serapron"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "Nicomedian",
+        "Nicomedian"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "Ogerius."
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "propositi",
+        "prava",
+        "jubentium,",
+        "instantis",
+        "tyranni",
+        "quatit"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "vortices,"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "tenaces",
+        "propositi."
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "Blondellus.§",
+        "Berides,"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "testimoniest"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "Bythinia,"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "Berseans,"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "TJicologid.]"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "tricennalian"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "Antistites”"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "tricennalian",
+        "Flaccillus",
+        "Acindynus"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "^vhich"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "Vicennalia,"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "Euse",
+        "questionless",
+        "Galesius,",
+        "CyzicenusJ",
+        "questionless,",
+        "Avhich",
+        "Hebraicis,"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "Aquitanus,"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "Aqueleiensem",
+        "IstrL",
+        "Nicaena,"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "Trihaeres."
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "eruditlssbnus",
+        "vocandus,",
+        "legit,",
+        "av"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "hermeneutics."
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "pleonastic",
+        "Siculus,"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "doctrimes",
+        "Allgem."
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "lexicographer,"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "Musculus,",
+        "Grinaius.",
+        "Curterius"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "Stroth"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "Ra'sler's",
+        "Kirchcnvffitcr.]"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "Shorting's",
+        "Hanmer."
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "apostiles,"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "antemundane,"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "Oshea,",
+        "(Jehoshua,",
+        "foretel"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "bofore"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "Gaulonite,",
+        "Gamala,",
+        "Sadducus,"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "georas.*",
+        "Nazara",
+        "Cochaba,"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "desposynos"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "ventricle,",
+        "Callirhoe.",
+        "Asphaltites,"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "Baphi,",
+        "Caia-"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "Petrjea."
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "Machaerus,"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "podagra."
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "Alburnus,"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "Sejanus,"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "Atog-)"
+      ]
+    },
+    {
+      "block": 247,
+      "words": [
+        "Adiabeni."
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "Githon,"
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "Therapcuta3,",
+        "Therapeutrides."
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "Semnaeum,",
+        "(Uh",
+        "presidencies"
+      ]
+    },
+    {
+      "block": 283,
+      "words": [
+        "Oblias",
+        "Zaddick",
+        "Ozleam)",
+        "respectest"
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "EvSiaOyixov,",
+        "(svmaOyjxoi)"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "Bathezor,"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "genitalium",
+        "meatus",
+        "ervis",
+        "obturabant,",
+        "podicem",
+        "sudibus",
+        "transfigebant.”]"
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "viour's"
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "ironbound",
+        "Artimisium,"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "Mattathias,"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "Maccabaicum,"
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "patruelis,"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "Annelectus,"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "Pontia."
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "theEvocatus.",
+        "callosity"
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "dennrius"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "deposite,",
+        "abandonea,",
+        "outguard"
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "Caparattasa,"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "ateus."
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "Plinius",
+        "Plinius"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "Meander,"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "Irenaus,",
+        "interpeter"
+      ]
+    },
+    {
+      "block": 425,
+      "words": [
+        "Quietus"
+      ]
+    },
+    {
+      "block": 443,
+      "words": [
+        "unbe-",
+        "Jieving",
+        "freecom",
+        "niculcates,"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "Celadin"
+      ]
+    },
+    {
+      "block": 458,
+      "words": [
+        "Bacchius"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "Armenicus,"
+      ]
+    },
+    {
+      "block": 468,
+      "words": [
+        "Philomelius,"
+      ]
+    },
+    {
+      "block": 469,
+      "words": [
+        "fortelling"
+      ]
+    },
+    {
+      "block": 471,
+      "words": [
+        "Beverege"
+      ]
+    },
+    {
+      "block": 475,
+      "words": [
+        "Dalce,",
+        "Papylus,"
+      ]
+    },
+    {
+      "block": 480,
+      "words": [
+        "(jtaiSepagLa)",
+        "nimself"
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "appearest"
+      ]
+    },
+    {
+      "block": 499,
+      "words": [
+        "Thebuthis",
+        "Cleobius,",
+        "Gorthoeonians,",
+        "Gorthoeus,",
+        "Masbothoeans,",
+        "Masbotheus."
+      ]
+    },
+    {
+      "block": 502,
+      "words": [
+        "Nicomedians,",
+        "Bacchyhdes",
+        "Gnossians,"
+      ]
+    },
+    {
+      "block": 505,
+      "words": [
+        "Autolycus,",
+        "Hermogenis;\""
+      ]
+    },
+    {
+      "block": 512,
+      "words": [
+        "Larissasans,"
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "Thyestes,*"
+      ]
+    },
+    {
+      "block": 533,
+      "words": [
+        "Thyestes,"
+      ]
+    },
+    {
+      "block": 534,
+      "words": [
+        "Biblias"
+      ]
+    },
+    {
+      "block": 538,
+      "words": [
+        "gantlet."
+      ]
+    },
+    {
+      "block": 542,
+      "words": [
+        "choaked"
+      ]
+    },
+    {
+      "block": 552,
+      "words": [
+        "fulminea,"
+      ]
+    },
+    {
+      "block": 565,
+      "words": [
+        "Theodotian",
+        "Artaxeres"
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "superintendance"
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "Ionicus"
+      ]
+    },
+    {
+      "block": 577,
+      "words": [
+        "combatted"
+      ]
+    },
+    {
+      "block": 578,
+      "words": [
+        "Basilicus.",
+        "Syneros,"
+      ]
+    },
+    {
+      "block": 579,
+      "words": [
+        "Callistion,"
+      ]
+    },
+    {
+      "block": 586,
+      "words": [
+        "Coran,"
+      ]
+    },
+    {
+      "block": 589,
+      "words": [
+        "Avircius",
+        "Otrenus",
+        "Ardaba.",
+        "Cratus",
+        "extatic"
+      ]
+    },
+    {
+      "block": 593,
+      "words": [
+        "Militades"
+      ]
+    },
+    {
+      "block": 594,
+      "words": [
+        "beforesaid,"
+      ]
+    },
+    {
+      "block": 597,
+      "words": [
+        "Pepuza",
+        "Tymium,",
+        "gormandizing"
+      ]
+    },
+    {
+      "block": 598,
+      "words": [
+        "iEmilius"
+      ]
+    },
+    {
+      "block": 599,
+      "words": [
+        "Pepuza,"
+      ]
+    },
+    {
+      "block": 602,
+      "words": [
+        "Cy",
+        "renins,",
+        "Sotas,",
+        "Anchialus,"
+      ]
+    },
+    {
+      "block": 605,
+      "words": [
+        "transcribest",
+        "eyewit"
+      ]
+    },
+    {
+      "block": 608,
+      "words": [
+        "Perennis",
+        "Perennis,"
+      ]
+    },
+    {
+      "block": 615,
+      "words": [
+        "Ostern.",
+        "auferstehn,",
+        "auferstehung,"
+      ]
+    },
+    {
+      "block": 620,
+      "words": [
+        "{jieraTjov)^"
+      ]
+    },
+    {
+      "block": 621,
+      "words": [
+        "Papirius;"
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "Artenon,"
+      ]
+    },
+    {
+      "block": 637,
+      "words": [
+        "moneychanger.",
+        "Theophrastus,",
+        "Appollonius"
+      ]
+    },
+    {
+      "block": 638,
+      "words": [
+        "discipUne",
+        "cuJ."
+      ]
+    },
+    {
+      "block": 649,
+      "words": [
+        "oboU"
+      ]
+    },
+    {
+      "block": 650,
+      "words": [
+        "pkilology.",
+        "OboU.]",
+        "obolus"
+      ]
+    },
+    {
+      "block": 654,
+      "words": [
+        "Herais,"
+      ]
+    },
+    {
+      "block": 656,
+      "words": [
+        "Potamicaena."
+      ]
+    },
+    {
+      "block": 657,
+      "words": [
+        "Macella,",
+        "Potamiasna,",
+        "Potamiaena,"
+      ]
+    },
+    {
+      "block": 667,
+      "words": [
+        "traduce"
+      ]
+    },
+    {
+      "block": 670,
+      "words": [
+        "imprecated"
+      ]
+    },
+    {
+      "block": 681,
+      "words": [
+        "Rhosse,*"
+      ]
+    },
+    {
+      "block": 682,
+      "words": [
+        "Rhosse",
+        "Orossus,"
+      ]
+    },
+    {
+      "block": 686,
+      "words": [
+        "Psedagogue,",
+        "Exhortatation"
+      ]
+    },
+    {
+      "block": 687,
+      "words": [
+        "siromateus,",
+        "stromates,",
+        "stromateis,",
+        "stromata.",
+        "Stromateus,"
+      ]
+    },
+    {
+      "block": 690,
+      "words": [
+        "Adamantius,"
+      ]
+    },
+    {
+      "block": 696,
+      "words": [
+        "Tetrapla."
+      ]
+    },
+    {
+      "block": 704,
+      "words": [
+        "Cranius,",
+        "Cornutus."
+      ]
+    },
+    {
+      "block": 707,
+      "words": [
+        "Euelpis",
+        "Neon,",
+        "Synada,"
+      ]
+    },
+    {
+      "block": 713,
+      "words": [
+        "CaUisthus,",
+        "etas"
+      ]
+    },
+    {
+      "block": 720,
+      "words": [
+        "amanuenses,"
+      ]
+    },
+    {
+      "block": 726,
+      "words": [
+        "Bresith,",
+        "Walesmoth,*",
+        "Waikra,",
+        "Anmesphekodlim.",
+        "haddabarim,",
+        "Sophetim.",
+        "Wahammelech",
+        "Dabid,*"
+      ],
+      "n": 18
+    },
+    {
+      "block": 729,
+      "words": [
+        "Clenardus,"
+      ]
+    },
+    {
+      "block": 738,
+      "words": [
+        "Protoctetus"
+      ]
+    },
+    {
+      "block": 775,
+      "words": [
+        "Taposiris."
+      ]
+    },
+    {
+      "block": 779,
+      "words": [
+        "Metra,"
+      ]
+    },
+    {
+      "block": 782,
+      "words": [
+        "Cronion,",
+        "Lybian",
+        "Epimachus",
+        "Mercuria;"
+      ]
+    },
+    {
+      "block": 783,
+      "words": [
+        "abov."
+      ]
+    },
+    {
+      "block": 784,
+      "words": [
+        "Nemesion,"
+      ]
+    },
+    {
+      "block": 785,
+      "words": [
+        "nification,"
+      ]
+    },
+    {
+      "block": 788,
+      "words": [
+        "Ischyrion"
+      ]
+    },
+    {
+      "block": 789,
+      "words": [
+        "Arabicus"
+      ]
+    },
+    {
+      "block": 795,
+      "words": [
+        "xodoXixri",
+        "acoluthi"
+      ]
+    },
+    {
+      "block": 802,
+      "words": [
+        "irreproachably,"
+      ]
+    },
+    {
+      "block": 808,
+      "words": [
+        "Thelymidres"
+      ]
+    },
+    {
+      "block": 813,
+      "words": [
+        "Hermamon,"
+      ]
+    },
+    {
+      "block": 819,
+      "words": [
+        "(rCOLiiyiv)"
+      ]
+    },
+    {
+      "block": 825,
+      "words": [
+        "Thelymidres,"
+      ]
+    },
+    {
+      "block": 833,
+      "words": [
+        "Synada.\""
+      ]
+    },
+    {
+      "block": 834,
+      "words": [
+        "pabst."
+      ]
+    },
+    {
+      "block": 844,
+      "words": [
+        "Hermammon,"
+      ]
+    },
+    {
+      "block": 845,
+      "words": [
+        "/^^xpsj"
+      ]
+    },
+    {
+      "block": 848,
+      "words": [
+        "iEmilianus",
+        "^milianus,"
+      ]
+    },
+    {
+      "block": 850,
+      "words": [
+        "vinpov"
+      ]
+    },
+    {
+      "block": 851,
+      "words": [
+        "/Emilianus,"
+      ]
+    },
+    {
+      "block": 852,
+      "words": [
+        "{\"Tov",
+        "(pvaiv).",
+        "iEmilianus,",
+        "JEmilianus,"
+      ]
+    },
+    {
+      "block": 855,
+      "words": [
+        "^mihanus",
+        "Libyan",
+        "Mareotic",
+        "Colluthion,"
+      ]
+    },
+    {
+      "block": 856,
+      "words": [
+        "iEmilianus."
+      ]
+    },
+    {
+      "block": 857,
+      "words": [
+        "Mareotis",
+        "Paraetonium.\""
+      ]
+    },
+    {
+      "block": 858,
+      "words": [
+        "Chaeremon."
+      ]
+    },
+    {
+      "block": 865,
+      "words": [
+        "Pinna,"
+      ]
+    },
+    {
+      "block": 877,
+      "words": [
+        "Panius,"
+      ]
+    },
+    {
+      "block": 879,
+      "words": [
+        "hemorrhage."
+      ]
+    },
+    {
+      "block": 887,
+      "words": [
+        "compresbyters"
+      ]
+    },
+    {
+      "block": 895,
+      "words": [
+        "exsuction,",
+        "Tiavrm'-)"
+      ]
+    },
+    {
+      "block": 913,
+      "words": [
+        "Euporus."
+      ]
+    },
+    {
+      "block": 919,
+      "words": [
+        "Nicomas,"
+      ]
+    },
+    {
+      "block": 925,
+      "words": [
+        "Nicomas",
+        "Bolanus"
+      ]
+    },
+    {
+      "block": 926,
+      "words": [
+        "(ducenarius)"
+      ]
+    },
+    {
+      "block": 928,
+      "words": [
+        "seceimo,"
+      ]
+    },
+    {
+      "block": 929,
+      "words": [
+        "oraria,"
+      ]
+    },
+    {
+      "block": 934,
+      "words": [
+        "ppevas)",
+        "paracletef"
+      ]
+    },
+    {
+      "block": 935,
+      "words": [
+        "Mani,",
+        "discors,"
+      ]
+    },
+    {
+      "block": 938,
+      "words": [
+        "Samosat,",
+        "Phamenoth.",
+        "Phamenoth,",
+        "dodecatomorium,",
+        "dodecatemorium,"
+      ]
+    },
+    {
+      "block": 939,
+      "words": [
+        "a7ino7i%",
+        "prsf"
+      ]
+    },
+    {
+      "block": 942,
+      "words": [
+        "Melchius",
+        "Miletius"
+      ]
+    },
+    {
+      "block": 954,
+      "words": [
+        "commanaed,"
+      ]
+    },
+    {
+      "block": 956,
+      "words": [
+        "secution."
+      ]
+    },
+    {
+      "block": 968,
+      "words": [
+        "Melitina,"
+      ]
+    },
+    {
+      "block": 970,
+      "words": [
+        "Phænice."
+      ]
+    },
+    {
+      "block": 987,
+      "words": [
+        "eculeus."
+      ]
+    },
+    {
+      "block": 993,
+      "words": [
+        "Adanetus"
+      ]
+    },
+    {
+      "block": 997,
+      "words": [
+        "Rufimus",
+        "egcstio",
+        "procurari"
+      ]
+    },
+    {
+      "block": 1001,
+      "words": [
+        "Phoeno.",
+        "Pochumius,"
+      ]
+    },
+    {
+      "block": 1020,
+      "words": [
+        "punctions"
+      ]
+    },
+    {
+      "block": 1021,
+      "words": [
+        "occultiorum",
+        "partium",
+        "ibscessus",
+        "ulcus",
+        "fistulosum.]"
+      ]
+    },
+    {
+      "block": 1022,
+      "words": [
+        "iEgyptiacus",
+        "Thebaicus",
+        "Sarmaticus",
+        "Persicus",
+        "Carpicus",
+        "Armeniacus",
+        "Adiabenicus",
+        "Licinianus,"
+      ]
+    },
+    {
+      "block": 1024,
+      "words": [
+        "plebiscitum,",
+        "scrvc",
+        "intelii",
+        "disciplinam."
+      ]
+    },
+    {
+      "block": 1026,
+      "words": [
+        "7nortibns",
+        "perseaitnriim.\""
+      ]
+    },
+    {
+      "block": 1029,
+      "words": [
+        "appro"
+      ]
+    },
+    {
+      "block": 1034,
+      "words": [
+        "Desius,"
+      ]
+    },
+    {
+      "block": 1035,
+      "words": [
+        "Oux.",
+        "tabular"
+      ]
+    },
+    {
+      "block": 1047,
+      "words": [
+        "Pagas,"
+      ]
+    },
+    {
+      "block": 1048,
+      "words": [
+        "ormentor"
+      ]
+    },
+    {
+      "block": 1051,
+      "words": [
+        "Edesius."
+      ]
+    },
+    {
+      "block": 1052,
+      "words": [
+        "Ulpianus,",
+        "iEdesius,"
+      ]
+    },
+    {
+      "block": 1055,
+      "words": [
+        "cle"
+      ]
+    },
+    {
+      "block": 1058,
+      "words": [
+        "Phoeno"
+      ]
+    },
+    {
+      "block": 1059,
+      "words": [
+        "Tzugiacv,"
+      ]
+    },
+    {
+      "block": 1063,
+      "words": [
+        "glutting"
+      ]
+    },
+    {
+      "block": 1064,
+      "words": [
+        "Panemus,"
+      ]
+    },
+    {
+      "block": 1067,
+      "words": [
+        "Ennathas,",
+        "Maxys,"
+      ]
+    },
+    {
+      "block": 1068,
+      "words": [
+        "Maxys"
+      ]
+    },
+    {
+      "block": 1072,
+      "words": [
+        "Apellaeus,",
+        "Promus",
+        "Audynasus,",
+        "Apselamus,"
+      ]
+    },
+    {
+      "block": 1079,
+      "words": [
+        "Jamna,",
+        "Peritisis,"
+      ]
+    },
+    {
+      "block": 1082,
+      "words": [
+        "(sTdaxoTtog,)"
+      ]
+    },
+    {
+      "block": 1086,
+      "words": [
+        "hj",
+        "Tychea.]"
+      ]
+    },
+    {
+      "block": 1089,
+      "words": [
+        "Patermuthius,"
+      ]
+    },
+    {
+      "block": 1097,
+      "words": [
+        "firehearths,"
+      ]
+    },
+    {
+      "block": 1098,
+      "words": [
+        "Latinisms"
+      ]
+    },
+    {
+      "block": 1104,
+      "words": [
+        "Philius,"
+      ]
+    },
+    {
+      "block": 1109,
+      "words": [
+        "highpriests"
+      ]
+    },
+    {
+      "block": 1121,
+      "words": [
+        "sinscularis."
+      ]
+    },
+    {
+      "block": 1131,
+      "words": [
+        "vc'Siy",
+        "Drusius,",
+        "Gescnius.]"
+      ]
+    },
+    {
+      "block": 1143,
+      "words": [
+        "Sarmaticus,"
+      ]
+    },
+    {
+      "block": 1144,
+      "words": [
+        "ficlels"
+      ]
+    },
+    {
+      "block": 1147,
+      "words": [
+        "Peucetius,",
+        "Culcianus,"
+      ]
+    },
+    {
+      "block": 1151,
+      "words": [
+        "snappeth"
+      ]
+    },
+    {
+      "block": 1165,
+      "words": [
+        "debaseth"
+      ]
+    },
+    {
+      "block": 1168,
+      "words": [
+        "ayrou",
+        "Qizv"
+      ]
+    },
+    {
+      "block": 1169,
+      "words": [
+        "existimavissc",
+        "schoUastem",
+        "loquentem",
+        "intellexisse.",
+        "errare",
+        "impietatis",
+        "arguit",
+        "attribuere"
+      ],
+      "n": 24
+    },
+    {
+      "block": 1170,
+      "words": [
+        "«5xov"
+      ]
+    },
+    {
+      "block": 1173,
+      "words": [
+        "quadrangular"
+      ]
+    },
+    {
+      "block": 1175,
+      "words": [
+        "exhedrse"
+      ]
+    },
+    {
+      "block": 1176,
+      "words": [
+        "exhedrae",
+        "exhedrse"
+      ]
+    },
+    {
+      "block": 1178,
+      "words": [
+        "personiftcation"
+      ]
+    },
+    {
+      "block": 1180,
+      "words": [
+        "narthex"
+      ]
+    },
+    {
+      "block": 1181,
+      "words": [
+        "veriti",
+        "impium,",
+        "blasphemum,",
+        "atheiim,",
+        "scholiis",
+        "nominare",
+        "omniaque",
+        "epitheta,"
+      ],
+      "n": 14
+    },
+    {
+      "block": 1182,
+      "words": [
+        "Servatorem",
+        "ininorem,",
+        "hujuscemodi,",
+        "heterodoxiam",
+        "sapiunt,"
+      ]
+    },
+    {
+      "block": 1183,
+      "words": [
+        "(Koy^,)",
+        "indicare",
+        "agentem.",
+        "Versione",
+        "redditur",
+        "titubet",
+        "versione",
+        "Valesii"
+      ],
+      "n": 12
+    },
+    {
+      "block": 1189,
+      "words": [
+        "Mortibus",
+        "Persecutorum,\""
+      ]
+    },
+    {
+      "block": 1192,
+      "words": [
+        "deteriorate,",
+        "Reticius,"
+      ]
+    },
+    {
+      "block": 1194,
+      "words": [
+        "Chrestus"
+      ]
+    },
+    {
+      "block": 1195,
+      "words": [
+        "Latronianus,"
+      ]
+    },
+    {
+      "block": 1200,
+      "words": [
+        "foUis"
+      ]
+    },
+    {
+      "block": 1210,
+      "words": [
+        "expatriations"
+      ]
+    },
+    {
+      "block": 1211,
+      "words": [
+        "paronomasia,"
+      ]
+    },
+    {
+      "block": 1212,
+      "words": [
+        "paronomasia",
+        "exitiale"
+      ]
+    },
+    {
+      "block": 1217,
+      "words": [
+        "Sinicius,"
+      ]
+    },
+    {
+      "block": 1238,
+      "words": [
+        "Vitellius"
+      ]
+    },
+    {
+      "block": 1243,
+      "words": [
+        "Diadumenianus",
+        "Elagabahis,"
+      ]
+    },
+    {
+      "block": 1247,
+      "words": [
+        "Balbinus"
+      ]
+    },
+    {
+      "block": 1249,
+      "words": [
+        "iEmilianus"
+      ]
+    },
+    {
+      "block": 1258,
+      "words": [
+        "Optimus",
+        "Odenathus"
+      ]
+    },
+    {
+      "block": 1260,
+      "words": [
+        "Piitz.",
+        "Anacronism."
+      ]
+    },
+    {
+      "block": 1261,
+      "words": [
+        "Tabular"
+      ]
+    },
+    {
+      "block": 1338,
+      "words": [
+        "Callisthus."
+      ]
+    },
+    {
+      "block": 1374,
+      "words": [
+        "Thelymedres."
+      ]
+    },
+    {
+      "block": 1397,
+      "words": [
+        "extenos"
+      ]
+    },
+    {
+      "block": 1402,
+      "words": [
+        "Constan."
+      ]
+    },
+    {
+      "block": 1405,
+      "words": [
+        "vio-",
+        "lence"
+      ]
+    },
+    {
+      "block": 1413,
+      "words": [
+        "Thebeans,",
+        "Achaians"
+      ]
+    },
+    {
+      "block": 1414,
+      "words": [
+        "acolothists"
+      ]
+    },
+    {
+      "block": 1424,
+      "words": [
+        "I'histoire",
+        "siastique,",
+        "Nicee."
+      ]
+    },
+    {
+      "block": 1426,
+      "words": [
+        "asperities"
+      ]
+    },
+    {
+      "block": 1432,
+      "words": [
+        "posuerunt",
+        "nefandoB",
+        "hercEseos",
+        "amputarent.\""
+      ]
+    },
+    {
+      "block": 1434,
+      "words": [
+        "Africanos,"
+      ]
+    },
+    {
+      "block": 1435,
+      "words": [
+        "fluxion,",
+        "Cesaria"
+      ]
+    },
+    {
+      "block": 1437,
+      "words": [
+        "EweaKaiSeKaeTTipiCi",
+        "Meto,",
+        "Audeans,"
+      ]
+    },
+    {
+      "block": 1438,
+      "words": [
+        "ofioovatov",
+        "OfiOLovaiov,",
+        "Sotades,"
+      ]
+    },
+    {
+      "block": 1439,
+      "words": [
+        "Arim."
+      ]
+    },
+    {
+      "block": 1442,
+      "words": [
+        "Bibloth."
+      ]
+    },
+    {
+      "block": 1444,
+      "words": [
+        "Porphyrians,"
+      ]
+    },
+    {
+      "block": 1447,
+      "words": [
+        "Cyzicenus,"
+      ]
+    },
+    {
+      "block": 1457,
+      "words": [
+        "Aithalcs,",
+        "Sannates,"
+      ]
+    },
+    {
+      "block": 1458,
+      "words": [
+        "laoc",
+        "stvat",
+        "avrov",
+        "yevofievuv,"
+      ]
+    },
+    {
+      "block": 1462,
+      "words": [
+        "Scolasticus,",
+        "prudentiá",
+        "credibile",
+        "Socratem.",
+        "Valcsius,",
+        "Musculus,",
+        "Grinaeus,",
+        "tausd.\"]"
+      ]
+    },
+    {
+      "block": 1466,
+      "words": [
+        "avwirapxet",
+        "ayewijTO)^",
+        "viog",
+        "aeiyevvijc",
+        "sotlv,",
+        "ayevvgroyevne"
+      ]
+    },
+    {
+      "block": 1472,
+      "words": [
+        "abscission,"
+      ]
+    },
+    {
+      "block": 1474,
+      "words": [
+        "Bisantius,",
+        "tuv",
+        "NtKat^.]"
+      ]
+    },
+    {
+      "block": 1476,
+      "words": [
+        "ofzoovGtog"
+      ]
+    },
+    {
+      "block": 1479,
+      "words": [
+        "oiioovaiovl]"
+      ]
+    },
+    {
+      "block": 1482,
+      "words": [
+        "Marmarica,"
+      ]
+    },
+    {
+      "block": 1498,
+      "words": [
+        "Generalia",
+        "vincialia,",
+        "Coloniae",
+        "Agrippinae,"
+      ]
+    },
+    {
+      "block": 1502,
+      "words": [
+        "JElia."
+      ]
+    }
+  ],
+  "corrections": 295,
+  "correctionList": [
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "ApoUinaris",
+      "reading": "Apollinaris"
+    },
+    {
+      "ocr": "tormer",
+      "reading": "former"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "Cacsarea",
+      "reading": "Caesarea"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "Cliristian",
+      "reading": "Christian"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "Antiocli",
+      "reading": "Antioch"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "botli",
+      "reading": "both"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "bibhcal",
+      "reading": "biblical"
+    },
+    {
+      "ocr": "pubhc",
+      "reading": "public"
+    },
+    {
+      "ocr": "notliing",
+      "reading": "nothing"
+    },
+    {
+      "ocr": "tliere",
+      "reading": "there"
+    },
+    {
+      "ocr": "tliere",
+      "reading": "there"
+    },
+    {
+      "ocr": "Enghsh",
+      "reading": "English"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "falseiy",
+      "reading": "falsely"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Ahraham",
+      "reading": "Abraham"
+    },
+    {
+      "ocr": "Jacoh",
+      "reading": "Jacob"
+    },
+    {
+      "ocr": "suhstance",
+      "reading": "substance"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "dignifies",
+      "reading": "dignities"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "soiely",
+      "reading": "solely"
+    },
+    {
+      "ocr": "Clirists",
+      "reading": "Christs"
+    },
+    {
+      "ocr": "exliibition",
+      "reading": "exhibition"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "vvhich",
+      "reading": "which"
+    },
+    {
+      "ocr": "dehvered",
+      "reading": "delivered"
+    },
+    {
+      "ocr": "Flavins",
+      "reading": "Flavius"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "hneage",
+      "reading": "lineage"
+    },
+    {
+      "ocr": "pubhc",
+      "reading": "public"
+    },
+    {
+      "ocr": "botli",
+      "reading": "both"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "outcr",
+      "reading": "outer"
+    },
+    {
+      "ocr": "Clirist",
+      "reading": "Christ"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "heen",
+      "reading": "been"
+    },
+    {
+      "ocr": "aholished",
+      "reading": "abolished"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "calhng",
+      "reading": "calling"
+    },
+    {
+      "ocr": "Tohias",
+      "reading": "Tobias"
+    },
+    {
+      "ocr": "Tohias",
+      "reading": "Tobias"
+    },
+    {
+      "ocr": "tliee",
+      "reading": "thee"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "Antiocb",
+      "reading": "Antioch"
+    },
+    {
+      "ocr": "TertuUian",
+      "reading": "Tertullian"
+    },
+    {
+      "ocr": "fheir",
+      "reading": "their"
+    },
+    {
+      "ocr": "pubhcly",
+      "reading": "publicly"
+    },
+    {
+      "ocr": "Caisar",
+      "reading": "Casar"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "mahgnant",
+      "reading": "malignant"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliose",
+      "reading": "whose"
+    },
+    {
+      "ocr": "disciphne",
+      "reading": "discipline"
+    },
+    {
+      "ocr": "saered",
+      "reading": "sacred"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "tirst",
+      "reading": "first"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "furnislied",
+      "reading": "furnished"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "festivai",
+      "reading": "festival"
+    },
+    {
+      "ocr": "Immutahility",
+      "reading": "Immutability"
+    },
+    {
+      "ocr": "tliousand",
+      "reading": "thousand"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "Fehx",
+      "reading": "Felix"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "pubhcly",
+      "reading": "publicly"
+    },
+    {
+      "ocr": "hkewise",
+      "reading": "likewise"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "siain",
+      "reading": "slain"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "wealtli",
+      "reading": "wealth"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "behef",
+      "reading": "belief"
+    },
+    {
+      "ocr": "pecuharities",
+      "reading": "peculiarities"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Flavins",
+      "reading": "Flavius"
+    },
+    {
+      "ocr": "comjng",
+      "reading": "coming"
+    },
+    {
+      "ocr": "fifteeu",
+      "reading": "fifteen"
+    },
+    {
+      "ocr": "lieresies",
+      "reading": "heresies"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "estabhshed",
+      "reading": "established"
+    },
+    {
+      "ocr": "Phihp",
+      "reading": "Philip"
+    },
+    {
+      "ocr": "Ephcsus",
+      "reading": "Ephesus"
+    },
+    {
+      "ocr": "tliese",
+      "reading": "these"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "Phihp",
+      "reading": "Philip"
+    },
+    {
+      "ocr": "hmited",
+      "reading": "limited"
+    },
+    {
+      "ocr": "Quadratiis",
+      "reading": "Quadratus"
+    },
+    {
+      "ocr": "hved",
+      "reading": "lived"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "assembhng",
+      "reading": "assembling"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "Qiiintus",
+      "reading": "Quintus"
+    },
+    {
+      "ocr": "unbehevers",
+      "reading": "unbelievers"
+    },
+    {
+      "ocr": "immortahty",
+      "reading": "immortality"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "vvorks",
+      "reading": "works"
+    },
+    {
+      "ocr": "dehvered",
+      "reading": "delivered"
+    },
+    {
+      "ocr": "Esscnes",
+      "reading": "Essenes"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "cliurches",
+      "reading": "churches"
+    },
+    {
+      "ocr": "Ecdesiastes",
+      "reading": "Ecclesiastes"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "hved",
+      "reading": "lived"
+    },
+    {
+      "ocr": "abihties",
+      "reading": "abilities"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "Laius",
+      "reading": "Laus"
+    },
+    {
+      "ocr": "pubhshed",
+      "reading": "published"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "Hicrapolis",
+      "reading": "Hierapolis"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "lieretics",
+      "reading": "heretics"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "imderstood",
+      "reading": "understood"
+    },
+    {
+      "ocr": "cordiahty",
+      "reading": "cordiality"
+    },
+    {
+      "ocr": "liaving",
+      "reading": "having"
+    },
+    {
+      "ocr": "slie",
+      "reading": "she"
+    },
+    {
+      "ocr": "Gordins",
+      "reading": "Gordius"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "froni",
+      "reading": "from"
+    },
+    {
+      "ocr": "Scrapion",
+      "reading": "Serapion"
+    },
+    {
+      "ocr": "abimdance",
+      "reading": "abundance"
+    },
+    {
+      "ocr": "oftice",
+      "reading": "office"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "Cornehus",
+      "reading": "Cornelius"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "lieadlong",
+      "reading": "headlong"
+    },
+    {
+      "ocr": "brouglit",
+      "reading": "brought"
+    },
+    {
+      "ocr": "ahenated",
+      "reading": "alienated"
+    },
+    {
+      "ocr": "cathohc",
+      "reading": "catholic"
+    },
+    {
+      "ocr": "oftended",
+      "reading": "offended"
+    },
+    {
+      "ocr": "takcst",
+      "reading": "takest"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "bewaihng",
+      "reading": "bewailing"
+    },
+    {
+      "ocr": "insensibihty",
+      "reading": "insensibility"
+    },
+    {
+      "ocr": "rnanner",
+      "reading": "manner"
+    },
+    {
+      "ocr": "pcace",
+      "reading": "peace"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "hkewise",
+      "reading": "likewise"
+    },
+    {
+      "ocr": "Eutychiiis",
+      "reading": "Eutychius"
+    },
+    {
+      "ocr": "rehef",
+      "reading": "relief"
+    },
+    {
+      "ocr": "tliese",
+      "reading": "these"
+    },
+    {
+      "ocr": "nions",
+      "reading": "mons"
+    },
+    {
+      "ocr": "quahties",
+      "reading": "qualities"
+    },
+    {
+      "ocr": "Antloch",
+      "reading": "Antioch"
+    },
+    {
+      "ocr": "ratlier",
+      "reading": "rather"
+    },
+    {
+      "ocr": "ueXt",
+      "reading": "neXt"
+    },
+    {
+      "ocr": "reasoncr",
+      "reading": "reasoner"
+    },
+    {
+      "ocr": "tliree",
+      "reading": "three"
+    },
+    {
+      "ocr": "contlicts",
+      "reading": "conflicts"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "celehrated",
+      "reading": "celebrated"
+    },
+    {
+      "ocr": "lionoured",
+      "reading": "honoured"
+    },
+    {
+      "ocr": "preterred",
+      "reading": "preferred"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "Tiiis",
+      "reading": "Tuis"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "eartli",
+      "reading": "earth"
+    },
+    {
+      "ocr": "Thehais",
+      "reading": "Thebais"
+    },
+    {
+      "ocr": "hterature",
+      "reading": "literature"
+    },
+    {
+      "ocr": "endunng",
+      "reading": "enduring"
+    },
+    {
+      "ocr": "boihng",
+      "reading": "boiling"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "somc",
+      "reading": "some"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "fiftli",
+      "reading": "fifth"
+    },
+    {
+      "ocr": "sixtli",
+      "reading": "sixth"
+    },
+    {
+      "ocr": "resolvecl",
+      "reading": "resolved"
+    },
+    {
+      "ocr": "hberty",
+      "reading": "liberty"
+    },
+    {
+      "ocr": "Idesf",
+      "reading": "Idest"
+    },
+    {
+      "ocr": "oniy",
+      "reading": "only"
+    },
+    {
+      "ocr": "mihtary",
+      "reading": "military"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "Anxentius",
+      "reading": "Auxentius"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "sanguinaiy",
+      "reading": "sanguinary"
+    },
+    {
+      "ocr": "numher",
+      "reading": "number"
+    },
+    {
+      "ocr": "simphcity",
+      "reading": "simplicity"
+    },
+    {
+      "ocr": "pubhshed",
+      "reading": "published"
+    },
+    {
+      "ocr": "bretliren",
+      "reading": "brethren"
+    },
+    {
+      "ocr": "tliemselves",
+      "reading": "themselves"
+    },
+    {
+      "ocr": "Wjth",
+      "reading": "With"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "inliabitants",
+      "reading": "inhabitants"
+    },
+    {
+      "ocr": "wjshed",
+      "reading": "wished"
+    },
+    {
+      "ocr": "niany",
+      "reading": "many"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "fower",
+      "reading": "tower"
+    },
+    {
+      "ocr": "liglit",
+      "reading": "light"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "Euscbius",
+      "reading": "Eusebius"
+    },
+    {
+      "ocr": "lier",
+      "reading": "her"
+    },
+    {
+      "ocr": "kindher",
+      "reading": "kindlier"
+    },
+    {
+      "ocr": "cliildren",
+      "reading": "children"
+    },
+    {
+      "ocr": "yoii",
+      "reading": "you"
+    },
+    {
+      "ocr": "ricli",
+      "reading": "rich"
+    },
+    {
+      "ocr": "mahce",
+      "reading": "malice"
+    },
+    {
+      "ocr": "Cliristianity",
+      "reading": "Christianity"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "subhme",
+      "reading": "sublime"
+    },
+    {
+      "ocr": "Sozomcn",
+      "reading": "Sozomen"
+    },
+    {
+      "ocr": "fidehty",
+      "reading": "fidelity"
+    },
+    {
+      "ocr": "hved",
+      "reading": "lived"
+    },
+    {
+      "ocr": "brilhant",
+      "reading": "brilliant"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "bisliop",
+      "reading": "bishop"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "bretliren",
+      "reading": "brethren"
+    },
+    {
+      "ocr": "altogetlier",
+      "reading": "altogether"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "consubstantiahty",
+      "reading": "consubstantiality"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "obhterated",
+      "reading": "obliterated"
+    },
+    {
+      "ocr": "wliether",
+      "reading": "whether"
+    },
+    {
+      "ocr": "ungodhness",
+      "reading": "ungodliness"
+    },
+    {
+      "ocr": "riov",
+      "reading": "nov"
+    },
+    {
+      "ocr": "faUing",
+      "reading": "falling"
+    },
+    {
+      "ocr": "wliile",
+      "reading": "while"
+    },
+    {
+      "ocr": "quarreUing",
+      "reading": "quarrelling"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "obhge",
+      "reading": "oblige"
+    },
+    {
+      "ocr": "ditfer",
+      "reading": "differ"
+    },
+    {
+      "ocr": "behef",
+      "reading": "belief"
+    },
+    {
+      "ocr": "reconcihation",
+      "reading": "reconciliation"
+    },
+    {
+      "ocr": "sohcitude",
+      "reading": "solicitude"
+    },
+    {
+      "ocr": "hberty",
+      "reading": "liberty"
+    },
+    {
+      "ocr": "Ariiis",
+      "reading": "Arius"
+    },
+    {
+      "ocr": "Eusehius",
+      "reading": "Eusebius"
+    },
+    {
+      "ocr": "tlius",
+      "reading": "thus"
+    },
+    {
+      "ocr": "ratlier",
+      "reading": "rather"
+    },
+    {
+      "ocr": "tRith",
+      "reading": "fRith"
+    },
+    {
+      "ocr": "Eusehius",
+      "reading": "Eusebius"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "behef",
+      "reading": "belief"
+    },
+    {
+      "ocr": "unbegottcn",
+      "reading": "unbegotten"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "liow",
+      "reading": "how"
+    },
+    {
+      "ocr": "estabhshed",
+      "reading": "established"
+    },
+    {
+      "ocr": "bisliops",
+      "reading": "bishops"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "preshyters",
+      "reading": "presbyters"
+    },
+    {
+      "ocr": "eiicharist",
+      "reading": "eucharist"
+    },
+    {
+      "ocr": "encharist",
+      "reading": "eucharist"
+    }
+  ],
+  "text": "data/texts/ia-ecclesiasticalhi00euse-r2.txt",
+  "sha256": "08b66f8276b327abc555182becebccc9381d842654ca753ebc528417ad9260c8",
+  "checked": "2026-12-23",
+  "handFixes": [
+    {
+      "leaf": 50,
+      "page": null,
+      "ocr": "BOOK I.",
+      "reading": "BOOK I."
+    },
+    {
+      "leaf": 50,
+      "page": null,
+      "ocr": "CHAPTER L",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "CHAPTER XL",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 58,
+      "page": null,
+      "ocr": "CHAPTER in.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 62,
+      "page": null,
+      "ocr": "CHAPTER IV",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 65,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 66,
+      "page": null,
+      "ocr": "CHAPTER VI.",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 68,
+      "page": null,
+      "ocr": "CHAPTER VII.",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 72,
+      "page": null,
+      "ocr": "CHAPTER VIII.",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 75,
+      "page": null,
+      "ocr": "CHAPTER IX.",
+      "reading": "CHAPTER IX."
+    },
+    {
+      "leaf": 76,
+      "page": null,
+      "ocr": "CHAPTER X.",
+      "reading": "CHAPTER X."
+    },
+    {
+      "leaf": 78,
+      "page": null,
+      "ocr": "CHAPTER XL",
+      "reading": "CHAPTER XI."
+    },
+    {
+      "leaf": 79,
+      "page": null,
+      "ocr": "CHAPTER XII.",
+      "reading": "CHAPTER XII."
+    },
+    {
+      "leaf": 80,
+      "page": null,
+      "ocr": "CHAPTER XIIL",
+      "reading": "CHAPTER XIII."
+    },
+    {
+      "leaf": 85,
+      "page": null,
+      "ocr": "BOOK IT.",
+      "reading": "BOOK II."
+    },
+    {
+      "leaf": 85,
+      "page": null,
+      "ocr": "CHAPTER L",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 88,
+      "page": null,
+      "ocr": "CHAPTER IL",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 89,
+      "page": null,
+      "ocr": "CHAPTER III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 90,
+      "page": null,
+      "ocr": "CHAPTER IV.",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 91,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 92,
+      "page": null,
+      "ocr": "CHAPTER VI.",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 94,
+      "page": null,
+      "ocr": "CHAPTER VII.",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 94,
+      "page": null,
+      "ocr": "CHAPTER VIII.",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 95,
+      "page": null,
+      "ocr": "CHAPTER IX.",
+      "reading": "CHAPTER IX."
+    },
+    {
+      "leaf": 96,
+      "page": null,
+      "ocr": "CHAPTER X.",
+      "reading": "CHAPTER X."
+    },
+    {
+      "leaf": 98,
+      "page": null,
+      "ocr": "CHAPTER XL",
+      "reading": "CHAPTER XI."
+    },
+    {
+      "leaf": 98,
+      "page": null,
+      "ocr": "CHAPTER XII.",
+      "reading": "CHAPTER XII."
+    },
+    {
+      "leaf": 99,
+      "page": null,
+      "ocr": "CHAPTER XIII.",
+      "reading": "CHAPTER XIII."
+    },
+    {
+      "leaf": 100,
+      "page": null,
+      "ocr": "CHAPTER XIV.",
+      "reading": "CHAPTER XIV."
+    },
+    {
+      "leaf": 101,
+      "page": null,
+      "ocr": "CHAPTER XV.",
+      "reading": "CHAPTER XV."
+    },
+    {
+      "leaf": 102,
+      "page": null,
+      "ocr": "CHAPTER XVI.",
+      "reading": "CHAPTER XVI."
+    },
+    {
+      "leaf": 103,
+      "page": null,
+      "ocr": "CHAPTER XVII.",
+      "reading": "CHAPTER XVII."
+    },
+    {
+      "leaf": 107,
+      "page": null,
+      "ocr": "CHAPTER VIL:",
+      "reading": "CHAPTER XVIII."
+    },
+    {
+      "leaf": 109,
+      "page": null,
+      "ocr": "CHAPTER XIX.",
+      "reading": "CHAPTER XIX."
+    },
+    {
+      "leaf": 109,
+      "page": null,
+      "ocr": "CHAPTER XX.",
+      "reading": "CHAPTER XX."
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "CHAPTER XXL",
+      "reading": "CHAPTER XXI."
+    },
+    {
+      "leaf": 111,
+      "page": null,
+      "ocr": "CHAPTER XXIL",
+      "reading": "CHAPTER XXII."
+    },
+    {
+      "leaf": 112,
+      "page": null,
+      "ocr": "CHAPTER XXIIL",
+      "reading": "CHAPTER XXIII."
+    },
+    {
+      "leaf": 116,
+      "page": null,
+      "ocr": "CHAPTER XXIV.",
+      "reading": "CHAPTER XXIV."
+    },
+    {
+      "leaf": 116,
+      "page": null,
+      "ocr": "CHAPTER XXV.",
+      "reading": "CHAPTER XXV."
+    },
+    {
+      "leaf": 118,
+      "page": null,
+      "ocr": "CHAPTER XXVL",
+      "reading": "CHAPTER XXVI."
+    },
+    {
+      "leaf": 119,
+      "page": null,
+      "ocr": "BOOK IIL",
+      "reading": "BOOK III."
+    },
+    {
+      "leaf": 119,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 119,
+      "page": null,
+      "ocr": "CHAPTER II.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 120,
+      "page": null,
+      "ocr": "CHAPTER in.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 121,
+      "page": null,
+      "ocr": "CHAPTER IV.",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 122,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 124,
+      "page": null,
+      "ocr": "CHAPTER VI.",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 129,
+      "page": null,
+      "ocr": "CHAPTER VII.",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 131,
+      "page": null,
+      "ocr": "CHAPTER VIIL",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 133,
+      "page": null,
+      "ocr": "CHAPTER IX.",
+      "reading": "CHAPTER IX."
+    },
+    {
+      "leaf": 134,
+      "page": null,
+      "ocr": "CHAPTER X.",
+      "reading": "CHAPTER X."
+    },
+    {
+      "leaf": 136,
+      "page": null,
+      "ocr": "CHAPTER XL",
+      "reading": "CHAPTER XI."
+    },
+    {
+      "leaf": 136,
+      "page": null,
+      "ocr": "CHAPTER XIL",
+      "reading": "CHAPTER XII."
+    },
+    {
+      "leaf": 137,
+      "page": null,
+      "ocr": "CHAPTER XIIL",
+      "reading": "CHAPTER XIII."
+    },
+    {
+      "leaf": 137,
+      "page": null,
+      "ocr": "CHAPTER XIV.",
+      "reading": "CHAPTER XIV."
+    },
+    {
+      "leaf": 137,
+      "page": null,
+      "ocr": "CHAPTER XV.",
+      "reading": "CHAPTER XV."
+    },
+    {
+      "leaf": 138,
+      "page": null,
+      "ocr": "CHAPTER XVI.",
+      "reading": "CHAPTER XVI."
+    },
+    {
+      "leaf": 138,
+      "page": null,
+      "ocr": "CHAPTER AVEL",
+      "reading": "CHAPTER XVII."
+    },
+    {
+      "leaf": 138,
+      "page": null,
+      "ocr": "CHAPTER XVIII.",
+      "reading": "CHAPTER XVIII."
+    },
+    {
+      "leaf": 139,
+      "page": null,
+      "ocr": "CHAPTER XIX.",
+      "reading": "CHAPTER XIX."
+    },
+    {
+      "leaf": 139,
+      "page": null,
+      "ocr": "CHAPTER XX.",
+      "reading": "CHAPTER XX."
+    },
+    {
+      "leaf": 141,
+      "page": null,
+      "ocr": "CHAPTER XXI.",
+      "reading": "CHAPTER XXI."
+    },
+    {
+      "leaf": 141,
+      "page": null,
+      "ocr": "CHAPTER XXII.",
+      "reading": "CHAPTER XXII."
+    },
+    {
+      "leaf": 141,
+      "page": null,
+      "ocr": "CHAPTER XXIIL",
+      "reading": "CHAPTER XXIII."
+    },
+    {
+      "leaf": 144,
+      "page": null,
+      "ocr": "CHAPTER XXIV.",
+      "reading": "CHAPTER XXIV."
+    },
+    {
+      "leaf": 147,
+      "page": null,
+      "ocr": "CHAPTER XXV.",
+      "reading": "CHAPTER XXV."
+    },
+    {
+      "leaf": 148,
+      "page": null,
+      "ocr": "CHAPTER XXVL",
+      "reading": "CHAPTER XXVI."
+    },
+    {
+      "leaf": 149,
+      "page": null,
+      "ocr": "CHAPTER XXYII.",
+      "reading": "CHAPTER XXVII."
+    },
+    {
+      "leaf": 150,
+      "page": null,
+      "ocr": "CHAPTER XXVIII.",
+      "reading": "CHAPTER XXVIII."
+    },
+    {
+      "leaf": 151,
+      "page": null,
+      "ocr": "CHAPTER XXIX.",
+      "reading": "CHAPTER XXIX."
+    },
+    {
+      "leaf": 152,
+      "page": null,
+      "ocr": "CHAPTER XXX.",
+      "reading": "CHAPTER XXX."
+    },
+    {
+      "leaf": 153,
+      "page": null,
+      "ocr": "CHAPTER XXXL",
+      "reading": "CHAPTER XXXI."
+    },
+    {
+      "leaf": 154,
+      "page": null,
+      "ocr": "CHAPTER XXXII.",
+      "reading": "CHAPTER XXXII."
+    },
+    {
+      "leaf": 156,
+      "page": null,
+      "ocr": "CHAPTER XXXIII.",
+      "reading": "CHAPTER XXXIII."
+    },
+    {
+      "leaf": 157,
+      "page": null,
+      "ocr": "CHAPTER XXXIV.",
+      "reading": "CHAPTER XXXIV."
+    },
+    {
+      "leaf": 157,
+      "page": null,
+      "ocr": "CHAPTER XXXV.",
+      "reading": "CHAPTER XXXV."
+    },
+    {
+      "leaf": 157,
+      "page": null,
+      "ocr": "CHAPTER XXXVI.",
+      "reading": "CHAPTER XXXVI."
+    },
+    {
+      "leaf": 162,
+      "page": null,
+      "ocr": "CHAPTER XXXVII.",
+      "reading": "CHAPTER XXXVII."
+    },
+    {
+      "leaf": 163,
+      "page": null,
+      "ocr": "CHAPTER XXXVIIL",
+      "reading": "CHAPTER XXXVIII."
+    },
+    {
+      "leaf": 163,
+      "page": null,
+      "ocr": "CHAPTER XXXIX.",
+      "reading": "CHAPTER XXXIX."
+    },
+    {
+      "leaf": 167,
+      "page": null,
+      "ocr": "BOOK IV",
+      "reading": "BOOK IV."
+    },
+    {
+      "leaf": 167,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 167,
+      "page": null,
+      "ocr": "CHAPTER 11.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 168,
+      "page": null,
+      "ocr": "CHAPTER IIL",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 169,
+      "page": null,
+      "ocr": "CHAPTER IV",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 169,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 170,
+      "page": null,
+      "ocr": "CHAPTER VI.",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 171,
+      "page": null,
+      "ocr": "CHAPTER VII.",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 174,
+      "page": null,
+      "ocr": "CHAPTER VIII.",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 175,
+      "page": null,
+      "ocr": "CHAPTER IX.",
+      "reading": "CHAPTER IX."
+    },
+    {
+      "leaf": 176,
+      "page": null,
+      "ocr": "CHAPTER X.",
+      "reading": "CHAPTER X."
+    },
+    {
+      "leaf": 176,
+      "page": null,
+      "ocr": "CHAPTER XL",
+      "reading": "CHAPTER XI."
+    },
+    {
+      "leaf": 178,
+      "page": null,
+      "ocr": "CHAPTER XII.",
+      "reading": "CHAPTER XII."
+    },
+    {
+      "leaf": 179,
+      "page": null,
+      "ocr": "CHAPTER XIII.",
+      "reading": "CHAPTER XIII."
+    },
+    {
+      "leaf": 180,
+      "page": null,
+      "ocr": "CHAPTER XIV.",
+      "reading": "CHAPTER XIV."
+    },
+    {
+      "leaf": 182,
+      "page": null,
+      "ocr": "CHAPTER XV.",
+      "reading": "CHAPTER XV."
+    },
+    {
+      "leaf": 189,
+      "page": null,
+      "ocr": "CHAPTER XVI.",
+      "reading": "CHAPTER XVI."
+    },
+    {
+      "leaf": 191,
+      "page": null,
+      "ocr": "CHAPTER XVIII.",
+      "reading": "CHAPTER XVIII."
+    },
+    {
+      "leaf": 193,
+      "page": null,
+      "ocr": "CHAPTER XVIIL",
+      "reading": "CHAPTER XVIII."
+    },
+    {
+      "leaf": 195,
+      "page": null,
+      "ocr": "CHAPTER XIX.",
+      "reading": "CHAPTER XIX."
+    },
+    {
+      "leaf": 195,
+      "page": null,
+      "ocr": "CHAPTER XX.",
+      "reading": "CHAPTER XX."
+    },
+    {
+      "leaf": 195,
+      "page": null,
+      "ocr": "CHAPTER XXI. ^",
+      "reading": "CHAPTER XXI."
+    },
+    {
+      "leaf": 196,
+      "page": null,
+      "ocr": "CHAPTER XXIL",
+      "reading": "CHAPTER XXII."
+    },
+    {
+      "leaf": 197,
+      "page": null,
+      "ocr": "CHAPTER XXIII.",
+      "reading": "CHAPTER XXIII."
+    },
+    {
+      "leaf": 200,
+      "page": null,
+      "ocr": "CHAPTER XXIV.",
+      "reading": "CHAPTER XXIV."
+    },
+    {
+      "leaf": 200,
+      "page": null,
+      "ocr": "CHAPTER XXV.",
+      "reading": "CHAPTER XXV."
+    },
+    {
+      "leaf": 201,
+      "page": null,
+      "ocr": "CHAPTER XXVL",
+      "reading": "CHAPTER XXVI."
+    },
+    {
+      "leaf": 204,
+      "page": null,
+      "ocr": "CHAPTER XXVIL",
+      "reading": "CHAPTER XXVII."
+    },
+    {
+      "leaf": 204,
+      "page": null,
+      "ocr": "CHAPTER XXVIIL",
+      "reading": "CHAPTER XXVIII."
+    },
+    {
+      "leaf": 204,
+      "page": null,
+      "ocr": "CHAPTER XXIX.",
+      "reading": "CHAPTER XXIX."
+    },
+    {
+      "leaf": 206,
+      "page": null,
+      "ocr": "CHAPTER XXX.",
+      "reading": "CHAPTER XXX."
+    },
+    {
+      "leaf": 207,
+      "page": null,
+      "ocr": "BOOK V.",
+      "reading": "BOOK V."
+    },
+    {
+      "leaf": 208,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 219,
+      "page": null,
+      "ocr": "CHAPTER II.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 221,
+      "page": null,
+      "ocr": "CHAPTER III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 222,
+      "page": null,
+      "ocr": "CHAPTER IV.",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 223,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 224,
+      "page": null,
+      "ocr": "CHAPTER VL",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 225,
+      "page": null,
+      "ocr": "CHAPTER VII.",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 226,
+      "page": null,
+      "ocr": "CHAPTER VIII.",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 229,
+      "page": null,
+      "ocr": "CHAPTER IX.",
+      "reading": "CHAPTER IX."
+    },
+    {
+      "leaf": 229,
+      "page": null,
+      "ocr": "CHAPTER X.",
+      "reading": "CHAPTER X."
+    },
+    {
+      "leaf": 230,
+      "page": null,
+      "ocr": "CHAPTER XL",
+      "reading": "CHAPTER XI."
+    },
+    {
+      "leaf": 231,
+      "page": null,
+      "ocr": "CHAPTER XIL",
+      "reading": "CHAPTER XII."
+    },
+    {
+      "leaf": 231,
+      "page": null,
+      "ocr": "CHAPTER XIIL",
+      "reading": "CHAPTER XIII."
+    },
+    {
+      "leaf": 233,
+      "page": null,
+      "ocr": "CHAPTER XIV.",
+      "reading": "CHAPTER XIV."
+    },
+    {
+      "leaf": 233,
+      "page": null,
+      "ocr": "CHAPTER XV.",
+      "reading": "CHAPTER XV."
+    },
+    {
+      "leaf": 234,
+      "page": null,
+      "ocr": "CHAPTER XVL",
+      "reading": "CHAPTER XVI."
+    },
+    {
+      "leaf": 238,
+      "page": null,
+      "ocr": "CHAPTER XVII.",
+      "reading": "CHAPTER XVII."
+    },
+    {
+      "leaf": 239,
+      "page": null,
+      "ocr": "CHAPTER XVIII.",
+      "reading": "CHAPTER XVIII."
+    },
+    {
+      "leaf": 242,
+      "page": null,
+      "ocr": "CHAPTER XIX.",
+      "reading": "CHAPTER XIX."
+    },
+    {
+      "leaf": 242,
+      "page": null,
+      "ocr": "CHAPTER XX.",
+      "reading": "CHAPTER XX."
+    },
+    {
+      "leaf": 244,
+      "page": null,
+      "ocr": "CHAPTER XXI.",
+      "reading": "CHAPTER XXI."
+    },
+    {
+      "leaf": 245,
+      "page": null,
+      "ocr": "CHAPTER XXII.",
+      "reading": "CHAPTER XXII."
+    },
+    {
+      "leaf": 246,
+      "page": null,
+      "ocr": "CHAPTER XXIII.",
+      "reading": "CHAPTER XXIII."
+    },
+    {
+      "leaf": 247,
+      "page": null,
+      "ocr": "CHAPTER XXIV.",
+      "reading": "CHAPTER XXIV."
+    },
+    {
+      "leaf": 250,
+      "page": null,
+      "ocr": "CHAPTER XXV.",
+      "reading": "CHAPTER XXV."
+    },
+    {
+      "leaf": 251,
+      "page": null,
+      "ocr": "CHAPTER XXVL",
+      "reading": "CHAPTER XXVI."
+    },
+    {
+      "leaf": 251,
+      "page": null,
+      "ocr": "CHAPTER XXVII.",
+      "reading": "CHAPTER XXVII."
+    },
+    {
+      "leaf": 252,
+      "page": null,
+      "ocr": "CHAPTER XXVIII.",
+      "reading": "CHAPTER XXVIII."
+    },
+    {
+      "leaf": 256,
+      "page": null,
+      "ocr": "BOOK VI.",
+      "reading": "BOOK VI."
+    },
+    {
+      "leaf": 256,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 256,
+      "page": null,
+      "ocr": "CHAPTER II.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 259,
+      "page": null,
+      "ocr": "CHAPTER III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 262,
+      "page": null,
+      "ocr": "CHAPTER IV.",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 262,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 264,
+      "page": null,
+      "ocr": "CHAPTER VI.",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 264,
+      "page": null,
+      "ocr": "CHAPTER VII.",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 265,
+      "page": null,
+      "ocr": "CHAPTER VIIL",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 266,
+      "page": null,
+      "ocr": "CH CPUTER Ex.",
+      "reading": "CHAPTER IX."
+    },
+    {
+      "leaf": 268,
+      "page": null,
+      "ocr": "CHAPTER X.",
+      "reading": "CHAPTER X."
+    },
+    {
+      "leaf": 268,
+      "page": null,
+      "ocr": "CPIAPTER XL",
+      "reading": "CHAPTER XI."
+    },
+    {
+      "leaf": 270,
+      "page": null,
+      "ocr": "CHAPTER XIL",
+      "reading": "CHAPTER XII."
+    },
+    {
+      "leaf": 271,
+      "page": null,
+      "ocr": "CHAPTER XIII.",
+      "reading": "CHAPTER XIII."
+    },
+    {
+      "leaf": 272,
+      "page": null,
+      "ocr": "CHAPTER XIV.",
+      "reading": "CHAPTER XIV."
+    },
+    {
+      "leaf": 274,
+      "page": null,
+      "ocr": "CHAPTER XV.",
+      "reading": "CHAPTER XV."
+    },
+    {
+      "leaf": 274,
+      "page": null,
+      "ocr": "CHAPTER XVI.",
+      "reading": "CHAPTER XVI."
+    },
+    {
+      "leaf": 275,
+      "page": null,
+      "ocr": "CHAPTER XVII.",
+      "reading": "CHAPTER XVII."
+    },
+    {
+      "leaf": 276,
+      "page": null,
+      "ocr": "CHAPTER XVIIl.",
+      "reading": "CHAPTER XVIII."
+    },
+    {
+      "leaf": 276,
+      "page": null,
+      "ocr": "CHAPTER XIX.",
+      "reading": "CHAPTER XIX."
+    },
+    {
+      "leaf": 280,
+      "page": null,
+      "ocr": "CHAPTER XX.",
+      "reading": "CHAPTER XX."
+    },
+    {
+      "leaf": 281,
+      "page": null,
+      "ocr": "CHAPTER XXL",
+      "reading": "CHAPTER XXI."
+    },
+    {
+      "leaf": 281,
+      "page": null,
+      "ocr": "CHAPTER XXIL",
+      "reading": "CHAPTER XXII."
+    },
+    {
+      "leaf": 282,
+      "page": null,
+      "ocr": "CHAPTER XXIII.",
+      "reading": "CHAPTER XXIII."
+    },
+    {
+      "leaf": 283,
+      "page": null,
+      "ocr": "CHAPTER XXIV.",
+      "reading": "CHAPTER XXIV."
+    },
+    {
+      "leaf": 283,
+      "page": null,
+      "ocr": "CHAPTER XXV.",
+      "reading": "CHAPTER XXV."
+    },
+    {
+      "leaf": 286,
+      "page": null,
+      "ocr": "CHAPTER XXVI.",
+      "reading": "CHAPTER XXVI."
+    },
+    {
+      "leaf": 286,
+      "page": null,
+      "ocr": "CHAPTER XXVII.",
+      "reading": "CHAPTER XXVII."
+    },
+    {
+      "leaf": 287,
+      "page": null,
+      "ocr": "CHAPTER XXVIIL",
+      "reading": "CHAPTER XXVIII."
+    },
+    {
+      "leaf": 287,
+      "page": null,
+      "ocr": "CHAPTER XXIX.",
+      "reading": "CHAPTER XXIX."
+    },
+    {
+      "leaf": 288,
+      "page": null,
+      "ocr": "CHAPTER XXX.",
+      "reading": "CHAPTER XXX."
+    },
+    {
+      "leaf": 289,
+      "page": null,
+      "ocr": "CHAPTER XXXL",
+      "reading": "CHAPTER XXXI."
+    },
+    {
+      "leaf": 289,
+      "page": null,
+      "ocr": "CHAPTEU XXXII.",
+      "reading": "CHAPTER XXXII."
+    },
+    {
+      "leaf": 290,
+      "page": null,
+      "ocr": "CHAPTER XXXIII.",
+      "reading": "CHAPTER XXXIII."
+    },
+    {
+      "leaf": 291,
+      "page": null,
+      "ocr": "CHAPTER XXXIV.",
+      "reading": "CHAPTER XXXIV."
+    },
+    {
+      "leaf": 291,
+      "page": null,
+      "ocr": "CHAPTER XXXV.",
+      "reading": "CHAPTER XXXV."
+    },
+    {
+      "leaf": 292,
+      "page": null,
+      "ocr": "CHAPTER XXXVL",
+      "reading": "CHAPTER XXXVI."
+    },
+    {
+      "leaf": 292,
+      "page": null,
+      "ocr": "CHAPTER XXXVIL",
+      "reading": "CHAPTER XXXVII."
+    },
+    {
+      "leaf": 293,
+      "page": null,
+      "ocr": "CHAPTER XXXVIIL",
+      "reading": "CHAPTER XXXVIII."
+    },
+    {
+      "leaf": 293,
+      "page": null,
+      "ocr": "CHAPTER XXXIX.",
+      "reading": "CHAPTER XXXIX."
+    },
+    {
+      "leaf": 294,
+      "page": null,
+      "ocr": "CHAPTER XL.",
+      "reading": "CHAPTER XL."
+    },
+    {
+      "leaf": 296,
+      "page": null,
+      "ocr": "CHAPTER XLI.",
+      "reading": "CHAPTER XLI."
+    },
+    {
+      "leaf": 300,
+      "page": null,
+      "ocr": "CHAPTER XLIE",
+      "reading": "CHAPTER XLII."
+    },
+    {
+      "leaf": 302,
+      "page": null,
+      "ocr": "CHAPTER XLIIL",
+      "reading": "CHAPTER XLIII."
+    },
+    {
+      "leaf": 306,
+      "page": null,
+      "ocr": "CHAPTER XLIV.",
+      "reading": "CHAPTER XLIV."
+    },
+    {
+      "leaf": 307,
+      "page": null,
+      "ocr": "CHAPTER XLV.",
+      "reading": "CHAPTER XLV."
+    },
+    {
+      "leaf": 308,
+      "page": null,
+      "ocr": "CHAPTER XLVI.",
+      "reading": "CHAPTER XLVI."
+    },
+    {
+      "leaf": 310,
+      "page": null,
+      "ocr": "BOOK VII.",
+      "reading": "BOOK VII."
+    },
+    {
+      "leaf": 310,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 310,
+      "page": null,
+      "ocr": "CHAPTER 11.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 311,
+      "page": null,
+      "ocr": "CHAPTER III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 311,
+      "page": null,
+      "ocr": "CHAPTER IV.",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 312,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 313,
+      "page": null,
+      "ocr": "CHAPTER VI.",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 313,
+      "page": null,
+      "ocr": "CHAPTER VII.",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 315,
+      "page": null,
+      "ocr": "CHAPTER VIII.",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 315,
+      "page": null,
+      "ocr": "CHAPTER IX.",
+      "reading": "CHAPTER IX."
+    },
+    {
+      "leaf": 317,
+      "page": null,
+      "ocr": "CHAPTER X.",
+      "reading": "CHAPTER X."
+    },
+    {
+      "leaf": 319,
+      "page": null,
+      "ocr": "CHAPTER XL",
+      "reading": "CHAPTER XI."
+    },
+    {
+      "leaf": 324,
+      "page": null,
+      "ocr": "CHAPTER XIL",
+      "reading": "CHAPTER XII."
+    },
+    {
+      "leaf": 324,
+      "page": null,
+      "ocr": "CHAPTER XIIL",
+      "reading": "CHAPTER XIII."
+    },
+    {
+      "leaf": 325,
+      "page": null,
+      "ocr": "CHAPTER XIV.",
+      "reading": "CHAPTER XIV."
+    },
+    {
+      "leaf": 325,
+      "page": null,
+      "ocr": "CHAPTER XV.",
+      "reading": "CHAPTER XV."
+    },
+    {
+      "leaf": 326,
+      "page": null,
+      "ocr": "CHAPTER XVI.",
+      "reading": "CHAPTER XVI."
+    },
+    {
+      "leaf": 327,
+      "page": null,
+      "ocr": "CHAPTER XVII.",
+      "reading": "CHAPTER XVII."
+    },
+    {
+      "leaf": 327,
+      "page": null,
+      "ocr": "CHAPTER XVIII.",
+      "reading": "CHAPTER XVIII."
+    },
+    {
+      "leaf": 328,
+      "page": null,
+      "ocr": "CHAPTER XIX.",
+      "reading": "CHAPTER XIX."
+    },
+    {
+      "leaf": 329,
+      "page": null,
+      "ocr": "CHAPTER XX.",
+      "reading": "CHAPTER XX."
+    },
+    {
+      "leaf": 329,
+      "page": null,
+      "ocr": "CHAPTER XXI.",
+      "reading": "CHAPTER XXI."
+    },
+    {
+      "leaf": 331,
+      "page": null,
+      "ocr": "CHAPTER XXII.",
+      "reading": "CHAPTER XXII."
+    },
+    {
+      "leaf": 333,
+      "page": null,
+      "ocr": "CHAPTER XXIII.",
+      "reading": "CHAPTER XXIII."
+    },
+    {
+      "leaf": 334,
+      "page": null,
+      "ocr": "CHAPTER XXIV.",
+      "reading": "CHAPTER XXIV."
+    },
+    {
+      "leaf": 336,
+      "page": null,
+      "ocr": "CHAPTER XXV.",
+      "reading": "CHAPTER XXV."
+    },
+    {
+      "leaf": 340,
+      "page": null,
+      "ocr": "CHAPTER XXVI.",
+      "reading": "CHAPTER XXVI."
+    },
+    {
+      "leaf": 341,
+      "page": null,
+      "ocr": "CHAPTER XXVII.",
+      "reading": "CHAPTER XXVII."
+    },
+    {
+      "leaf": 341,
+      "page": null,
+      "ocr": "CHAPTER XXVIII.",
+      "reading": "CHAPTER XXVIII."
+    },
+    {
+      "leaf": 342,
+      "page": null,
+      "ocr": "CHAPTER XXIX.",
+      "reading": "CHAPTER XXIX."
+    },
+    {
+      "leaf": 343,
+      "page": null,
+      "ocr": "CHAPTER XXX.",
+      "reading": "CHAPTER XXX."
+    },
+    {
+      "leaf": 348,
+      "page": null,
+      "ocr": "CHAPTER XXXL",
+      "reading": "CHAPTER XXXI."
+    },
+    {
+      "leaf": 349,
+      "page": null,
+      "ocr": "CHAPTER XXXIL",
+      "reading": "CHAPTER XXXII."
+    },
+    {
+      "leaf": 356,
+      "page": null,
+      "ocr": "BOOK VIII.",
+      "reading": "BOOK VIII."
+    },
+    {
+      "leaf": 356,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 358,
+      "page": null,
+      "ocr": "CHAPTER IL",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 359,
+      "page": null,
+      "ocr": "CHAPTER III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 360,
+      "page": null,
+      "ocr": "CHAPTEP^ IV.",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 361,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 362,
+      "page": null,
+      "ocr": "CHAPTER VL",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 364,
+      "page": null,
+      "ocr": "CHAPTER VII.",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 366,
+      "page": null,
+      "ocr": "CHAPTEP^ VIII.",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 366,
+      "page": null,
+      "ocr": "CHARTER EX",
+      "reading": "CHAPTER IX."
+    },
+    {
+      "leaf": 368,
+      "page": null,
+      "ocr": "CHAPTER X.",
+      "reading": "CHAPTER X."
+    },
+    {
+      "leaf": 371,
+      "page": null,
+      "ocr": "CHAPTER XL",
+      "reading": "CHAPTER XI."
+    },
+    {
+      "leaf": 372,
+      "page": null,
+      "ocr": "CHAPTER Ath",
+      "reading": "CHAPTER XII."
+    },
+    {
+      "leaf": 374,
+      "page": null,
+      "ocr": "CHAPTER XIII.",
+      "reading": "CHAPTER XIII."
+    },
+    {
+      "leaf": 378,
+      "page": null,
+      "ocr": "CHAPTER XIV.",
+      "reading": "CHAPTER XIV."
+    },
+    {
+      "leaf": 381,
+      "page": null,
+      "ocr": "CHAPTER XV.",
+      "reading": "CHAPTER XV."
+    },
+    {
+      "leaf": 382,
+      "page": null,
+      "ocr": "CHAPTER XVI.",
+      "reading": "CHAPTER XVI."
+    },
+    {
+      "leaf": 383,
+      "page": null,
+      "ocr": "CHAPTER XVII.",
+      "reading": "CHAPTER XVII."
+    },
+    {
+      "leaf": 388,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 389,
+      "page": null,
+      "ocr": "CHAPTER II.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 391,
+      "page": null,
+      "ocr": "CHAPTER IIL",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 392,
+      "page": null,
+      "ocr": "CHAPTER IV.",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 396,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 397,
+      "page": null,
+      "ocr": "CHAPTER VL",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 398,
+      "page": null,
+      "ocr": "CHAPTER VIL",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 400,
+      "page": null,
+      "ocr": "CHAPTER VIIL",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 403,
+      "page": null,
+      "ocr": "CHAPTER IX.",
+      "reading": "CHAPTER IX."
+    },
+    {
+      "leaf": 406,
+      "page": null,
+      "ocr": "CHAPTER X.",
+      "reading": "CHAPTER X."
+    },
+    {
+      "leaf": 407,
+      "page": null,
+      "ocr": "CHAPTER XL",
+      "reading": "CHAPTER XI."
+    },
+    {
+      "leaf": 413,
+      "page": null,
+      "ocr": "CHAPTER XII.",
+      "reading": "CHAPTER XII."
+    },
+    {
+      "leaf": 414,
+      "page": null,
+      "ocr": "CHAPTER XIIL",
+      "reading": "CHAPTER XIII."
+    },
+    {
+      "leaf": 418,
+      "page": null,
+      "ocr": "BOOK IX.",
+      "reading": "BOOK IX."
+    },
+    {
+      "leaf": 418,
+      "page": null,
+      "ocr": "CHAPTER L",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 421,
+      "page": null,
+      "ocr": "CHAPTER 11.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 421,
+      "page": null,
+      "ocr": "CHAPTER III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 422,
+      "page": null,
+      "ocr": "CHAPTER IV.",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 423,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 423,
+      "page": null,
+      "ocr": "CHAPTER VL",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 424,
+      "page": null,
+      "ocr": "CHAPTER VIL",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 428,
+      "page": null,
+      "ocr": "CHAPTER VOL",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 430,
+      "page": null,
+      "ocr": "CHAPTER IX.",
+      "reading": "CHAPTER IX."
+    },
+    {
+      "leaf": 436,
+      "page": null,
+      "ocr": "CHAPTER X.",
+      "reading": "CHAPTER X."
+    },
+    {
+      "leaf": 440,
+      "page": null,
+      "ocr": "CHAPTER, XI,",
+      "reading": "CHAPTER XI."
+    },
+    {
+      "leaf": 442,
+      "page": null,
+      "ocr": "BOOK X.",
+      "reading": "BOOK X."
+    },
+    {
+      "leaf": 442,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 443,
+      "page": null,
+      "ocr": "CHAPTER 11.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 444,
+      "page": null,
+      "ocr": "CHAPTER III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 445,
+      "page": null,
+      "ocr": "CHAPTER IV.",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 465,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 470,
+      "page": null,
+      "ocr": "CHAPTER VI.",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 471,
+      "page": null,
+      "ocr": "CHAPTER VII.",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 472,
+      "page": null,
+      "ocr": "CHAPTER VIII.",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 476,
+      "page": null,
+      "ocr": "CHAPTER IX.",
+      "reading": "CHAPTER IX."
+    },
+    {
+      "leaf": 162,
+      "page": null,
+      "ocr": "13=^",
+      "reading": ""
+    },
+    {
+      "leaf": 222,
+      "page": null,
+      "ocr": "18=^",
+      "reading": ""
+    },
+    {
+      "leaf": 224,
+      "page": null,
+      "ocr": "2 A",
+      "reading": ""
+    },
+    {
+      "leaf": 232,
+      "page": null,
+      "ocr": "2B",
+      "reading": ""
+    },
+    {
+      "leaf": 240,
+      "page": null,
+      "ocr": "2C",
+      "reading": ""
+    },
+    {
+      "leaf": 248,
+      "page": null,
+      "ocr": "2D",
+      "reading": ""
+    },
+    {
+      "leaf": 256,
+      "page": null,
+      "ocr": "2E 217",
+      "reading": ""
+    },
+    {
+      "leaf": 264,
+      "page": null,
+      "ocr": "2F",
+      "reading": ""
+    },
+    {
+      "leaf": 272,
+      "page": null,
+      "ocr": "2G",
+      "reading": ""
+    },
+    {
+      "leaf": 280,
+      "page": null,
+      "ocr": "2H",
+      "reading": ""
+    },
+    {
+      "leaf": 282,
+      "page": null,
+      "ocr": "•23^",
+      "reading": ""
+    },
+    {
+      "leaf": 296,
+      "page": null,
+      "ocr": "2K",
+      "reading": ""
+    },
+    {
+      "leaf": 304,
+      "page": null,
+      "ocr": "2L",
+      "reading": ""
+    },
+    {
+      "leaf": 312,
+      "page": null,
+      "ocr": "2M",
+      "reading": ""
+    },
+    {
+      "leaf": 320,
+      "page": null,
+      "ocr": "2N",
+      "reading": ""
+    },
+    {
+      "leaf": 336,
+      "page": null,
+      "ocr": "2P",
+      "reading": ""
+    },
+    {
+      "leaf": 342,
+      "page": null,
+      "ocr": "28=^",
+      "reading": ""
+    },
+    {
+      "leaf": 352,
+      "page": null,
+      "ocr": "2R",
+      "reading": ""
+    },
+    {
+      "leaf": 354,
+      "page": null,
+      "ocr": "29=^",
+      "reading": ""
+    },
+    {
+      "leaf": 360,
+      "page": null,
+      "ocr": "2S",
+      "reading": ""
+    },
+    {
+      "leaf": 368,
+      "page": null,
+      "ocr": "2T",
+      "reading": ""
+    },
+    {
+      "leaf": 376,
+      "page": null,
+      "ocr": "2U",
+      "reading": ""
+    },
+    {
+      "leaf": 384,
+      "page": null,
+      "ocr": "2X",
+      "reading": ""
+    },
+    {
+      "leaf": 390,
+      "page": null,
+      "ocr": "32=^=",
+      "reading": ""
+    },
+    {
+      "leaf": 392,
+      "page": null,
+      "ocr": "2 Y",
+      "reading": ""
+    },
+    {
+      "leaf": 400,
+      "page": null,
+      "ocr": "2Z",
+      "reading": ""
+    },
+    {
+      "leaf": 416,
+      "page": null,
+      "ocr": "3B",
+      "reading": ""
+    },
+    {
+      "leaf": 432,
+      "page": null,
+      "ocr": "3D",
+      "reading": ""
+    },
+    {
+      "leaf": 440,
+      "page": null,
+      "ocr": "3E",
+      "reading": ""
+    },
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "EY",
+      "reading": "BY"
+    },
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "KY ISAAC BOYLE, D.D.",
+      "reading": "BY ISAAC BOYLE, D.D."
+    },
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "1850.",
+      "reading": "1856."
+    },
+    {
+      "leaf": 9,
+      "page": null,
+      "ocr": "UL.^",
+      "reading": ""
+    },
+    {
+      "leaf": 9,
+      "page": null,
+      "ocr": "i^ci",
+      "reading": ""
+    },
+    {
+      "leaf": 9,
+      "page": null,
+      "ocr": "Pennsylvania. /^ •",
+      "reading": ""
+    },
+    {
+      "leaf": 10,
+      "page": null,
+      "ocr": "ECCLESIASTICAL HISTORY OF EUSEBIFS-",
+      "reading": "ECCLESIASTICAL HISTORY OF EUSEBIUS."
+    },
+    {
+      "leaf": 10,
+      "page": null,
+      "ocr": "Note — In Part T. of the following Introduction, the references show the Book and",
+      "reading": "Note — In Part I. of the following Introduction, the references show the Book and"
+    },
+    {
+      "leaf": 500,
+      "page": null,
+      "ocr": "THOMAS N. STANFORD, 687 BROADWAY.",
+      "reading": "THOMAS N. STANFORD, 637 BROADWAY."
+    },
+    {
+      "leaf": 501,
+      "page": null,
+      "ocr": "Entered according to Act of Congress, m the year 1836, by the Rev. R. Davis",
+      "reading": "Entered according to Act of Congress, in the year 1836, by the Rev. R. Davis"
+    },
+    {
+      "leaf": 501,
+      "page": null,
+      "ocr": "Brother, in the Clerk's Office of the District Court of Massachusetts.",
+      "reading": "& Brother, in the Clerk's Office of the District Court of Massachusetts."
+    },
+    {
+      "leaf": 502,
+      "page": null,
+      "ocr": "O ' CD CD",
+      "reading": ""
+    },
+    {
+      "leaf": 68,
+      "page": null,
+      "ocr": "Un the discrepancy which is supposed to exist in the Gospels, 1e",
+      "reading": "On the discrepancy which is supposed to exist in the Gospels, respecting the genealogy of Christ."
+    },
+    {
+      "leaf": 103,
+      "page": null,
+      "ocr": "77/e account given by Philo respecting the Ascetics of Egypt.",
+      "reading": "The account given by Philo respecting the Ascetics of Egypt."
+    },
+    {
+      "leaf": 282,
+      "page": null,
+      "ocr": "Origen's zeal, and his elevation to Vie priesthood.",
+      "reading": "Origen's zeal, and his elevation to the priesthood."
+    },
+    {
+      "leaf": 362,
+      "page": null,
+      "ocr": "Tho^e that were in the palace.",
+      "reading": "Those that were in the palace."
+    },
+    {
+      "leaf": 451,
+      "page": null,
+      "ocr": "Paulino, dum ei 7% «ez 2:o7:52:2, tanquam equali et college Christi adscribit ;",
+      "reading": "Paulino, dum ei ισα δευτεραια, tanquam equali et college Christi adscribit ;"
+    },
+    {
+      "leaf": 50,
+      "page": null,
+      "ocr": "Subject of the present work.",
+      "reading": "Subject of the present work."
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "Summary view of the pre-existence and Divinity of our Lord and",
+      "reading": "Summary view of the pre-existence and Divinity of our Lord and Saviour Jesus Christ."
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "Saviour Jesus Christ.",
+      "reading": ""
+    },
+    {
+      "leaf": 58,
+      "page": null,
+      "ocr": "The name Jesus, as also that of Christ, was both known and ho-",
+      "reading": "The name Jesus, as also that of Christ, was both known and honoured from ancient times, by the inspired prophets."
+    },
+    {
+      "leaf": 58,
+      "page": null,
+      "ocr": "noured from ancient times, by the inspired prophets.",
+      "reading": ""
+    },
+    {
+      "leaf": 62,
+      "page": null,
+      "ocr": "The religion announced by Christ among all nations. was neither",
+      "reading": "The religion announced by Christ among all nations, was neither unexpected nor strange."
+    },
+    {
+      "leaf": 62,
+      "page": null,
+      "ocr": "unexpected nor strange.",
+      "reading": ""
+    },
+    {
+      "leaf": 65,
+      "page": null,
+      "ocr": "The times of our Saviour''s manifestation among men.",
+      "reading": "The times of our Saviour's manifestation among men."
+    },
+    {
+      "leaf": 66,
+      "page": null,
+      "ocr": "About the time of our Lord, agreeably to prophecy, those rulers",
+      "reading": "About the time of our Lord, agreeably to prophecy, those rulers ceased that had formerly governed the nation of the Jews by regular succession, and Herod was the first foreigner that reigned over them."
+    },
+    {
+      "leaf": 66,
+      "page": null,
+      "ocr": "ceased that had formerly governed the nation of the Jews by re-",
+      "reading": ""
+    },
+    {
+      "leaf": 66,
+      "page": null,
+      "ocr": "gidar succession, and Herod was the first foreigner that reigned",
+      "reading": ""
+    },
+    {
+      "leaf": 66,
+      "page": null,
+      "ocr": "over them.",
+      "reading": ""
+    },
+    {
+      "leaf": 72,
+      "page": null,
+      "ocr": "Herod's cruelty against the infants, and his wretched end.",
+      "reading": "Herod's cruelty against the infants, and his wretched end."
+    },
+    {
+      "leaf": 75,
+      "page": null,
+      "ocr": "Of the times of Pilate.",
+      "reading": "Of the times of Pilate."
+    },
+    {
+      "leaf": 76,
+      "page": null,
+      "ocr": "The high priests of the Jews, under whom Christ promulgated his",
+      "reading": "The high priests of the Jews, under whom Christ promulgated his doctrines."
+    },
+    {
+      "leaf": 76,
+      "page": null,
+      "ocr": "doctrines.",
+      "reading": ""
+    },
+    {
+      "leaf": 78,
+      "page": null,
+      "ocr": "The testimonies respecting John the Baptist and Christ.",
+      "reading": "The testimonies respecting John the Baptist and Christ."
+    },
+    {
+      "leaf": 79,
+      "page": null,
+      "ocr": "Of the disciples of our Lord.",
+      "reading": "Of the disciples of our Lord."
+    },
+    {
+      "leaf": 80,
+      "page": null,
+      "ocr": "Narrative respecting the prince of Edessa.",
+      "reading": "Narrative respecting the prince of Edessa."
+    },
+    {
+      "leaf": 85,
+      "page": null,
+      "ocr": "The course pursued by the Apostles after the ascension of Christ.",
+      "reading": "The course pursued by the Apostles after the ascension of Christ."
+    },
+    {
+      "leaf": 88,
+      "page": null,
+      "ocr": "Haw Tiberius was affected, when informed by Pilate respecting",
+      "reading": "How Tiberius was affected, when informed by Pilate respecting"
+    },
+    {
+      "leaf": 89,
+      "page": null,
+      "ocr": "How the Christian doctrine soon spread throughout the whole world.",
+      "reading": "How the Christian doctrine soon spread throughout the whole world."
+    },
+    {
+      "leaf": 90,
+      "page": null,
+      "ocr": "Caius (Caligula) after the death of Tiberius, appoints Agrippa",
+      "reading": "Caius (Caligula) after the death of Tiberius, appoints Agrippa king of the Jews, after punishing Herod with perpetual exile."
+    },
+    {
+      "leaf": 90,
+      "page": null,
+      "ocr": "king of Vie Jews, after punishing Herod with perpetual exile.",
+      "reading": ""
+    },
+    {
+      "leaf": 91,
+      "page": null,
+      "ocr": "Philo was sent on an embassy to Caius, in behalf of the Jews.",
+      "reading": "Philo was sent on an embassy to Caius, in behalf of the Jews."
+    },
+    {
+      "leaf": 92,
+      "page": null,
+      "ocr": "What evils overwhelmed the Jews, after their presumption against",
+      "reading": "What evils overwhelmed the Jews, after their presumption against Christ."
+    },
+    {
+      "leaf": 92,
+      "page": null,
+      "ocr": "Christ",
+      "reading": ""
+    },
+    {
+      "leaf": 94,
+      "page": null,
+      "ocr": "How Pilate destroyed himself.",
+      "reading": "How Pilate destroyed himself."
+    },
+    {
+      "leaf": 94,
+      "page": null,
+      "ocr": "The famine that happened in the reign of Claudius.",
+      "reading": "The famine that happened in the reign of Claudius."
+    },
+    {
+      "leaf": 96,
+      "page": null,
+      "ocr": "Herod Agrippa persecuting the Apostles, immediately experienced",
+      "reading": "Herod Agrippa persecuting the Apostles, immediately experienced the divine judgment."
+    },
+    {
+      "leaf": 96,
+      "page": null,
+      "ocr": "the divine judgment.",
+      "reading": ""
+    },
+    {
+      "leaf": 98,
+      "page": null,
+      "ocr": "Concerning the impostor Theudas and his followers.",
+      "reading": "Concerning the impostor Theudas and his followers."
+    },
+    {
+      "leaf": 98,
+      "page": null,
+      "ocr": "Helen, queen of the Osrhoenians.",
+      "reading": "Helen, queen of the Osrhoenians."
+    },
+    {
+      "leaf": 99,
+      "page": null,
+      "ocr": "Simon Magus",
+      "reading": "Simon Magus"
+    },
+    {
+      "leaf": 100,
+      "page": null,
+      "ocr": "The preaching of Peter in the city of Rome.",
+      "reading": "The preaching of Peter in the city of Rome."
+    },
+    {
+      "leaf": 102,
+      "page": null,
+      "ocr": "Mai^k first proclaimed Christianity to the inhabitants of Egypt",
+      "reading": "Mark first proclaimed Christianity to the inhabitants of Egypt."
+    },
+    {
+      "leaf": 107,
+      "page": null,
+      "ocr": "The books of Philo that have come down to us.",
+      "reading": "The books of Philo that have come down to us."
+    },
+    {
+      "leaf": 109,
+      "page": null,
+      "ocr": "The calamity which befel the Jews at Jerusalem, on the day of the",
+      "reading": "The calamity which befell the Jews at Jerusalem, on the day of the Passover."
+    },
+    {
+      "leaf": 109,
+      "page": null,
+      "ocr": "Passover,",
+      "reading": ""
+    },
+    {
+      "leaf": 109,
+      "page": null,
+      "ocr": "The deeds done at Jerusalem in the reign of Nero.",
+      "reading": "The deeds done at Jerusalem in the reign of Nero."
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "The Egyptian mentioned in the Acts of the Apostles.",
+      "reading": "The Egyptian mentioned in the Acts of the Apostles."
+    },
+    {
+      "leaf": 111,
+      "page": null,
+      "ocr": "Paul, being sent prisoner from Judea to Rome, after his defence,",
+      "reading": "Paul, being sent prisoner from Judea to Rome, after his defence, was absolved from all crime."
+    },
+    {
+      "leaf": 111,
+      "page": null,
+      "ocr": "was absolved from all crime.",
+      "reading": ""
+    },
+    {
+      "leaf": 112,
+      "page": null,
+      "ocr": "The martyrdom of James ^ who was called the brother of the Lm^d,",
+      "reading": "The martyrdom of James, who was called the brother of the Lord."
+    },
+    {
+      "leaf": 116,
+      "page": null,
+      "ocr": "Annianus was appointed the first bishop of Alexandria after Mark.",
+      "reading": "Anianus was appointed the first bishop of Alexandria after Mark."
+    },
+    {
+      "leaf": 116,
+      "page": null,
+      "ocr": "The persecution under Nero, in which Paul and Peter were ho-",
+      "reading": "The persecution under Nero, in which Paul and Peter were honoured with martyrdom in the cause of religion at Rome."
+    },
+    {
+      "leaf": 116,
+      "page": null,
+      "ocr": "noured with martyrdom in the cause of religion at Rome.",
+      "reading": ""
+    },
+    {
+      "leaf": 118,
+      "page": null,
+      "ocr": "The Jews were afflicted with innumerable evils, and finally com-",
+      "reading": "The Jews were afflicted with innumerable evils, and finally commenced a war with the Romans."
+    },
+    {
+      "leaf": 118,
+      "page": null,
+      "ocr": "menced a war with the Romans.",
+      "reading": ""
+    },
+    {
+      "leaf": 119,
+      "page": null,
+      "ocr": "The parts of the world where Christ was PREACHED by the Apostles.",
+      "reading": "The parts of the world where Christ was preached by the Apostles."
+    },
+    {
+      "leaf": 119,
+      "page": null,
+      "ocr": "The first that presided over the church at Rome.",
+      "reading": "The first that presided over the church at Rome."
+    },
+    {
+      "leaf": 121,
+      "page": null,
+      "ocr": "The first successors of the Apostles,",
+      "reading": "The first successors of the Apostles."
+    },
+    {
+      "leaf": 122,
+      "page": null,
+      "ocr": "The last siege of the Jews after Christ.",
+      "reading": "The last siege of the Jews after Christ."
+    },
+    {
+      "leaf": 124,
+      "page": null,
+      "ocr": "The famine which oppressed the Jews.",
+      "reading": "The famine which oppressed the Jews."
+    },
+    {
+      "leaf": 129,
+      "page": null,
+      "ocr": "The Predictions of Christ.",
+      "reading": "The Predictions of Christ."
+    },
+    {
+      "leaf": 131,
+      "page": null,
+      "ocr": "The signs that preceded the tear.",
+      "reading": "The signs that preceded the war."
+    },
+    {
+      "leaf": 133,
+      "page": null,
+      "ocr": "Of Josephus and the works he has left.",
+      "reading": "Of Josephus and the works he has left."
+    },
+    {
+      "leaf": 134,
+      "page": null,
+      "ocr": "The manner in which Josephus mentions the Holy Scriptures.",
+      "reading": "The manner in which Josephus mentions the Holy Scriptures."
+    },
+    {
+      "leaf": 136,
+      "page": null,
+      "ocr": "Simeon ruled the church of Jerusalem after James.",
+      "reading": "Simeon ruled the church of Jerusalem after James."
+    },
+    {
+      "leaf": 136,
+      "page": null,
+      "ocr": "Vespasian commands the descendants of David to he sought.",
+      "reading": "Vespasian commands the descendants of David to be sought."
+    },
+    {
+      "leaf": 137,
+      "page": null,
+      "ocr": "Anencletus, the second bishop of Rome.",
+      "reading": "Annelectus, the second bishop of Rome."
+    },
+    {
+      "leaf": 137,
+      "page": null,
+      "ocr": "Avilius, the second bishop of Alexandria,",
+      "reading": "Avilius, the second bishop of Alexandria."
+    },
+    {
+      "leaf": 137,
+      "page": null,
+      "ocr": "Clement, the third bishop of Rome.",
+      "reading": "Clement, the third bishop of Rome."
+    },
+    {
+      "leaf": 138,
+      "page": null,
+      "ocr": "The persecution of the Christians under Domitian.",
+      "reading": "The persecution of the Christians under Domitian."
+    },
+    {
+      "leaf": 138,
+      "page": null,
+      "ocr": "Of John the Apostle, and the Revelation,",
+      "reading": "Of John the Apostle, and the Revelation."
+    },
+    {
+      "leaf": 139,
+      "page": null,
+      "ocr": "Domitian commands the posterity of David to be slain.",
+      "reading": "Domitian commands the posterity of David to be slain."
+    },
+    {
+      "leaf": 139,
+      "page": null,
+      "ocr": "Of the relatives of our Lord,",
+      "reading": "Of the relatives of our Lord."
+    },
+    {
+      "leaf": 141,
+      "page": null,
+      "ocr": "Cerdon, the third bishop of Alexandria.",
+      "reading": "Cerdon, the third bishop of Alexandria."
+    },
+    {
+      "leaf": 141,
+      "page": null,
+      "ocr": "Ignatius, the second bishop of Antioch.",
+      "reading": "Ignatius, the second bishop of Antioch."
+    },
+    {
+      "leaf": 141,
+      "page": null,
+      "ocr": "Narrative respecting the Apostle John.",
+      "reading": "Narrative respecting the Apostle John."
+    },
+    {
+      "leaf": 147,
+      "page": null,
+      "ocr": "The sacred Scriptures acknowledged as genuine, and those that",
+      "reading": "The sacred Scriptures acknowledged as genuine, and those that are not."
+    },
+    {
+      "leaf": 147,
+      "page": null,
+      "ocr": "are not.",
+      "reading": ""
+    },
+    {
+      "leaf": 148,
+      "page": null,
+      "ocr": "Menander the imj)ostcn\\",
+      "reading": "Menander the impostor."
+    },
+    {
+      "leaf": 149,
+      "page": null,
+      "ocr": "The Heresy of the Ebionites.",
+      "reading": "The Heresy of the Ebionites."
+    },
+    {
+      "leaf": 151,
+      "page": null,
+      "ocr": "Nicolaus and his followers.",
+      "reading": "Nicolaus and his followers."
+    },
+    {
+      "leaf": 152,
+      "page": null,
+      "ocr": "Tlie apostles that lived in marriage.",
+      "reading": "The apostles that lived in marriage."
+    },
+    {
+      "leaf": 153,
+      "page": null,
+      "ocr": "The death of John and Philip,",
+      "reading": "The death of John and Philip."
+    },
+    {
+      "leaf": 154,
+      "page": null,
+      "ocr": "The martyrdom of Simeon, bishop of Jerusalem,",
+      "reading": "The martyrdom of Simeon, bishop of Jerusalem."
+    },
+    {
+      "leaf": 156,
+      "page": null,
+      "ocr": "Trajan forbids the Christians to he sought after.",
+      "reading": "Trajan forbids the Christians to be sought after."
+    },
+    {
+      "leaf": 157,
+      "page": null,
+      "ocr": "Euarestus, the fourth bishop of the church at Rome.",
+      "reading": "Euarestus, the fourth bishop of the church at Rome."
+    },
+    {
+      "leaf": 157,
+      "page": null,
+      "ocr": "Justus, the third bishop of Jerusalem.",
+      "reading": "Justus, the third bishop of Jerusalem."
+    },
+    {
+      "leaf": 157,
+      "page": null,
+      "ocr": "The epistles of Ignatius.",
+      "reading": "The epistles of Ignatius."
+    },
+    {
+      "leaf": 162,
+      "page": null,
+      "ocr": "The preaching evangelists that were yet living in that age.",
+      "reading": "The preaching evangelists that were yet living in that age."
+    },
+    {
+      "leaf": 163,
+      "page": null,
+      "ocr": "The Epistle of Clement, and those that are falsely ascribed to him.",
+      "reading": "The Epistle of Clement, and those that are falsely ascribed to him."
+    },
+    {
+      "leaf": 163,
+      "page": null,
+      "ocr": "The writings of Papias.",
+      "reading": "The writings of Papias."
+    },
+    {
+      "leaf": 167,
+      "page": null,
+      "ocr": "The bishops of Rome and Alexandria^ in the reign of Trajan,",
+      "reading": "The bishops of Rome and Alexandria, in the reign of Trajan."
+    },
+    {
+      "leaf": 167,
+      "page": null,
+      "ocr": "The calamities of the Jews about this time.",
+      "reading": "The calamities of the Jews about this time."
+    },
+    {
+      "leaf": 168,
+      "page": null,
+      "ocr": "The authors that wrote in the defence of the faith, in the reign of",
+      "reading": "The authors that wrote in the defence of the faith, in the reign of Adrian."
+    },
+    {
+      "leaf": 168,
+      "page": null,
+      "ocr": "Adrian.",
+      "reading": ""
+    },
+    {
+      "leaf": 169,
+      "page": null,
+      "ocr": "The bishops of Alexandria and Rome, under the same emperor.",
+      "reading": "The bishops of Alexandria and Rome, under the same emperor."
+    },
+    {
+      "leaf": 169,
+      "page": null,
+      "ocr": "The bishops of Jerusalem, from the period of our Saviour until",
+      "reading": "The bishops of Jerusalem, from the period of our Saviour until these times."
+    },
+    {
+      "leaf": 169,
+      "page": null,
+      "ocr": "these times.",
+      "reading": ""
+    },
+    {
+      "leaf": 170,
+      "page": null,
+      "ocr": "The last siege of the Jews, under Adrian.",
+      "reading": "The last siege of the Jews, under Adrian."
+    },
+    {
+      "leaf": 171,
+      "page": null,
+      "ocr": "Those who were considered leaders in false doctrine at this time.",
+      "reading": "Those who were considered leaders in false doctrine at this time."
+    },
+    {
+      "leaf": 174,
+      "page": null,
+      "ocr": "The ecclesiastical writers then flourishing.",
+      "reading": "The ecclesiastical writers then flourishing."
+    },
+    {
+      "leaf": 175,
+      "page": null,
+      "ocr": "The epistle of Hadrian, forbidding the Christians to he punished",
+      "reading": "The epistle of Hadrian, forbidding the Christians to be punished without trial."
+    },
+    {
+      "leaf": 175,
+      "page": null,
+      "ocr": "without trial. |",
+      "reading": ""
+    },
+    {
+      "leaf": 176,
+      "page": null,
+      "ocr": "The bishops of Rome and Alexandria, in the reign of Antonine.",
+      "reading": "The bishops of Rome and Alexandria, in the reign of Antonine."
+    },
+    {
+      "leaf": 176,
+      "page": null,
+      "ocr": "The heresiarchs of these times.",
+      "reading": "The heresiarchs of these times."
+    },
+    {
+      "leaf": 178,
+      "page": null,
+      "ocr": "The Apology of Justin, addressed to Antoninus.",
+      "reading": "The Apology of Justin, addressed to Antoninus."
+    },
+    {
+      "leaf": 179,
+      "page": null,
+      "ocr": "The Epistle of Antonine, to the assembly of Asia^ respecting our",
+      "reading": "The Epistle of Antonine, to the assembly of Asia, respecting our doctrine."
+    },
+    {
+      "leaf": 179,
+      "page": null,
+      "ocr": "doctrine.",
+      "reading": ""
+    },
+    {
+      "leaf": 180,
+      "page": null,
+      "ocr": "Circumstances related of Polycarp, an apostolic man.",
+      "reading": "Circumstances related of Polycarp, an apostolic man."
+    },
+    {
+      "leaf": 182,
+      "page": null,
+      "ocr": "The martyrdom of Polycarp, with others at Smyrna*",
+      "reading": "The martyrdom of Polycarp, with others at Smyrna."
+    },
+    {
+      "leaf": 189,
+      "page": null,
+      "ocr": "How Justin, the philosopher, suffered martyrdom, asserting the",
+      "reading": "How Justin, the philosopher, suffered martyrdom, asserting the doctrine of Christ."
+    },
+    {
+      "leaf": 189,
+      "page": null,
+      "ocr": "doctrine of Christ.",
+      "reading": ""
+    },
+    {
+      "leaf": 191,
+      "page": null,
+      "ocr": "The martyrs mentioned by Justin in his books.",
+      "reading": "The martyrs mentioned by Justin in his books."
+    },
+    {
+      "leaf": 193,
+      "page": null,
+      "ocr": "The books of Justin that have come down to us.",
+      "reading": "The books of Justin that have come down to us."
+    },
+    {
+      "leaf": 195,
+      "page": null,
+      "ocr": "Those that presided over the churches of Rome and Alexandria,",
+      "reading": "Those that presided over the churches of Rome and Alexandria, in the reign of Verus."
+    },
+    {
+      "leaf": 195,
+      "page": null,
+      "ocr": "in the reign of Vents.",
+      "reading": ""
+    },
+    {
+      "leaf": 195,
+      "page": null,
+      "ocr": "The bishops of Antioch,",
+      "reading": "The bishops of Antioch."
+    },
+    {
+      "leaf": 195,
+      "page": null,
+      "ocr": "The ecclesiastical writers that flourished in these times.",
+      "reading": "The ecclesiastical writers that flourished in these times."
+    },
+    {
+      "leaf": 196,
+      "page": null,
+      "ocr": "Of Hegesippus, and those whom he mentions.",
+      "reading": "Of Hegesippus, and those whom he mentions."
+    },
+    {
+      "leaf": 197,
+      "page": null,
+      "ocr": "Of Dionysius, bishop of Corinth, and his epistles.",
+      "reading": "Of Dionysius, bishop of Corinth, and his epistles."
+    },
+    {
+      "leaf": 200,
+      "page": null,
+      "ocr": "Of Theophilus, bishop of Antioch.",
+      "reading": "Of Theophilus, bishop of Antioch."
+    },
+    {
+      "leaf": 201,
+      "page": null,
+      "ocr": "Of Melito, and the circumstances he records.",
+      "reading": "Of Melito, and the circumstances he records."
+    },
+    {
+      "leaf": 204,
+      "page": null,
+      "ocr": "Of Apollinaris bishop of Hierapolis.",
+      "reading": "Of Apollinaris bishop of Hierapolis."
+    },
+    {
+      "leaf": 204,
+      "page": null,
+      "ocr": "Of Musanus and his works.",
+      "reading": "Of Musanus and his works."
+    },
+    {
+      "leaf": 204,
+      "page": null,
+      "ocr": "The heresy of Tatianus.",
+      "reading": "The heresy of Tatianus."
+    },
+    {
+      "leaf": 206,
+      "page": null,
+      "ocr": "Of Bardesanes, the Syrian, and the works of his extant.",
+      "reading": "Of Bardesanes, the Syrian, and the works of his extant."
+    },
+    {
+      "leaf": 208,
+      "page": null,
+      "ocr": "The numher and sufferings of those that suffered for the faith in",
+      "reading": "The number and sufferings of those that suffered for the faith in Gaul."
+    },
+    {
+      "leaf": 208,
+      "page": null,
+      "ocr": "* Gaul",
+      "reading": ""
+    },
+    {
+      "leaf": 219,
+      "page": null,
+      "ocr": "Those that had fallen away, kindly restored, by the pious martyi^s.",
+      "reading": "Those that had fallen away, kindly restored, by the pious martyrs."
+    },
+    {
+      "leaf": 221,
+      "page": null,
+      "ocr": "The vision that appeared to Attains the martyr, in a dream.",
+      "reading": "The vision that appeared to Attalus the martyr, in a dream."
+    },
+    {
+      "leaf": 222,
+      "page": null,
+      "ocr": "The martyrs commend Irenæus in their epistle.",
+      "reading": "The martyrs commend Irenæus in their epistle."
+    },
+    {
+      "leaf": 223,
+      "page": null,
+      "ocr": "God sent rain from heaven to Marcus Aurelius, the emperor, at the",
+      "reading": "God sent rain from heaven to Marcus Aurelius, the emperor, at the prayers of our brethren."
+    },
+    {
+      "leaf": 223,
+      "page": null,
+      "ocr": "prayers of our brethren.",
+      "reading": ""
+    },
+    {
+      "leaf": 225,
+      "page": null,
+      "ocr": "Miracles were performed in those times by the believers.",
+      "reading": "Miracles were performed in those times by the believers."
+    },
+    {
+      "leaf": 226,
+      "page": null,
+      "ocr": "The statement of Irenæus respecting the sacred Scriptures.",
+      "reading": "The statement of Irenæus respecting the sacred Scriptures."
+    },
+    {
+      "leaf": 229,
+      "page": null,
+      "ocr": "The bishops under Commodus.",
+      "reading": "The bishops under Commodus."
+    },
+    {
+      "leaf": 229,
+      "page": null,
+      "ocr": "Of Pantenus the philosopher.",
+      "reading": "Of Pantænus the philosopher."
+    },
+    {
+      "leaf": 231,
+      "page": null,
+      "ocr": "The bishops of Jerusalem.",
+      "reading": "The bishops of Jerusalem."
+    },
+    {
+      "leaf": 231,
+      "page": null,
+      "ocr": "Of Rhodo, and the dissension occasioned hy Marcion^ which he",
+      "reading": "Of Rhodo, and the dissension occasioned by Marcion, which he records."
+    },
+    {
+      "leaf": 231,
+      "page": null,
+      "ocr": "records.",
+      "reading": ""
+    },
+    {
+      "leaf": 233,
+      "page": null,
+      "ocr": "The false 'prophets of the Phrygians.",
+      "reading": "The false prophets of the Phrygians."
+    },
+    {
+      "leaf": 233,
+      "page": null,
+      "ocr": "Of the schism of Blastus, at Rome.",
+      "reading": "Of the schism of Blastus, at Rome."
+    },
+    {
+      "leaf": 234,
+      "page": null,
+      "ocr": "The affairs of Montanus, and his false prophets.",
+      "reading": "The affairs of Montanus, and his false prophets."
+    },
+    {
+      "leaf": 238,
+      "page": null,
+      "ocr": "Of Miltiades and his works.",
+      "reading": "Of Militades and his works."
+    },
+    {
+      "leaf": 239,
+      "page": null,
+      "ocr": "Apollonius also refutes the Phrygian heresy, and those whom he",
+      "reading": "Apollonius also refutes the Phrygian heresy, and those whom he has mentioned."
+    },
+    {
+      "leaf": 239,
+      "page": null,
+      "ocr": "has mentioned.",
+      "reading": ""
+    },
+    {
+      "leaf": 242,
+      "page": null,
+      "ocr": "The opinion of Serapion respecting the heresy of the Phrygians.",
+      "reading": "The opinion of Serapion respecting the heresy of the Phrygians."
+    },
+    {
+      "leaf": 242,
+      "page": null,
+      "ocr": "The writings of Ireneus against the schismatics at Rome.",
+      "reading": "The writings of Irenæus against the schismatics at Rome."
+    },
+    {
+      "leaf": 244,
+      "page": null,
+      "ocr": "The martyrdom of ApoUonius, at Rome.",
+      "reading": "The martyrdom of Apollonius, at Rome."
+    },
+    {
+      "leaf": 245,
+      "page": null,
+      "ocr": "The bishops that flourished at this time.",
+      "reading": "The bishops that flourished at this time."
+    },
+    {
+      "leaf": 246,
+      "page": null,
+      "ocr": "The question then agitated respecting the passover.*",
+      "reading": "The question then agitated respecting the passover."
+    },
+    {
+      "leaf": 247,
+      "page": null,
+      "ocr": "Tke dissension of the churches in Asia,",
+      "reading": "The dissension of the churches in Asia."
+    },
+    {
+      "leaf": 250,
+      "page": null,
+      "ocr": "All agree to one opinion respecting the passover.",
+      "reading": "All agree to one opinion respecting the passover."
+    },
+    {
+      "leaf": 251,
+      "page": null,
+      "ocr": "The elegant works of Irenæus that have come down to us.",
+      "reading": "The elegant works of Irenæus that have come down to us."
+    },
+    {
+      "leaf": 251,
+      "page": null,
+      "ocr": "The works of others that flourished at the time.",
+      "reading": "The works of others that flourished at the time."
+    },
+    {
+      "leaf": 252,
+      "page": null,
+      "ocr": "Those that followed the heresy of Artemon, in the beginning.",
+      "reading": "Those that followed the heresy of Artenon, in the beginning. Their character and conduct; and their attempt at corrupting the Scriptures."
+    },
+    {
+      "leaf": 252,
+      "page": null,
+      "ocr": "Their character and conduct; and their attempt at corrupting",
+      "reading": ""
+    },
+    {
+      "leaf": 252,
+      "page": null,
+      "ocr": "the Scriptures,",
+      "reading": ""
+    },
+    {
+      "leaf": 256,
+      "page": null,
+      "ocr": "The persecution under Severus.",
+      "reading": "The persecution under Severus."
+    },
+    {
+      "leaf": 256,
+      "page": null,
+      "ocr": "The education of Origen, from his earliest youth.",
+      "reading": "The education of Origen, from his earliest youth."
+    },
+    {
+      "leaf": 259,
+      "page": null,
+      "ocr": "fV/ieji a very young man he preached the Gospel",
+      "reading": "When a very young man he preached the Gospel."
+    },
+    {
+      "leaf": 262,
+      "page": null,
+      "ocr": "The number of his catechumens that suffered martyrdom.",
+      "reading": "The number of his catechumens that suffered martyrdom."
+    },
+    {
+      "leaf": 262,
+      "page": null,
+      "ocr": "Of Potamicena.",
+      "reading": "Of Potamicaena."
+    },
+    {
+      "leaf": 264,
+      "page": null,
+      "ocr": "Clement of Alexandria.",
+      "reading": "Clement of Alexandria."
+    },
+    {
+      "leaf": 264,
+      "page": null,
+      "ocr": "The historian Judas.",
+      "reading": "The historian Judas."
+    },
+    {
+      "leaf": 265,
+      "page": null,
+      "ocr": "The resolute act of Origen,",
+      "reading": "The resolute act of Origen."
+    },
+    {
+      "leaf": 268,
+      "page": null,
+      "ocr": "The bishops in Jerusalem.",
+      "reading": "The bishops in Jerusalem."
+    },
+    {
+      "leaf": 268,
+      "page": null,
+      "ocr": "Of Alexander.",
+      "reading": "Of Alexander."
+    },
+    {
+      "leaf": 270,
+      "page": null,
+      "ocr": "Serapion, and the writings ascribed to him.",
+      "reading": "Serapion, and the writings ascribed to him."
+    },
+    {
+      "leaf": 271,
+      "page": null,
+      "ocr": "The works of Clement.",
+      "reading": "The works of Clement."
+    },
+    {
+      "leaf": 272,
+      "page": null,
+      "ocr": "The books that Clement mentions.",
+      "reading": "The books that Clement mentions."
+    },
+    {
+      "leaf": 274,
+      "page": null,
+      "ocr": "Of Heraclas.",
+      "reading": "Of Heraclas."
+    },
+    {
+      "leaf": 274,
+      "page": null,
+      "ocr": "The great study which Origen devoted to the holy Scriptures.",
+      "reading": "The great study which Origen devoted to the holy Scriptures."
+    },
+    {
+      "leaf": 275,
+      "page": null,
+      "ocr": "Of the tt^anslator Symmachus.",
+      "reading": "Of the translator Symmachus."
+    },
+    {
+      "leaf": 276,
+      "page": null,
+      "ocr": "The accounts given of Origen by others.",
+      "reading": "The accounts given of Origen by others."
+    },
+    {
+      "leaf": 280,
+      "page": null,
+      "ocr": "The works of the writers of the day still extant.",
+      "reading": "The works of the writers of the day still extant."
+    },
+    {
+      "leaf": 281,
+      "page": null,
+      "ocr": "The bishops that were noted at this time.",
+      "reading": "The bishops that were noted at this time."
+    },
+    {
+      "leaf": 281,
+      "page": null,
+      "ocr": "The works of Hippolytus, that have reached us.",
+      "reading": "The works of Hippolytus, that have reached us."
+    },
+    {
+      "leaf": 283,
+      "page": null,
+      "ocr": "The expositions he gave at Alexandria.",
+      "reading": "The expositions he gave at Alexandria."
+    },
+    {
+      "leaf": 283,
+      "page": null,
+      "ocr": "His review of the collective Scriptures.",
+      "reading": "His review of the collective Scriptures."
+    },
+    {
+      "leaf": 286,
+      "page": null,
+      "ocr": "Heraclas succeeds to the episcopate of Alexandna,",
+      "reading": "Heraclas succeeds to the episcopate of Alexandria."
+    },
+    {
+      "leaf": 286,
+      "page": null,
+      "ocr": "How the bishops regarded him.",
+      "reading": "How the bishops regarded him."
+    },
+    {
+      "leaf": 287,
+      "page": null,
+      "ocr": "The persecution under Maximinus.",
+      "reading": "The persecution under Maximinus."
+    },
+    {
+      "leaf": 287,
+      "page": null,
+      "ocr": "Of Fabianus, who was remarkably appointed bishop of Rome by a",
+      "reading": "Of Fabianus, who was remarkably appointed bishop of Rome by a divine communication."
+    },
+    {
+      "leaf": 287,
+      "page": null,
+      "ocr": "divine communication.",
+      "reading": ""
+    },
+    {
+      "leaf": 289,
+      "page": null,
+      "ocr": "The Commentaries that Origen wrote in Palestine",
+      "reading": "The Commentaries that Origen wrote in Palestine"
+    },
+    {
+      "leaf": 290,
+      "page": null,
+      "ocr": "The error of Beryllus.",
+      "reading": "The error of Beryllus."
+    },
+    {
+      "leaf": 291,
+      "page": null,
+      "ocr": "Of Philip Cesar.",
+      "reading": "Of Philip Cesar."
+    },
+    {
+      "leaf": 291,
+      "page": null,
+      "ocr": "Dionysius succeeds Heraclas in the episcopate.",
+      "reading": "Dionysius succeeds Heraclas in the episcopate."
+    },
+    {
+      "leaf": 292,
+      "page": null,
+      "ocr": "Other works written by Origen.",
+      "reading": "Other works written by Origen."
+    },
+    {
+      "leaf": 293,
+      "page": null,
+      "ocr": "The heresy of the Helcesaites.",
+      "reading": "The heresy of the Helcesaites."
+    },
+    {
+      "leaf": 293,
+      "page": null,
+      "ocr": "The persecution of Decius.",
+      "reading": "The persecution of Decius."
+    },
+    {
+      "leaf": 296,
+      "page": null,
+      "ocr": "Of those who suffered martyrdom at Alexandria.",
+      "reading": "Of those who suffered martyrdom at Alexandria."
+    },
+    {
+      "leaf": 300,
+      "page": null,
+      "ocr": "Other accounts given by Dionysius.",
+      "reading": "Other accounts given by Dionysius."
+    },
+    {
+      "leaf": 302,
+      "page": null,
+      "ocr": "Of Novatus, his manners and habits, and his heresy.",
+      "reading": "Of Novatus, his manners and habits, and his heresy."
+    },
+    {
+      "leaf": 306,
+      "page": null,
+      "ocr": "Dionysius's account of Serapion.",
+      "reading": "Dionysius's account of Serapion."
+    },
+    {
+      "leaf": 307,
+      "page": null,
+      "ocr": "The epistle of Dionysius to Novatus.",
+      "reading": "The epistle of Dionysius to Novatus."
+    },
+    {
+      "leaf": 308,
+      "page": null,
+      "ocr": "Other epistles of Dionysius.",
+      "reading": "Other epistles of Dionysius."
+    },
+    {
+      "leaf": 310,
+      "page": null,
+      "ocr": "The great wickedness of Decius and Gallus.",
+      "reading": "The great wickedness of Decius and Gallus."
+    },
+    {
+      "leaf": 310,
+      "page": null,
+      "ocr": "The bishops of Rome at this time.",
+      "reading": "The bishops of Rome at this time."
+    },
+    {
+      "leaf": 311,
+      "page": null,
+      "ocr": "Cyprian, and the bishops connected with him, maintained, that",
+      "reading": "Cyprian, and the bishops connected with him, maintained, that those who had turned from heretical error, should be baptized again."
+    },
+    {
+      "leaf": 311,
+      "page": null,
+      "ocr": "those who had turned from heretical error, should be baptized",
+      "reading": ""
+    },
+    {
+      "leaf": 311,
+      "page": null,
+      "ocr": "again,",
+      "reading": ""
+    },
+    {
+      "leaf": 311,
+      "page": null,
+      "ocr": "The epistles that Dionysius wrote on this subject.",
+      "reading": "The epistles that Dionysius wrote on this subject."
+    },
+    {
+      "leaf": 312,
+      "page": null,
+      "ocr": "The peace after the persecution.",
+      "reading": "The peace after the persecution."
+    },
+    {
+      "leaf": 313,
+      "page": null,
+      "ocr": "The heresy of Sabellius.",
+      "reading": "The heresy of Sabellius."
+    },
+    {
+      "leaf": 313,
+      "page": null,
+      "ocr": "The execrable error of the heretics, the divine vision of Dionysius,",
+      "reading": "The execrable error of the heretics, the divine vision of Dionysius, and the ecclesiastical canon given to him."
+    },
+    {
+      "leaf": 313,
+      "page": null,
+      "ocr": "and the ecclesiastical canon given to him.",
+      "reading": ""
+    },
+    {
+      "leaf": 317,
+      "page": null,
+      "ocr": "Valerian, and the persecution raised hy him,",
+      "reading": "Valerian, and the persecution raised by him."
+    },
+    {
+      "leaf": 319,
+      "page": null,
+      "ocr": "The siifferings of Dionysius, and those in Egypt",
+      "reading": "The sufferings of Dionysius, and those in Egypt."
+    },
+    {
+      "leaf": 324,
+      "page": null,
+      "ocr": "The martyrs at Cesarea of Palestine.",
+      "reading": "The martyrs at Cesarea of Palestine."
+    },
+    {
+      "leaf": 324,
+      "page": null,
+      "ocr": "The peace after Gallienus.",
+      "reading": "The peace after Gallienus."
+    },
+    {
+      "leaf": 325,
+      "page": null,
+      "ocr": "The bishops that flourished at this time.",
+      "reading": "The bishops that flourished at this time."
+    },
+    {
+      "leaf": 325,
+      "page": null,
+      "ocr": "The martyrdom of Marinus at Cesarea.",
+      "reading": "The martyrdom of Marinus at Cesarea."
+    },
+    {
+      "leaf": 326,
+      "page": null,
+      "ocr": "Some account of Astyrius.",
+      "reading": "Some account of Astyrius."
+    },
+    {
+      "leaf": 327,
+      "page": null,
+      "ocr": "The miracles of our Saviour at Paneas.",
+      "reading": "The miracles of our Saviour at Paneas."
+    },
+    {
+      "leaf": 327,
+      "page": null,
+      "ocr": "The statue erected by the woman having an hemorrhage.",
+      "reading": "The statue erected by the woman having an hemorrhage."
+    },
+    {
+      "leaf": 329,
+      "page": null,
+      "ocr": "The epistles of Dionysius, on festivals, in which he gives the",
+      "reading": "The epistles of Dionysius, on festivals, in which he gives the canon on the Passover."
+    },
+    {
+      "leaf": 329,
+      "page": null,
+      "ocr": "canon on the Passover.",
+      "reading": ""
+    },
+    {
+      "leaf": 329,
+      "page": null,
+      "ocr": "The events that occurred at Alexandria.",
+      "reading": "The events that occurred at Alexandria."
+    },
+    {
+      "leaf": 331,
+      "page": null,
+      "ocr": "The pestilence which then prevailed.",
+      "reading": "The pestilence which then prevailed."
+    },
+    {
+      "leaf": 333,
+      "page": null,
+      "ocr": "The reign of Gallienus.",
+      "reading": "The reign of Gallienus."
+    },
+    {
+      "leaf": 334,
+      "page": null,
+      "ocr": "Of Nepos, and his schism.",
+      "reading": "Of Nepos, and his schism."
+    },
+    {
+      "leaf": 340,
+      "page": null,
+      "ocr": "The epistles of Dionysius.",
+      "reading": "The epistles of Dionysius."
+    },
+    {
+      "leaf": 341,
+      "page": null,
+      "ocr": "Paul of Samosata, and the heresy introduced hy him at Antioch,",
+      "reading": "Paul of Samosata, and the heresy introduced by him at Antioch."
+    },
+    {
+      "leaf": 341,
+      "page": null,
+      "ocr": "The different bishops then distinguished.",
+      "reading": "The different bishops then distinguished."
+    },
+    {
+      "leaf": 342,
+      "page": null,
+      "ocr": "Paul refuted by a certain Malchion, one of the presbyters who had",
+      "reading": "Paul refuted by a certain Malchion, one of the presbyters who had been a sophist, was deposed."
+    },
+    {
+      "leaf": 342,
+      "page": null,
+      "ocr": "been a sophist, was deposed.",
+      "reading": ""
+    },
+    {
+      "leaf": 343,
+      "page": null,
+      "ocr": "The epistle of the council against Paul.",
+      "reading": "The epistle of the council against Paul."
+    },
+    {
+      "leaf": 348,
+      "page": null,
+      "ocr": "The error of the Manichees, which commenced at this time.",
+      "reading": "The error of the Manichees, which commenced at this time."
+    },
+    {
+      "leaf": 349,
+      "page": null,
+      "ocr": "Of those distinguished ecclesiastical writers of our own day, and",
+      "reading": "Of those distinguished ecclesiastical writers of our own day, and which of them survived until the destruction of the churches."
+    },
+    {
+      "leaf": 349,
+      "page": null,
+      "ocr": "which of them survived until the destruction of the churches.",
+      "reading": ""
+    },
+    {
+      "leaf": 356,
+      "page": null,
+      "ocr": "The events that preceded the 'persecution in our times.",
+      "reading": "The events that preceded the persecution in our times."
+    },
+    {
+      "leaf": 358,
+      "page": null,
+      "ocr": "The demolition of the churches.",
+      "reading": "The demolition of the churches."
+    },
+    {
+      "leaf": 359,
+      "page": null,
+      "ocr": "The nature of the conflicts endured by the martyrs, in the pen",
+      "reading": "The nature of the conflicts endured by the martyrs, in the per- secution."
+    },
+    {
+      "leaf": 359,
+      "page": null,
+      "ocr": "secution.",
+      "reading": ""
+    },
+    {
+      "leaf": 360,
+      "page": null,
+      "ocr": "The illustrious martyrs of God, who filled every 'place with the",
+      "reading": "The illustrious martyrs of God, who filled every place with the celebrity of their name, and obtained various crowns of martyrdom for their piety."
+    },
+    {
+      "leaf": 360,
+      "page": null,
+      "ocr": "celebrity of their name, and obtained various crowns of mar-",
+      "reading": ""
+    },
+    {
+      "leaf": 360,
+      "page": null,
+      "ocr": "tyrdom for their piety.",
+      "reading": ""
+    },
+    {
+      "leaf": 361,
+      "page": null,
+      "ocr": "The affairs of Nicomedia.",
+      "reading": "The affairs of Nicomedia."
+    },
+    {
+      "leaf": 364,
+      "page": null,
+      "ocr": "The Egyptians that suffered in Phenice.",
+      "reading": "The Egyptians that suffered in Phænice."
+    },
+    {
+      "leaf": 366,
+      "page": null,
+      "ocr": "Those who suffered in Egypt.",
+      "reading": "Those who suffered in Egypt."
+    },
+    {
+      "leaf": 366,
+      "page": null,
+      "ocr": "Of those in Thehais.",
+      "reading": "Of those in Thehais."
+    },
+    {
+      "leaf": 368,
+      "page": null,
+      "ocr": "The writings of Phileas, which give an account of the martyrs of",
+      "reading": "The writings of Phileas, which give an account of the martyrs of Alexandria."
+    },
+    {
+      "leaf": 368,
+      "page": null,
+      "ocr": "Alexandria.",
+      "reading": ""
+    },
+    {
+      "leaf": 372,
+      "page": null,
+      "ocr": "Of many others, both men and women, who suffered in different",
+      "reading": "Of many others, both men and women, who suffered in different ways."
+    },
+    {
+      "leaf": 372,
+      "page": null,
+      "ocr": "ways.",
+      "reading": ""
+    },
+    {
+      "leaf": 374,
+      "page": null,
+      "ocr": "Those prelates that evinced the reality of the religion they 'pro-",
+      "reading": "Those prelates that evinced the reality of the religion they proclaimed with their blood."
+    },
+    {
+      "leaf": 374,
+      "page": null,
+      "ocr": "claimed with their blood.",
+      "reading": ""
+    },
+    {
+      "leaf": 378,
+      "page": null,
+      "ocr": "The morals of the persecutors.",
+      "reading": "The morals of the persecutors."
+    },
+    {
+      "leaf": 381,
+      "page": null,
+      "ocr": "The events that happened to the heathen.",
+      "reading": "The events that happened to the heathen."
+    },
+    {
+      "leaf": 382,
+      "page": null,
+      "ocr": "The change of affairs for the better.",
+      "reading": "The change of affairs for the better."
+    },
+    {
+      "leaf": 383,
+      "page": null,
+      "ocr": "The revocation of the emperors.",
+      "reading": "The revocation of the emperors."
+    },
+    {
+      "leaf": 388,
+      "page": null,
+      "ocr": "Procopius, Alpheus, and Zaccheus.",
+      "reading": "Procopius, Alpheus, and Zaccheus."
+    },
+    {
+      "leaf": 389,
+      "page": null,
+      "ocr": "The martyr Romanus.",
+      "reading": "The martyr Romanus."
+    },
+    {
+      "leaf": 391,
+      "page": null,
+      "ocr": "Timotheus, Agapius, Thecla, and eight others.",
+      "reading": "Timotheus, Agapius, Thecla, and eight others."
+    },
+    {
+      "leaf": 392,
+      "page": null,
+      "ocr": "Apphianus.",
+      "reading": "Apphianus."
+    },
+    {
+      "leaf": 396,
+      "page": null,
+      "ocr": "The martyrs Ulpian and JEdeshis.",
+      "reading": "The martyrs Ulpian and Edesius."
+    },
+    {
+      "leaf": 398,
+      "page": null,
+      "ocr": "The martyrs Theodosia, Domninus, and Auxentius.",
+      "reading": "The martyrs Theodosia, Dominus, and Auxentius."
+    },
+    {
+      "leaf": 400,
+      "page": null,
+      "ocr": "Other confessors; also Valentina and Paulus.",
+      "reading": "Other confessors; also Valentina and Paulus."
+    },
+    {
+      "leaf": 403,
+      "page": null,
+      "ocr": "The renewal of the persecution with greater violence. Antoninus,",
+      "reading": "The renewal of the persecution with greater violence. Antoninus, Zebina, Germanus, and others."
+    },
+    {
+      "leaf": 403,
+      "page": null,
+      "ocr": "Zebina, Ge/ynanus, and others.",
+      "reading": ""
+    },
+    {
+      "leaf": 406,
+      "page": null,
+      "ocr": "Petrus Ascetes, Asclepius the Marcionite, and other martyrs.",
+      "reading": "Petrus Ascetes, Asclepius the Marcionite, and other martyrs."
+    },
+    {
+      "leaf": 414,
+      "page": null,
+      "ocr": "Silvarius and John, and thirty more other martyrs.",
+      "reading": "Silvanus and John, and thirty more other martyrs."
+    },
+    {
+      "leaf": 418,
+      "page": null,
+      "ocr": "The pretended relaxation.",
+      "reading": "The pretended relaxation."
+    },
+    {
+      "leaf": 421,
+      "page": null,
+      "ocr": "The subsequent reverse.",
+      "reading": "The subsequent reverse."
+    },
+    {
+      "leaf": 421,
+      "page": null,
+      "ocr": "The new statue erected at Antioch.",
+      "reading": "The new statue erected at Antioch."
+    },
+    {
+      "leaf": 422,
+      "page": null,
+      "ocr": "The decrees against us.",
+      "reading": "The decrees against us."
+    },
+    {
+      "leaf": 423,
+      "page": null,
+      "ocr": "The false acts.",
+      "reading": "The false acts."
+    },
+    {
+      "leaf": 423,
+      "page": null,
+      "ocr": "Those who suffered martyrdom at this time.",
+      "reading": "Those who suffered martyrdom at this time."
+    },
+    {
+      "leaf": 424,
+      "page": null,
+      "ocr": "The measures decreed against us, and engraved on pillars.",
+      "reading": "The measures decreed against us, and engraved on pillars."
+    },
+    {
+      "leaf": 428,
+      "page": null,
+      "ocr": "The events that occurred after these ; famine, pestilence, and war.",
+      "reading": "The events that occurred after these ; famine, pestilence, and war."
+    },
+    {
+      "leaf": 430,
+      "page": null,
+      "ocr": "The death of the tyrants, and their expressions before their end.",
+      "reading": "The death of the tyrants, and their expressions before their end."
+    },
+    {
+      "leaf": 436,
+      "page": null,
+      "ocr": "The victory of the 'pious emperors.",
+      "reading": "The victory of the pious emperors."
+    },
+    {
+      "leaf": 440,
+      "page": null,
+      "ocr": "The total destruction of the enemies of religion.",
+      "reading": "The total destruction of the enemies of religion."
+    },
+    {
+      "leaf": 442,
+      "page": null,
+      "ocr": "The peace which was granted us by divine interposition.",
+      "reading": "The peace which was granted us by divine interposition."
+    },
+    {
+      "leaf": 443,
+      "page": null,
+      "ocr": "The restoration of the churches.",
+      "reading": "The restoration of the churches."
+    },
+    {
+      "leaf": 444,
+      "page": null,
+      "ocr": "The dedications of the churches in all places.",
+      "reading": "The dedications of the churches in all places."
+    },
+    {
+      "leaf": 465,
+      "page": null,
+      "ocr": "Copies of the imperial decrees.",
+      "reading": "Copies of the imperial decrees."
+    },
+    {
+      "leaf": 470,
+      "page": null,
+      "ocr": "Of the property belonging to the Christians.",
+      "reading": "Of the property belonging to the Christians."
+    },
+    {
+      "leaf": 471,
+      "page": null,
+      "ocr": "The privileges and immunities of the clergy.",
+      "reading": "The privileges and immunities of the clergy."
+    },
+    {
+      "leaf": 472,
+      "page": null,
+      "ocr": "The wickedness which Licinius afterwards exhibited, and his",
+      "reading": "The wickedness which Licinius afterwards exhibited, and his death."
+    },
+    {
+      "leaf": 472,
+      "page": null,
+      "ocr": "death.",
+      "reading": ""
+    },
+    {
+      "leaf": 476,
+      "page": null,
+      "ocr": "The victory of Constantine, and the blessings which under him",
+      "reading": "The victory of Constantine, and the blessings which under him accrued to the whole Roman world."
+    },
+    {
+      "leaf": 476,
+      "page": null,
+      "ocr": "accrued to the whole Roman world.",
+      "reading": ""
+    },
+    {
+      "leaf": 68,
+      "page": null,
+      "ocr": "specting the genealogy of Christ.",
+      "reading": ""
+    },
+    {
+      "leaf": 95,
+      "page": null,
+      "ocr": "The martyrdom of the Apostle James.",
+      "reading": "The martyrdom of the Apostle James."
+    },
+    {
+      "leaf": 101,
+      "page": null,
+      "ocr": "The Gospel according to Mark.",
+      "reading": "The Gospel according to Mark."
+    },
+    {
+      "leaf": 120,
+      "page": null,
+      "ocr": "Of the Epistles of the Apostles.",
+      "reading": "Of the Epistles of the Apostles."
+    },
+    {
+      "leaf": 144,
+      "page": null,
+      "ocr": "The order of the Gospels.",
+      "reading": "The order of the Gospels."
+    },
+    {
+      "leaf": 150,
+      "page": null,
+      "ocr": "Cerinthus the Heresiarch.",
+      "reading": "Cerinthus the Heresiarch."
+    },
+    {
+      "leaf": 200,
+      "page": null,
+      "ocr": "Of Philip and Modestus.",
+      "reading": "Of Philip and Modestus."
+    },
+    {
+      "leaf": 224,
+      "page": null,
+      "ocr": "Catalogue of the bishops of Rome.",
+      "reading": "Catalogue of the bishops of Rome."
+    },
+    {
+      "leaf": 230,
+      "page": null,
+      "ocr": "Clement of Alexandria,",
+      "reading": "Clement of Alexandria,"
+    },
+    {
+      "leaf": 266,
+      "page": null,
+      "ocr": "The miracle of Narcissus.",
+      "reading": "The miracle of Narcissus."
+    },
+    {
+      "leaf": 288,
+      "page": null,
+      "ocr": "The pupils of Origen.",
+      "reading": "The pupils of Origen."
+    },
+    {
+      "leaf": 289,
+      "page": null,
+      "ocr": "Of Africanus.",
+      "reading": "Of Africanus."
+    },
+    {
+      "leaf": 292,
+      "page": null,
+      "ocr": "The dissension of the Arabians.",
+      "reading": "The dissension of the Arabians."
+    },
+    {
+      "leaf": 294,
+      "page": null,
+      "ocr": "What happened to Dionysius.",
+      "reading": "What happened to Dionysius."
+    },
+    {
+      "leaf": 315,
+      "page": null,
+      "ocr": "The heterodoxy of Novatus.",
+      "reading": "The heterodoxy of Novatus."
+    },
+    {
+      "leaf": 315,
+      "page": null,
+      "ocr": "The ungodly baptism of heretics.",
+      "reading": "The ungodly baptism of heretics."
+    },
+    {
+      "leaf": 328,
+      "page": null,
+      "ocr": "The episcopal seat of James,",
+      "reading": "The episcopal seat of James,"
+    },
+    {
+      "leaf": 336,
+      "page": null,
+      "ocr": "The apocalypse of John,",
+      "reading": "The apocalypse of John,"
+    },
+    {
+      "leaf": 371,
+      "page": null,
+      "ocr": "The events in Phrygia.",
+      "reading": "The events in Phrygia."
+    },
+    {
+      "leaf": 397,
+      "page": null,
+      "ocr": "The martyr Agapius.",
+      "reading": "The martyr Agapius."
+    },
+    {
+      "leaf": 407,
+      "page": null,
+      "ocr": "Pamphilus and others.",
+      "reading": "Pamphilus and others."
+    },
+    {
+      "leaf": 413,
+      "page": null,
+      "ocr": "The prelates of the cl lurch.",
+      "reading": "The prelates of the church."
+    },
+    {
+      "leaf": 445,
+      "page": null,
+      "ocr": "Panegyric on the splendour of our affairs.",
+      "reading": "Panegyric on the splendour of our affairs."
+    },
+    {
+      "leaf": 138,
+      "page": null,
+      "ocr": "The Epistle of Clement",
+      "reading": "The Epistle of Clement."
+    },
+    {
+      "leaf": 276,
+      "page": null,
+      "ocr": "Of Ambrose-",
+      "reading": "Of Ambrose."
+    },
+    {
+      "leaf": 493,
+      "page": null,
+      "ocr": "478",
+      "reading": ""
+    },
+    {
+      "leaf": 493,
+      "page": null,
+      "ocr": "CHRONOLOGICAL TABLE.",
+      "reading": ""
+    },
+    {
+      "leaf": 495,
+      "page": null,
+      "ocr": "478",
+      "reading": ""
+    },
+    {
+      "leaf": 495,
+      "page": null,
+      "ocr": "A. D.",
+      "reading": ""
+    },
+    {
+      "leaf": 495,
+      "page": null,
+      "ocr": "CHRONOLOGICAL TABLE.",
+      "reading": ""
+    },
+    {
+      "leaf": 478,
+      "page": null,
+      "ocr": "Thus, then, after all the tyranny had been purged av/ay, the",
+      "reading": "Thus, then, after all the tyranny had been purged away, the"
+    },
+    {
+      "leaf": 478,
+      "page": null,
+      "ocr": "last borders of the dechning day. All fear, therefore, of those who",
+      "reading": "last borders of the declining day. All fear, therefore, of those who"
+    },
+    {
+      "leaf": 477,
+      "page": null,
+      "ocr": "for a short time at the entreaties of his v/ife, Constantine's sister.",
+      "reading": "for a short time at the entreaties of his wife, Constantine's sister."
+    },
+    {
+      "leaf": 325,
+      "page": null,
+      "ocr": "banus, Hymen^us followed as his successor in the episcopal seat,",
+      "reading": "banus, Hymenæus followed as his successor in the episcopal seat,"
+    },
+    {
+      "leaf": 343,
+      "page": null,
+      "ocr": "under heaven: Helenus, Hymenzus, and Theophilus, and Theo-",
+      "reading": "under heaven: Helenus, Hymenæus, and Theophilus, and Theo-"
+    },
+    {
+      "leaf": 532,
+      "page": null,
+      "ocr": "Leo Allatius, εις ειναι των δι αντον γενομενων, preferred by Valesius, is followed by",
+      "reading": "Leo Allatius, εις ειναι των δι αυτου γενομενων, preferred by Valesius, is followed by"
+    },
+    {
+      "leaf": 536,
+      "page": null,
+      "ocr": "* This passage is thus written in the manuscript of Leo Allatius. τοσουντον τον",
+      "reading": "* This passage is thus written in the manuscript of Leo Allatius. τοσουτον του"
+    },
+    {
+      "leaf": 536,
+      "page": null,
+      "ocr": "^eov laov ^ov vtzo rate vfisTepatc evxai^ kcc (ppeacv svd^veiadat irpomjKei, dixovotiv",
+      "reading": "θεου λαον ‘ον υπο ταις υμετεραις ευχαις και φρεσιν ευθυνεισθαι προσηκει, διχονοειν"
+    },
+    {
+      "leaf": 536,
+      "page": null,
+      "ocr": "OVTE irpETToVy &c. Epiphanius Scolasticus, it appears, followed the same read-",
+      "reading": "ουτε πρεπον, &c. Epiphanius Scolasticus, it appears, followed the same read-"
+    },
+    {
+      "leaf": 536,
+      "page": null,
+      "ocr": "t The original expression in this passage, et de ty 775 excaTnune aperg, 1s",
+      "reading": "t The original expression in this passage, ει δε τη της επιστημης αρετη, is"
+    },
+    {
+      "leaf": 540,
+      "page": null,
+      "ocr": "and begotten in the substance, (γεννητον τη ονσια,) in an immutable",
+      "reading": "and begotten in the substance, (γεννητον τη ουσια,) in an immutable"
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "18. Cyrillus.",
+      "reading": ""
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "29. Dolichianus.",
+      "reading": ""
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "19. Tyrannus.",
+      "reading": ""
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "479",
+      "reading": ""
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "Tabular View of the Order of the Episcopal Succession in",
+      "reading": "Tabular View of the Order of the Episcopal Succession in the prominent Dioceses mentioned by Eusebius."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "Bishops of Jerusalem.",
+      "reading": "1. James the brother of our Lord."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "the prominent Dioceses mentioned by Eusebius.",
+      "reading": "Bishops of Jerusalem."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "6. Benjamin",
+      "reading": "15. Judas, last of the Hebrew succession."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "32. Germanio.",
+      "reading": "6. Benjamin"
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "11. Justus.",
+      "reading": "23. Caius II."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "4. Zaccheus.",
+      "reading": "11. Justus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "31. Dius.",
+      "reading": "4. Zaccheus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "Bishops of Antioch.",
+      "reading": "24. Julian II."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "1. Evodius.",
+      "reading": "26. Maximus II."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "2. Ignatius.",
+      "reading": "28. Valens."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "14. Joseph.",
+      "reading": "29. Dolichianus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "SQ. Mazabanes.",
+      "reading": "14. Joseph."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "15. Judas, last of the Hebrew-",
+      "reading": "31. Dius."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "4. Cornelius.",
+      "reading": "32. Germanio."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "6. Theophilus.",
+      "reading": "36. Mazabanes."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "8. Serapion.",
+      "reading": "Bishops of Antioch."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "19. Maximus.",
+      "reading": "1. Evodius."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "8. Matthias.",
+      "reading": "19. Maximus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "33. Gordius.",
+      "reading": "8. Matthias."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "succession.",
+      "reading": "33. Gordius."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "9. Asclepiades.",
+      "reading": "2. Ignatius."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "10. Philetus.",
+      "reading": "4. Cornelius."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "11. Zebinas.",
+      "reading": "6. Theophilus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "12. Babylas.",
+      "reading": "8. Serapion."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "23. Caius IL",
+      "reading": "9. Asclepiades."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "13. Fabius.",
+      "reading": "10. Philetus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "24. Julian 11.",
+      "reading": "11. Zebinas."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "14. Demetrianus.",
+      "reading": "12. Babylas."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "25. Capito.",
+      "reading": "13. Fabius."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "12. Levi.",
+      "reading": "25. Capito."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "35. Alexander.",
+      "reading": "12. Levi."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "16. Marcus.",
+      "reading": "35. Alexander."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "37. Hymenæus.",
+      "reading": "16. Marcus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "17. Cassianus.",
+      "reading": "37. Hymenæus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "7. John.",
+      "reading": "17. Cassianus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "2. Symeon, son of Cleopas.",
+      "reading": "7. John."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "30. Narcissus.",
+      "reading": "2. Symeon, son of Cleopas."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "3. Heron.",
+      "reading": "30. Narcissus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "20. Julian.",
+      "reading": "3. Heron."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "39. Hermon.",
+      "reading": "20. Julian."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "18. Publius.",
+      "reading": "39. Hermon."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "38. Zabdas.",
+      "reading": "18. Publius."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "7. Maximinus.",
+      "reading": "38. Zabdas."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "22. Symmachus.",
+      "reading": "7. Maximinus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "10. Seneca.",
+      "reading": "22. Symmachus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "34. Narcissus II.",
+      "reading": "10. Seneca."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "5. Eros.",
+      "reading": "34. Narcissus II."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "21. Caius.",
+      "reading": "5. Eros."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "9. Philip.",
+      "reading": "21. Caius."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "3. Justus.",
+      "reading": "9. Philip."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "1. James the brother of our",
+      "reading": "3. Justus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "15. Paul of Samosata.",
+      "reading": "14. Demetrianus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "2Q. Maximus II.",
+      "reading": "15. Paul of Samosata."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "16. Domnus.",
+      "reading": "16. Domnus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "27. Antoninus.",
+      "reading": "17. Timæus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "13. Ephres.",
+      "reading": "27. Antoninus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "5. Tobias.",
+      "reading": "13. Ephres."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "Lord.",
+      "reading": "5. Tobias."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "17. Timaeus.",
+      "reading": "18. Cyrillus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "2S. Valens.",
+      "reading": "19. Tyrannus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "Tabular View of the Order of the Episcopal Succession in the prominent Dioceses mentioned by Eusebius.",
+      "reading": "Tabular View of the Order of the Episcopal Succession in the prominent Dioceses mentioned by Eusebius."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "Bishops of Jerusalem.",
+      "reading": "Bishops of Jerusalem."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "1. James the brother of our Lord.",
+      "reading": "1. James the brother of our Lord."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "2. Symeon, son of Cleopas.",
+      "reading": "2. Symeon, son of Cleopas."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "3. Justus.",
+      "reading": "3. Justus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "4. Zaccheus.",
+      "reading": "4. Zaccheus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "5. Tobias.",
+      "reading": "5. Tobias."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "6. Benjamin",
+      "reading": "6. Benjamin"
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "7. John.",
+      "reading": "7. John."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "8. Matthias.",
+      "reading": "8. Matthias."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "9. Philip.",
+      "reading": "9. Philip."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "10. Seneca.",
+      "reading": "10. Seneca."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "11. Justus.",
+      "reading": "11. Justus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "12. Levi.",
+      "reading": "12. Levi."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "13. Ephres.",
+      "reading": "13. Ephres."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "14. Joseph.",
+      "reading": "14. Joseph."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "15. Judas, last of the Hebrew succession.",
+      "reading": "15. Judas, last of the Hebrew succession."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "16. Marcus.",
+      "reading": "16. Marcus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "17. Cassianus.",
+      "reading": "17. Cassianus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "18. Publius.",
+      "reading": "18. Publius."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "19. Maximus.",
+      "reading": "19. Maximus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "20. Julian.",
+      "reading": "20. Julian."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "21. Caius.",
+      "reading": "21. Caius."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "22. Symmachus.",
+      "reading": "22. Symmachus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "23. Caius II.",
+      "reading": "23. Caius II."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "24. Julian II.",
+      "reading": "24. Julian II."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "25. Capito.",
+      "reading": "25. Capito."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "26. Maximus II.",
+      "reading": "26. Maximus II."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "27. Antoninus.",
+      "reading": "27. Antoninus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "28. Valens.",
+      "reading": "28. Valens."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "29. Dolichianus.",
+      "reading": "29. Dolichianus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "30. Narcissus.",
+      "reading": "30. Narcissus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "31. Dius.",
+      "reading": "31. Dius."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "32. Germanio.",
+      "reading": "32. Germanio."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "33. Gordius.",
+      "reading": "33. Gordius."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "34. Narcissus II.",
+      "reading": "34. Narcissus II."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "35. Alexander.",
+      "reading": "35. Alexander."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "36. Mazabanes.",
+      "reading": "36. Mazabanes."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "37. Hymenæus.",
+      "reading": "37. Hymenæus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "38. Zabdas.",
+      "reading": "38. Zabdas."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "39. Hermon.",
+      "reading": "39. Hermon."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "Bishops of Antioch.",
+      "reading": "Bishops of Antioch."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "1. Evodius.",
+      "reading": "1. Evodius."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "2. Ignatius.",
+      "reading": "2. Ignatius."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "3. Heron.",
+      "reading": "3. Heron."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "4. Cornelius.",
+      "reading": "4. Cornelius."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "5. Eros.",
+      "reading": "5. Eros."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "6. Theophilus.",
+      "reading": "6. Theophilus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "7. Maximinus.",
+      "reading": "7. Maximinus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "8. Serapion.",
+      "reading": "8. Serapion."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "9. Asclepiades.",
+      "reading": "9. Asclepiades."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "10. Philetus.",
+      "reading": "10. Philetus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "11. Zebinas.",
+      "reading": "11. Zebinas."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "12. Babylas.",
+      "reading": "12. Babylas."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "13. Fabius.",
+      "reading": "13. Fabius."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "14. Demetrianus.",
+      "reading": "14. Demetrianus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "15. Paul of Samosata.",
+      "reading": "15. Paul of Samosata."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "16. Domnus.",
+      "reading": "16. Domnus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "17. Timæus.",
+      "reading": "17. Timæus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "18. Cyrillus.",
+      "reading": "18. Cyrillus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "19. Tyrannus.",
+      "reading": "19. Tyrannus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Domnus.",
+      "reading": ""
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "The evangelist Mark established the",
+      "reading": ""
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "JL llcULcL-IlLia.",
+      "reading": ""
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "church there, and after him came",
+      "reading": ""
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Agapius.",
+      "reading": ""
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "1. Annianus.",
+      "reading": ""
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Eusebius.",
+      "reading": ""
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "ORDER OF EPISCOPAL SUCCESSION.",
+      "reading": "Peter and Paul, according to Eusebius died as martyrs at Rome ; after these followed"
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "12. Heraclas.",
+      "reading": "23. Xystus or Sixtus II."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "16. Peter.",
+      "reading": "The evangelist Mark established the church there, and after him came"
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "13. Victor.",
+      "reading": "1. Annianus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "7. Marcus.",
+      "reading": "13. Victor."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Bishops of Laodicea mentioned",
+      "reading": "7. Marcus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "19. Fabianus.",
+      "reading": "12. Heraclas."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "10. Julianus.",
+      "reading": "19. Fabianus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "18. Anteros.",
+      "reading": "10. Julianus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "6. Xystus or Sixtus.",
+      "reading": "18. Anteros."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "followed",
+      "reading": "6. Xystus or Sixtus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "21. Lucius.",
+      "reading": "16. Peter."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "11. Demetrius.",
+      "reading": "21. Lucius."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Thelymedres.",
+      "reading": "11. Demetrius."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Anatolius.",
+      "reading": "Bishops of Laodicea mentioned by Eusebius."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "23. Xystus or Sixtus IL",
+      "reading": "Thelymedres."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "25. Felix.",
+      "reading": "Anatolius."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "13. Dionysius",
+      "reading": "25. Felix."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Heliodorus.",
+      "reading": "13. Dionysius"
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Stephen.",
+      "reading": "Heliodorus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "26. Eutychianus.",
+      "reading": "Stephen."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "10. Anicetus.",
+      "reading": "26. Eutychianus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "2. Anencletus.",
+      "reading": "10. Anicetus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "2. Avilius.",
+      "reading": "2. Anencletus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "17. Achillas.",
+      "reading": "2. Avilius."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Eusebius of Alexandria.",
+      "reading": "17. Achillas."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Theodotus.",
+      "reading": "Eusebius of Alexandria."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Bishops of Cesarea mention^",
+      "reading": "Theodotus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "27. Caius.",
+      "reading": "Bishops of Cesarea mentioned by our author."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "14. Maximus.",
+      "reading": "27. Caius."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "20. Cornelius.",
+      "reading": "14. Maximus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "7. Telesphorus.",
+      "reading": "20. Cornelius."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "4. Primus.",
+      "reading": "7. Telesphorus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "18. Alexander.",
+      "reading": "4. Primus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "22. Stephanus.",
+      "reading": "18. Alexander."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "8. Hyginus.",
+      "reading": "22. Stephanus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "1. Linus.",
+      "reading": "8. Hyginus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Bishops of Rome.",
+      "reading": "1. Linus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "480",
+      "reading": "Bishops of Rome."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Theophilus.",
+      "reading": "Domnus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "ed by our author.",
+      "reading": "Theophilus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "29. Miltiades.",
+      "reading": "Theotecnus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "15. Theonas.",
+      "reading": "29. Miltiades."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Socrates.",
+      "reading": "15. Theonas."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "24. Dionysius.",
+      "reading": "Socrates."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "9. Pius.",
+      "reading": "24. Dionysius."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "5. Justus.",
+      "reading": "9. Pius."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "15. Callisthus.",
+      "reading": "5. Justus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "8. Celadion.",
+      "reading": "15. Callisthus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "17. Pontianus.",
+      "reading": "8. Celadion."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "9. Agrippinus.",
+      "reading": "17. Pontianus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "ed by Eusebius.",
+      "reading": "9. Agrippinus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Theoctistus.",
+      "reading": "Agapius."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "28. Marcellinus.",
+      "reading": "Theoctistus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "11. Soter.",
+      "reading": "28. Marcellinus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "6. Eumenes",
+      "reading": "11. Soter."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "16. Urbanus.",
+      "reading": "6. Eumenes"
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "5. Alexander.",
+      "reading": "16. Urbanus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "died as martyrs at Rome ; after these",
+      "reading": "5. Alexander."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Bishops of Alexandria.",
+      "reading": "Eusebius."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "12. Eleutherus.",
+      "reading": "Bishops of Alexandria."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "3. Clement.",
+      "reading": "12. Eleutherus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Peter and Paul, according to Eusebius",
+      "reading": "3. Clement."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "3. Cerdo.",
+      "reading": "3. Cerdo. ¤"
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "14. Zephyrinus.",
+      "reading": "3. Cerdo."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "4. Euarestus.",
+      "reading": "14. Zephyrinus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "3. Cerdo. ¤",
+      "reading": "4. Euarestus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Bishops of Rome.",
+      "reading": "Bishops of Rome."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Peter and Paul, according to Eusebius died as martyrs at Rome ; after these followed",
+      "reading": "Peter and Paul, according to Eusebius died as martyrs at Rome ; after these followed"
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "1. Linus.",
+      "reading": "1. Linus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "2. Anencletus.",
+      "reading": "2. Anencletus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "3. Clement.",
+      "reading": "3. Clement."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "4. Euarestus.",
+      "reading": "4. Euarestus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "5. Alexander.",
+      "reading": "5. Alexander."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "6. Xystus or Sixtus.",
+      "reading": "6. Xystus or Sixtus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "7. Telesphorus.",
+      "reading": "7. Telesphorus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "8. Hyginus.",
+      "reading": "8. Hyginus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "9. Pius.",
+      "reading": "9. Pius."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "10. Anicetus.",
+      "reading": "10. Anicetus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "11. Soter.",
+      "reading": "11. Soter."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "12. Eleutherus.",
+      "reading": "12. Eleutherus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "13. Victor.",
+      "reading": "13. Victor."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "14. Zephyrinus.",
+      "reading": "14. Zephyrinus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "15. Callisthus.",
+      "reading": "15. Callisthus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "16. Urbanus.",
+      "reading": "16. Urbanus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "17. Pontianus.",
+      "reading": "17. Pontianus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "18. Anteros.",
+      "reading": "18. Anteros."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "19. Fabianus.",
+      "reading": "19. Fabianus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "20. Cornelius.",
+      "reading": "20. Cornelius."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "21. Lucius.",
+      "reading": "21. Lucius."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "22. Stephanus.",
+      "reading": "22. Stephanus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "23. Xystus or Sixtus II.",
+      "reading": "23. Xystus or Sixtus II."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "24. Dionysius.",
+      "reading": "24. Dionysius."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "25. Felix.",
+      "reading": "25. Felix."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "26. Eutychianus.",
+      "reading": "26. Eutychianus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "27. Caius.",
+      "reading": "27. Caius."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "28. Marcellinus.",
+      "reading": "28. Marcellinus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "29. Miltiades.",
+      "reading": "29. Miltiades."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Bishops of Alexandria.",
+      "reading": "Bishops of Alexandria."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "The evangelist Mark established the church there, and after him came",
+      "reading": "The evangelist Mark established the church there, and after him came"
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "1. Annianus.",
+      "reading": "1. Annianus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "2. Avilius.",
+      "reading": "2. Avilius."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "3. Cerdo.",
+      "reading": "3. Cerdo."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "4. Primus.",
+      "reading": "4. Primus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "5. Justus.",
+      "reading": "5. Justus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "6. Eumenes",
+      "reading": "6. Eumenes"
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "7. Marcus.",
+      "reading": "7. Marcus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "8. Celadion.",
+      "reading": "8. Celadion."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "9. Agrippinus.",
+      "reading": "9. Agrippinus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "10. Julianus.",
+      "reading": "10. Julianus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "11. Demetrius.",
+      "reading": "11. Demetrius."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "12. Heraclas.",
+      "reading": "12. Heraclas."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "13. Dionysius",
+      "reading": "13. Dionysius"
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "14. Maximus.",
+      "reading": "14. Maximus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "15. Theonas.",
+      "reading": "15. Theonas."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "16. Peter.",
+      "reading": "16. Peter."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "17. Achillas.",
+      "reading": "17. Achillas."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "18. Alexander.",
+      "reading": "18. Alexander."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Bishops of Laodicea mentioned by Eusebius.",
+      "reading": "Bishops of Laodicea mentioned by Eusebius."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Thelymedres.",
+      "reading": "Thelymedres."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Heliodorus.",
+      "reading": "Heliodorus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Socrates.",
+      "reading": "Socrates."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Eusebius of Alexandria.",
+      "reading": "Eusebius of Alexandria."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Anatolius.",
+      "reading": "Anatolius."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Stephen.",
+      "reading": "Stephen."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Theodotus.",
+      "reading": "Theodotus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Bishops of Cesarea mentioned by our author.",
+      "reading": "Bishops of Cesarea mentioned by our author."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Theophilus.",
+      "reading": "Theophilus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Theoctistus.",
+      "reading": "Theoctistus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Domnus.",
+      "reading": "Domnus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Theotecnus.",
+      "reading": "Theotecnus."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Agapius.",
+      "reading": "Agapius."
+    },
+    {
+      "leaf": 497,
+      "page": null,
+      "ocr": "Eusebius.",
+      "reading": "Eusebius."
+    }
+  ],
+  "verifiedWords": [
+    "Adrianus",
+    "Agathobuli",
+    "Agathonice",
+    "Agbarus",
+    "Agrippinus",
+    "Alabarch",
+    "Ammias",
+    "Ammonarium",
+    "Annianus",
+    "Antilegomenoi",
+    "Antinoites",
+    "Apion",
+    "Apphianus",
+    "Arabianus",
+    "Aretas",
+    "Aristarchus",
+    "Asclepius",
+    "Avilius",
+    "Bacchyllus",
+    "Barchochebas",
+    "Barcoph",
+    "Beryllus",
+    "Bruchium",
+    "Capito",
+    "Caricus",
+    "Carpus",
+    "Celadion",
+    "Cephro",
+    "Cerdon",
+    "Cesti",
+    "Chrysophora",
+    "Cleobians",
+    "Cyrenius",
+    "Debeltum",
+    "Demetrianus",
+    "Diatessaron",
+    "Dolichianus",
+    "Dositheans",
+    "Elpistus",
+    "Erynnes",
+    "Euarestus",
+    "Eumenes",
+    "Euphranor",
+    "Eusebium",
+    "Fabianus",
+    "Firmilianus",
+    "Florianus",
+    "Frumentarius",
+    "Germanio",
+    "Helcesaites",
+    "Hemerobaptists",
+    "Heraclas",
+    "Hermophilus",
+    "Hymenæus",
+    "Hypotyposes",
+    "Lanctantius",
+    "Leonides",
+    "Lucuas",
+    "Macrianus",
+    "Macrinus",
+    "Malchion",
+    "Matthan",
+    "Mazabanes",
+    "Musanus",
+    "Natalius",
+    "Numerianus",
+    "Osrhoenians",
+    "Paneas",
+    "Pertinax",
+    "Phoenice",
+    "Pinytus",
+    "Potamo",
+    "Ptolemais",
+    "Quirinius",
+    "Rhodo",
+    "Stromata",
+    "Tatianus",
+    "Themison",
+    "Thraseas",
+    "Thrax",
+    "Zebina",
+    "abovementioned",
+    "ancles",
+    "assertor",
+    "beforementioned",
+    "currier",
+    "denarii",
+    "imbodied",
+    "oeci",
+    "superadd",
+    "superadds",
+    "tetrarchy"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 187741,
+    "unknown": 536,
+    "readRate": 0.9971,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 17544,
+      "tesseract": 975
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 217
+      },
+      "completeness": {
+        "ocr2Words": 186859,
+        "shortLeaves": [],
+        "leavesLostText": [
+          9,
+          456
+        ],
+        "outputWords": 187741,
+        "ratio": 1.0047,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 187706,
+        "unread": 536,
+        "readRate": 0.9971
+      },
+      "grc": {
+        "words": 35,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 187666,
+        "unread": 534,
+        "readByList": 0,
+        "readRate": 0.9972
+      },
+      "la": {
+        "name": "Latin",
+        "words": 34,
+        "unread": 1,
+        "readByList": 6,
+        "readRate": 0.9706
+      },
+      "fr": {
+        "name": "French",
+        "words": 6,
+        "unread": 1,
+        "readByList": 1,
+        "readRate": 0.8333
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      8,
+      558
+    ],
+    "leafRanges": [
+      [
+        8,
+        45
+      ],
+      [
+        50,
+        158
+      ],
+      [
+        161,
+        478
+      ],
+      [
+        492,
+        558
+      ]
+    ],
+    "omitted": [],
+    "handFixes": 906,
+    "verifiedWords": 92,
+    "foreignWords": {},
+    "measured": "2026-12-21"
+  },
+  "bytes": 1092284,
+  "correctedFrom": {
+    "edition": "ia-ecclesiasticalhi00euse",
+    "text": "data/texts/ia-ecclesiasticalhi00euse.txt",
+    "sha256": "28ac72a2ebda5669201981d1ddd565133efa28af7c6a0000626dda0f55d116af",
+    "note": "The earlier edition, kept unchanged as the retired edition."
+  },
+  "pageCorrections": {
+    "count": 4,
+    "date": "2026-12-23",
+    "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-23/ia-ecclesiasticalhi00euse.json."
+  }
+}

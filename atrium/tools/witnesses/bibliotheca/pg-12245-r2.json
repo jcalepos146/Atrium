@@ -1,0 +1,40 @@
+{
+  "id": "pg-12245-r2",
+  "kind": "public-domain-text",
+  "title": "The Defendant",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1901",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/defendant00ches",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-12245-r2",
+  "derivedFrom": {
+    "edition": "pg-12245",
+    "text": "data/texts/pg-12245.txt",
+    "sha256": "c20ae3d0c20b04c445d416766ba3f1211fb21bb279a0d647008d86cbef2f0e58",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "c20ae3d0c20b04c445d416766ba3f1211fb21bb279a0d647008d86cbef2f0e58",
+  "iaWitness": {
+    "identifier": "defendant00ches",
+    "url": "https://archive.org/details/defendant00ches",
+    "year": 1902,
+    "publisher": "London: R. Brimley Johnson, 1902",
+    "ocrSha256": "a960cff4b4a839d06903f13b2f5ea04474c4bc002ad1d0736ec4a8231c4c942a",
+    "titlePageLeaf": 7,
+    "printingNote": "London: R. Brimley Johnson, 1902. Title page: second edition, MDCCCCII."
+  },
+  "collation": {
+    "agreement": 0.9871,
+    "agreementHyphensJoined": null,
+    "sourceWords": 27062,
+    "wordCoverage": null,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-12245.json"
+  },
+  "sourceNotice": "THE DEFENDANT\n\nBY G. K. CHESTERTON\n\nAUTHOR OF 'THE WILD KNIGHT' AND 'GREYBEARDS AT PLAY'\n\nSECOND EDITION\n\nLONDON. MDCCCCII\n\nR. BRIMLEY JOHNSON\n\n       *       *       *       *       *\n\nThe 'Defences' of which this volume is composed have appeared in _The\nSpeaker_, and are here reprinted, after revision and amplification, by\npermission of the Editor. Portions of 'The Defence of Publicity'\nappeared in _The Daily News_.\n\n_October_, 1901.\n\n       *       *       *       *       *\n\nCONTENTS\n\n\nIN DEFENCE OF A NEW EDITION\n\nINTRODUCTION\n\nA DEFENCE OF PENNY DREADFULS\n\nA DEFENCE OF RASH VOWS\n\nA DEFENCE OF SKELETONS\n\nA DEFENCE OF PUBLICITY\n\nA DEFENCE OF NONSENSE\n\nA DEFENCE OF PLANETS\n\nA DEFENCE OF CHINA SHEPHERDESSES\n\nA DEFENCE OF USEFUL INFORMATION\n\nA DEFENCE OF HERALDRY\n\nA DEFENCE OF UGLY THINGS\n\nA DEFENCE OF FARCE\n\nA DEFENCE OF HUMILITY\n\nA DEFENCE OF SLANG\n\nA DEFENCE OF BABY-WORSHIP\n\nA DEFENCE OF DETECTIVE STORIES\n\nA DEFENCE OF PATRIOTISM\n\n\n       *       *       *       *       *\n\n\n_IN DEFENCE OF A NEW EDITION\n\nThe reissue of a series of essays so ephemeral and even superfluous may\nseem at the first glance to require some excuse; probably the best\nexcuse is that they will have been completely forgotten, and therefore\nmay be read again with entirely new sensations. I am not sure, however,\nthat this claim is so modest as it sounds, for I fancy that Shakespeare\nand Balzac, if moved to prayers, might not ask to be remembered, but to\nbe forgotten, and forgotten thus; for if they were fo",
+  "removedFromBody": [],
+  "sha256": "b2bb38cdade3f0dfc7514b6ccdcfc5c6868117a2fd0ef6b109398f52ab7efdbf",
+  "bytes": 153710,
+  "checked": "2026-12-22"
+}

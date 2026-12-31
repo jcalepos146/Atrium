@@ -1,0 +1,541 @@
+{
+  "id": "ebible-dra-esdras-1-r2",
+  "kind": "public-domain-text",
+  "title": "The First Book of Esdras (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/EZR01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Book of\nEzra\n\nEzra 1\n\n1 In the first year of Cyrus king of the Persians, that the word of the Lord by the mouth of Jeremias might be fulfilled, the Lord stirred up the spirit of Cyrus king of the Persians: and he made a proclamation throughout all his kingdom, and in writing also, saying:\n\n2 Thus saith Cyrus king of the Persians: The Lord the God of heaven hath given to me all the kingdoms of the earth, and he hath charged me to build him a house in Jerusalem, which is in Judea.\n\n3 Who is there among you of all his people? His God be with him. Let him go up to Jerusalem, which is in Judea, and build the house of the Lord the God of Israel: he is the God that is in Jerusalem.\n\n4 And let all the rest in all places wheresoever they dwell, help him every man from his place. with silver and gold, and goods, and cattle, besides that which they offer freely to the temple of God, which is in Jerusalem.\n\n5 Then rose up the chief of the fathers of Juda and Benjamin, and the priests, and Levites, and every one whose spirit God had raised up, to go up to build the temple of the Lord, which was in Jerusalem.\n\n6 And all they that were round about, helped their hands with vessels of silver, and gold, with goods, and with beasts, and with furniture, besides what they had offered on their own accord.\n\n7 And king Cyrus brought forth the vessels of the temple of the Lord, which Nabuchodonosor had taken from Jerusalem, and had put them in the temple of his god.\n\n8 Now Cyrus king of Persia br",
+  "sourceFileSha256": "bf95275141347ca4cada8ecbcfd3de9a2ab363d24c108ceca88d7ab8acc308fa",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/EZR01.htm",
+      "sha256": "02e683dc1f24654db23734b7a55dc80939a866af45fe3c268254d8f638460a43",
+      "file": "data/sources/html-pages/ebible-dra-esdras-1/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZR02.htm",
+      "sha256": "13385d908f0b602b773b8790873930f8ed4b3ae88602cb35e54bcf3b544f8a6e",
+      "file": "data/sources/html-pages/ebible-dra-esdras-1/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZR03.htm",
+      "sha256": "6c21e5a5f4a415cd10c3587d6f3cd61566a3fa6ced85dc77a06f8e2001f732d0",
+      "file": "data/sources/html-pages/ebible-dra-esdras-1/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZR04.htm",
+      "sha256": "8777f7f60326fee11a641a238ebe42824323be1350ae3db958d21939901ec7cf",
+      "file": "data/sources/html-pages/ebible-dra-esdras-1/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZR05.htm",
+      "sha256": "a75f688a81a04199d8f766822d139a237deeed13575681e0a32f356b2e7ab55f",
+      "file": "data/sources/html-pages/ebible-dra-esdras-1/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZR06.htm",
+      "sha256": "87c7e2b1c23ccdba5150000f803ea475aacbbfc651de1f6a3d29cebe64d945ea",
+      "file": "data/sources/html-pages/ebible-dra-esdras-1/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZR07.htm",
+      "sha256": "605f6161d2ff4836b545166c8a3b5fb333986c2ed3cc59347909ccadbe18be32",
+      "file": "data/sources/html-pages/ebible-dra-esdras-1/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZR08.htm",
+      "sha256": "796ee12b1d21080e067b8a85b687f46002bbc57228e3b425c89dbf8ed3c0aef6",
+      "file": "data/sources/html-pages/ebible-dra-esdras-1/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZR09.htm",
+      "sha256": "2c09e8b4540d7574182759c2e07cccbd3f446d2502e8476e89faff5d2f5148b0",
+      "file": "data/sources/html-pages/ebible-dra-esdras-1/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/EZR10.htm",
+      "sha256": "3d7207da8fa948b8a11ac0557e1fe58509638c3d74af99df6707c162a80433bc",
+      "file": "data/sources/html-pages/ebible-dra-esdras-1/10.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 7398,
+    "unknown": 12,
+    "readRate": 0.9984,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Adan",
+    "Adin",
+    "Adon",
+    "Alam",
+    "Amaria",
+    "Amran",
+    "Apharsachites",
+    "Apharsathacites",
+    "Apharsites",
+    "Arphasachites",
+    "Asebaim",
+    "Asenaphar",
+    "Ater",
+    "Athalai",
+    "Athersatha",
+    "Azahel",
+    "Aziaza",
+    "Babai",
+    "Bacbuc",
+    "Badaias",
+    "Banea",
+    "Baneas",
+    "Begui",
+    "Belsan",
+    "Benoi",
+    "Bercos",
+    "Besai",
+    "Besee",
+    "Beselam",
+    "Besluth",
+    "Calita",
+    "Celaia",
+    "Cephira",
+    "Ceros",
+    "Cheliau",
+    "Dercon",
+    "Dievites",
+    "Dinites",
+    "Eccetan",
+    "Eleoenai",
+    "Elisiab",
+    "Emer",
+    "Erchuites",
+    "Ezrel",
+    "Gaddel",
+    "Gaher",
+    "Gazabar",
+    "Gazam",
+    "Gebbar",
+    "Geddel",
+    "Godolia",
+    "Hacupha",
+    "Hadid",
+    "Hagab",
+    "Harhur",
+    "Harsa",
+    "Hasom",
+    "Hasum",
+    "Hasupha",
+    "Hatil",
+    "Hatipha",
+    "Hatita",
+    "Hegaba",
+    "Henadad",
+    "Hobia",
+    "Jaasia",
+    "Jadaia",
+    "Jala",
+    "Jasi",
+    "Jeddu",
+    "Jermai",
+    "Jezia",
+    "Joanan",
+    "Jora",
+    "Josphia",
+    "Lebana",
+    "Lod",
+    "Maaddi",
+    "Mahida",
+    "Maloch",
+    "Marimuth",
+    "Mathanai",
+    "Mechnedebai",
+    "Megbis",
+    "Melluch",
+    "Meremoth",
+    "Mesollam",
+    "Mesphar",
+    "Miamin",
+    "Munim",
+    "Nasia",
+    "Nehemia",
+    "Nephusim",
+    "Netupha",
+    "Noadaia",
+    "Obedia",
+    "Odovia",
+    "Phadon",
+    "Pharuda",
+    "Phasea",
+    "Phataia",
+    "Phochereth",
+    "Raaia",
+    "Rahelaia",
+    "Rehum",
+    "Remeia",
+    "Salmias",
+    "Sebethai",
+    "Selemiau",
+    "Selomith",
+    "Semeria",
+    "Semlai",
+    "Senaa",
+    "Sephatia",
+    "Siha",
+    "Sobai",
+    "Sopheret",
+    "Sotai",
+    "Susanechites",
+    "Tabbaoth",
+    "Thabeel",
+    "Thelharsa",
+    "Thelmela",
+    "Therphalites",
+    "Tobia",
+    "Uel",
+    "Uthai",
+    "Vania",
+    "Zabbai",
+    "Zabina",
+    "Zachai",
+    "Zareha",
+    "Zebedia",
+    "Zebodia",
+    "advanceth"
+  ],
+  "readGateConfirmedNames": {
+    "rule": "proper names the read gate does not know, printed in the dated scan's OCR of this book (owner decision, December 19, 2026)",
+    "rateBeforeConfirmation": 0.9818,
+    "unknownBeforeConfirmation": 135,
+    "confirmedOccurrences": 123,
+    "confirmedNames": [
+      "Adan",
+      "Adin",
+      "Adon",
+      "Alam",
+      "Amaria",
+      "Apharsachites",
+      "Apharsathacites",
+      "Apharsites",
+      "Arphasachites",
+      "Asebaim",
+      "Asenaphar",
+      "Ater",
+      "Athalai",
+      "Athersatha",
+      "Azahel",
+      "Aziaza",
+      "Babai",
+      "Bacbuc",
+      "Badaias",
+      "Baneas",
+      "Begui",
+      "Belsan",
+      "Benoi",
+      "Bercos",
+      "Besai",
+      "Besee",
+      "Beselam",
+      "Besluth",
+      "Celaia",
+      "Cephira",
+      "Ceros",
+      "Cheliau",
+      "Dievites",
+      "Dinites",
+      "Eleoenai",
+      "Elisiab",
+      "Emer",
+      "Erchuites",
+      "Ezrel",
+      "Gaddel",
+      "Gaher",
+      "Gazabar",
+      "Gazam",
+      "Gebbar",
+      "Geddel",
+      "Godolia",
+      "Hacupha",
+      "Hadid",
+      "Hagab",
+      "Harhur",
+      "Harsa",
+      "Hasom",
+      "Hasum",
+      "Hasupha",
+      "Hatil",
+      "Hatipha",
+      "Hatita",
+      "Hegaba",
+      "Henadad",
+      "Hobia",
+      "Jaasia",
+      "Jadaia",
+      "Jala",
+      "Jasi",
+      "Jeddu",
+      "Jermai",
+      "Jezia",
+      "Joanan",
+      "Jora",
+      "Josphia",
+      "Lebana",
+      "Lod",
+      "Maaddi",
+      "Mahida",
+      "Maloch",
+      "Marimuth",
+      "Mathanai",
+      "Mechnedebai",
+      "Megbis",
+      "Melluch",
+      "Mesollam",
+      "Mesphar",
+      "Nasia",
+      "Nephusim",
+      "Netupha",
+      "Noadaia",
+      "Obedia",
+      "Odovia",
+      "Phadon",
+      "Pharuda",
+      "Phasea",
+      "Phataia",
+      "Raaia",
+      "Rehum",
+      "Remeia",
+      "Salmias",
+      "Sebethai",
+      "Selemiau",
+      "Selomith",
+      "Semeria",
+      "Semlai",
+      "Senaa",
+      "Sephatia",
+      "Siha",
+      "Sobai",
+      "Sopheret",
+      "Sotai",
+      "Susanechites",
+      "Tabbaoth",
+      "Thabeel",
+      "Thelharsa",
+      "Thelmela",
+      "Therphalites",
+      "Tobia",
+      "Uel",
+      "Uthai",
+      "Vania",
+      "Zabbai",
+      "Zabina",
+      "Zachai",
+      "Zareha",
+      "Zebedia",
+      "Zebodia"
+    ]
+  },
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "THE FIEST BOOK OF ESDRAS.",
+      "to": "BOOK OF NEHEMIAS, WHICH IS CALLED THE SECOND OF ESDRAS.",
+      "words": 8367,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    },
+    "printingNote": "Title page read on the home PC, 2026-12-20: Benziger Brothers, New York, Cincinnati, and Chicago; Dublin: M. H. Gill & Son; Denvir approbation; no year printed. 1899 is the archive.org catalogue date only."
+  },
+  "collation": {
+    "sourceWords": 7688,
+    "scanWords": 8367,
+    "matchedWords": 7432,
+    "agreement": 0.9667,
+    "sampleDifferences": [
+      {
+        "source": "a house in jerusalem which is in",
+        "scan": "a house in jerusa lem which is in"
+      },
+      {
+        "source": "of all his people his god be",
+        "scan": "of all his peo ple his god be"
+      },
+      {
+        "source": "lord the god of israel he is",
+        "scan": "lord the god or israel he is"
+      },
+      {
+        "source": "in all places wheresoever they dwell help",
+        "scan": "in all places whereso ever they dwell help"
+      },
+      {
+        "source": "benjamin and the priests and levites and",
+        "scan": "benjamin and the priest and le vites"
+      },
+      {
+        "source": "the priests and levites and every one",
+        "scan": "the priest and le vites and every one"
+      },
+      {
+        "source": "whose spirit god had raised up to",
+        "scan": "whose spirit god hath raised up to"
+      },
+      {
+        "source": "of the lord which was in jerusalem",
+        "scan": "of the lord wliich was in jerusalem"
+      },
+      {
+        "source": "the lord which nabuchodonosor had taken from",
+        "scan": "the lord which nabucho donosor had taken from"
+      },
+      {
+        "source": "second sort four hundred and ten other",
+        "scan": "second sort four hun dred and ten other"
+      },
+      {
+        "source": "babylon to jerusalem ezra 2 1 now these are the children of",
+        "scan": "babylon to jerusalem chap ii the number of"
+      },
+      {
+        "source": "these are the children of the province",
+        "scan": "chap ii the number of them thgt"
+      },
+      {
+        "source": "with zorobabel josue nehemia saraia rahelaia mardochai",
+        "scan": "with zorobabel josue ne hemia saraia llahelaia mardochai"
+      },
+      {
+        "source": "josue nehemia saraia rahelaia mardochai belsan mesphar",
+        "scan": "ne hemia saraia llahelaia mardochai belsan mesphar"
+      },
+      {
+        "source": "rehum baana the number of the men",
+        "scan": "rehum baana the num ber of the men"
+      },
+      {
+        "source": "hasum two hundred twenty three 20 the",
+        "scan": "hasum two hundred tweuw three 20 the"
+      },
+      {
+        "source": "bethlehem a hundred twenty three 22 the men",
+        "scan": "bethlehem a hundred 22 f he"
+      },
+      {
+        "source": "twenty three 22 the men of netupha",
+        "scan": "a hundred 22 f he men of netupha"
+      },
+      {
+        "source": "anathoth a hundred twenty eight 24 the",
+        "scan": "anathoth a hundred twenw eight 24 the"
+      },
+      {
+        "source": "machmas a hundred twenty two 28 the",
+        "scan": "machmas a hundred twen two 28 the"
+      },
+      {
+        "source": "and hai two hundred twenty three 29",
+        "scan": "and hai two hun dred twenty three 29"
+      },
+      {
+        "source": "lod hadid and one seven hundred twenty",
+        "scan": "lod hadid and ono seven hundred twenty"
+      },
+      {
+        "source": "the children of jericho three hundred forty",
+        "scan": "the children of j ericho three hundred forty"
+      },
+      {
+        "source": "thousand six hundred thirty 36 the priests",
+        "scan": "thousand six hundred thirfy 36 the priests"
+      },
+      {
+        "source": "the porters the children of sellum the",
+        "scan": "the porters the chil dren of sellum the"
+      },
+      {
+        "source": "the children of basin the children of",
+        "scan": "the children of rasiii the children of"
+      },
+      {
+        "source": "the children of munim the children of",
+        "scan": "the children of mnnim the children of"
+      },
+      {
+        "source": "the children of sisara the children of",
+        "scan": "the children of sisar the children of"
+      },
+      {
+        "source": "the servants of solomon the children of",
+        "scan": "the servants of solo mon the children of"
+      },
+      {
+        "source": "the children of dercon the children of",
+        "scan": "the children of bercon the children of"
+      },
+      {
+        "source": "the children of phochereth which were of",
+        "scan": "the children of phocherethj which were of"
+      },
+      {
+        "source": "was called by their name 62 these",
+        "scan": "was called by theii name 62 these"
+      },
+      {
+        "source": "writing of their genealogy and found it",
+        "scan": "writing of their ge nealogy and found it"
+      },
+      {
+        "source": "65 besides their menservants and womenservants of",
+        "scan": "65 besides their men servants and wo men"
+      },
+      {
+        "source": "their menservants and womenservants of whom there",
+        "scan": "men servants and wo men servants of whom there"
+      },
+      {
+        "source": "ability they gave towards the expenses of",
+        "scan": "ability they gave to wards the expenses of"
+      },
+      {
+        "source": "and zorobabel the son of salathiel and",
+        "scan": "and zorobabel the 6on of salathiel and"
+      },
+      {
+        "source": "of moses the mall of god 3",
+        "scan": "of moses the man of god 3"
+      },
+      {
+        "source": "and they offered upon it a holocaust",
+        "scan": "and they offered up on it a holocaust"
+      },
+      {
+        "source": "according to the commandment the duty of",
+        "scan": "according to the command ment the duty of"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "9b6c0bb60408cdd9a0f6aaad7d3fa6e3aa3d26143f92b42777976edd5a90fd08",
+  "bytes": 41972,
+  "checked": "2026-12-24",
+  "text": "data/texts/ebible-dra-esdras-1-r2.txt",
+  "correctedFrom": "ebible-dra-esdras-1",
+  "typoCorrections": [
+    {
+      "old": "Amran",
+      "new": "Amram",
+      "place": "esdras-1 line 571"
+    }
+  ],
+  "typoCorrectionMethod": "Each word was found by matching the words around it in both Internet Archive scans of the Douay-Rheims Bible (holybibletransla00denv, 1899; holybibletransla00soui, 1912); both OCR texts print the same word, which differs from the eBible text. Not checked against the page images. Ledger: data/sources/ebible-dra-esdras-1-r2.json (typoCorrections)."
+}

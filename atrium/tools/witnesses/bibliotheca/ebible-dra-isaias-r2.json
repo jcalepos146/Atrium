@@ -1,0 +1,707 @@
+{
+  "id": "ebible-dra-isaias-r2",
+  "kind": "public-domain-text",
+  "title": "The Prophecy of Isaias (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/ISA01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Book of the Prophet\nIsaiah\n\nIsaiah 1\n\n1 The vision of Isaias the son of Amos I which he saw concerning Juda and Jerusalem in the days of Ozias, Joathan, Achaz, and Ezechias, kings of Juda.\n\n2 Hear, O ye heavens, and give ear, O earth, for the Lord hath spoken. I have brought up children, and exalted them: but they have despised me.\n\n3 The ox knoweth his owner, and the ass his master’s crib: but Israel hath not known me, and my people hath not understood.\n\n4 Woe to the sinful nation, a people laden with iniquity, a wicked seed, ungracious children: they have forsaken the Lord, they have blasphemed the Holy One of Israel, they are gone away backwards.\n\n5 For what shall I strike you any more, you that increase transgression? the whole head is sick, and the whole heart is sad.\n\n6 From the sole of the foot unto the top of the head, there is no soundness therein: wounds and bruises and swelling sores: they are not bound up, nor dressed, nor fomented with oil.\n\n7 Your land is desolate, your cities are burnt with fire: your country strangers devour before your face, and it shall be desolate as when wasted by enemies.\n\n8 And the daughter of Sion shall be left as a covert in a vineyard, and as a lodge in a garden of cucumbers, and as a city that is laid waste.\n\n9 Except the Lord of hosts had left us seed, we had been as Sodom, and we should have been like to Gomorrha.\n\n10 Hear the word of the Lord, ye rulers of Sodom, give ear to the law of our God, ye people of Gomorrha.\n\n11 To wh",
+  "sourceFileSha256": "8918388c9d2e52d2ade1cbecd18dffc790c8dcfec8d6efac185be90f19f5b37e",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/ISA01.htm",
+      "sha256": "22ec71b2bed1253a866808960ff9e937dfec901e194beb2b769acdaaba676ce3",
+      "file": "data/sources/html-pages/ebible-dra-isaias/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA02.htm",
+      "sha256": "a8daa53ff1f5b938a083a2b5f964a0da62ea316fb6c558a9b89989577f03d764",
+      "file": "data/sources/html-pages/ebible-dra-isaias/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA03.htm",
+      "sha256": "326a8dd34e638ede6dc6770e862b6a6e3fe83a62700e233de78176bfe6d4e305",
+      "file": "data/sources/html-pages/ebible-dra-isaias/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA04.htm",
+      "sha256": "041f6e175238d8a0d8c44f628e9405d12a5e364cc85488d9dddf74abf8d2c39a",
+      "file": "data/sources/html-pages/ebible-dra-isaias/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA05.htm",
+      "sha256": "27881058a73ed0b64643735365d310f95d12c9ca51f35a54ede6810a86781f61",
+      "file": "data/sources/html-pages/ebible-dra-isaias/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA06.htm",
+      "sha256": "e3dba21810d7c62a3e8a3aa53e72f9063652d0d69b55c83fcf7ec14cc168db4a",
+      "file": "data/sources/html-pages/ebible-dra-isaias/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA07.htm",
+      "sha256": "a5c8e671a7f0323ab83fce07a34dbde69a4e17c209b0ffe993d163feb4f5074a",
+      "file": "data/sources/html-pages/ebible-dra-isaias/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA08.htm",
+      "sha256": "1f2fb3fdc0e40ca4a370ecc3d3ae3fdce318c6acd546369f25470af5d5b0af29",
+      "file": "data/sources/html-pages/ebible-dra-isaias/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA09.htm",
+      "sha256": "ebcf803c148c5840e2b8eca899cf14033fe48f3785b26b89877ba9ec1a3f9e2f",
+      "file": "data/sources/html-pages/ebible-dra-isaias/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA10.htm",
+      "sha256": "d95ac2f41bd891d35fca6c4dda23890eaade9011e4f4b519ef2e1eb23fb623ea",
+      "file": "data/sources/html-pages/ebible-dra-isaias/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA11.htm",
+      "sha256": "11d563fd483d6bb8e3e91a3ffc7029a402d28a4112dc706c6e6618e610cc5065",
+      "file": "data/sources/html-pages/ebible-dra-isaias/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA12.htm",
+      "sha256": "f00925190cbebf81897f9095ecb12f14a33e9cea3b622bea17d51ff793905c36",
+      "file": "data/sources/html-pages/ebible-dra-isaias/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA13.htm",
+      "sha256": "aa5babcb79aa340640cafc525200ee0b6040a693f02b1c077677ee2825ca3a66",
+      "file": "data/sources/html-pages/ebible-dra-isaias/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA14.htm",
+      "sha256": "411a586d2e3995dc8b7794f7521e0b8ad1a2981997978e51c7036d8223976bbf",
+      "file": "data/sources/html-pages/ebible-dra-isaias/14.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA15.htm",
+      "sha256": "5b813d473a5dc8480c5dc2599737240714cb4cb1e30a9ee22162a5ab99acb7ab",
+      "file": "data/sources/html-pages/ebible-dra-isaias/15.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA16.htm",
+      "sha256": "a8ebdd58dadb97e465cc147f21560a5bc0471e1f0455798830b2e2c21ba03435",
+      "file": "data/sources/html-pages/ebible-dra-isaias/16.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA17.htm",
+      "sha256": "e0a749ba1bbf6bebdc01fdf4db170e877ba04780380ea463e4014c23d256177e",
+      "file": "data/sources/html-pages/ebible-dra-isaias/17.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA18.htm",
+      "sha256": "6736f1b166b4ade427e102f6bc1f6a404d70b1d3c5e645f7a217a497802febcc",
+      "file": "data/sources/html-pages/ebible-dra-isaias/18.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA19.htm",
+      "sha256": "f5211a6e67177f7c2ae403bea97548fc1280e3a10f4bc38190b25d6a59242bb3",
+      "file": "data/sources/html-pages/ebible-dra-isaias/19.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA20.htm",
+      "sha256": "00f7bc57d825b9ccaac3e76b4969a58b14347429d61473c0fe4f484ef7ed1afe",
+      "file": "data/sources/html-pages/ebible-dra-isaias/20.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA21.htm",
+      "sha256": "2fd51e55506917f5ace0fb7aabc47e49d036e358d6349c86232b251274704838",
+      "file": "data/sources/html-pages/ebible-dra-isaias/21.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA22.htm",
+      "sha256": "f70c9783d707c58d17d24d05eade8416bee2dc00ad020a6c5244a086cc6a80df",
+      "file": "data/sources/html-pages/ebible-dra-isaias/22.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA23.htm",
+      "sha256": "417defd77566af1fc49319359e0c373bff1d1b60b82716e7ee7a8165f56da93e",
+      "file": "data/sources/html-pages/ebible-dra-isaias/23.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA24.htm",
+      "sha256": "d9eb69a9598d1d2f6b3f24658001ed620373ce306357c43cc8fd476c83e53309",
+      "file": "data/sources/html-pages/ebible-dra-isaias/24.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA25.htm",
+      "sha256": "06d5f7799e44064b72847d2237cd9ea89fee7080508a184333c635a17f1ddd83",
+      "file": "data/sources/html-pages/ebible-dra-isaias/25.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA26.htm",
+      "sha256": "74c36e3870fbbed71fc2a3b9ba231f75d81a5f48a49074401ee31b9973af43c3",
+      "file": "data/sources/html-pages/ebible-dra-isaias/26.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA27.htm",
+      "sha256": "fdc9c4dcd1b1af9a37ca88a3f19042f898075ab146de483c6dfb5cb244db7cb7",
+      "file": "data/sources/html-pages/ebible-dra-isaias/27.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA28.htm",
+      "sha256": "904440a4167bceb2e685fb77d6a420a474c9246dffad76fa98cb01ff54abaaca",
+      "file": "data/sources/html-pages/ebible-dra-isaias/28.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA29.htm",
+      "sha256": "434e20356bf5734b3520721af093a3b01ea6b8bbf4031c69a0b97de573fdf81b",
+      "file": "data/sources/html-pages/ebible-dra-isaias/29.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA30.htm",
+      "sha256": "cf41af14dcbbad862186d72e832025549012071b1894f4c340086ca4bfb8acdb",
+      "file": "data/sources/html-pages/ebible-dra-isaias/30.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA31.htm",
+      "sha256": "31a307c548236b1689dcfe3369b7c4f97c4508f7b1247e9e32c13430c785c176",
+      "file": "data/sources/html-pages/ebible-dra-isaias/31.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA32.htm",
+      "sha256": "5a4ea738a68fe02a151465eaa92124a70e11101398af8efd2922c0ffd97e9df3",
+      "file": "data/sources/html-pages/ebible-dra-isaias/32.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA33.htm",
+      "sha256": "cee1ec550239ef0b378748e3efd5d7aeb12146854a8ee7918c1d27d3f6aafe97",
+      "file": "data/sources/html-pages/ebible-dra-isaias/33.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA34.htm",
+      "sha256": "58a601195e057e326a5b767fb0479c0063de8f1622703d5f274ac66b50cf8f32",
+      "file": "data/sources/html-pages/ebible-dra-isaias/34.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA35.htm",
+      "sha256": "7268d3b5de54cfc3b108be87bd64a2c1770365ed3a7fbc6f431fe2eb0699860b",
+      "file": "data/sources/html-pages/ebible-dra-isaias/35.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA36.htm",
+      "sha256": "7eaee94ae737d01b7de83662fe370d58209d74625a73ef0aa0423ba75c71d6a2",
+      "file": "data/sources/html-pages/ebible-dra-isaias/36.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA37.htm",
+      "sha256": "2cb94ec54013764a68ed3093a3a810ca4a83552761c21f94c005d197a69abd66",
+      "file": "data/sources/html-pages/ebible-dra-isaias/37.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA38.htm",
+      "sha256": "7d019919cbb7bccc2e8c30759cd8ad6778ecbcd8c511d37281ea92522465eca3",
+      "file": "data/sources/html-pages/ebible-dra-isaias/38.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA39.htm",
+      "sha256": "e59680e0dd6a9ede30be30d6489fea0f640e86dd79ea5b1b0da2cd86c0e13885",
+      "file": "data/sources/html-pages/ebible-dra-isaias/39.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA40.htm",
+      "sha256": "5fd098d85af2b1b55c91ff5789d267341e1a54eb4e0253fd2c431f8fb4d57596",
+      "file": "data/sources/html-pages/ebible-dra-isaias/40.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA41.htm",
+      "sha256": "d28f4db394df7859c67128dbc52d0e59f2496e57b551f41dec07ebafcb4a0702",
+      "file": "data/sources/html-pages/ebible-dra-isaias/41.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA42.htm",
+      "sha256": "51c57716c1a6fa40f5b733e3189103059c0537ab0dfe77a3efb52405d2602a44",
+      "file": "data/sources/html-pages/ebible-dra-isaias/42.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA43.htm",
+      "sha256": "08f9efe4d24e7e72741446bc8b6954f51d7c2c936f7b85bf1bb2193f24b7f608",
+      "file": "data/sources/html-pages/ebible-dra-isaias/43.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA44.htm",
+      "sha256": "a21f1a62919e384fbc72173eab3fe053a67151e624832853758bdc2eaadad351",
+      "file": "data/sources/html-pages/ebible-dra-isaias/44.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA45.htm",
+      "sha256": "280526e2faa61e32b8fb315241af98050538be9ecc775c9f5e346773e86fcfb3",
+      "file": "data/sources/html-pages/ebible-dra-isaias/45.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA46.htm",
+      "sha256": "56a26e89128ecc0fe7f68fd2ac32e5f7c1195bd26f7eee1b14503c1cb3151097",
+      "file": "data/sources/html-pages/ebible-dra-isaias/46.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA47.htm",
+      "sha256": "3e5ed9576e79ae8daeb51b4600a872c036b9c5edada216a3c374d13ebd59b20b",
+      "file": "data/sources/html-pages/ebible-dra-isaias/47.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA48.htm",
+      "sha256": "02e241540a189ceab9c3cb4550cf3e75fe0b9e98bba3838a48fbec597f0b8191",
+      "file": "data/sources/html-pages/ebible-dra-isaias/48.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA49.htm",
+      "sha256": "6fdc25aee3863f4804edc5783be358e61b70a18ac3d2772f01ee291ee05c4e56",
+      "file": "data/sources/html-pages/ebible-dra-isaias/49.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA50.htm",
+      "sha256": "8a4b94c0ee186b69434b3dc9ecbb8fb1119932a6e28eafe5189e26e239dc6909",
+      "file": "data/sources/html-pages/ebible-dra-isaias/50.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA51.htm",
+      "sha256": "60ff87ea2ccb5b0a359e786634341d8826e9972eb2b8c6f31cbaf8268e1f58ff",
+      "file": "data/sources/html-pages/ebible-dra-isaias/51.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA52.htm",
+      "sha256": "2ee7ebd6cc52f4d350e3447db92052920cc051573bfc3e8a6946a7213e1f9317",
+      "file": "data/sources/html-pages/ebible-dra-isaias/52.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA53.htm",
+      "sha256": "78e34dc0ecdcce4d13ff2c10a148eb23834a1dbd23ac9ef86b092790bc2024f1",
+      "file": "data/sources/html-pages/ebible-dra-isaias/53.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA54.htm",
+      "sha256": "3cc88b8f306ffefe5dac5ca4133fa8b92531502cc5f9ab277e9bf54411df9ddc",
+      "file": "data/sources/html-pages/ebible-dra-isaias/54.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA55.htm",
+      "sha256": "0b2ab1daeb91443ac564d5e7f9915dbf212673c1dca3008377551d79f595262d",
+      "file": "data/sources/html-pages/ebible-dra-isaias/55.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA56.htm",
+      "sha256": "878d0f02cc3eeff9f22d58244531562ebc25cacaffc9c7e2e956f6936f0d78d7",
+      "file": "data/sources/html-pages/ebible-dra-isaias/56.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA57.htm",
+      "sha256": "f1e58774ffc14f0fbc9e648833cf354035d0e708af0451b8a9d2c004f760392b",
+      "file": "data/sources/html-pages/ebible-dra-isaias/57.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA58.htm",
+      "sha256": "f94a12849e54724479741efa47598f03c35e3712763721089d77aa582450acc6",
+      "file": "data/sources/html-pages/ebible-dra-isaias/58.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA59.htm",
+      "sha256": "1d12c80cb2acadc04674ee0b81d13ab14134a89436583ba5fb8a2d5c91573dd7",
+      "file": "data/sources/html-pages/ebible-dra-isaias/59.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA60.htm",
+      "sha256": "ab8244eaaa11bf7891cc061dfcc94cbca71c4dfcef8bd76baf5dc3f82c82eebc",
+      "file": "data/sources/html-pages/ebible-dra-isaias/60.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA61.htm",
+      "sha256": "537fcb6323b6025b2c95c7bc69906617861599bb79af3c4cc7505adacc593d8a",
+      "file": "data/sources/html-pages/ebible-dra-isaias/61.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA62.htm",
+      "sha256": "14bb7cfcb761dbc873cd9fcb1d39e5226c018a2fbaab56d23facd33541e0b71b",
+      "file": "data/sources/html-pages/ebible-dra-isaias/62.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA63.htm",
+      "sha256": "2b5138c78acb580e9dad649e6ef0611f5af1696e7389a532b8667959f516ef58",
+      "file": "data/sources/html-pages/ebible-dra-isaias/63.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA64.htm",
+      "sha256": "9f87bdf07b5845b7397f27f6a3b40bcdad440b716595e8803450e37e43852f48",
+      "file": "data/sources/html-pages/ebible-dra-isaias/64.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA65.htm",
+      "sha256": "e81ba29758ec1647cb5569b34bcfa9a64d55364893f4eb286987d206363bf256",
+      "file": "data/sources/html-pages/ebible-dra-isaias/65.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/ISA66.htm",
+      "sha256": "c738bcdd5b882b77d1e8c64d119c156bb9d3b2b1e8dce1a7827ab1677e6f36bb",
+      "file": "data/sources/html-pages/ebible-dra-isaias/66.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 37602,
+    "unknown": 67,
+    "readRate": 0.9982,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Adramelech",
+    "Aiath",
+    "Anathoth",
+    "Asarhaddon",
+    "Charcamis",
+    "Dedanim",
+    "Epha",
+    "Gaba",
+    "Gabaath",
+    "Gabim",
+    "Gozam",
+    "Hanes",
+    "Jasub",
+    "Laisa",
+    "Lobna",
+    "Lora",
+    "Luith",
+    "Machmas",
+    "Magron",
+    "Medaba",
+    "Medemena",
+    "Merodach",
+    "Nabaioth",
+    "Nabo",
+    "Nemrim",
+    "Nesroch",
+    "Oronaim",
+    "Phacee",
+    "Phetros",
+    "Reseph",
+    "Sabaim",
+    "Sargon",
+    "Sion’s",
+    "Tabeel",
+    "Thalassar",
+    "Tharaca",
+    "Tharthan",
+    "Topheth",
+    "begettest",
+    "broutht",
+    "buttocks",
+    "coppersmith",
+    "father’s",
+    "gainsayeth",
+    "harbourless",
+    "hardhearted",
+    "headbands",
+    "highminded",
+    "joyfull",
+    "lamia",
+    "lion’s",
+    "men’s",
+    "merryhearted",
+    "potter’s",
+    "roareth",
+    "saviour’s",
+    "seed’s",
+    "serpent’s",
+    "shepherd’s",
+    "spoilest",
+    "spoileth",
+    "staggereth",
+    "stumbleth",
+    "swimmeth",
+    "vomiteth",
+    "widow’s",
+    "wnat"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "PROPHECY OF ISAIAS.",
+      "to": "PROPHECY OF JEREMIAS.",
+      "words": 43981,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    },
+    "printingNote": "Title page read on the home PC, 2026-12-20: Benziger Brothers, New York, Cincinnati, and Chicago; Dublin: M. H. Gill & Son; Denvir approbation; no year printed. 1899 is the archive.org catalogue date only."
+  },
+  "collation": {
+    "sourceWords": 38960,
+    "scanWords": 43981,
+    "matchedWords": 37540,
+    "agreement": 0.9636,
+    "sampleDifferences": [
+      {
+        "source": "son of amos i which he saw",
+        "scan": "son of amos l which he saw"
+      },
+      {
+        "source": "not understood 4 woe to the sinful",
+        "scan": "not understood 4 wo to the sinful"
+      },
+      {
+        "source": "wicked seed ungracious children they have forsaken",
+        "scan": "wicked seed ungracious chil dren they have forsaken"
+      },
+      {
+        "source": "i strike you any more you that increase",
+        "scan": "i strike you anymore you that increase"
+      },
+      {
+        "source": "is sad 6 from the sole of",
+        "scan": "chap i 6 fr dm the sole of"
+      },
+      {
+        "source": "are burnt with fire your country strangers",
+        "scan": "are burnt with tire your country strangers"
+      },
+      {
+        "source": "your country strangers devour before your face",
+        "scan": "your country strangers de vour before your face"
+      },
+      {
+        "source": "it shall be desolate as when wasted",
+        "scan": "it shall be deso late as when wasted"
+      },
+      {
+        "source": "is laid waste 9 except the lord",
+        "scan": "is laid waste y except the lord"
+      },
+      {
+        "source": "been like to gomorrha 10 hear the",
+        "scan": "been like to gornorrha 10 hear the"
+      },
+      {
+        "source": "ye people of gomorrha 11 to what",
+        "scan": "ye people of gornorrha 11 to what"
+      },
+      {
+        "source": "11 to what purpose do you offer",
+        "scan": "11 to what purijose do you offer"
+      },
+      {
+        "source": "saith the lord i am full i",
+        "scan": "saith the lord 1 am full i"
+      },
+      {
+        "source": "buck goats 12 when you came to",
+        "scan": "buck goats 12 avhen you came to"
+      },
+      {
+        "source": "they are become troublesome to me i",
+        "scan": "they are become trouble some to me i"
+      },
+      {
+        "source": "well seek judgment relieve the oppressed judge",
+        "scan": "well seek judgment re lieve the oppressed judge"
+      },
+      {
+        "source": "shall devour you because the mouth of",
+        "scan": "shall devour you be cause the mouth of"
+      },
+      {
+        "source": "is turned into dress thy wine is",
+        "scan": "is turned into dross thy wine is"
+      },
+      {
+        "source": "all love bribes the run after rewards",
+        "scan": "all love bribes they run after rewards"
+      },
+      {
+        "source": "i will comfort myself over my adversaries",
+        "scan": "1 will comfort myselt over my adversaiies"
+      },
+      {
+        "source": "myself over my adversaries and i will",
+        "scan": "myselt over my adversaiies and 1 will"
+      },
+      {
+        "source": "my adversaries and i will be revenged",
+        "scan": "my adversaiies and 1 will be revenged"
+      },
+      {
+        "source": "enemies 25 and i will turn my",
+        "scan": "enemies 25 and 1 will turn my"
+      },
+      {
+        "source": "will turn my hand to thee and",
+        "scan": "will turn my liand to thee and"
+      },
+      {
+        "source": "to thee and i will clean purge",
+        "scan": "to thee and 1 will clean purge"
+      },
+      {
+        "source": "purge away thy dress and i will",
+        "scan": "purge away thy dross and i will"
+      },
+      {
+        "source": "thou shalt be called the city of the just a faithful",
+        "scan": "thou shalt be callcc just a faithful"
+      },
+      {
+        "source": "shall be redeemed in judgment and they shall",
+        "scan": "shall be redeemed and they shall"
+      },
+      {
+        "source": "bring her back in justice 28 and he",
+        "scan": "bring her back 28 and he"
+      },
+      {
+        "source": "he shall destroy the wicked and the sinners together",
+        "scan": "he shall destroy tl the sinners together"
+      },
+      {
+        "source": "sinners together and they that have forsaken the lord shall",
+        "scan": "sinners together and the saken the lord shall"
+      },
+      {
+        "source": "lord shall be consumed 29 for they",
+        "scan": "lord shall be consi 29 for they"
+      },
+      {
+        "source": "they shall be confounded for the idols to which",
+        "scan": "they shall be confa idols to which"
+      },
+      {
+        "source": "they have sacrificed and you shall be",
+        "scan": "they have sacrificed kt vi w o de nd you shall be"
+      },
+      {
+        "source": "gardens which you have chosen 30 when",
+        "scan": "gardens which you had chosen 30 when"
+      },
+      {
+        "source": "the leaves falling off and as a",
+        "scan": "the leaves falling ofif and as a"
+      },
+      {
+        "source": "be as the ashes of tow and",
+        "scan": "be as the aslies of tow and"
+      },
+      {
+        "source": "their swords into ploughshares and their spears",
+        "scan": "their swords into plough shares and their spears"
+      },
+      {
+        "source": "innumerable their land also is full of",
+        "scan": "innumerable their land ajso is full of"
+      },
+      {
+        "source": "idols they have adored the work of",
+        "scan": "idols they have ado cd the work of"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "8ccbbc29e66c826cb5f53dc5c9fd277fb5a97dbaa10aa6c6b788100ccaca3820",
+  "bytes": 200796,
+  "checked": "2026-12-24",
+  "text": "data/texts/ebible-dra-isaias-r2.txt",
+  "correctedFrom": "ebible-dra-isaias",
+  "typoCorrections": [
+    {
+      "old": "broutht",
+      "new": "brought",
+      "place": "isaias line 195"
+    },
+    {
+      "old": "wnat",
+      "new": "what",
+      "place": "isaias line 201"
+    },
+    {
+      "old": "rue",
+      "new": "are",
+      "place": "isaias line 233"
+    },
+    {
+      "old": "hint",
+      "new": "flint",
+      "place": "isaias line 247"
+    },
+    {
+      "old": "tile",
+      "new": "the",
+      "place": "isaias line 551"
+    },
+    {
+      "old": "joyfull",
+      "new": "joyful",
+      "place": "isaias line 1007"
+    },
+    {
+      "old": "yen",
+      "new": "you",
+      "place": "isaias line 1307"
+    },
+    {
+      "old": "Rear",
+      "new": "Hear",
+      "place": "isaias line 1615"
+    },
+    {
+      "old": "dower",
+      "new": "flower",
+      "place": "isaias line 1637"
+    },
+    {
+      "old": "Lora",
+      "new": "Lord",
+      "place": "isaias line 1767"
+    },
+    {
+      "old": "brat",
+      "new": "first",
+      "place": "isaias line 1869"
+    },
+    {
+      "old": "thins",
+      "new": "thine",
+      "place": "isaias line 1943"
+    },
+    {
+      "old": "dames",
+      "new": "flames",
+      "place": "isaias line 2023"
+    },
+    {
+      "old": "dames",
+      "new": "flames",
+      "place": "isaias line 2149"
+    },
+    {
+      "old": "breed",
+      "new": "bread",
+      "place": "isaias line 2297"
+    },
+    {
+      "old": "lire",
+      "new": "live",
+      "place": "isaias line 2299"
+    },
+    {
+      "old": "yen",
+      "new": "you",
+      "place": "isaias line 2317"
+    },
+    {
+      "old": "wails",
+      "new": "walls",
+      "place": "isaias line 2547"
+    }
+  ],
+  "typoCorrectionMethod": "Each word was found by matching the words around it in both Internet Archive scans of the Douay-Rheims Bible (holybibletransla00denv, 1899; holybibletransla00soui, 1912); both OCR texts print the same word, which differs from the eBible text. Not checked against the page images. Ledger: data/sources/ebible-dra-isaias-r2.json (typoCorrections)."
+}

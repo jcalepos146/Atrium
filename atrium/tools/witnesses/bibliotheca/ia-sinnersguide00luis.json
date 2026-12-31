@@ -1,0 +1,577 @@
+{
+  "id": "ia-sinnersguide00luis",
+  "kind": "ocr-transcription",
+  "title": "The Sinner's Guide",
+  "author": "Louis of Granada",
+  "rights": "Public domain in the USA. First published 1885; the scanned printing is of 1885.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "sinnersguide00luis",
+      "url": "https://archive.org/details/sinnersguide00luis",
+      "year": 1885,
+      "publisher": "Boston : T.B. Noonan & Co.",
+      "ocr": "sinnersguide00luis_djvu.xml",
+      "ocrSha256": "239b74b9e2e6a4e062824c30ec0ed456619aa6b756d7965a215d5af277629834",
+      "leaves": [
+        0,
+        501
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 16841,
+          "tesseract": 266
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (266 of 17107 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 126393,
+  "unknownWords": 44,
+  "readRate": 0.9997,
+  "flaggedBlocks": 37,
+  "flagged": [
+    {
+      "block": 10,
+      "words": [
+        "Approbavimus"
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "Revisores",
+        "Deputati"
+      ]
+    },
+    {
+      "block": 12,
+      "words": [
+        "Novembris"
+      ]
+    },
+    {
+      "block": 14,
+      "words": [
+        "Provincialis"
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "Novembris"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "mightst"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "Hjs"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "nee"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "Ixx"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "Jeremiae"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "propel"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "yiii"
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "Siden"
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "wd"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "Silenes"
+      ]
+    },
+    {
+      "block": 355,
+      "words": [
+        "Canyon"
+      ]
+    },
+    {
+      "block": 360,
+      "words": [
+        "eafthly"
+      ]
+    },
+    {
+      "block": 362,
+      "words": [
+        "Arnulph"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "Hipparchus"
+      ]
+    },
+    {
+      "block": 438,
+      "words": [
+        "Climachus"
+      ]
+    },
+    {
+      "block": 536,
+      "words": [
+        "cxy"
+      ]
+    },
+    {
+      "block": 582,
+      "words": [
+        "xe"
+      ]
+    },
+    {
+      "block": 594,
+      "words": [
+        "Unitate"
+      ]
+    },
+    {
+      "block": 617,
+      "words": [
+        "aAvay"
+      ]
+    },
+    {
+      "block": 619,
+      "words": [
+        "thatfeareth"
+      ]
+    },
+    {
+      "block": 652,
+      "words": [
+        "Climachus"
+      ]
+    },
+    {
+      "block": 703,
+      "words": [
+        "Ixxxix"
+      ]
+    },
+    {
+      "block": 789,
+      "words": [
+        "Ascen"
+      ]
+    },
+    {
+      "block": 851,
+      "words": [
+        "huutility",
+        "tneir"
+      ]
+    },
+    {
+      "block": 939,
+      "words": [
+        "Aul",
+        "Gel"
+      ]
+    },
+    {
+      "block": 1054,
+      "words": [
+        "Climachus"
+      ]
+    },
+    {
+      "block": 1061,
+      "words": [
+        "Climachus"
+      ]
+    },
+    {
+      "block": 1072,
+      "words": [
+        "absentium",
+        "rodere",
+        "vetitam",
+        "noverit"
+      ]
+    },
+    {
+      "block": 1113,
+      "words": [
+        "forearms"
+      ]
+    },
+    {
+      "block": 1136,
+      "words": [
+        "Scriptoribus"
+      ]
+    },
+    {
+      "block": 1183,
+      "words": [
+        "daylong"
+      ]
+    },
+    {
+      "block": 1264,
+      "words": [
+        "Prsecepto",
+        "Dispen"
+      ]
+    }
+  ],
+  "corrections": 60,
+  "correctionList": [
+    {
+      "ocr": "Pnor",
+      "reading": "Prior"
+    },
+    {
+      "ocr": "w^ood",
+      "reading": "wood"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "slialt",
+      "reading": "shalt"
+    },
+    {
+      "ocr": "wiil",
+      "reading": "will"
+    },
+    {
+      "ocr": "deatli",
+      "reading": "death"
+    },
+    {
+      "ocr": "cometli",
+      "reading": "cometh"
+    },
+    {
+      "ocr": "heauty",
+      "reading": "beauty"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "setfeth",
+      "reading": "setteth"
+    },
+    {
+      "ocr": "Ezecliiel",
+      "reading": "Ezechiel"
+    },
+    {
+      "ocr": "jnst",
+      "reading": "just"
+    },
+    {
+      "ocr": "puttetli",
+      "reading": "putteth"
+    },
+    {
+      "ocr": "info",
+      "reading": "into"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "cometli",
+      "reading": "cometh"
+    },
+    {
+      "ocr": "pertect",
+      "reading": "perfect"
+    },
+    {
+      "ocr": "w^eep",
+      "reading": "weep"
+    },
+    {
+      "ocr": "hopetli",
+      "reading": "hopeth"
+    },
+    {
+      "ocr": "thaf",
+      "reading": "that"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliou",
+      "reading": "thou"
+    },
+    {
+      "ocr": "aricients",
+      "reading": "ancients"
+    },
+    {
+      "ocr": "slialt",
+      "reading": "shalt"
+    },
+    {
+      "ocr": "slialt",
+      "reading": "shalt"
+    },
+    {
+      "ocr": "seeketli",
+      "reading": "seeketh"
+    },
+    {
+      "ocr": "emineut",
+      "reading": "eminent"
+    },
+    {
+      "ocr": "knowetli",
+      "reading": "knoweth"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "Eeclus",
+      "reading": "Ecclus"
+    },
+    {
+      "ocr": "whieh",
+      "reading": "which"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "shail",
+      "reading": "shall"
+    },
+    {
+      "ocr": "iike",
+      "reading": "like"
+    },
+    {
+      "ocr": "eAdi",
+      "reading": "cAdi"
+    },
+    {
+      "ocr": "knowetli",
+      "reading": "knoweth"
+    },
+    {
+      "ocr": "sutferings",
+      "reading": "sufferings"
+    },
+    {
+      "ocr": "hea*rt",
+      "reading": "heart"
+    },
+    {
+      "ocr": "wili",
+      "reading": "will"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "w^e",
+      "reading": "we"
+    },
+    {
+      "ocr": "lian",
+      "reading": "llan"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "cometli",
+      "reading": "cometh"
+    },
+    {
+      "ocr": "barm",
+      "reading": "harm"
+    },
+    {
+      "ocr": "yourseif",
+      "reading": "yourself"
+    },
+    {
+      "ocr": "Eeclesiasticus",
+      "reading": "Ecclesiasticus"
+    },
+    {
+      "ocr": "Ecclns",
+      "reading": "Ecclus"
+    },
+    {
+      "ocr": "w^ords",
+      "reading": "words"
+    },
+    {
+      "ocr": "lieareth",
+      "reading": "heareth"
+    },
+    {
+      "ocr": "le^s",
+      "reading": "les"
+    },
+    {
+      "ocr": "mauy",
+      "reading": "many"
+    },
+    {
+      "ocr": "shail",
+      "reading": "shall"
+    },
+    {
+      "ocr": "hatli",
+      "reading": "hath"
+    },
+    {
+      "ocr": "Wliat",
+      "reading": "What"
+    },
+    {
+      "ocr": "Eeclesiasticus",
+      "reading": "Ecclesiasticus"
+    },
+    {
+      "ocr": "resistetli",
+      "reading": "resisteth"
+    },
+    {
+      "ocr": "atfairs",
+      "reading": "affairs"
+    }
+  ],
+  "text": "data/texts/ia-sinnersguide00luis.txt",
+  "sha256": "dd58199f07462ac3c49ccbde4dc1aedb0c0de76b620799de2fdaaca67e16e09d",
+  "checked": "2026-12-29",
+  "readGate": {
+    "gate": 0.995,
+    "words": 126393,
+    "unknown": 44,
+    "readRate": 0.9997,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 16841,
+      "tesseract": 266
+    },
+    "scripts": {
+      "latin": {
+        "words": 126893,
+        "unread": 114,
+        "readRate": 0.9991
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 126899,
+        "unread": 114,
+        "readByList": 0,
+        "readRate": 0.9991
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      501
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 11,
+    "droppedHeadings": 16,
+    "hyphenCheck": true,
+    "measured": "2026-12-29"
+  },
+  "note": "backlog bl-D076: Boston: T. B. Noonan, 1886; confirm on the title page",
+  "pageCheck": {
+    "checked": "2026-12-28",
+    "ledger": "docs/research/page-corrections-2026-12-29/ia-sinnersguide00luis.ledger.csv",
+    "notes": "docs/research/page-corrections-2026-12-29/ia-sinnersguide00luis.notes.md"
+  }
+}

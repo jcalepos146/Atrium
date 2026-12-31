@@ -1,0 +1,1305 @@
+{
+  "id": "ia-gloriesdivinegra00scheuoft",
+  "kind": "ocr-transcription",
+  "title": "The Glories of Divine Grace",
+  "author": "Matthias Joseph Scheeben",
+  "rights": "Public domain in the USA. First published 1886; the scanned printing is of 1886.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "gloriesdivinegra00scheuoft",
+      "url": "https://archive.org/details/gloriesdivinegra00scheuoft",
+      "year": 1886,
+      "publisher": "New York: Benziger Brothers",
+      "ocr": "Tesseract psm 3 on the archive.org page images (iiif.archive.org), compared with the archive.org plain-text OCR (gloriesdivinegra00scheuoft_djvu.txt)",
+      "ocrSha256": "17dcac5f85b26cd0cb23981d035ab9058f509644a1d8824f677a336577057b11",
+      "leaves": [
+        7,
+        458
+      ]
+    }
+  ],
+  "method": "Two readings of every page: Tesseract on the Internet Archive page images (positional) and the archive.org plain-text OCR, merged by word alignment; each place where they differ between two real words (about 690) was settled by an AI reader looking at whole lines of the page image (decisions ledger in docs/research/scheeben-glories-2026-12-28/). Then tools/transcribe_scan.py: running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, unique known-word OCR repairs recorded. Chapter headings, the 60 chapter-opening capitals, and the contents were rebuilt from the page images and archive.org's text (patchlog.json). Title page, approbation and copyright line read from the images. A 12-page blind spot check (about 4,200 words) found one wrong word and one doubled mark, both fixed (pageCorrections).",
+  "words": 149329,
+  "unknownWords": 229,
+  "readRate": 0.9985,
+  "flaggedBlocks": 164,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "Nieremberg,"
+      ]
+    },
+    {
+      "block": 12,
+      "words": [
+        "Coloniae"
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "Broix,"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "popularize"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "Katholik"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "Nieremberg,",
+        "pretio",
+        "inestimabili"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "pretio",
+        "inestimabili"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "Wiirzburg",
+        "Nieremberg,"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "Nieremberg"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Nieremberg,"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "Nieremberg,"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "infi",
+        "nitely"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "uith"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "tween"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "wronderf"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "entable,"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "iif,"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "<etemiai}",
+        "unae"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "speakable"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "inconsolably"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "fleshpots"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "Saeko"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "Tbid."
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "renounc"
+      ]
+    },
+    {
+      "block": 233,
+      "words": [
+        "thé"
+      ]
+    },
+    {
+      "block": 235,
+      "words": [
+        "queest.",
+        "Incarom."
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "hee"
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "Centur.",
+        "oecon."
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "ambergris*"
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "immortalize"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "beauti-",
+        "crea-"
+      ]
+    },
+    {
+      "block": 283,
+      "words": [
+        "ualized,",
+        "acs"
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "Areop."
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "counselest"
+      ]
+    },
+    {
+      "block": 302,
+      "words": [
+        "proslog."
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "Ja."
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "_rogative"
+      ]
+    },
+    {
+      "block": 309,
+      "words": [
+        "splendoribus",
+        "sanctitatum."
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "partici-|"
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "transforma-"
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "inoculation",
+        "paradisaic"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "-Oer,"
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "Pi",
+        "ture,"
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "trangresses"
+      ]
+    },
+    {
+      "block": 355,
+      "words": [
+        "Thid."
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "incomprehensibly"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "diacon.,",
+        "nn."
+      ]
+    },
+    {
+      "block": 362,
+      "words": [
+        "participant"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "lumina."
+      ]
+    },
+    {
+      "block": 394,
+      "words": [
+        "irrecoverably"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "propogate"
+      ]
+    },
+    {
+      "block": 412,
+      "words": [
+        "subeas}"
+      ]
+    },
+    {
+      "block": 421,
+      "words": [
+        "outflow"
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "ili-17."
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "Gamachzeus"
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "architectress"
+      ]
+    },
+    {
+      "block": 452,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 464,
+      "words": [
+        "Sunamitic"
+      ]
+    },
+    {
+      "block": 465,
+      "words": [
+        "fructified",
+        "iy."
+      ]
+    },
+    {
+      "block": 468,
+      "words": [
+        "utilize",
+        "utilize",
+        "utilize",
+        "yi."
+      ]
+    },
+    {
+      "block": 469,
+      "words": [
+        "amplifies"
+      ]
+    },
+    {
+      "block": 478,
+      "words": [
+        "pessisma."
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "accom-"
+      ]
+    },
+    {
+      "block": 490,
+      "words": [
+        "Hye"
+      ]
+    },
+    {
+      "block": 492,
+      "words": [
+        "scends"
+      ]
+    },
+    {
+      "block": 494,
+      "words": [
+        "Ixxx."
+      ]
+    },
+    {
+      "block": 499,
+      "words": [
+        "Fath-"
+      ]
+    },
+    {
+      "block": 502,
+      "words": [
+        "Anselmi,"
+      ]
+    },
+    {
+      "block": 503,
+      "words": [
+        "chil-",
+        "dren"
+      ]
+    },
+    {
+      "block": 505,
+      "words": [
+        "ee",
+        "ee",
+        "ee",
+        "ee",
+        "ee",
+        "ee",
+        "ee"
+      ]
+    },
+    {
+      "block": 512,
+      "words": [
+        "Sera",
+        "oa"
+      ]
+    },
+    {
+      "block": 518,
+      "words": [
+        "beatitud.,"
+      ]
+    },
+    {
+      "block": 536,
+      "words": [
+        "participant"
+      ]
+    },
+    {
+      "block": 544,
+      "words": [
+        "Zachar.",
+        "popul."
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "beatitud."
+      ]
+    },
+    {
+      "block": 557,
+      "words": [
+        "Tsaias,",
+        "Ixvi-"
+      ]
+    },
+    {
+      "block": 583,
+      "words": [
+        "xxy."
+      ]
+    },
+    {
+      "block": 600,
+      "words": [
+        "enrap-"
+      ]
+    },
+    {
+      "block": 608,
+      "words": [
+        "oan"
+      ]
+    },
+    {
+      "block": 619,
+      "words": [
+        "participant"
+      ]
+    },
+    {
+      "block": 620,
+      "words": [
+        "Anthropom."
+      ]
+    },
+    {
+      "block": 624,
+      "words": [
+        "inapproachable"
+      ]
+    },
+    {
+      "block": 649,
+      "words": [
+        "fi."
+      ]
+    },
+    {
+      "block": 660,
+      "words": [
+        "enumer-",
+        "vy."
+      ]
+    },
+    {
+      "block": 662,
+      "words": [
+        "obtainment"
+      ]
+    },
+    {
+      "block": 703,
+      "words": [
+        "lifeand"
+      ]
+    },
+    {
+      "block": 732,
+      "words": [
+        "eet",
+        "Ml"
+      ]
+    },
+    {
+      "block": 735,
+      "words": [
+        "Prosl."
+      ]
+    },
+    {
+      "block": 736,
+      "words": [
+        "Chird"
+      ]
+    },
+    {
+      "block": 746,
+      "words": [
+        "Capt."
+      ]
+    },
+    {
+      "block": 755,
+      "words": [
+        "ef-",
+        "‘fects"
+      ]
+    },
+    {
+      "block": 758,
+      "words": [
+        "iy,",
+        "pable"
+      ]
+    },
+    {
+      "block": 761,
+      "words": [
+        "amia-,",
+        "ble,"
+      ]
+    },
+    {
+      "block": 779,
+      "words": [
+        "ee",
+        "ee",
+        "ee",
+        "eae"
+      ]
+    },
+    {
+      "block": 795,
+      "words": [
+        "immovability,",
+        "magnetizes"
+      ]
+    },
+    {
+      "block": 820,
+      "words": [
+        "Hebe"
+      ]
+    },
+    {
+      "block": 836,
+      "words": [
+        "Thid."
+      ]
+    },
+    {
+      "block": 839,
+      "words": [
+        "ee",
+        "eee",
+        "eine",
+        "aaah",
+        "eee",
+        "Cee"
+      ]
+    },
+    {
+      "block": 845,
+      "words": [
+        "ee;"
+      ]
+    },
+    {
+      "block": 856,
+      "words": [
+        "otir"
+      ]
+    },
+    {
+      "block": 859,
+      "words": [
+        "submerge"
+      ]
+    },
+    {
+      "block": 860,
+      "words": [
+        "ee",
+        "ee",
+        "ee",
+        "ee",
+        "ee",
+        "ee",
+        "eee"
+      ]
+    },
+    {
+      "block": 869,
+      "words": [
+        "comformably",
+        "fromthe"
+      ]
+    },
+    {
+      "block": 878,
+      "words": [
+        "iy."
+      ]
+    },
+    {
+      "block": 895,
+      "words": [
+        "Ys,"
+      ]
+    },
+    {
+      "block": 919,
+      "words": [
+        "ey"
+      ]
+    },
+    {
+      "block": 928,
+      "words": [
+        "craftiest"
+      ]
+    },
+    {
+      "block": 933,
+      "words": [
+        "ignitible"
+      ]
+    },
+    {
+      "block": 941,
+      "words": [
+        "ris"
+      ]
+    },
+    {
+      "block": 944,
+      "words": [
+        "ee",
+        "ee",
+        "ee",
+        "eee"
+      ]
+    },
+    {
+      "block": 959,
+      "words": [
+        "fructified"
+      ]
+    },
+    {
+      "block": 962,
+      "words": [
+        "hehath"
+      ]
+    },
+    {
+      "block": 964,
+      "words": [
+        "Ixxxili.."
+      ]
+    },
+    {
+      "block": 971,
+      "words": [
+        "ee",
+        "ee",
+        "deavor,"
+      ]
+    },
+    {
+      "block": 974,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 993,
+      "words": [
+        "cutoff"
+      ]
+    },
+    {
+      "block": 998,
+      "words": [
+        "ee",
+        "ee",
+        "ee",
+        "ee"
+      ]
+    },
+    {
+      "block": 1006,
+      "words": [
+        "atten"
+      ]
+    },
+    {
+      "block": 1009,
+      "words": [
+        "X1v.9,"
+      ]
+    },
+    {
+      "block": 1015,
+      "words": [
+        "iy."
+      ]
+    },
+    {
+      "block": 1018,
+      "words": [
+        "Ixvii."
+      ]
+    },
+    {
+      "block": 1024,
+      "words": [
+        "éven"
+      ]
+    },
+    {
+      "block": 1041,
+      "words": [
+        "yoit,”"
+      ]
+    },
+    {
+      "block": 1047,
+      "words": [
+        "expe=",
+        "rience"
+      ]
+    },
+    {
+      "block": 1067,
+      "words": [
+        "xe,"
+      ]
+    },
+    {
+      "block": 1075,
+      "words": [
+        "posséss"
+      ]
+    },
+    {
+      "block": 1077,
+      "words": [
+        "pecially,"
+      ]
+    },
+    {
+      "block": 1105,
+      "words": [
+        "beautifies,"
+      ]
+    },
+    {
+      "block": 1109,
+      "words": [
+        "Mardocheus",
+        "Mardocheus"
+      ]
+    },
+    {
+      "block": 1110,
+      "words": [
+        "avertest"
+      ]
+    },
+    {
+      "block": 1125,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 1129,
+      "words": [
+        "ee",
+        "nee,",
+        "ry"
+      ]
+    },
+    {
+      "block": 1145,
+      "words": [
+        "Ixi."
+      ]
+    },
+    {
+      "block": 1156,
+      "words": [
+        "ayy)"
+      ]
+    },
+    {
+      "block": 1175,
+      "words": [
+        "Mandet,"
+      ]
+    },
+    {
+      "block": 1181,
+      "words": [
+        "perseverest"
+      ]
+    },
+    {
+      "block": 1187,
+      "words": [
+        "Thid."
+      ]
+    },
+    {
+      "block": 1194,
+      "words": [
+        "fii."
+      ]
+    },
+    {
+      "block": 1237,
+      "words": [
+        "wx}"
+      ]
+    },
+    {
+      "block": 1243,
+      "words": [
+        "inventible"
+      ]
+    },
+    {
+      "block": 1262,
+      "words": [
+        "heritance."
+      ]
+    },
+    {
+      "block": 1283,
+      "words": [
+        "bam"
+      ]
+    },
+    {
+      "block": 1299,
+      "words": [
+        "sists"
+      ]
+    },
+    {
+      "block": 1307,
+      "words": [
+        "Ixvii."
+      ]
+    },
+    {
+      "block": 1325,
+      "words": [
+        "antagonize"
+      ]
+    },
+    {
+      "block": 1326,
+      "words": [
+        "inactiv-"
+      ]
+    },
+    {
+      "block": 1327,
+      "words": [
+        "ity"
+      ]
+    },
+    {
+      "block": 1328,
+      "words": [
+        "tn"
+      ]
+    },
+    {
+      "block": 1339,
+      "words": [
+        "Johniv."
+      ]
+    },
+    {
+      "block": 1343,
+      "words": [
+        "tian"
+      ]
+    },
+    {
+      "block": 1357,
+      "words": [
+        "scien"
+      ]
+    },
+    {
+      "block": 1375,
+      "words": [
+        "ee",
+        "ReoWor;."
+      ]
+    },
+    {
+      "block": 1397,
+      "words": [
+        "eee"
+      ]
+    },
+    {
+      "block": 1412,
+      "words": [
+        "Ixi,"
+      ]
+    },
+    {
+      "block": 1415,
+      "words": [
+        "Thid."
+      ]
+    },
+    {
+      "block": 1419,
+      "words": [
+        "2Gol."
+      ]
+    },
+    {
+      "block": 1421,
+      "words": [
+        "til"
+      ]
+    },
+    {
+      "block": 1422,
+      "words": [
+        "supernatur-"
+      ]
+    },
+    {
+      "block": 1435,
+      "words": [
+        "supernatur-"
+      ]
+    },
+    {
+      "block": 1451,
+      "words": [
+        "ee",
+        "Ee"
+      ]
+    },
+    {
+      "block": 1457,
+      "words": [
+        "Ixxxili.",
+        "sq."
+      ]
+    },
+    {
+      "block": 1472,
+      "words": [
+        "deteriorates",
+        "deteriorate"
+      ]
+    },
+    {
+      "block": 1492,
+      "words": [
+        "complishment"
+      ]
+    },
+    {
+      "block": 1504,
+      "words": [
+        "vy,"
+      ]
+    }
+  ],
+  "corrections": 15,
+  "correctionList": [
+    {
+      "ocr": "Serap",
+      "reading": "Scrap"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "Apoe",
+      "reading": "Apoc"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Secoud",
+      "reading": "Second"
+    },
+    {
+      "ocr": "peec",
+      "reading": "pecc"
+    },
+    {
+      "ocr": "exix",
+      "reading": "cxix"
+    },
+    {
+      "ocr": "couidst",
+      "reading": "couldst"
+    },
+    {
+      "ocr": "ticle",
+      "reading": "tide"
+    },
+    {
+      "ocr": "mantain",
+      "reading": "mantan"
+    },
+    {
+      "ocr": "xiil",
+      "reading": "xiii"
+    },
+    {
+      "ocr": "plaeed",
+      "reading": "placed"
+    },
+    {
+      "ocr": "exviii",
+      "reading": "cxviii"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "exviii",
+      "reading": "cxviii"
+    }
+  ],
+  "text": "data/texts/ia-gloriesdivinegra00scheuoft.txt",
+  "sha256": "c6745d816357ef65f0e32f9aaa41d58a11a4c244ccdfd6b06b83831423b620cc",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 149329,
+    "unknown": 229,
+    "readRate": 0.9985,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "Tesseract on archive.org page images, merged with archive.org plain-text OCR",
+    "scripts": {
+      "latin": {
+        "words": 149329,
+        "unread": 229,
+        "readRate": 0.9985
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 149327,
+        "unread": 229,
+        "readByList": 0,
+        "readRate": 0.9982
+      },
+      "fr": {
+        "name": "French",
+        "words": 2,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      7,
+      458
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 80,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "pageCorrections": [
+    {
+      "leaf": 7,
+      "page": "title page",
+      "old": "or DIVINE GRACE,",
+      "new": "OF DIVINE GRACE,",
+      "reader": "Sonnet blind reader of the page image; checked by Claude"
+    },
+    {
+      "leaf": 7,
+      "page": "title page",
+      "old": "* The Original Treatise of P. Eusebius Nieremberg, S. Eusebius Nieremberg, S. J. BY Dr. M. JOS. SCHEEBEN, fessor in the Archiepiscopal Seminary at Cologne.",
+      "new": "The Original Treatise of P. Eusebius Nieremberg, S. J. BY Dr. M. JOS. SCHEEBEN, Professor in the Archiepiscopal Seminary at Cologne.",
+      "reader": "Sonnet blind reader of the page image; checked by Claude"
+    },
+    {
+      "leaf": 7,
+      "page": "title page",
+      "old": "Granstated from the Hourtl Revised German Fditinn, oe Veo se \\ xP inno 7 Li Si. ills wh / aN a Biys A BENEDICTINE Monk oF St. MEINRAD’s ABBEY, IND.",
+      "new": "Translated from the Fourth Revised German Edition, BY A BENEDICTINE MONK OF ST. MEINRAD'S ABBEY, IND.",
+      "reader": "Sonnet blind reader of the page image; checked by Claude"
+    },
+    {
+      "leaf": 7,
+      "page": "title page",
+      "old": "Vith the consent of the Author and the permission of the Superior.",
+      "new": "With the consent of the Author and the permission of the Superior.",
+      "reader": "Sonnet blind reader of the page image; checked by Claude"
+    },
+    {
+      "leaf": 7,
+      "page": "title page",
+      "old": "BENZIGER BROTHERS:",
+      "new": "BENZIGER BROTHERS,",
+      "reader": "Sonnet blind reader of the page image; checked by Claude"
+    },
+    {
+      "leaf": 7,
+      "page": "title page",
+      "old": "8 PaTERNosTER Row, LONDON. o Upper O'ConNELL STREET, DusLin.",
+      "new": "8 PATERNOSTER ROW, LONDON. 50 UPPER O'CONNELL STREET, DUBLIN.",
+      "reader": "Sonnet blind reader of the page image; checked by Claude"
+    },
+    {
+      "leaf": 8,
+      "page": "front matter",
+      "old": "For THE ORIGINAL.",
+      "new": "FOR THE ORIGINAL.",
+      "reader": "Sonnet blind reader of the page image; checked by Claude"
+    },
+    {
+      "leaf": 8,
+      "page": "front matter",
+      "old": "For THE TRANSLATION.",
+      "new": "FOR THE TRANSLATION.",
+      "reader": "Sonnet blind reader of the page image; checked by Claude"
+    },
+    {
+      "leaf": 8,
+      "page": "front matter",
+      "old": "Believe me, etc¢., i|i FRANCIS SILAS, Bp of Bp. of Vincennes. Indianapolis, Ind., Dec. 30th, 1889.",
+      "new": "Believe me, etc., FRANCIS SILAS, Bp of Vincennes. Indianapolis, Ind., Dec. 30th, 1885.",
+      "reader": "Sonnet blind reader of the page image; checked by Claude"
+    },
+    {
+      "leaf": 8,
+      "page": "front matter",
+      "old": "Copyriant. 1886, Sf Ee BROTHERS.",
+      "new": "COPYRIGHT, 1886, BY BENZIGER BROTHERS.",
+      "reader": "Sonnet blind reader of the page image; checked by Claude"
+    },
+    {
+      "leaf": 8,
+      "page": "front matter",
+      "old": "Rt. Rey.",
+      "new": "Rt. Rev.",
+      "reader": "Sonnet blind reader of the page image (agrees with Claude's own reading)"
+    },
+    {
+      "leaf": 8,
+      "page": "front matter",
+      "old": "cf God",
+      "new": "of God",
+      "reader": "Sonnet blind reader of the page image (agrees with Claude's own reading)"
+    },
+    {
+      "leaf": 361,
+      "page": 355,
+      "old": "¢. €., i. e.,",
+      "new": "i. e.,",
+      "reader": "Sonnet blind reader of the page image"
+    },
+    {
+      "leaf": "various",
+      "page": "various",
+      "old": " _ ",
+      "new": " ",
+      "reader": "Claude: 26 stray underscore marks (OCR of margin lines) removed"
+    }
+  ]
+}

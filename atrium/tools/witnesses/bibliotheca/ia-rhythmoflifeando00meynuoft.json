@@ -1,0 +1,419 @@
+{
+ "id": "ia-rhythmoflifeando00meynuoft",
+ "kind": "ocr-transcription",
+ "title": "The Rhythm of Life and Other Essays",
+ "author": "Alice Meynell",
+ "rights": "Public domain in the USA. First published 1905; the scanned printing is of 1905.",
+ "rightsBasis": "pd-date",
+ "volumes": [
+  {
+   "identifier": "rhythmoflifeando00meynuoft",
+   "url": "https://archive.org/details/rhythmoflifeando00meynuoft",
+   "year": 1905,
+   "publisher": "London J. Lane",
+   "ocr": "rhythmoflifeando00meynuoft_djvu.xml",
+   "ocrSha256": "ac4e7bc4f16fdea92b36bc9271c5043add52a2fec2ebf99a12ec4c8fc6abb29b",
+   "leaves": [
+    4,
+    119
+   ],
+   "secondOcr": {
+    "engine": "tesseract 5.5.0",
+    "langs": "eng+lat",
+    "scale": 1,
+    "lineChoices": {
+     "archive.org": 2675,
+     "tesseract": 6
+    }
+   }
+  }
+ ],
+ "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (6 of 2681 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+ "words": 19378,
+ "unknownWords": 79,
+ "readRate": 0.9959,
+ "flaggedBlocks": 44,
+ "flagged": [
+  {
+   "block": 44,
+   "words": [
+    "Eppur"
+   ]
+  },
+  {
+   "block": 45,
+   "words": [
+    "Selene,",
+    "Herse,",
+    "inconstancies.",
+    "depair"
+   ]
+  },
+  {
+   "block": 47,
+   "words": [
+    "canyons;",
+    "decivilising."
+   ]
+  },
+  {
+   "block": 48,
+   "words": [
+    "dailiness.",
+    "quotidian"
+   ]
+  },
+  {
+   "block": 49,
+   "words": [
+    "antenatal"
+   ]
+  },
+  {
+   "block": 50,
+   "words": [
+    "bastardy"
+   ]
+  },
+  {
+   "block": 51,
+   "words": [
+    "robustious",
+    "barytone"
+   ]
+  },
+  {
+   "block": 53,
+   "words": [
+    "abstinent,"
+   ]
+  },
+  {
+   "block": 59,
+   "words": [
+    "vascular",
+    "ogival"
+   ]
+  },
+  {
+   "block": 62,
+   "words": [
+    "paltriness",
+    "papery,",
+    "conventionalised",
+    "sprig",
+    "pediment"
+   ]
+  },
+  {
+   "block": 63,
+   "words": [
+    "jocundity"
+   ]
+  },
+  {
+   "block": 66,
+   "words": [
+    "wretchedest"
+   ]
+  },
+  {
+   "block": 68,
+   "words": [
+    "teleology"
+   ]
+  },
+  {
+   "block": 69,
+   "words": [
+    "blankest"
+   ]
+  },
+  {
+   "block": 70,
+   "words": [
+    "farouche"
+   ]
+  },
+  {
+   "block": 72,
+   "words": [
+    "Genovesato:",
+    "canorous"
+   ]
+  },
+  {
+   "block": 73,
+   "words": [
+    "shopkeeping",
+    "Haydon"
+   ]
+  },
+  {
+   "block": 74,
+   "words": [
+    "jigged"
+   ]
+  },
+  {
+   "block": 76,
+   "words": [
+    "earlyish"
+   ]
+  },
+  {
+   "block": 77,
+   "words": [
+    "vocabularies",
+    "storage.",
+    "Cassio:"
+   ]
+  },
+  {
+   "block": 79,
+   "words": [
+    "Malvolio.'",
+    "Argan",
+    "patati,",
+    "patata."
+   ]
+  },
+  {
+   "block": 80,
+   "words": [
+    "Malvolio",
+    "impressionary,",
+    "oubliance."
+   ]
+  },
+  {
+   "block": 84,
+   "words": [
+    "hostship"
+   ]
+  },
+  {
+   "block": 85,
+   "words": [
+    "ers,",
+    "half-impos-ture,"
+   ]
+  },
+  {
+   "block": 87,
+   "words": [
+    "educative"
+   ]
+  },
+  {
+   "block": 88,
+   "words": [
+    "educatively",
+    "foreword!",
+    "Chrysale",
+    "heredities"
+   ]
+  },
+  {
+   "block": 91,
+   "words": [
+    "bastardy."
+   ]
+  },
+  {
+   "block": 92,
+   "words": [
+    "Sprowle",
+    "fecundating",
+    "mortuary"
+   ]
+  },
+  {
+   "block": 93,
+   "words": [
+    "tweaks",
+    "individualise"
+   ]
+  },
+  {
+   "block": 96,
+   "words": [
+    "insolubility"
+   ]
+  },
+  {
+   "block": 98,
+   "words": [
+    "scholarliness",
+    "antenatal",
+    "Peire"
+   ]
+  },
+  {
+   "block": 103,
+   "words": [
+    "imprecision"
+   ]
+  },
+  {
+   "block": 105,
+   "words": [
+    "perdurable",
+    "joyeusete;"
+   ]
+  },
+  {
+   "block": 110,
+   "words": [
+    "rifiuto"
+   ]
+  },
+  {
+   "block": 111,
+   "words": [
+    "garnish"
+   ]
+  },
+  {
+   "block": 112,
+   "words": [
+    "robustiousness."
+   ]
+  },
+  {
+   "block": 114,
+   "words": [
+    "landowning,"
+   ]
+  },
+  {
+   "block": 116,
+   "words": [
+    "metayer",
+    "contadini;"
+   ]
+  },
+  {
+   "block": 124,
+   "words": [
+    "Imogen,"
+   ]
+  },
+  {
+   "block": 126,
+   "words": [
+    "minim,",
+    "Killi-grew,",
+    "Threnody,",
+    "octosyllabic"
+   ]
+  },
+  {
+   "block": 128,
+   "words": [
+    "inseverable"
+   ]
+  },
+  {
+   "block": 129,
+   "words": [
+    "prceteriia"
+   ]
+  },
+  {
+   "block": 133,
+   "words": [
+    "boutique."
+   ]
+  },
+  {
+   "block": 134,
+   "words": [
+    "dowdiness,",
+    "jape"
+   ]
+  }
+ ],
+ "corrections": 1,
+ "correctionList": [
+  {
+   "ocr": "lona",
+   "reading": "iona"
+  }
+ ],
+ "text": "data/texts/ia-rhythmoflifeando00meynuoft.txt",
+ "sha256": "dfe66bd35a6805cdc001da635fd9324d7da8d90388990e25b016de0963784222",
+ "checked": "2026-12-23",
+ "readGate": {
+  "gate": 0.995,
+  "words": 19378,
+  "unknown": 79,
+  "readRate": 0.9959,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 2675,
+   "tesseract": 6
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 0
+   },
+   "keptOnly": {
+    "blocks": 0,
+    "linesReplaced": 0,
+    "wordsAdded": 0
+   },
+   "completeness": {
+    "ocr2Words": 19324,
+    "shortLeaves": [],
+    "leavesLostText": [],
+    "leavesOutOfOrder": [],
+    "outputWords": 19377,
+    "ratio": 1.0027,
+    "leavesMissingRuns": []
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   4,
+   119
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-22"
+ },
+ "note": "backlog bl-E053: London J. Lane, 1905 (catalog record, unchecked); read the title page before using the credit",
+ "pageCorrected": {
+  "date": "2026-12-23",
+  "method": "Each page of the text was read against its page image and lines were corrected; a first pass, and some small defects remain. The read-rate figures above were counted again on the corrected text.",
+  "changeLog": "docs/research/page-corrected-2026-12-23/ia-rhythmoflifeando00meynuoft.changelog.json"
+ }
+}

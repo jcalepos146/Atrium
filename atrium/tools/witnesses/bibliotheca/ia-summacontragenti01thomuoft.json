@@ -1,0 +1,386 @@
+{
+  "id": "ia-summacontragenti01thomuoft",
+  "kind": "ocr-transcription",
+  "title": "The Summa contra Gentiles, First Book",
+  "author": "Thomas Aquinas, tr. English Dominican Fathers",
+  "rights": "Public domain in the USA. First published 1924 (title page); the scanned printing is of 1924.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "summacontragenti01thomuoft",
+      "url": "https://archive.org/details/summacontragenti01thomuoft",
+      "year": 1924,
+      "publisher": "London : Burns, Oates & Washbourne",
+      "ocr": "summacontragenti01thomuoft_djvu.xml",
+      "ocrSha256": "5c9361ec5a3decd6ec13e80d70f9642df2af78234d598f196890d41dd9c9b54b",
+      "leaves": [
+        0,
+        239
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 8195,
+          "tesseract": 68
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (68 of 8263 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 74005,
+  "unknownWords": 28,
+  "readRate": 0.9996,
+  "flaggedBlocks": 24,
+  "flagged": [
+    {
+      "block": 16,
+      "words": [
+        "Provincialis"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "Novembris"
+      ]
+    },
+    {
+      "block": 18,
+      "words": [
+        "Aquinatis",
+        "Patroni"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "profligatione",
+        "fatalitas"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "architectores"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "utilit"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "doctas",
+        "indoctas"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "Interminabilis"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "sonothing"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "Suffic"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "appetent"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "anywhen"
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "unitable"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "outflow"
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "Vadiani"
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "substat"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "individualizes"
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "Zabian"
+      ]
+    },
+    {
+      "block": 542,
+      "words": [
+        "appetent",
+        "appetent"
+      ]
+    },
+    {
+      "block": 748,
+      "words": [
+        "certification"
+      ]
+    },
+    {
+      "block": 822,
+      "words": [
+        "prototypical"
+      ]
+    },
+    {
+      "block": 858,
+      "words": [
+        "primaries"
+      ]
+    },
+    {
+      "block": 934,
+      "words": [
+        "appetent"
+      ]
+    },
+    {
+      "block": 1145,
+      "words": [
+        "Luciferiani"
+      ]
+    }
+  ],
+  "corrections": 13,
+  "correctionList": [
+    {
+      "ocr": "flli",
+      "reading": "fili"
+    },
+    {
+      "ocr": "snum",
+      "reading": "suum"
+    },
+    {
+      "ocr": "canl",
+      "reading": "caul"
+    },
+    {
+      "ocr": "Mctaph",
+      "reading": "Metaph"
+    },
+    {
+      "ocr": "ihas",
+      "reading": "ibas"
+    },
+    {
+      "ocr": "Cceli",
+      "reading": "Cccli"
+    },
+    {
+      "ocr": "ihas",
+      "reading": "ibas"
+    },
+    {
+      "ocr": "Norn",
+      "reading": "Nom"
+    },
+    {
+      "ocr": "xxviil",
+      "reading": "xxviii"
+    },
+    {
+      "ocr": "ixvii",
+      "reading": "lxvii"
+    },
+    {
+      "ocr": "Cceli",
+      "reading": "Cccli"
+    },
+    {
+      "ocr": "scqq",
+      "reading": "seqq"
+    },
+    {
+      "ocr": "scqq",
+      "reading": "seqq"
+    }
+  ],
+  "text": "data/texts/ia-summacontragenti01thomuoft.txt",
+  "sha256": "cdb62a12c231a5f58c686d8897f67269f35de4bdc21d8ac6f88a8ae7f7b52507",
+  "checked": "2026-12-30",
+  "readGate": {
+    "gate": 0.995,
+    "words": 74005,
+    "unknown": 28,
+    "readRate": 0.9996,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 8195,
+      "tesseract": 68
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 15
+      },
+      "completeness": {
+        "ocr2Words": 76226,
+        "shortLeaves": [
+          1,
+          2,
+          4
+        ],
+        "leavesLostText": [
+          0,
+          1,
+          2,
+          4,
+          8,
+          102,
+          117,
+          144,
+          149,
+          214,
+          217,
+          222
+        ],
+        "leavesOutOfOrder": [
+          1
+        ],
+        "outputWords": 74280,
+        "ratio": 0.9745,
+        "leavesMissingRuns": [
+          1,
+          2,
+          4
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 74279,
+        "unread": 79,
+        "readRate": 0.9989
+      },
+      "grc": {
+        "words": 1,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 74259,
+        "unread": 79,
+        "readByList": 0,
+        "readRate": 0.9989
+      },
+      "la": {
+        "name": "Latin",
+        "words": 13,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 7,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      239
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 4,
+    "hyphenCheck": true,
+    "measured": "2026-12-30"
+  },
+  "note": "backlog bl-L007: London: Burns Oates & Washbourne, 1923 to 1929 (4 vols.); confirm on the title page",
+  "pageCheck": {
+    "checked": "2026-12-28",
+    "ledger": "docs/research/page-corrections-2026-12-29/ia-summacontragenti01thomuoft.ledger.csv",
+    "notes": "docs/research/page-corrections-2026-12-29/ia-summacontragenti01thomuoft.notes.md"
+  },
+  "foreignWords": {
+    "grc": {
+      "forms": [
+        "Θεὸς",
+        "θεᾶσθαι",
+        "τῷ",
+        "ἐναντίῳ"
+      ],
+      "sampleSize": 4,
+      "sample": [
+        "Θεὸς",
+        "θεᾶσθαι",
+        "τῷ",
+        "ἐναντίῳ"
+      ],
+      "wrong": [],
+      "result": "every sampled form correct",
+      "seed": "ia-summacontragenti01thomuoft:grc"
+    }
+  }
+}

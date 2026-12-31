@@ -1,0 +1,4066 @@
+{
+  "id": "ia-explanationofbal00kink-r2",
+  "kind": "ocr-transcription",
+  "title": "An explanation of the Baltimore catechism of Christian doctrine : for the use of Sunday-school teachers and advanced classes",
+  "author": "Thomas L. Kinkead",
+  "rights": "Public domain in the USA. First published 1891; the scanned printing is of 1921.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "explanationofbal00kink",
+      "url": "https://archive.org/details/explanationofbal00kink",
+      "year": 1921,
+      "publisher": "Benziger Brothers",
+      "ocr": "explanationofbal00kink_djvu.xml",
+      "ocrSha256": "23325dbe7cb198bf1a43c71bbd135f80beee24b168b1d80e85c5bb47e40551b5",
+      "leaves": [
+        2,
+        386
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 12162,
+          "tesseract": 1505
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 27 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (1505 of 13667 lines).",
+  "words": 130696,
+  "unknownWords": 40,
+  "readRate": 0.9997,
+  "flaggedBlocks": 35,
+  "flagged": [
+    {
+      "block": 26,
+      "words": [
+        "Siunia:"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Cheyenne:"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "Ogdensburg:"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "Galveston:"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "Wichita:"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Nesqually:"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "McCLOSKEY,",
+        "Louisville:"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "McGOLRICK,",
+        "Duluth:"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "Covington:"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "McDONNELL,"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "iJ"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "Halloween"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "Konians"
+      ]
+    },
+    {
+      "block": 471,
+      "words": [
+        "caravansaries."
+      ]
+    },
+    {
+      "block": 528,
+      "words": [
+        "Lateau"
+      ]
+    },
+    {
+      "block": 604,
+      "words": [
+        "peo-"
+      ]
+    },
+    {
+      "block": 618,
+      "words": [
+        "intermarried"
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "'Tartake\""
+      ]
+    },
+    {
+      "block": 830,
+      "words": [
+        "Mazie,",
+        "Miz,"
+      ]
+    },
+    {
+      "block": 848,
+      "words": [
+        "fleshmeat"
+      ]
+    },
+    {
+      "block": 1142,
+      "words": [
+        "purificator.",
+        "berretta."
+      ]
+    },
+    {
+      "block": 1144,
+      "words": [
+        "humeral,"
+      ]
+    },
+    {
+      "block": 1194,
+      "words": [
+        "Molech,"
+      ]
+    },
+    {
+      "block": 1238,
+      "words": [
+        "tablespoon,"
+      ]
+    },
+    {
+      "block": 1246,
+      "words": [
+        "Cantata"
+      ]
+    },
+    {
+      "block": 1341,
+      "words": [
+        "dolars"
+      ]
+    },
+    {
+      "block": 1357,
+      "words": [
+        "storekeeper"
+      ]
+    },
+    {
+      "block": 1406,
+      "words": [
+        "clairvoyants,"
+      ]
+    },
+    {
+      "block": 1506,
+      "words": [
+        "mandment?",
+        "obliga-"
+      ]
+    },
+    {
+      "block": 1508,
+      "words": [
+        "begrudge"
+      ]
+    },
+    {
+      "block": 1570,
+      "words": [
+        "thievery"
+      ]
+    },
+    {
+      "block": 1621,
+      "words": [
+        "begrudge"
+      ]
+    },
+    {
+      "block": 2269,
+      "words": [
+        "purificator?"
+      ]
+    },
+    {
+      "block": 2284,
+      "words": [
+        "humeral,"
+      ]
+    },
+    {
+      "block": 2291,
+      "words": [
+        "ij"
+      ]
+    }
+  ],
+  "corrections": 885,
+  "correctionList": [
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "cliildren",
+      "reading": "children"
+    },
+    {
+      "ocr": "niuch",
+      "reading": "much"
+    },
+    {
+      "ocr": "tliorough",
+      "reading": "thorough"
+    },
+    {
+      "ocr": "botli",
+      "reading": "both"
+    },
+    {
+      "ocr": "sliall",
+      "reading": "shall"
+    },
+    {
+      "ocr": "Tliere",
+      "reading": "There"
+    },
+    {
+      "ocr": "teacliers",
+      "reading": "teachers"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tliink",
+      "reading": "think"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "liearty",
+      "reading": "hearty"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "whetlier",
+      "reading": "whether"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "veiy",
+      "reading": "very"
+    },
+    {
+      "ocr": "trouhle",
+      "reading": "trouble"
+    },
+    {
+      "ocr": "Seventeentli",
+      "reading": "Seventeenth"
+    },
+    {
+      "ocr": "Tliird",
+      "reading": "Third"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "Fatlier",
+      "reading": "Father"
+    },
+    {
+      "ocr": "Tliey",
+      "reading": "They"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "sliould",
+      "reading": "should"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "Tlien",
+      "reading": "Then"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "beine",
+      "reading": "heine"
+    },
+    {
+      "ocr": "Churcb",
+      "reading": "Church"
+    },
+    {
+      "ocr": "sucli",
+      "reading": "such"
+    },
+    {
+      "ocr": "sliall",
+      "reading": "shall"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "mucli",
+      "reading": "much"
+    },
+    {
+      "ocr": "tliree",
+      "reading": "three"
+    },
+    {
+      "ocr": "tliree",
+      "reading": "three"
+    },
+    {
+      "ocr": "anotlier",
+      "reading": "another"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "otlier",
+      "reading": "other"
+    },
+    {
+      "ocr": "Tliere",
+      "reading": "There"
+    },
+    {
+      "ocr": "hefore",
+      "reading": "before"
+    },
+    {
+      "ocr": "tliese",
+      "reading": "these"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "douht",
+      "reading": "doubt"
+    },
+    {
+      "ocr": "helieve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "hecause",
+      "reading": "because"
+    },
+    {
+      "ocr": "hrought",
+      "reading": "brought"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliatever",
+      "reading": "whatever"
+    },
+    {
+      "ocr": "tahle",
+      "reading": "table"
+    },
+    {
+      "ocr": "heginning",
+      "reading": "beginning"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "otlier",
+      "reading": "other"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "Tliis",
+      "reading": "This"
+    },
+    {
+      "ocr": "riglit",
+      "reading": "right"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Fatlier",
+      "reading": "Father"
+    },
+    {
+      "ocr": "eartli",
+      "reading": "earth"
+    },
+    {
+      "ocr": "tliose",
+      "reading": "those"
+    },
+    {
+      "ocr": "perisli",
+      "reading": "perish"
+    },
+    {
+      "ocr": "tliose",
+      "reading": "those"
+    },
+    {
+      "ocr": "tliose",
+      "reading": "those"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "gliost",
+      "reading": "ghost"
+    },
+    {
+      "ocr": "frigliten",
+      "reading": "frighten"
+    },
+    {
+      "ocr": "commumon",
+      "reading": "communion"
+    },
+    {
+      "ocr": "faitliful",
+      "reading": "faithful"
+    },
+    {
+      "ocr": "Churcli",
+      "reading": "Church"
+    },
+    {
+      "ocr": "fiesh",
+      "reading": "flesh"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "hranch",
+      "reading": "branch"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "heen",
+      "reading": "been"
+    },
+    {
+      "ocr": "miserahle",
+      "reading": "miserable"
+    },
+    {
+      "ocr": "woiild",
+      "reading": "would"
+    },
+    {
+      "ocr": "Catliolic",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "liope",
+      "reading": "hope"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "sueh",
+      "reading": "such"
+    },
+    {
+      "ocr": "helj",
+      "reading": "heli"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Fatlier",
+      "reading": "Father"
+    },
+    {
+      "ocr": "Wliat",
+      "reading": "What"
+    },
+    {
+      "ocr": "liungry",
+      "reading": "hungry"
+    },
+    {
+      "ocr": "sliould",
+      "reading": "should"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "Althougli",
+      "reading": "Although"
+    },
+    {
+      "ocr": "eitlier",
+      "reading": "either"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "wliy",
+      "reading": "why"
+    },
+    {
+      "ocr": "instanee",
+      "reading": "instance"
+    },
+    {
+      "ocr": "bisliops",
+      "reading": "bishops"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "exeellent",
+      "reading": "excellent"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "lionors",
+      "reading": "honors"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlian",
+      "reading": "than"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "dasli",
+      "reading": "dash"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "sliortest",
+      "reading": "shortest"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlius",
+      "reading": "thus"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "scliool",
+      "reading": "school"
+    },
+    {
+      "ocr": "sliall",
+      "reading": "shall"
+    },
+    {
+      "ocr": "ohey",
+      "reading": "obey"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "wliy",
+      "reading": "why"
+    },
+    {
+      "ocr": "thougli",
+      "reading": "though"
+    },
+    {
+      "ocr": "sliow",
+      "reading": "show"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "giow",
+      "reading": "glow"
+    },
+    {
+      "ocr": "witliout",
+      "reading": "without"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "liouse",
+      "reading": "house"
+    },
+    {
+      "ocr": "tliousand",
+      "reading": "thousand"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "liouse",
+      "reading": "house"
+    },
+    {
+      "ocr": "sliould",
+      "reading": "should"
+    },
+    {
+      "ocr": "falseliood",
+      "reading": "falsehood"
+    },
+    {
+      "ocr": "tlirough",
+      "reading": "through"
+    },
+    {
+      "ocr": "brouglit",
+      "reading": "brought"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "tliere",
+      "reading": "there"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "otlier",
+      "reading": "other"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "otlier",
+      "reading": "other"
+    },
+    {
+      "ocr": "Wliy",
+      "reading": "Why"
+    },
+    {
+      "ocr": "Witli",
+      "reading": "With"
+    },
+    {
+      "ocr": "Tliey",
+      "reading": "They"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "perliaps",
+      "reading": "perhaps"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliile",
+      "reading": "while"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "ratlier",
+      "reading": "rather"
+    },
+    {
+      "ocr": "benetited",
+      "reading": "benefited"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlien",
+      "reading": "then"
+    },
+    {
+      "ocr": "bougbt",
+      "reading": "bought"
+    },
+    {
+      "ocr": "eartli",
+      "reading": "earth"
+    },
+    {
+      "ocr": "wliom",
+      "reading": "whom"
+    },
+    {
+      "ocr": "wlien",
+      "reading": "when"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tbey",
+      "reading": "they"
+    },
+    {
+      "ocr": "tbey",
+      "reading": "they"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "althougli",
+      "reading": "although"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "Nohody",
+      "reading": "Nobody"
+    },
+    {
+      "ocr": "tliese",
+      "reading": "these"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "publie",
+      "reading": "public"
+    },
+    {
+      "ocr": "Tliursday",
+      "reading": "Thursday"
+    },
+    {
+      "ocr": "tlien",
+      "reading": "then"
+    },
+    {
+      "ocr": "Tben",
+      "reading": "Then"
+    },
+    {
+      "ocr": "earry",
+      "reading": "carry"
+    },
+    {
+      "ocr": "rougli",
+      "reading": "rough"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "thonght",
+      "reading": "thought"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "oiave",
+      "reading": "olave"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliom",
+      "reading": "whom"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "wislied",
+      "reading": "wished"
+    },
+    {
+      "ocr": "aimost",
+      "reading": "almost"
+    },
+    {
+      "ocr": "eame",
+      "reading": "came"
+    },
+    {
+      "ocr": "wonld",
+      "reading": "would"
+    },
+    {
+      "ocr": "hreaking",
+      "reading": "breaking"
+    },
+    {
+      "ocr": "deatli",
+      "reading": "death"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "publislied",
+      "reading": "published"
+    },
+    {
+      "ocr": "lier",
+      "reading": "her"
+    },
+    {
+      "ocr": "tliose",
+      "reading": "those"
+    },
+    {
+      "ocr": "tliree",
+      "reading": "three"
+    },
+    {
+      "ocr": "sliowed",
+      "reading": "showed"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "ilie",
+      "reading": "ille"
+    },
+    {
+      "ocr": "heloved",
+      "reading": "beloved"
+    },
+    {
+      "ocr": "heing",
+      "reading": "being"
+    },
+    {
+      "ocr": "tlien",
+      "reading": "then"
+    },
+    {
+      "ocr": "tbeir",
+      "reading": "their"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Paseh",
+      "reading": "Pasch"
+    },
+    {
+      "ocr": "celehration",
+      "reading": "celebration"
+    },
+    {
+      "ocr": "Josepli",
+      "reading": "Joseph"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlien",
+      "reading": "then"
+    },
+    {
+      "ocr": "notliing",
+      "reading": "nothing"
+    },
+    {
+      "ocr": "plagne",
+      "reading": "plague"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "flfteen",
+      "reading": "fifteen"
+    },
+    {
+      "ocr": "heast",
+      "reading": "beast"
+    },
+    {
+      "ocr": "ealled",
+      "reading": "called"
+    },
+    {
+      "ocr": "Paseh",
+      "reading": "Pasch"
+    },
+    {
+      "ocr": "pasehal",
+      "reading": "paschal"
+    },
+    {
+      "ocr": "baek",
+      "reading": "back"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "enliglitened",
+      "reading": "enlightened"
+    },
+    {
+      "ocr": "lioly",
+      "reading": "holy"
+    },
+    {
+      "ocr": "thougli",
+      "reading": "though"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "tauglit",
+      "reading": "taught"
+    },
+    {
+      "ocr": "wlien",
+      "reading": "when"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "otlier",
+      "reading": "other"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "Yoii",
+      "reading": "You"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "wonld",
+      "reading": "would"
+    },
+    {
+      "ocr": "Jnst",
+      "reading": "Just"
+    },
+    {
+      "ocr": "wonld",
+      "reading": "would"
+    },
+    {
+      "ocr": "actnal",
+      "reading": "actual"
+    },
+    {
+      "ocr": "rigbt",
+      "reading": "right"
+    },
+    {
+      "ocr": "liere",
+      "reading": "here"
+    },
+    {
+      "ocr": "eould",
+      "reading": "could"
+    },
+    {
+      "ocr": "sliould",
+      "reading": "should"
+    },
+    {
+      "ocr": "Churcli",
+      "reading": "Church"
+    },
+    {
+      "ocr": "sliall",
+      "reading": "shall"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "scen",
+      "reading": "seen"
+    },
+    {
+      "ocr": "Cbristians",
+      "reading": "Christians"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "nierchant",
+      "reading": "merchant"
+    },
+    {
+      "ocr": "lieaven",
+      "reading": "heaven"
+    },
+    {
+      "ocr": "liolds",
+      "reading": "holds"
+    },
+    {
+      "ocr": "sliow",
+      "reading": "show"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "tlian",
+      "reading": "than"
+    },
+    {
+      "ocr": "wlien",
+      "reading": "when"
+    },
+    {
+      "ocr": "paii",
+      "reading": "pail"
+    },
+    {
+      "ocr": "whetlier",
+      "reading": "whether"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wislies",
+      "reading": "wishes"
+    },
+    {
+      "ocr": "arehbishop",
+      "reading": "archbishop"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliole",
+      "reading": "whole"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Tliey",
+      "reading": "They"
+    },
+    {
+      "ocr": "riest",
+      "reading": "nest"
+    },
+    {
+      "ocr": "liere",
+      "reading": "here"
+    },
+    {
+      "ocr": "cliange",
+      "reading": "change"
+    },
+    {
+      "ocr": "impossihle",
+      "reading": "impossible"
+    },
+    {
+      "ocr": "conld",
+      "reading": "could"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "seeu",
+      "reading": "seen"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "churclies",
+      "reading": "churches"
+    },
+    {
+      "ocr": "Churcli",
+      "reading": "Church"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "lioliness",
+      "reading": "holiness"
+    },
+    {
+      "ocr": "liaving",
+      "reading": "having"
+    },
+    {
+      "ocr": "eruel",
+      "reading": "cruel"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "strengtlien",
+      "reading": "strengthen"
+    },
+    {
+      "ocr": "riglit",
+      "reading": "right"
+    },
+    {
+      "ocr": "nnion",
+      "reading": "union"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "wliatever",
+      "reading": "whatever"
+    },
+    {
+      "ocr": "Tliis",
+      "reading": "This"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "liouse",
+      "reading": "house"
+    },
+    {
+      "ocr": "churcli",
+      "reading": "church"
+    },
+    {
+      "ocr": "hrought",
+      "reading": "brought"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "haptism",
+      "reading": "baptism"
+    },
+    {
+      "ocr": "haptism",
+      "reading": "baptism"
+    },
+    {
+      "ocr": "imder",
+      "reading": "under"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "tliee",
+      "reading": "thee"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "canse",
+      "reading": "cause"
+    },
+    {
+      "ocr": "cliild",
+      "reading": "child"
+    },
+    {
+      "ocr": "deatli",
+      "reading": "death"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "liow",
+      "reading": "how"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Churcli",
+      "reading": "Church"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "witliout",
+      "reading": "without"
+    },
+    {
+      "ocr": "tliink",
+      "reading": "think"
+    },
+    {
+      "ocr": "nohle",
+      "reading": "noble"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "asfe",
+      "reading": "aste"
+    },
+    {
+      "ocr": "teacli",
+      "reading": "teach"
+    },
+    {
+      "ocr": "sliould",
+      "reading": "should"
+    },
+    {
+      "ocr": "liow",
+      "reading": "how"
+    },
+    {
+      "ocr": "bave",
+      "reading": "have"
+    },
+    {
+      "ocr": "licU",
+      "reading": "lieU"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Wliat",
+      "reading": "What"
+    },
+    {
+      "ocr": "liereafter",
+      "reading": "hereafter"
+    },
+    {
+      "ocr": "Wlio",
+      "reading": "Who"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "ditficulties",
+      "reading": "difficulties"
+    },
+    {
+      "ocr": "lioly",
+      "reading": "holy"
+    },
+    {
+      "ocr": "helieve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "Catliolics",
+      "reading": "Catholics"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "riest",
+      "reading": "nest"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "wliatever",
+      "reading": "whatever"
+    },
+    {
+      "ocr": "hlotted",
+      "reading": "blotted"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wislied",
+      "reading": "wished"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "Tlierefore",
+      "reading": "Therefore"
+    },
+    {
+      "ocr": "mnst",
+      "reading": "must"
+    },
+    {
+      "ocr": "niglit",
+      "reading": "night"
+    },
+    {
+      "ocr": "ohligation",
+      "reading": "obligation"
+    },
+    {
+      "ocr": "otliers",
+      "reading": "others"
+    },
+    {
+      "ocr": "fouud",
+      "reading": "found"
+    },
+    {
+      "ocr": "anytliing",
+      "reading": "anything"
+    },
+    {
+      "ocr": "Eightli",
+      "reading": "Eighth"
+    },
+    {
+      "ocr": "Tliis",
+      "reading": "This"
+    },
+    {
+      "ocr": "Seventli",
+      "reading": "Seventh"
+    },
+    {
+      "ocr": "mucli",
+      "reading": "much"
+    },
+    {
+      "ocr": "heen",
+      "reading": "been"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "asliamed",
+      "reading": "ashamed"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "mnst",
+      "reading": "must"
+    },
+    {
+      "ocr": "liow",
+      "reading": "how"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "liealth",
+      "reading": "health"
+    },
+    {
+      "ocr": "witliout",
+      "reading": "without"
+    },
+    {
+      "ocr": "miglit",
+      "reading": "might"
+    },
+    {
+      "ocr": "miglit",
+      "reading": "might"
+    },
+    {
+      "ocr": "tentli",
+      "reading": "tenth"
+    },
+    {
+      "ocr": "tlien",
+      "reading": "then"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "lialf",
+      "reading": "half"
+    },
+    {
+      "ocr": "sliglit",
+      "reading": "slight"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "tliose",
+      "reading": "those"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "wben",
+      "reading": "when"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "niit",
+      "reading": "nut"
+    },
+    {
+      "ocr": "tliere",
+      "reading": "there"
+    },
+    {
+      "ocr": "Gocl",
+      "reading": "God"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wlien",
+      "reading": "when"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "otlier",
+      "reading": "other"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "otlier",
+      "reading": "other"
+    },
+    {
+      "ocr": "propliet",
+      "reading": "prophet"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Tlierefore",
+      "reading": "Therefore"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "thougli",
+      "reading": "though"
+    },
+    {
+      "ocr": "liear",
+      "reading": "hear"
+    },
+    {
+      "ocr": "mIio",
+      "reading": "mIlo"
+    },
+    {
+      "ocr": "watcli",
+      "reading": "watch"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "sliould",
+      "reading": "should"
+    },
+    {
+      "ocr": "tlian",
+      "reading": "than"
+    },
+    {
+      "ocr": "hishop",
+      "reading": "bishop"
+    },
+    {
+      "ocr": "Chureh",
+      "reading": "Church"
+    },
+    {
+      "ocr": "wliatever",
+      "reading": "whatever"
+    },
+    {
+      "ocr": "wislies",
+      "reading": "wishes"
+    },
+    {
+      "ocr": "tliere",
+      "reading": "there"
+    },
+    {
+      "ocr": "otliers",
+      "reading": "others"
+    },
+    {
+      "ocr": "churcli",
+      "reading": "church"
+    },
+    {
+      "ocr": "nnder",
+      "reading": "under"
+    },
+    {
+      "ocr": "hecause",
+      "reading": "because"
+    },
+    {
+      "ocr": "hefore",
+      "reading": "before"
+    },
+    {
+      "ocr": "hread",
+      "reading": "bread"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlien",
+      "reading": "then"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "trutlis",
+      "reading": "truths"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "althougli",
+      "reading": "although"
+    },
+    {
+      "ocr": "tliese",
+      "reading": "these"
+    },
+    {
+      "ocr": "wliile",
+      "reading": "while"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "liost",
+      "reading": "host"
+    },
+    {
+      "ocr": "clialice",
+      "reading": "chalice"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "clotli",
+      "reading": "cloth"
+    },
+    {
+      "ocr": "ahout",
+      "reading": "about"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "laee",
+      "reading": "lace"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlien",
+      "reading": "then"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Sanctiis",
+      "reading": "Sanctus"
+    },
+    {
+      "ocr": "unwortliiness",
+      "reading": "unworthiness"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "heauties",
+      "reading": "beauties"
+    },
+    {
+      "ocr": "horrihle",
+      "reading": "horrible"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tbem",
+      "reading": "them"
+    },
+    {
+      "ocr": "helieved",
+      "reading": "believed"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "ahout",
+      "reading": "about"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "sliould",
+      "reading": "should"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "ohject",
+      "reading": "object"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliemselves",
+      "reading": "themselves"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliatever",
+      "reading": "whatever"
+    },
+    {
+      "ocr": "liead",
+      "reading": "head"
+    },
+    {
+      "ocr": "wlien",
+      "reading": "when"
+    },
+    {
+      "ocr": "boly",
+      "reading": "holy"
+    },
+    {
+      "ocr": "sliould",
+      "reading": "should"
+    },
+    {
+      "ocr": "enougli",
+      "reading": "enough"
+    },
+    {
+      "ocr": "witliout",
+      "reading": "without"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "faitli",
+      "reading": "faith"
+    },
+    {
+      "ocr": "ahout",
+      "reading": "about"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "ahout",
+      "reading": "about"
+    },
+    {
+      "ocr": "Tlien",
+      "reading": "Then"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "sjck",
+      "reading": "sick"
+    },
+    {
+      "ocr": "Tliey",
+      "reading": "They"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "sliould",
+      "reading": "should"
+    },
+    {
+      "ocr": "lionor",
+      "reading": "honor"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "lioly",
+      "reading": "holy"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "botli",
+      "reading": "both"
+    },
+    {
+      "ocr": "clioir",
+      "reading": "choir"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "botli",
+      "reading": "both"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "responsihle",
+      "reading": "responsible"
+    },
+    {
+      "ocr": "higli",
+      "reading": "high"
+    },
+    {
+      "ocr": "bisliops",
+      "reading": "bishops"
+    },
+    {
+      "ocr": "liigher",
+      "reading": "higher"
+    },
+    {
+      "ocr": "archbisliop",
+      "reading": "archbishop"
+    },
+    {
+      "ocr": "metropohtan",
+      "reading": "metropolitan"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "festament",
+      "reading": "testament"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "otlier's",
+      "reading": "other's"
+    },
+    {
+      "ocr": "whetlier",
+      "reading": "whether"
+    },
+    {
+      "ocr": "sliould",
+      "reading": "should"
+    },
+    {
+      "ocr": "heen",
+      "reading": "been"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Tlien",
+      "reading": "Then"
+    },
+    {
+      "ocr": "Tlius",
+      "reading": "Thus"
+    },
+    {
+      "ocr": "miglit",
+      "reading": "might"
+    },
+    {
+      "ocr": "liowever",
+      "reading": "however"
+    },
+    {
+      "ocr": "liappen",
+      "reading": "happen"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "tliird",
+      "reading": "third"
+    },
+    {
+      "ocr": "Rememher",
+      "reading": "Remember"
+    },
+    {
+      "ocr": "lieeded",
+      "reading": "heeded"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "dehts",
+      "reading": "debts"
+    },
+    {
+      "ocr": "hushand",
+      "reading": "husband"
+    },
+    {
+      "ocr": "wlien",
+      "reading": "when"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "likeliliood",
+      "reading": "likelihood"
+    },
+    {
+      "ocr": "tliought",
+      "reading": "thought"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "selfisli",
+      "reading": "selfish"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliite",
+      "reading": "white"
+    },
+    {
+      "ocr": "tliorns",
+      "reading": "thorns"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "eigliteen",
+      "reading": "eighteen"
+    },
+    {
+      "ocr": "througli",
+      "reading": "through"
+    },
+    {
+      "ocr": "Chureh",
+      "reading": "Church"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "tlius",
+      "reading": "thus"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "lier",
+      "reading": "her"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliole",
+      "reading": "whole"
+    },
+    {
+      "ocr": "rosaiy",
+      "reading": "rosary"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "slioulders",
+      "reading": "shoulders"
+    },
+    {
+      "ocr": "tlierefore",
+      "reading": "therefore"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliieves",
+      "reading": "thieves"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliile",
+      "reading": "while"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "tliread",
+      "reading": "thread"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "tliink",
+      "reading": "think"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "tliink",
+      "reading": "think"
+    },
+    {
+      "ocr": "tlierefore",
+      "reading": "therefore"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "liappens",
+      "reading": "happens"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "withliolds",
+      "reading": "withholds"
+    },
+    {
+      "ocr": "slie",
+      "reading": "she"
+    },
+    {
+      "ocr": "througli",
+      "reading": "through"
+    },
+    {
+      "ocr": "tliose",
+      "reading": "those"
+    },
+    {
+      "ocr": "Churcli",
+      "reading": "Church"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "faitli",
+      "reading": "faith"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wlien",
+      "reading": "when"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "eartli",
+      "reading": "earth"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "emhrace",
+      "reading": "embrace"
+    },
+    {
+      "ocr": "helieve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "schismaties",
+      "reading": "schismatics"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "anotlier",
+      "reading": "another"
+    },
+    {
+      "ocr": "tauglit",
+      "reading": "taught"
+    },
+    {
+      "ocr": "wliether",
+      "reading": "whether"
+    },
+    {
+      "ocr": "iind",
+      "reading": "und"
+    },
+    {
+      "ocr": "lahored",
+      "reading": "labored"
+    },
+    {
+      "ocr": "deatli",
+      "reading": "death"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "lionored",
+      "reading": "honored"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "churclies",
+      "reading": "churches"
+    },
+    {
+      "ocr": "Tliou",
+      "reading": "Thou"
+    },
+    {
+      "ocr": "pliotographs",
+      "reading": "photographs"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "hreak",
+      "reading": "break"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Wasliington",
+      "reading": "Washington"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "miglit",
+      "reading": "might"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Bihle",
+      "reading": "Bible"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "oatli",
+      "reading": "oath"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "sucli",
+      "reading": "such"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "liabit",
+      "reading": "habit"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlius",
+      "reading": "thus"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "thouglit",
+      "reading": "thought"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "Cliristi",
+      "reading": "Christi"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "otlier",
+      "reading": "other"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "heing",
+      "reading": "being"
+    },
+    {
+      "ocr": "tliere",
+      "reading": "there"
+    },
+    {
+      "ocr": "Slie",
+      "reading": "She"
+    },
+    {
+      "ocr": "slie",
+      "reading": "she"
+    },
+    {
+      "ocr": "slie",
+      "reading": "she"
+    },
+    {
+      "ocr": "slie",
+      "reading": "she"
+    },
+    {
+      "ocr": "heloved",
+      "reading": "beloved"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "autliority",
+      "reading": "authority"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "lier",
+      "reading": "her"
+    },
+    {
+      "ocr": "miglit",
+      "reading": "might"
+    },
+    {
+      "ocr": "lieading",
+      "reading": "heading"
+    },
+    {
+      "ocr": "wliile",
+      "reading": "while"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Tliis",
+      "reading": "This"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "horrow",
+      "reading": "borrow"
+    },
+    {
+      "ocr": "heing",
+      "reading": "being"
+    },
+    {
+      "ocr": "ahle",
+      "reading": "able"
+    },
+    {
+      "ocr": "dislionest",
+      "reading": "dishonest"
+    },
+    {
+      "ocr": "eitlier",
+      "reading": "either"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliief",
+      "reading": "thief"
+    },
+    {
+      "ocr": "hecomes",
+      "reading": "becomes"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "sliould",
+      "reading": "should"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "cliildren",
+      "reading": "children"
+    },
+    {
+      "ocr": "heen",
+      "reading": "been"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "witliout",
+      "reading": "without"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wlien",
+      "reading": "when"
+    },
+    {
+      "ocr": "wliom",
+      "reading": "whom"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "migbt",
+      "reading": "might"
+    },
+    {
+      "ocr": "helieve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "liearing",
+      "reading": "hearing"
+    },
+    {
+      "ocr": "ohligations",
+      "reading": "obligations"
+    },
+    {
+      "ocr": "tliemselves",
+      "reading": "themselves"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "sliould",
+      "reading": "should"
+    },
+    {
+      "ocr": "sliould",
+      "reading": "should"
+    },
+    {
+      "ocr": "wlien",
+      "reading": "when"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "ouglit",
+      "reading": "ought"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "teaclies",
+      "reading": "teaches"
+    },
+    {
+      "ocr": "possihle",
+      "reading": "possible"
+    },
+    {
+      "ocr": "hefore",
+      "reading": "before"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "mIio",
+      "reading": "mIlo"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliose",
+      "reading": "those"
+    },
+    {
+      "ocr": "sliould",
+      "reading": "should"
+    },
+    {
+      "ocr": "lacc",
+      "reading": "lace"
+    },
+    {
+      "ocr": "wieked",
+      "reading": "wicked"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Cliurch",
+      "reading": "Church"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "tlirone",
+      "reading": "throne"
+    },
+    {
+      "ocr": "Tliis",
+      "reading": "This"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliought",
+      "reading": "thought"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "hecome",
+      "reading": "become"
+    },
+    {
+      "ocr": "ahout",
+      "reading": "about"
+    },
+    {
+      "ocr": "wisli",
+      "reading": "wish"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlian",
+      "reading": "than"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "lieaven",
+      "reading": "heaven"
+    },
+    {
+      "ocr": "helieve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "liere",
+      "reading": "here"
+    },
+    {
+      "ocr": "neighhor",
+      "reading": "neighbor"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "niay",
+      "reading": "may"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "Wliat",
+      "reading": "What"
+    },
+    {
+      "ocr": "liat",
+      "reading": "hat"
+    },
+    {
+      "ocr": "Wliat",
+      "reading": "What"
+    },
+    {
+      "ocr": "Wliy",
+      "reading": "Why"
+    },
+    {
+      "ocr": "Catecliism",
+      "reading": "Catechism"
+    },
+    {
+      "ocr": "secoud",
+      "reading": "second"
+    },
+    {
+      "ocr": "Micliael",
+      "reading": "Michael"
+    },
+    {
+      "ocr": "Clie",
+      "reading": "Che"
+    },
+    {
+      "ocr": "Wliat",
+      "reading": "What"
+    },
+    {
+      "ocr": "sliould",
+      "reading": "should"
+    },
+    {
+      "ocr": "tlian",
+      "reading": "than"
+    },
+    {
+      "ocr": "lieaven",
+      "reading": "heaven"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Clirist",
+      "reading": "Christ"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "deatli",
+      "reading": "death"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Wliat",
+      "reading": "What"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "liabit",
+      "reading": "habit"
+    },
+    {
+      "ocr": "Churcli",
+      "reading": "Church"
+    },
+    {
+      "ocr": "Wliy",
+      "reading": "Why"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Wlien",
+      "reading": "When"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Wiiy",
+      "reading": "Wiry"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "riest",
+      "reading": "nest"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Wliy",
+      "reading": "Why"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "eountries",
+      "reading": "countries"
+    },
+    {
+      "ocr": "hlessed",
+      "reading": "blessed"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    }
+  ],
+  "text": "data/texts/ia-explanationofbal00kink-r2.txt",
+  "sha256": "674b1a8953abbffcfa6fdd86ee5af4e8606d9842f1a869abfb07780846e7e794",
+  "checked": "2026-12-23",
+  "handFixes": [
+    {
+      "leaf": 2,
+      "page": null,
+      "ocr": "of Christian Dortriue",
+      "reading": "of Christian Doctrine"
+    },
+    {
+      "leaf": 14,
+      "page": null,
+      "ocr": "The Conliteor, 28",
+      "reading": "The Confiteor, 28"
+    },
+    {
+      "leaf": 14,
+      "page": null,
+      "ocr": "Lesson Eighth — On Our J>ord's Passion, Death, Jfesurrection,",
+      "reading": "Lesson Eighth — On Our J>ord's Passion, Death, Resurrection,"
+    },
+    {
+      "leaf": 14,
+      "page": null,
+      "ocr": "Lesson Fourteenth — On i'aptism, 158",
+      "reading": "Lesson Fourteenth — On Baptism, 158"
+    },
+    {
+      "leaf": 81,
+      "page": null,
+      "ocr": "— the first source of the rivei' — there would have been no",
+      "reading": "— the first source of the river, — there would have been no"
+    },
+    {
+      "leaf": 96,
+      "page": null,
+      "ocr": "Xobody knew — not even the Roman Emperor himself — that",
+      "reading": "Nobody knew — not even the Roman Emperor himself — that"
+    },
+    {
+      "leaf": 108,
+      "page": null,
+      "ocr": "before Hi>s death ; but when He rose it had nev/ qualities — it",
+      "reading": "before Hi>s death ; but when He rose it had new qualities — it"
+    },
+    {
+      "leaf": 134,
+      "page": null,
+      "ocr": "holy maityrs. On tlieii- tombs — generally of stone — ^lass",
+      "reading": "holy martyrs. On their tombs — generally of stone — ^lass"
+    },
+    {
+      "leaf": 137,
+      "page": null,
+      "ocr": "of Eome are his lawful successors — the true popes — the true",
+      "reading": "of Rome are his lawful successors — the true popes — the true"
+    },
+    {
+      "leaf": 160,
+      "page": null,
+      "ocr": "* * Of the dead. ' ' Xot of a dead person ; for when a person",
+      "reading": "* * Of the dead. ' ' Not of a dead person ; for when a person"
+    },
+    {
+      "leaf": 164,
+      "page": null,
+      "ocr": "*i5oQ. What is the character which these sacra-",
+      "reading": "*150 Q. What is the character which these sacra-"
+    },
+    {
+      "leaf": 214,
+      "page": null,
+      "ocr": "^^atory. iSt. Augustine, who had been a great sinner, often",
+      "reading": "gatory. iSt. Augustine, who had been a great sinner, often"
+    },
+    {
+      "leaf": 226,
+      "page": null,
+      "ocr": "version of sonic I'lalion, and so on : — wliatever lie is praying for",
+      "reading": "version of sonic nation, and so on : — wliatever lie is praying for"
+    },
+    {
+      "leaf": 233,
+      "page": null,
+      "ocr": "a long, narrow, white linen clotli called a ])uriticator. Over",
+      "reading": "a long, narrow, white linen clotli called a purificator. Over"
+    },
+    {
+      "leaf": 234,
+      "page": null,
+      "ocr": "of innocence; the cincture of charity; the manip'e of pen-",
+      "reading": "of innocence; the cincture of charity; the maniple of pen-"
+    },
+    {
+      "leaf": 242,
+      "page": null,
+      "ocr": "tant of all joui-noys — I'rom this world to the next — should be",
+      "reading": "tant of all joui-noys — from this world to the next — should be"
+    },
+    {
+      "leaf": 243,
+      "page": null,
+      "ocr": "find people — for example, Abel, Xoe, etc. — offering up sacri-",
+      "reading": "find people — for example, Abel, Noe, etc. — offering up sacri-"
+    },
+    {
+      "leaf": 277,
+      "page": null,
+      "ocr": "laws. Weshould learn from this never to give scandal ; and even",
+      "reading": "laws. We should learn from this never to give scandal ; and even"
+    },
+    {
+      "leaf": 292,
+      "page": null,
+      "ocr": "*3iiQ. Which are the Commandments that contain",
+      "reading": "*311 Q. Which are the Commandments that contain"
+    },
+    {
+      "leaf": 293,
+      "page": null,
+      "ocr": "*3i2Q. Why do these two Commandments of the",
+      "reading": "*312 Q. Why do these two Commandments of the"
+    },
+    {
+      "leaf": 296,
+      "page": null,
+      "ocr": "\"Creature\" — tliat is, anvtliing created; anything but God",
+      "reading": "\"Creature\" — tliat is, anything created; anything but God"
+    },
+    {
+      "leaf": 328,
+      "page": null,
+      "ocr": "ful superiors. J^^^^ f^y ^ AX dt^ -k^iSX^",
+      "reading": "ful superiors. J^^^^ f^y ^ AX -k^iSX^"
+    },
+    {
+      "leaf": 339,
+      "page": null,
+      "ocr": "is gni'lty. ** Backbiting \" — that is, talking evil of persons",
+      "reading": "is guilty. ** Backbiting \" — that is, talking evil of persons"
+    },
+    {
+      "leaf": 348,
+      "page": null,
+      "ocr": "— that is, seyen weeks hefore Easter — to Trinity Sunday,",
+      "reading": "— that is, seven weeks hefore Easter — to Trinity Sunday,"
+    },
+    {
+      "leaf": 357,
+      "page": null,
+      "ocr": "*4iiQ. Why does Christ judge men immediately",
+      "reading": "*411 Q. Why does Christ judge men immediately"
+    },
+    {
+      "leaf": 360,
+      "page": null,
+      "ocr": "'^4i6Q. If every one is judged immediately after",
+      "reading": "*416 Q. If every one is judged immediately after"
+    },
+    {
+      "leaf": 362,
+      "page": null,
+      "ocr": "\"Godfaceto face\" — that is, as He is. We shall not see Him",
+      "reading": "“God face to face\" — that is, as He is. We shall not see Him"
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 130696,
+    "unknown": 40,
+    "readRate": 0.9997,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 12162,
+      "tesseract": 1505
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 103
+      },
+      "completeness": {
+        "ocr2Words": 130006,
+        "shortLeaves": [],
+        "leavesLostText": [
+          320
+        ],
+        "outputWords": 130696,
+        "ratio": 1.0053,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 130696,
+        "unread": 40,
+        "readRate": 0.9997
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 130696,
+        "unread": 40,
+        "readByList": 0,
+        "readRate": 0.9997
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      2,
+      386
+    ],
+    "omitted": [
+      {
+        "what": "the general index",
+        "leaves": [
+          388,
+          400
+        ],
+        "pages": "381-393"
+      }
+    ],
+    "handFixes": 27,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-21"
+  },
+  "omitted": [
+    {
+      "what": "the general index",
+      "leaves": [
+        388,
+        400
+      ],
+      "pages": "381-393"
+    }
+  ],
+  "bytes": 714434,
+  "correctedFrom": {
+    "edition": "ia-explanationofbal00kink",
+    "text": "data/texts/ia-explanationofbal00kink.txt",
+    "sha256": "6e84f501045bcad0e82bddc7b17a4d1176162b8ea7391694ec391ae1aad5cc82",
+    "note": "The earlier edition, kept unchanged as the retired edition."
+  },
+  "pageCorrections": {
+    "count": 1,
+    "date": "2026-12-23",
+    "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-23/ia-explanationofbal00kink.json."
+  }
+}

@@ -1,0 +1,466 @@
+{
+  "id": "ia-friendshipofchri00bens-nb-r2",
+  "kind": "ocr-transcription",
+  "title": "The Friendship of Christ",
+  "author": "Robert Hugh Benson",
+  "rights": "Public domain in the USA. First published 1912; the scanned printing is of 1914.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "friendshipofchri00bens",
+      "url": "https://archive.org/details/friendshipofchri00bens",
+      "year": 1914,
+      "publisher": "New York [etc.] Longmans, Green, and co.",
+      "ocr": "friendshipofchri00bens_djvu.xml",
+      "ocrSha256": "ac600fd06ef17ec77e5f9826ea31a701bf2d72537bad9864cd1e109cc11c88de",
+      "leaves": [
+        0,
+        195
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.3.4",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4573,
+          "tesseract": 155
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (155 of 4728 lines).",
+  "words": 41596,
+  "unknownWords": 41,
+  "readRate": 0.999,
+  "flaggedBlocks": 29,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "llETtASfY"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "l'd47"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "outstretches"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "verifiable"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "irrefutably"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "accessibihty"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "Whc"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "accessibility"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "QqI"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "accessibility"
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "^Lvike"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "Hght"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "semane,"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "melancholiac"
+      ]
+    },
+    {
+      "block": 411,
+      "words": [
+        "Redemp-"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "sdii;"
+      ]
+    },
+    {
+      "block": 428,
+      "words": [
+        "supranational"
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "encaging"
+      ]
+    },
+    {
+      "block": 470,
+      "words": [
+        "pastorate"
+      ]
+    },
+    {
+      "block": 477,
+      "words": [
+        "enwound"
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "Fouard,"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "Fouard."
+      ]
+    },
+    {
+      "block": 493,
+      "words": [
+        "Expressage"
+      ]
+    },
+    {
+      "block": 496,
+      "words": [
+        "Thurston,"
+      ]
+    },
+    {
+      "block": 516,
+      "words": [
+        "Salford."
+      ]
+    },
+    {
+      "block": 523,
+      "words": [
+        "Leddy",
+        "Grippy"
+      ]
+    },
+    {
+      "block": 525,
+      "words": [
+        "Ayscough"
+      ]
+    },
+    {
+      "block": 530,
+      "words": [
+        "Sebastopolis."
+      ]
+    },
+    {
+      "block": 542,
+      "words": [
+        "Nano",
+        "Nagle—",
+        "Brontg",
+        "Aikenhead,",
+        "McAuley,",
+        "Ingelow",
+        "Drane",
+        "Guerin"
+      ],
+      "n": 12
+    }
+  ],
+  "corrections": 39,
+  "correctionList": [
+    {
+      "ocr": "tranquilhty",
+      "reading": "tranquillity"
+    },
+    {
+      "ocr": "imconscious",
+      "reading": "unconscious"
+    },
+    {
+      "ocr": "imion",
+      "reading": "union"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "behef",
+      "reading": "belief"
+    },
+    {
+      "ocr": "larnp",
+      "reading": "lamp"
+    },
+    {
+      "ocr": "hved",
+      "reading": "lived"
+    },
+    {
+      "ocr": "imchangeably",
+      "reading": "unchangeably"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "Personahty",
+      "reading": "Personality"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "fhey",
+      "reading": "they"
+    },
+    {
+      "ocr": "possibihties",
+      "reading": "possibilities"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "reahze",
+      "reading": "realize"
+    },
+    {
+      "ocr": "beheves",
+      "reading": "believes"
+    },
+    {
+      "ocr": "rehef",
+      "reading": "relief"
+    },
+    {
+      "ocr": "starthngly",
+      "reading": "startlingly"
+    },
+    {
+      "ocr": "Cathohcs",
+      "reading": "Catholics"
+    },
+    {
+      "ocr": "tramphng",
+      "reading": "trampling"
+    },
+    {
+      "ocr": "bhss",
+      "reading": "bliss"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "verif",
+      "reading": "verit"
+    },
+    {
+      "ocr": "charit",
+      "reading": "chant"
+    },
+    {
+      "ocr": "imite",
+      "reading": "unite"
+    },
+    {
+      "ocr": "dehberate",
+      "reading": "deliberate"
+    },
+    {
+      "ocr": "ghmpses",
+      "reading": "glimpses"
+    },
+    {
+      "ocr": "reahty",
+      "reading": "reality"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "imconscious",
+      "reading": "unconscious"
+    },
+    {
+      "ocr": "hstened",
+      "reading": "listened"
+    },
+    {
+      "ocr": "formeriy",
+      "reading": "formerly"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "Eugenie",
+      "reading": "Eugenic"
+    }
+  ],
+  "text": "data/texts/ia-friendshipofchri00bens-nb-r2.txt",
+  "sha256": "1d207c675a815c2f302b1253cc554c7a5a51fec9c54d6451f41fedc7182ae234",
+  "checked": "2026-12-24",
+  "readGate": {
+    "gate": 0.995,
+    "words": 41596,
+    "unknown": 41,
+    "readRate": 0.999,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4573,
+      "tesseract": 155
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 16
+      },
+      "completeness": {
+        "ocr2Words": 41623,
+        "shortLeaves": [],
+        "leavesLostText": [
+          77,
+          147
+        ],
+        "outputWords": 41596,
+        "ratio": 0.9994,
+        "leavesMissingRuns": [
+          9
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 41596,
+        "unread": 41,
+        "readRate": 0.999
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 41595,
+        "unread": 40,
+        "readByList": 0,
+        "readRate": 0.999
+      },
+      "fr": {
+        "name": "French",
+        "words": 1,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.0
+      }
+    },
+    "languageLists": [
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "la-vulgate.txt"
+    ],
+    "leavesScored": [
+      0,
+      195
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-19"
+  },
+  "bytes": 234169,
+  "correctedFrom": {
+    "edition": "ia-friendshipofchri00bens-nb",
+    "text": "data/texts/ia-friendshipofchri00bens-nb.txt",
+    "sha256": "307ce089f8be0a4077b147e4192f1e8f4d23dd827f7ff455aa7463a734aa2c8f",
+    "note": "The earlier edition, kept unchanged as the retired edition."
+  },
+  "pageCorrections": {
+    "count": 18,
+    "date": "2026-12-24",
+    "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-24/ia-friendshipofchri00bens-nb.json."
+  }
+}

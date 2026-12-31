@@ -1,0 +1,43 @@
+{
+  "id": "pg-19535-r2",
+  "kind": "public-domain-text",
+  "title": "George Bernard Shaw",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1909",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/georgebernardsh00ches",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-19535-r2",
+  "derivedFrom": {
+    "edition": "pg-19535",
+    "text": "data/texts/pg-19535.txt",
+    "sha256": "5d3ac4eaa2b22d3707b92a1d0363b7d13763afbfac320a2b31a7d8a1fa0e8aee",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "5d3ac4eaa2b22d3707b92a1d0363b7d13763afbfac320a2b31a7d8a1fa0e8aee",
+  "iaWitness": {
+    "identifier": "georgebernardsh00ches",
+    "url": "https://archive.org/details/georgebernardsh00ches",
+    "year": 1909,
+    "publisher": "New York: John Lane Company, 1909",
+    "ocrSha256": "971acb7bb0edfdf4d696da027179a8b4cdde75236e82341efde661cdbac64cad",
+    "titlePageLeaf": 7,
+    "printingNote": "New York: John Lane Company, 1909. Title page MCMIX; verso: copyright 1909 by John Lane Company."
+  },
+  "collation": {
+    "agreement": 0.9846,
+    "agreementHyphensJoined": null,
+    "sourceWords": 52851,
+    "wordCoverage": null,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-19535.json"
+  },
+  "sourceNotice": "GEORGE BERNARD SHAW\n\n\n_By_\n\nGILBERT K. CHESTERTON\n\n\nNEW YORK\n\nJOHN LANE COMPANY\n\nMCMIX\n\nCOPYRIGHT, 1909, BY\nJOHN LANE COMPANY\n\n\nTHE PLIMPTON PRESS, NORWOOD, MASS.\n\n       *       *       *       *       *\n\nBY THE SAME AUTHOR\n\n\nHERETICS.\n\nORTHODOXY.\n\nTHE NAPOLEON OF NOTTING HILL: A Romance.\nIllustrated by W. GRAHAM ROBERTSON.\n\nALL THINGS CONSIDERED.\n\nTHE BALL AND THE CROSS.\n\n       *       *       *       *       *\n\n_Introduction to the First Edition_\n\n\nMost people either say that they agree with Bernard Shaw or that they do\nnot understand him. I am the only person who understands him, and I do\nnot agree with him.\n\n                                                          G. K. C.\n\n\n\n\n_The Problem of a Preface_\n\n\nA peculiar difficulty arrests the writer of this rough study at the very\nstart. Many people know Mr. Bernard Shaw chiefly as a man who would\nwrite a very long preface even to a very short play. And there is truth\nin the idea; he is indeed a very prefatory sort of person. He always\ngives the explanation before the incident; but so, for the matter of\nthat, does the Gospel of St. John. For Bernard Shaw, as for the mystics,\nChristian and heathen (and Shaw is best described as a heathen mystic),\nthe philosophy of facts is anterior to the facts themselves. In due time\nwe come to the fact, the incarnation; but in the beginning was the Word.\n\nThis produces upon many minds an impression of needless preparation and\na kind of bustling prolixity. But the truth is that the very ra",
+  "removedFromBody": [
+    "Produced by Sigal Alon, Martin Pettit and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries)",
+    "End of Project Gutenberg's George Bernard Shaw, by Gilbert K. Chesterton"
+  ],
+  "sha256": "b1be3c3206486a2d04b09ff199344056e84dccc3115438594ae4c3f417112411",
+  "bytes": 298335,
+  "checked": "2026-12-22"
+}

@@ -36,10 +36,10 @@ class BibliothecaSync(unittest.TestCase):
         nworks = len(self.doc['works'])
         apply(ROOT, self.stage, self.doc)
         after = {e['id']: e for w in self.doc['works'] for e in w['editions']}
-        self.assertEqual(len(self.doc['works']), nworks + 98)
-        self.assertEqual(len(after), len(before) + 193)
+        self.assertEqual(len(self.doc['works']), nworks + 130)
+        self.assertEqual(len(after), len(before) + 302)
         self.assertEqual({k: after[k] for k in before}, before)
-        self.assertEqual(sum(e['language'] == 'Latin' for k,e in after.items() if k not in before),73)
+        self.assertEqual(sum(e['language'] == 'Latin' for k,e in after.items() if k not in before),74)
         self.assertEqual(len(self.manifest['heldSameId']),7)
         self.assertEqual(len(self.manifest['reviewedDeferred']),46)
         evidence_revisions = {i['evidence']['revision'] for r in self.manifest['works'] for i in r['editions']}
@@ -64,6 +64,20 @@ class BibliothecaSync(unittest.TestCase):
         self.assertIn('bc:edition/ia-30081003676057-c1',after)
         self.assertIn('bc:edition/ia-scaleorladderofp00hilt',after)
         self.assertIn('bc:edition/ia-theworksofcardinalnewmanmeditations-nb2',after)
+        self.assertIn('bc:edition/ia-manualofcatholic02scheiala',after)
+        self.assertIn('bc:edition/ia-summacontragenti01thomuoft',after)
+        self.assertIn('bc:edition/ia-visitstothemosth00liguuoft',after)
+        self.assertEqual(self.manifest['pendingReview']['base'], self.manifest['revision'])
+        pending = self.manifest['pendingReview']
+        self.assertEqual(pending['unreviewedAdditions'], [])
+        self.assertEqual(len(pending['heldAdditions']), 48)
+        self.assertEqual(len(set(pending['addedInBatch'])), 109)
+        self.assertEqual(pending['addedEditions'], len(pending['heldAdditions']) + len(pending['addedInBatch']))
+        for eid in pending['addedInBatch']:
+            self.assertNotIn('bc:edition/' + eid, before)
+            self.assertIn('bc:edition/' + eid, after)
+        for eid in pending['heldAdditions']:
+            self.assertNotIn('bc:edition/' + eid, after)
         status=json.loads((self.stage/'data/status.json').read_bytes())
         self.assertEqual(status['metrics']['hostedEditions'],sum(x['rights']['hosting']=='hosted' for x in after.values()))
         self.assertEqual(status['metrics']['works'],len(self.doc['works']))

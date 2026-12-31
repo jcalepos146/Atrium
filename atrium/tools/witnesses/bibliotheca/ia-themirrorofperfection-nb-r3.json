@@ -1,0 +1,417 @@
+{
+  "id": "ia-themirrorofperfection-nb-r3",
+  "kind": "ocr-transcription",
+  "title": "The Mirror of Perfection",
+  "author": "Brother Leo of Assisi (ascribed), translated by Constance, Countess De la Warr",
+  "rights": "Public domain in the USA. First published 1902; the scanned printing is of 1902.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "TheMirrorOfPerfection",
+      "url": "https://archive.org/details/TheMirrorOfPerfection",
+      "year": 1902,
+      "publisher": "London, Burns & Oates; New York, Cincinnati Benziger",
+      "ocr": "TheMirrorOfPerfection_djvu.xml",
+      "ocrSha256": "6963bc8aa70cea51407b3539b460cdacc50a565a22e7f5e86709c7728b4fe278",
+      "leaves": [
+        0,
+        214
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.3.4",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5939,
+          "tesseract": 15
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (15 of 5954 lines).",
+  "words": 45037,
+  "unknownWords": 59,
+  "readRate": 0.9987,
+  "flaggedBlocks": 45,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "digitized",
+        "ongoing"
+      ]
+    },
+    {
+      "block": 1,
+      "words": [
+        "Digitized",
+        "Digitized"
+      ]
+    },
+    {
+      "block": 4,
+      "words": [
+        "Digitized",
+        "Digitized",
+        "Digitized"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 8,
+      "words": [
+        "Digitized",
+        "Digitized"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "friaries"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "needier"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "Machilone"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "Roccabrizia,",
+        "barebacked"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "loaches,"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "Bovara,"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "bowlful",
+        "Digitized"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "Colombano"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "pencase"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "Pirato.\""
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 427,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 437,
+      "words": [
+        "seedling"
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "Colombano,",
+        "pasties",
+        "crawfish,"
+      ]
+    },
+    {
+      "block": 449,
+      "words": [
+        "crawfish,"
+      ]
+    },
+    {
+      "block": 451,
+      "words": [
+        "mostaccioli"
+      ]
+    },
+    {
+      "block": 453,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 463,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 466,
+      "words": [
+        "Colombano,",
+        "cautery"
+      ]
+    },
+    {
+      "block": 467,
+      "words": [
+        "cautery,"
+      ]
+    },
+    {
+      "block": 468,
+      "words": [
+        "cautery"
+      ]
+    },
+    {
+      "block": 469,
+      "words": [
+        "cautery,"
+      ]
+    },
+    {
+      "block": 508,
+      "words": [
+        "Diaitizs",
+        "iooole"
+      ]
+    },
+    {
+      "block": 529,
+      "words": [
+        "Digitized",
+        "Digitized",
+        "Digitized",
+        "Digitized"
+      ]
+    },
+    {
+      "block": 531,
+      "words": [
+        "Digitized"
+      ]
+    }
+  ],
+  "corrections": 3,
+  "correctionList": [
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "gaip",
+      "reading": "gap"
+    },
+    {
+      "ocr": "iove",
+      "reading": "love"
+    }
+  ],
+  "text": "data/texts/ia-themirrorofperfection-nb-r3.txt",
+  "sha256": "5525c5724242651160c854d3c5cdfced7dc10e98b2353b0e20d151c9be0906e6",
+  "checked": "2026-12-24",
+  "readGate": {
+    "gate": 0.995,
+    "words": 45037,
+    "unknown": 59,
+    "readRate": 0.9987,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5939,
+      "tesseract": 15
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 144
+      },
+      "completeness": {
+        "ocr2Words": 45874,
+        "shortLeaves": [
+          9
+        ],
+        "leavesLostText": [
+          9
+        ],
+        "outputWords": 45037,
+        "ratio": 0.9818,
+        "leavesMissingRuns": [
+          9
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 45037,
+        "unread": 59,
+        "readRate": 0.9987
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 45037,
+        "unread": 59,
+        "readByList": 0,
+        "readRate": 0.9987
+      }
+    },
+    "languageLists": [
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "la-vulgate.txt"
+    ],
+    "leavesScored": [
+      0,
+      214
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-19"
+  },
+  "bytes": 246224,
+  "correctedFrom": {
+    "edition": "ia-themirrorofperfection-nb-r2",
+    "text": "data/texts/ia-themirrorofperfection-nb-r2.txt",
+    "sha256": "e8a2b54525b7d5c46ede325904c919454bb0d3321f474a93f51945f7c7b1818e",
+    "note": "The earlier edition, kept unchanged as the retired edition."
+  },
+  "pageCorrections": {
+    "count": 28,
+    "date": "2026-12-24",
+    "method": "Google scan stamps (\"Digitized by Google\" and the cover blurb) and stray ornament marks removed; no wording changed. Ledger: docs/research/page-corrections-2026-12-24/ia-themirrorofperfection-nb-r2.json."
+  }
+}

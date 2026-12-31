@@ -1,0 +1,2021 @@
+{
+  "id": "ia-discoursesaddres00newm-nb-r3",
+  "kind": "ocr-transcription",
+  "title": "Discourses Addressed to Mixed Congregations",
+  "author": "John Henry Newman",
+  "rights": "Public domain in the USA. First published 1849; the scanned printing is of 1849.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "discoursesaddres00newm",
+      "url": "https://archive.org/details/discoursesaddres00newm",
+      "year": 1849,
+      "publisher": "London : Longman, Brown, Green, and Longmans",
+      "ocr": "discoursesaddres00newm_djvu.xml",
+      "ocrSha256": "325afd6b2b741d0f507e453610d47c89c46712e7fcb2bdd4cbda7b08cd8277c2",
+      "leaves": [
+        0,
+        453
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.3.4",
+        "langs": "eng",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 14090,
+          "tesseract": 206
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.3.4, eng) was run on the scan's page images and its reading taken for a line only where it read more words (206 of 14296 lines).",
+  "words": 127471,
+  "unknownWords": 443,
+  "readRate": 0.9965,
+  "flaggedBlocks": 266,
+  "flagged": [
+    {
+      "block": 22,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "fcp."
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "illuminatione"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "saintlike;"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "Signasti,",
+        "sacculo,",
+        "delicta"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "Diotrephes."
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "originis"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "endue"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "groundstead"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "edgeless"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "extravagancies"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "gossipping,"
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "workdays"
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "extortionate"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "triest"
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "scantier"
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "Marcelline,"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "numeroque",
+        "carentis",
+        "cohibent,",
+        "Archyta,",
+        "exigui",
+        "littus",
+        "Matinum",
+        "prodest"
+      ],
+      "n": 15
+    },
+    {
+      "block": 263,
+      "words": [
+        "pinning"
+      ]
+    },
+    {
+      "block": 279,
+      "words": [
+        "Popule"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "Ccesarem",
+        "vehis",
+        "fortunam",
+        "Ccpsaris,"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "secularization"
+      ]
+    },
+    {
+      "block": 310,
+      "words": [
+        "singlerninded",
+        "wellspring"
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "Sijustificare",
+        "condemnabit"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "objec-"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "scornest"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "cumber",
+        "chilliness,"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "Bozra?"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "Dicendum",
+        "satisfactionem",
+        "rigorosa",
+        "condignitatem",
+        "rigorosam",
+        "solutionis,",
+        "indiguisse",
+        "peccavit,"
+      ],
+      "n": 27
+    },
+    {
+      "block": 362,
+      "words": [
+        "solvendo",
+        "contractu",
+        "satisfiat",
+        "solutionem",
+        "pretii.",
+        "injuria",
+        "utcunque,",
+        "exhibenda"
+      ],
+      "n": 13
+    },
+    {
+      "block": 366,
+      "words": [
+        "advenientis",
+        "vehementis."
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "oblatus"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "sou"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "smitest"
+      ]
+    },
+    {
+      "block": 412,
+      "words": [
+        "innovate"
+      ]
+    },
+    {
+      "block": 415,
+      "words": [
+        "terebinth,"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "hoste"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "incomprehensibly"
+      ]
+    },
+    {
+      "block": 437,
+      "words": [
+        "Saron?"
+      ]
+    },
+    {
+      "block": 446,
+      "words": [
+        "Bayldon",
+        "Crocker's",
+        "Bloomficld'8",
+        "Thucydide*",
+        "Compan."
+      ]
+    },
+    {
+      "block": 447,
+      "words": [
+        "Coad's",
+        "Cooley'*",
+        "Thomsou",
+        "Pycrofl's",
+        "Kiddle's",
+        "Cony",
+        "Howson'i",
+        "RomanEmpire"
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "Dunlop'sHiBtory",
+        "Brande's"
+      ]
+    },
+    {
+      "block": 451,
+      "words": [
+        "Priie)..."
+      ]
+    },
+    {
+      "block": 452,
+      "words": [
+        "Cresy's",
+        "D'Aginconrfs",
+        "Gallerv"
+      ]
+    },
+    {
+      "block": 453,
+      "words": [
+        "EastUke",
+        "rattan's",
+        "Gwflf*",
+        "Kncyclop.",
+        "Havlon"
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "Henslow's",
+        "Grimblot's",
+        "Haydon",
+        "Pictt.",
+        "Humphrevs'",
+        "Keightley's",
+        "Moseley's",
+        "Kemble's"
+      ],
+      "n": 13
+    },
+    {
+      "block": 455,
+      "words": [
+        "Rivera's",
+        "Schleiden's",
+        "PaMages",
+        "Ranke'*",
+        "Eminrnt"
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
+        "Poetene*)",
+        "Gleig's"
+      ]
+    },
+    {
+      "block": 457,
+      "words": [
+        "Nicola*'*"
+      ]
+    },
+    {
+      "block": 458,
+      "words": [
+        "Sinnett's",
+        "Byway*"
+      ]
+    },
+    {
+      "block": 459,
+      "words": [
+        "Soames'",
+        "Mackr"
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "RoKoe**"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "LifeofWe*ley",
+        "Banfteld",
+        "Statistic*",
+        "Lonmer's",
+        "M'Culloch'sCommerce"
+      ]
+    },
+    {
+      "block": 462,
+      "words": [
+        "E*say*.",
+        "Hutory"
+      ]
+    },
+    {
+      "block": 463,
+      "words": [
+        "LoyoU"
+      ]
+    },
+    {
+      "block": 464,
+      "words": [
+        "Walford'*"
+      ]
+    },
+    {
+      "block": 465,
+      "words": [
+        "Waterton's",
+        "Eauy*"
+      ]
+    },
+    {
+      "block": 467,
+      "words": [
+        "Stnelecki's"
+      ]
+    },
+    {
+      "block": 468,
+      "words": [
+        "Lanetnn",
+        "Erman's",
+        "Msiterman",
+        "Readv",
+        "Donovan's",
+        "PycrofVs"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "Branston,",
+        "Alken,",
+        "Landseer,"
+      ]
+    },
+    {
+      "block": 481,
+      "words": [
+        "Exode"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 493,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 495,
+      "words": [
+        "Suane",
+        "fcp."
+      ]
+    },
+    {
+      "block": 498,
+      "words": [
+        "Suchet",
+        "Membre",
+        "Correspondant"
+      ]
+    },
+    {
+      "block": 502,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 504,
+      "words": [
+        "Midwifery",
+        "Fcp."
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "Trigonometrical",
+        "Dialling;",
+        "Lodes,"
+      ]
+    },
+    {
+      "block": 508,
+      "words": [
+        "Eratosthenes,",
+        "Egypticaa"
+      ]
+    },
+    {
+      "block": 512,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 524,
+      "words": [
+        "Excise"
+      ]
+    },
+    {
+      "block": 525,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 535,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 537,
+      "words": [
+        "ByJoHNCoAD.",
+        "fcp."
+      ]
+    },
+    {
+      "block": 538,
+      "words": [
+        "Coad,",
+        "Godfearing",
+        "Phippard,"
+      ]
+    },
+    {
+      "block": 539,
+      "words": [
+        "Phippard,"
+      ]
+    },
+    {
+      "block": 545,
+      "words": [
+        "Bartlett;"
+      ]
+    },
+    {
+      "block": 548,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 550,
+      "words": [
+        "Lowry,",
+        "fcp."
+      ]
+    },
+    {
+      "block": 560,
+      "words": [
+        "Gilks."
+      ]
+    },
+    {
+      "block": 562,
+      "words": [
+        "Kingsmill"
+      ]
+    },
+    {
+      "block": 572,
+      "words": [
+        "Hayday,",
+        "jfc'2."
+      ]
+    },
+    {
+      "block": 582,
+      "words": [
+        "fcp."
+      ]
+    },
+    {
+      "block": 586,
+      "words": [
+        "Ingatestone."
+      ]
+    },
+    {
+      "block": 589,
+      "words": [
+        "Patinse,"
+      ]
+    },
+    {
+      "block": 592,
+      "words": [
+        "Oology.\""
+      ]
+    },
+    {
+      "block": 595,
+      "words": [
+        "Hanfstaengl:"
+      ]
+    },
+    {
+      "block": 607,
+      "words": [
+        "Coldfteld"
+      ]
+    },
+    {
+      "block": 609,
+      "words": [
+        "Physiologica:\"",
+        "Blumenbach,",
+        "Cantab."
+      ]
+    },
+    {
+      "block": 615,
+      "words": [
+        "EorvOs,"
+      ]
+    },
+    {
+      "block": 617,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 619,
+      "words": [
+        "Obi,"
+      ]
+    },
+    {
+      "block": 625,
+      "words": [
+        "jt"
+      ]
+    },
+    {
+      "block": 627,
+      "words": [
+        "Copperplates,"
+      ]
+    },
+    {
+      "block": 629,
+      "words": [
+        "Fuchsia,"
+      ]
+    },
+    {
+      "block": 631,
+      "words": [
+        "Hadrarnaut."
+      ]
+    },
+    {
+      "block": 637,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 641,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 645,
+      "words": [
+        "1'lnstitut"
+      ]
+    },
+    {
+      "block": 649,
+      "words": [
+        "Lothbury."
+      ]
+    },
+    {
+      "block": 651,
+      "words": [
+        "Hayday,"
+      ]
+    },
+    {
+      "block": 653,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 655,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 657,
+      "words": [
+        "Laggan."
+      ]
+    },
+    {
+      "block": 664,
+      "words": [
+        "Actuaries"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "Florent.",
+        "Corresp."
+      ]
+    },
+    {
+      "block": 669,
+      "words": [
+        "Ryswick"
+      ]
+    },
+    {
+      "block": 673,
+      "words": [
+        "Colombier"
+      ]
+    },
+    {
+      "block": 676,
+      "words": [
+        "Creswick,",
+        "Landseer,"
+      ]
+    },
+    {
+      "block": 683,
+      "words": [
+        "Adlard",
+        "Branston,",
+        "Varley,"
+      ]
+    },
+    {
+      "block": 685,
+      "words": [
+        "Albemarle"
+      ]
+    },
+    {
+      "block": 697,
+      "words": [
+        "Ayorydj.",
+        "Fcp."
+      ]
+    },
+    {
+      "block": 707,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 709,
+      "words": [
+        "Botanic"
+      ]
+    },
+    {
+      "block": 711,
+      "words": [
+        "Ptuenogamous",
+        "Umbelliferous"
+      ]
+    },
+    {
+      "block": 712,
+      "words": [
+        "Cryptogamia"
+      ]
+    },
+    {
+      "block": 718,
+      "words": [
+        "Absolon,"
+      ]
+    },
+    {
+      "block": 720,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 735,
+      "words": [
+        "Fep."
+      ]
+    },
+    {
+      "block": 738,
+      "words": [
+        "Intestacy;",
+        "Fcp."
+      ]
+    },
+    {
+      "block": 749,
+      "words": [
+        "Molecular"
+      ]
+    },
+    {
+      "block": 751,
+      "words": [
+        "fcp."
+      ]
+    },
+    {
+      "block": 758,
+      "words": [
+        "\"Selah,\""
+      ]
+    },
+    {
+      "block": 765,
+      "words": [
+        "Almanack,\""
+      ]
+    },
+    {
+      "block": 767,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 773,
+      "words": [
+        "Wehnert."
+      ]
+    },
+    {
+      "block": 775,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 777,
+      "words": [
+        "Metamorphoses,",
+        "llybernation,",
+        "Barham;"
+      ]
+    },
+    {
+      "block": 809,
+      "words": [
+        "Henslow's"
+      ]
+    },
+    {
+      "block": 810,
+      "words": [
+        "Herschel's"
+      ]
+    },
+    {
+      "block": 815,
+      "words": [
+        "ves"
+      ]
+    },
+    {
+      "block": 833,
+      "words": [
+        "tise"
+      ]
+    },
+    {
+      "block": 840,
+      "words": [
+        "Swainson's"
+      ]
+    },
+    {
+      "block": 844,
+      "words": [
+        "Taxidermy"
+      ]
+    },
+    {
+      "block": 848,
+      "words": [
+        "•_Hs."
+      ]
+    },
+    {
+      "block": 866,
+      "words": [
+        "Waterton's",
+        "Fcp."
+      ]
+    },
+    {
+      "block": 869,
+      "words": [
+        "fcp."
+      ]
+    },
+    {
+      "block": 873,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 882,
+      "words": [
+        "Florilegium",
+        "lusibus",
+        "poeticis",
+        "diversorum",
+        "Oxoniensium",
+        "decerptum.",
+        "Curante",
+        "Edis"
+      ],
+      "n": 9
+    },
+    {
+      "block": 884,
+      "words": [
+        "Fep."
+      ]
+    },
+    {
+      "block": 889,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 891,
+      "words": [
+        "Isometrical"
+      ]
+    },
+    {
+      "block": 895,
+      "words": [
+        "\"Arboretum",
+        "Fruticetum",
+        "Britannicum\"",
+        "Nurserymen,"
+      ]
+    },
+    {
+      "block": 899,
+      "words": [
+        "Sowerby."
+      ]
+    },
+    {
+      "block": 901,
+      "words": [
+        "Farmeries,"
+      ]
+    },
+    {
+      "block": 905,
+      "words": [
+        "Ligneous"
+      ]
+    },
+    {
+      "block": 909,
+      "words": [
+        "Shiels,"
+      ]
+    },
+    {
+      "block": 922,
+      "words": [
+        "Ivry\""
+      ]
+    },
+    {
+      "block": 924,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 930,
+      "words": [
+        "Cyclopedia.",
+        "Fcp."
+      ]
+    },
+    {
+      "block": 936,
+      "words": [
+        "Labuan,"
+      ]
+    },
+    {
+      "block": 953,
+      "words": [
+        "fcp.",
+        "Svo."
+      ]
+    },
+    {
+      "block": 955,
+      "words": [
+        "Fep."
+      ]
+    },
+    {
+      "block": 957,
+      "words": [
+        "Fep."
+      ]
+    },
+    {
+      "block": 959,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 961,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 963,
+      "words": [
+        "Sq."
+      ]
+    },
+    {
+      "block": 965,
+      "words": [
+        "Samarang"
+      ]
+    },
+    {
+      "block": 967,
+      "words": [
+        "fcp."
+      ]
+    },
+    {
+      "block": 969,
+      "words": [
+        "fcp."
+      ]
+    },
+    {
+      "block": 971,
+      "words": [
+        "fcp."
+      ]
+    },
+    {
+      "block": 973,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 975,
+      "words": [
+        "Pereira,",
+        "Chirurgical"
+      ]
+    },
+    {
+      "block": 977,
+      "words": [
+        "Fcp.",
+        "roan,"
+      ]
+    },
+    {
+      "block": 979,
+      "words": [
+        "Fcp.",
+        "roan,"
+      ]
+    },
+    {
+      "block": 981,
+      "words": [
+        "Taxidermy,",
+        "Glossarial",
+        "Fcp.",
+        "roan."
+      ]
+    },
+    {
+      "block": 983,
+      "words": [
+        "Fcp.",
+        "roaii,"
+      ]
+    },
+    {
+      "block": 985,
+      "words": [
+        "Fcp.",
+        "roan,"
+      ]
+    },
+    {
+      "block": 987,
+      "words": [
+        "fcp."
+      ]
+    },
+    {
+      "block": 995,
+      "words": [
+        "fcp."
+      ]
+    },
+    {
+      "block": 997,
+      "words": [
+        "Carpentaria.",
+        "Knt."
+      ]
+    },
+    {
+      "block": 999,
+      "words": [
+        "fep."
+      ]
+    },
+    {
+      "block": 1008,
+      "words": [
+        "fcp."
+      ]
+    },
+    {
+      "block": 1010,
+      "words": [
+        "\"Lalla",
+        "Rookh,\"",
+        "“Lalla",
+        "Rookh.”"
+      ]
+    },
+    {
+      "block": 1012,
+      "words": [
+        "Corbould.",
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1013,
+      "words": [
+        "Hayday."
+      ]
+    },
+    {
+      "block": 1015,
+      "words": [
+        "Hayday."
+      ]
+    },
+    {
+      "block": 1017,
+      "words": [
+        "Westall.",
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1019,
+      "words": [
+        "Corbould,",
+        "Stephanoff,"
+      ]
+    },
+    {
+      "block": 1021,
+      "words": [
+        "Morell,"
+      ]
+    },
+    {
+      "block": 1025,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1029,
+      "words": [
+        "Caldwell,"
+      ]
+    },
+    {
+      "block": 1033,
+      "words": [
+        "Kirton,"
+      ]
+    },
+    {
+      "block": 1034,
+      "words": [
+        "fcp."
+      ]
+    },
+    {
+      "block": 1037,
+      "words": [
+        "fcp."
+      ]
+    },
+    {
+      "block": 1040,
+      "words": [
+        "Hunterian"
+      ]
+    },
+    {
+      "block": 1043,
+      "words": [
+        "Hunterian"
+      ]
+    },
+    {
+      "block": 1047,
+      "words": [
+        "fcp."
+      ]
+    },
+    {
+      "block": 1050,
+      "words": [
+        "Fecp."
+      ]
+    },
+    {
+      "block": 1052,
+      "words": [
+        "Telford.",
+        "Holyhead"
+      ]
+    },
+    {
+      "block": 1054,
+      "words": [
+        "Dorpat,"
+      ]
+    },
+    {
+      "block": 1057,
+      "words": [
+        "Faugere,"
+      ]
+    },
+    {
+      "block": 1061,
+      "words": [
+        "Dietaries"
+      ]
+    },
+    {
+      "block": 1063,
+      "words": [
+        "fcp.",
+        "Ponderable",
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1064,
+      "words": [
+        "Imponderable",
+        "fcp."
+      ]
+    },
+    {
+      "block": 1065,
+      "words": [
+        "fcp."
+      ]
+    },
+    {
+      "block": 1067,
+      "words": [
+        "Mineralogy"
+      ]
+    },
+    {
+      "block": 1073,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1075,
+      "words": [
+        "Tyrone"
+      ]
+    },
+    {
+      "block": 1088,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1092,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1098,
+      "words": [
+        "Freund."
+      ]
+    },
+    {
+      "block": 1100,
+      "words": [
+        "“Liddell"
+      ]
+    },
+    {
+      "block": 1110,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1112,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1114,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1116,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1119,
+      "words": [
+        "Fcp,"
+      ]
+    },
+    {
+      "block": 1121,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1125,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1127,
+      "words": [
+        "Flixtdn,"
+      ]
+    },
+    {
+      "block": 1129,
+      "words": [
+        "Dunchurch,"
+      ]
+    },
+    {
+      "block": 1131,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1133,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1142,
+      "words": [
+        "Caribbean"
+      ]
+    },
+    {
+      "block": 1146,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1147,
+      "words": [
+        "Hayday,"
+      ]
+    },
+    {
+      "block": 1149,
+      "words": [
+        "fcp."
+      ]
+    },
+    {
+      "block": 1152,
+      "words": [
+        "fcp."
+      ]
+    },
+    {
+      "block": 1154,
+      "words": [
+        "fcp."
+      ]
+    },
+    {
+      "block": 1156,
+      "words": [
+        "fcp."
+      ]
+    },
+    {
+      "block": 1158,
+      "words": [
+        "Smirke,"
+      ]
+    },
+    {
+      "block": 1160,
+      "words": [
+        "Piquet,",
+        "NewEdition."
+      ]
+    },
+    {
+      "block": 1162,
+      "words": [
+        "fcp."
+      ]
+    },
+    {
+      "block": 1167,
+      "words": [
+        "fiom"
+      ]
+    },
+    {
+      "block": 1169,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1175,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1179,
+      "words": [
+        "Residentiary"
+      ]
+    },
+    {
+      "block": 1186,
+      "words": [
+        "Fecp."
+      ]
+    },
+    {
+      "block": 1188,
+      "words": [
+        "Antients."
+      ]
+    },
+    {
+      "block": 1192,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1193,
+      "words": [
+        "Pruth;",
+        "Rentree'",
+        "Presbnrg;",
+        "Gustavus",
+        "Argyle."
+      ]
+    },
+    {
+      "block": 1197,
+      "words": [
+        "fcp.",
+        "Hayday."
+      ]
+    },
+    {
+      "block": 1199,
+      "words": [
+        "Keswick,"
+      ]
+    },
+    {
+      "block": 1200,
+      "words": [
+        "fcp."
+      ]
+    },
+    {
+      "block": 1208,
+      "words": [
+        "PostSvo.",
+        "[Intheprcts."
+      ]
+    },
+    {
+      "block": 1212,
+      "words": [
+        "Cockermouth."
+      ]
+    },
+    {
+      "block": 1216,
+      "words": [
+        "Cambist.\""
+      ]
+    },
+    {
+      "block": 1224,
+      "words": [
+        "Fep."
+      ]
+    },
+    {
+      "block": 1229,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1230,
+      "words": [
+        "Jiversity"
+      ]
+    },
+    {
+      "block": 1233,
+      "words": [
+        "Honu",
+        "Residentiary"
+      ]
+    },
+    {
+      "block": 1235,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1237,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1244,
+      "words": [
+        "Connop"
+      ]
+    },
+    {
+      "block": 1247,
+      "words": [
+        "fcp."
+      ]
+    },
+    {
+      "block": 1249,
+      "words": [
+        "Hayday,"
+      ]
+    },
+    {
+      "block": 1251,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1257,
+      "words": [
+        "Fep."
+      ]
+    },
+    {
+      "block": 1259,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1263,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1272,
+      "words": [
+        "bds."
+      ]
+    },
+    {
+      "block": 1274,
+      "words": [
+        "bds."
+      ]
+    },
+    {
+      "block": 1280,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1284,
+      "words": [
+        "Hanov.;",
+        "Mulii."
+      ]
+    },
+    {
+      "block": 1286,
+      "words": [
+        "theGermna,"
+      ]
+    },
+    {
+      "block": 1292,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1295,
+      "words": [
+        "fcp."
+      ]
+    },
+    {
+      "block": 1299,
+      "words": [
+        "fcp."
+      ]
+    },
+    {
+      "block": 1305,
+      "words": [
+        "fcp.",
+        "Hayday."
+      ]
+    },
+    {
+      "block": 1312,
+      "words": [
+        "Tibcria*"
+      ]
+    },
+    {
+      "block": 1314,
+      "words": [
+        "Scnmitz,"
+      ]
+    },
+    {
+      "block": 1330,
+      "words": [
+        "Fcp."
+      ]
+    },
+    {
+      "block": 1332,
+      "words": [
+        "Graviere,"
+      ]
+    }
+  ],
+  "corrections": 31,
+  "correctionList": [
+    {
+      "ocr": "aira",
+      "reading": "ara"
+    },
+    {
+      "ocr": "fath*er",
+      "reading": "father"
+    },
+    {
+      "ocr": "conies",
+      "reading": "comes"
+    },
+    {
+      "ocr": "tliou",
+      "reading": "thou"
+    },
+    {
+      "ocr": "yonr",
+      "reading": "your"
+    },
+    {
+      "ocr": "thouglit",
+      "reading": "thought"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "Tanquani",
+      "reading": "Tanquam"
+    },
+    {
+      "ocr": "tbee",
+      "reading": "thee"
+    },
+    {
+      "ocr": "gratiz",
+      "reading": "gratiæ"
+    },
+    {
+      "ocr": "Wale",
+      "reading": "Whale"
+    },
+    {
+      "ocr": "Joun",
+      "reading": "John"
+    },
+    {
+      "ocr": "Lichfleld",
+      "reading": "Lichfield"
+    },
+    {
+      "ocr": "clotb",
+      "reading": "cloth"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Mahometauism",
+      "reading": "Mahometanism"
+    },
+    {
+      "ocr": "lnns",
+      "reading": "inns"
+    },
+    {
+      "ocr": "Aricient",
+      "reading": "Ancient"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Parabies",
+      "reading": "Parables"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "clotli",
+      "reading": "cloth"
+    },
+    {
+      "ocr": "cioth",
+      "reading": "cloth"
+    },
+    {
+      "ocr": "Miscellaneons",
+      "reading": "Miscellaneous"
+    },
+    {
+      "ocr": "pcrus",
+      "reading": "perus"
+    },
+    {
+      "ocr": "flll",
+      "reading": "fill"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "clotb",
+      "reading": "cloth"
+    },
+    {
+      "ocr": "Cbiswick",
+      "reading": "Chiswick"
+    },
+    {
+      "ocr": "promotiou",
+      "reading": "promotion"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    }
+  ],
+  "text": "data/texts/ia-discoursesaddres00newm-nb-r3.txt",
+  "sha256": "996b4e17ee13dc29da724b7ad3b9562b7de83081a8622a81d54e99ff72fc2d20",
+  "checked": "2026-12-24",
+  "readGate": {
+    "gate": 0.995,
+    "words": 127471,
+    "unknown": 443,
+    "readRate": 0.9965,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 14090,
+      "tesseract": 206
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 117
+      },
+      "completeness": {
+        "ocr2Words": 126372,
+        "shortLeaves": [
+          2
+        ],
+        "leavesLostText": [
+          1,
+          2,
+          419,
+          432,
+          440,
+          445,
+          448
+        ],
+        "outputWords": 127471,
+        "ratio": 1.0087,
+        "leavesMissingRuns": [
+          2,
+          440
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 127471,
+        "unread": 443,
+        "readRate": 0.9965
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 127411,
+        "unread": 433,
+        "readByList": 0,
+        "readRate": 0.9966
+      },
+      "la": {
+        "name": "Latin",
+        "words": 48,
+        "unread": 8,
+        "readByList": 5,
+        "readRate": 0.8333
+      },
+      "it": {
+        "name": "Italian",
+        "words": 6,
+        "unread": 2,
+        "readByList": 0,
+        "readRate": 0.6667
+      },
+      "fr": {
+        "name": "French",
+        "words": 5,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "pt": {
+        "name": "Portuguese",
+        "words": 2,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "la-vulgate.txt"
+    ],
+    "leavesScored": [
+      0,
+      453
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-19"
+  },
+  "bytes": 709365,
+  "correctedFrom": {
+    "edition": "ia-discoursesaddres00newm-nb-r2",
+    "text": "data/texts/ia-discoursesaddres00newm-nb-r2.txt",
+    "sha256": "59a6ab132e9c030ad01fbbdbb6759a8aa394769d0d38266287e94fdbda14d980",
+    "note": "The earlier edition, kept unchanged as the retired edition."
+  },
+  "pageCorrections": {
+    "count": 67,
+    "date": "2026-12-24",
+    "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and a blind reader, or two blind readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-24/ia-discoursesaddres00newm-nb-r2.json."
+  }
+}

@@ -1,0 +1,729 @@
+{
+  "id": "ia-dogmaticcanonsan00unknuoft-r2",
+  "kind": "ocr-transcription",
+  "title": "DOGMATIC CANONS AND DECREES",
+  "author": "",
+  "rights": "Public domain in the USA. First published 1912; the scanned printing is of 1912.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "dogmaticcanonsan00unknuoft",
+      "url": "https://archive.org/details/dogmaticcanonsan00unknuoft",
+      "year": 1912,
+      "publisher": "The Devin-Adair Company, New York",
+      "ocr": "dogmaticcanonsan00unknuoft_djvu.xml",
+      "ocrSha256": "fbe9861494d69453f22a697d38216ac32cc7e0404c3901a5c18a4bf2d1198e2d",
+      "leaves": [
+        6,
+        267
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6178,
+          "tesseract": 48
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 29 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (48 of 6226 lines). Title page checked on the scan: no author is named; the preface names the translators. Footnotes are left out, cut by page position and checked by eye on sample pages.",
+  "words": 40833,
+  "unknownWords": 79,
+  "readRate": 0.9981,
+  "flaggedBlocks": 54,
+  "flagged": [
+    {
+      "block": 49,
+      "words": [
+        "cation"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "abso"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "permissibly"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "tition"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "tolic"
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "tolic"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "perfector"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "cer"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "revelings"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "\"Ineffabllis"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "Giinther,",
+        "mediocri,\""
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "Damnatio",
+        "\"Multiplices"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "conficiamur,\""
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "quantisque,\"",
+        "conficiamur,\""
+      ]
+    },
+    {
+      "block": 344,
+      "words": [
+        "Allocu",
+        "\"Meminit"
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "Damnatio"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "Damnatio",
+        "\"Multiplices"
+      ]
+    },
+    {
+      "block": 350,
+      "words": [
+        "\"Incredibili\""
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "Damnatio"
+      ]
+    },
+    {
+      "block": 356,
+      "words": [
+        "nobisque\""
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "Allo",
+        "gravibusque,”"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "Allo"
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "ffQui",
+        "quantisque,”"
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "eocsequatur,",
+        "appellatio"
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "gravibusque\"",
+        "consistoriali\""
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "consistoriali\""
+      ]
+    },
+    {
+      "block": 373,
+      "words": [
+        "Allo",
+        "luctuosissimis,”",
+        "consistoriali\""
+      ]
+    },
+    {
+      "block": 379,
+      "words": [
+        "Acerbissinmm\"",
+        "Damnatio",
+        "“Multiplices"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "memineritis,\""
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "Damnatio",
+        "\"Multiplices"
+      ]
+    },
+    {
+      "block": 383,
+      "words": [
+        "\"Acerbissimum\""
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "confidamur\""
+      ]
+    },
+    {
+      "block": 393,
+      "words": [
+        "\"lamdudum",
+        "cernimus\""
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "quantisque\""
+      ]
+    },
+    {
+      "block": 400,
+      "words": [
+        "sists"
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "diriment",
+        "Damnatio"
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "diriment"
+      ]
+    },
+    {
+      "block": 404,
+      "words": [
+        "diriment"
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "\"Acerbissimum,\"",
+        "gravibusque,\""
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "natio",
+        "cfAd",
+        "\"Acerbissimum,\""
+      ]
+    },
+    {
+      "block": 409,
+      "words": [
+        "\"Multiplices"
+      ]
+    },
+    {
+      "block": 412,
+      "words": [
+        "Apostolicce\""
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "quantisque\""
+      ]
+    },
+    {
+      "block": 414,
+      "words": [
+        "quantisque,\"",
+        "\"lamdudum",
+        "cernimus,\""
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "Allo",
+        "“Acerbissimum,”"
+      ]
+    },
+    {
+      "block": 419,
+      "words": [
+        "indirTerentism."
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "\"lamdudum",
+        "cernimus\""
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "deprave"
+      ]
+    },
+    {
+      "block": 444,
+      "words": [
+        "tation"
+      ]
+    },
+    {
+      "block": 448,
+      "words": [
+        "(magisterio)"
+      ]
+    },
+    {
+      "block": 494,
+      "words": [
+        "(dispositio",
+        "accepta",
+        "perseverans),"
+      ]
+    },
+    {
+      "block": 495,
+      "words": [
+        "Apos"
+      ]
+    },
+    {
+      "block": 501,
+      "words": [
+        "(magisterii)"
+      ]
+    },
+    {
+      "block": 507,
+      "words": [
+        "irreformable.23//"
+      ]
+    }
+  ],
+  "corrections": 16,
+  "correctionList": [
+    {
+      "ocr": "consubstaritial",
+      "reading": "consubstantial"
+    },
+    {
+      "ocr": "siri",
+      "reading": "sin"
+    },
+    {
+      "ocr": "tence",
+      "reading": "fence"
+    },
+    {
+      "ocr": "meri",
+      "reading": "men"
+    },
+    {
+      "ocr": "tence",
+      "reading": "fence"
+    },
+    {
+      "ocr": "niate",
+      "reading": "mate"
+    },
+    {
+      "ocr": "tles",
+      "reading": "ties"
+    },
+    {
+      "ocr": "tles",
+      "reading": "ties"
+    },
+    {
+      "ocr": "tles",
+      "reading": "ties"
+    },
+    {
+      "ocr": "cannof",
+      "reading": "cannot"
+    },
+    {
+      "ocr": "tles",
+      "reading": "ties"
+    },
+    {
+      "ocr": "cate",
+      "reading": "cafe"
+    },
+    {
+      "ocr": "iVIII",
+      "reading": "lVIII"
+    },
+    {
+      "ocr": "tles",
+      "reading": "ties"
+    },
+    {
+      "ocr": "tles",
+      "reading": "ties"
+    },
+    {
+      "ocr": "coun",
+      "reading": "conn"
+    }
+  ],
+  "text": "data/texts/ia-dogmaticcanonsan00unknuoft-r2.txt",
+  "sha256": "2820957b4105b0fe205cd62d8ccf8b098e2a00cd80ceeb031e58260a07bcb7ca",
+  "checked": "2026-12-23",
+  "handFixes": [
+    {
+      "leaf": 16,
+      "page": null,
+      "ocr": "always in view, that^errors being Removed, the",
+      "reading": "always in view, that, errors being removed, the"
+    },
+    {
+      "leaf": 17,
+      "page": null,
+      "ocr": "_ ment, — seeing that one God is the author of",
+      "reading": "New Testament,—seeing that one God is the author of"
+    },
+    {
+      "leaf": 18,
+      "page": null,
+      "ocr": "\"gut jf_anyone receive not, as sacred and",
+      "reading": "But if anyone receive not, as sacred and"
+    },
+    {
+      "leaf": 18,
+      "page": null,
+      "ocr": "canonical^ the said books entire with all their",
+      "reading": "canonical, the said books entire with all their"
+    },
+    {
+      "leaf": 19,
+      "page": null,
+      "ocr": "in the oidJLatin^yulgaJ^ and know",
+      "reading": "in the old Latin Vulgate edition; and know-"
+    },
+    {
+      "leaf": 19,
+      "page": null,
+      "ocr": "ingly and deliberately jgpjotej^^",
+      "reading": "ingly and deliberately contemn the traditions"
+    },
+    {
+      "leaf": 19,
+      "page": null,
+      "ocr": "old and Vulgate^d^n^",
+      "reading": "old and Vulgate edition, which, by the length-"
+    },
+    {
+      "leaf": 19,
+      "page": null,
+      "ocr": "£roved_ofjn jhe Churchj3e, in public lectures,",
+      "reading": "proved of in the Church, be, in public lectures,"
+    },
+    {
+      "leaf": 20,
+      "page": null,
+      "ocr": "or even contrary to the unaj^",
+      "reading": "or even contrary to the unanimous consent of"
+    },
+    {
+      "leaf": 22,
+      "page": null,
+      "ocr": "have themin their^ possession or shall read",
+      "reading": "have them in their possession or shall read"
+    },
+    {
+      "leaf": 22,
+      "page": null,
+      "ocr": "them shalirunless^hey discover theTuthorsIbe",
+      "reading": "them shall, unless they discover the authors, be"
+    },
+    {
+      "leaf": 22,
+      "page": null,
+      "ocr": "fK^m<;p1yps regarded as the authors. And the",
+      "reading": "themselves regarded as the authors. And the"
+    },
+    {
+      "leaf": 66,
+      "page": null,
+      "ocr": "lif e> — if So be, however, that he depart in grace,",
+      "reading": "life,—if so be, however, that he depart in grace,"
+    },
+    {
+      "leaf": 76,
+      "page": null,
+      "ocr": "e^-al Synod of Trent, — lawfully assembled in",
+      "reading": "general Synod of Trent,—lawfully assembled in"
+    },
+    {
+      "leaf": 203,
+      "page": null,
+      "ocr": "over temporal affairs. — Allocution <( Maxima",
+      "reading": "over temporal affairs.—Allocution “Maxima quidem,”"
+    },
+    {
+      "leaf": 210,
+      "page": null,
+      "ocr": "Sept. 27, 1852; Damnatio {( Multiplices inter''",
+      "reading": "Sept. 27, 1852; Damnatio “Multiplices inter,”"
+    },
+    {
+      "leaf": 210,
+      "page": null,
+      "ocr": "break their vows^ Government may also ^sup",
+      "reading": "break their vows. Government may also"
+    },
+    {
+      "leaf": 215,
+      "page": null,
+      "ocr": "state of marriage over~tEar~of virginity.",
+      "reading": "state of marriage over that of virginity."
+    },
+    {
+      "leaf": 19,
+      "page": null,
+      "ocr": "ened usage of so many_ages, has been ap-",
+      "reading": "ened usage of so many ages, has been ap-"
+    },
+    {
+      "leaf": 23,
+      "page": null,
+      "ocr": "restrained by thej^iudrtiesjajLla^and crthers.",
+      "reading": "restrained by the penalties of law and others"
+    },
+    {
+      "leaf": 23,
+      "page": null,
+      "ocr": "..ofJbeiiLpwn Appointment.",
+      "reading": "of their own appointment."
+    },
+    {
+      "leaf": 57,
+      "page": null,
+      "ocr": "fend 10° (can. xxiii) ,",
+      "reading": "fend (can. xxiii),"
+    },
+    {
+      "leaf": 64,
+      "page": null,
+      "ocr": "infidelity ;*",
+      "reading": "infidelity;"
+    },
+    {
+      "leaf": 107,
+      "page": null,
+      "ocr": "is impossi*",
+      "reading": "is impossi-"
+    },
+    {
+      "leaf": 150,
+      "page": null,
+      "ocr": "them,'°",
+      "reading": "them,"
+    },
+    {
+      "leaf": 248,
+      "page": null,
+      "ocr": "SESSION IV; |",
+      "reading": "SESSION IV"
+    },
+    {
+      "leaf": 248,
+      "page": null,
+      "ocr": "COUN*",
+      "reading": "COUN-"
+    },
+    {
+      "leaf": 262,
+      "page": null,
+      "ocr": "that:'®",
+      "reading": "that:"
+    },
+    {
+      "leaf": 171,
+      "page": null,
+      "ocr": "are set down in Leviticus can hinder mafri*",
+      "reading": "are set down in Leviticus can hinder matri-"
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 40833,
+    "unknown": 79,
+    "readRate": 0.9981,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6178,
+      "tesseract": 48
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 422
+      },
+      "completeness": {
+        "ocr2Words": 42220,
+        "shortLeaves": [],
+        "leavesLostText": [
+          16,
+          45
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 40833,
+        "unread": 79,
+        "readRate": 0.9981
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 40829,
+        "unread": 79,
+        "readByList": 0,
+        "readRate": 0.9981
+      },
+      "la": {
+        "name": "Latin",
+        "words": 4,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      6,
+      267
+    ],
+    "omitted": [],
+    "handFixes": 29,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-21"
+  },
+  "note": "title page checked on the scan (leaf 4): The Devin-Adair Company, New York, 1912; no author named; translations by Waterworth (Trent), Manning (Vatican Council) and Cardinal McCabe (Syllabus), per the preface; footnotes are left out, cut by page position (found from type size and note marks, checked by eye on sample pages)",
+  "printing": "The Devin-Adair Company, New York, 1912",
+  "translators": [
+    "Canon Waterworth (Council of Trent)",
+    "Cardinal Manning (Vatican Council)",
+    "Cardinal McCabe (Syllabus)"
+  ],
+  "bytes": 236523,
+  "correctedFrom": {
+    "edition": "ia-dogmaticcanonsan00unknuoft",
+    "text": "data/texts/ia-dogmaticcanonsan00unknuoft.txt",
+    "sha256": "2553dc2a8300f265d08abb482fff78b765cfe050bb7eb865a6549beb68cddfdf",
+    "note": "The earlier edition, kept unchanged as the retired edition."
+  },
+  "pageCorrections": {
+    "count": 36,
+    "date": "2026-12-23",
+    "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-23/ia-dogmaticcanonsan00unknuoft.json."
+  }
+}

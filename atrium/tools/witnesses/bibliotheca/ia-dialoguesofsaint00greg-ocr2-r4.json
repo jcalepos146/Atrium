@@ -1,0 +1,2121 @@
+{
+  "id": "ia-dialoguesofsaint00greg-ocr2-r4",
+  "kind": "ocr-transcription",
+  "title": "The dialogues of Saint Gregory, surnamed the Great",
+  "author": "Gregory the Great",
+  "rights": "Public domain in the USA. First published 593; the scanned printing is of 1911.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "dialoguesofsaint00greg",
+      "url": "https://archive.org/details/dialoguesofsaint00greg",
+      "year": 1911,
+      "publisher": "Philip Lee Warner",
+      "ocr": "dialoguesofsaint00greg_djvu.xml",
+      "ocrSha256": "654b48323722db6d31b0201e58fe4dde4303b6da0bfa9c2fe770031d4f973f5e",
+      "leaves": [
+        10,
+        351
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.3.4",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "tesseract": 602,
+          "archive.org": 10477
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 59 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 74 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (602 of 11079 lines).",
+  "words": 100794,
+  "unknownWords": 426,
+  "readRate": 0.9958,
+  "flaggedBlocks": 199,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "Vf",
+        "dSreat:",
+        "$opc"
+      ]
+    },
+    {
+      "block": 1,
+      "words": [
+        "Medivii.",
+        "trii",
+        "Grafton",
+        "mDccccri"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "OfCassius,"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "catholickly",
+        "Syracusis...164"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "Speciosus.......188",
+        "Ursinus......."
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "oflconia......."
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "precepta,\"",
+        "Iustus,\"",
+        "spandril",
+        "preposito",
+        "vestro.\""
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "Pubblico.......",
+        "Barbiano,"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "tig"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "Gervais,"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "Landi.",
+        "Vecchietta."
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "Schmarsow,",
+        "institutiont",
+        "Boetio,",
+        "cuius",
+        "commentationes",
+        "Urb.",
+        "pos.\""
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "relato,",
+        "sanctitatem,",
+        "elegantiam",
+        "testatam,",
+        "gratitudo",
+        "erexit.\""
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "(Sodoma)."
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "Peruginesque"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "Bonfigli's",
+        "Comune"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "Innsbruck....212",
+        "cenotaph"
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "Cerreto",
+        "Franchi."
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "censing,"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "yustui"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "Ati<'>-"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "Pentumis.",
+        "vocetur.\""
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "danno"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "d'Oro"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "Anicii,"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "wellnigh"
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "Zaccharias",
+        "Werferth",
+        "Fursaeus",
+        "Eynsham"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "Bischofs",
+        "Waerferth",
+        "Ubersetzung",
+        "Dialoge",
+        "Grossen.",
+        "Hecht."
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "stroken"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "j0t0t»"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "Darida,"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "bewray"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "Corvus,"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "Amirtin,"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "expulsed"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "stode"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "Sabinum,"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "Monosus,"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "Gregorp."
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "renti."
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "sithence,"
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "Cuderti."
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "Tudetti"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "Donk"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "Interocrina;"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "mtnmt"
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "merle",
+        "ousel,"
+      ]
+    },
+    {
+      "block": 243,
+      "words": [
+        "Tertullius"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "Pompeianus,",
+        "Pompeianus"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "■VUtiniii",
+        "'i*i%"
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "Vultericus,",
+        "Rudericus,",
+        "Blindinus;"
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "investigable?"
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "Exhilaratus",
+        "Exhilaratus"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "Taracina.",
+        "Taracina."
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "ignobility"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "Servent"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "®regorj>"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "U3oIa",
+        "sallettes"
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "jTout:",
+        "qin"
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "Sunda."
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "drowneth",
+        "spoileth"
+      ]
+    },
+    {
+      "block": 360,
+      "words": [
+        "Verbonius,",
+        "Merulis"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "Helba.",
+        "Gunmar."
+      ]
+    },
+    {
+      "block": 362,
+      "words": [
+        "HDttiCOli."
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "Floridus"
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "Philisteans",
+        "Chananites,"
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "attaineth"
+      ]
+    },
+    {
+      "block": 373,
+      "words": [
+        "K0tCt»"
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "Esaye"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "Arcius,",
+        "Donk"
+      ]
+    },
+    {
+      "block": 386,
+      "words": [
+        "Mascatus,"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "Buxentin,"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "designments"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "Donk."
+      ]
+    },
+    {
+      "block": 401,
+      "words": [
+        "Mineteen:",
+        "Antharicus",
+        "Athesis",
+        "nderson"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "questionless"
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "Denas",
+        "Carterius,",
+        "Carterius"
+      ]
+    },
+    {
+      "block": 419,
+      "words": [
+        "Zebedeus,"
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "Subura,"
+      ]
+    },
+    {
+      "block": 435,
+      "words": [
+        "murtherer"
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "Recharedus,",
+        "haredus"
+      ]
+    },
+    {
+      "block": 441,
+      "words": [
+        "condemna-"
+      ]
+    },
+    {
+      "block": 448,
+      "words": [
+        "Axa,",
+        "Axa"
+      ]
+    },
+    {
+      "block": 452,
+      "words": [
+        "Fioridus,",
+        "Floridus,"
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "apartmtanus,",
+        "Spracusis.",
+        "Syracusis,",
+        "®pracusi0",
+        "Adriake"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "themselvestoalmightyGod,",
+        "Cothronum:"
+      ]
+    },
+    {
+      "block": 457,
+      "words": [
+        "JftUtSia."
+      ]
+    },
+    {
+      "block": 471,
+      "words": [
+        "T5i0popoft6eCitpofJTerentL",
+        "®regorp."
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "JTour:",
+        "toit:"
+      ]
+    },
+    {
+      "block": 494,
+      "words": [
+        "maintaineth",
+        "incircumscriptible"
+      ]
+    },
+    {
+      "block": 497,
+      "words": [
+        "effecteth"
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "Teracina."
+      ]
+    },
+    {
+      "block": 511,
+      "words": [
+        "Cirsinus,"
+      ]
+    },
+    {
+      "block": 519,
+      "words": [
+        "Homelia"
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "Hirundina,"
+      ]
+    },
+    {
+      "block": 524,
+      "words": [
+        "affeard,"
+      ]
+    },
+    {
+      "block": 526,
+      "words": [
+        "$PUSa."
+      ]
+    },
+    {
+      "block": 529,
+      "words": [
+        "blackamoors",
+        "iterate"
+      ]
+    },
+    {
+      "block": 533,
+      "words": [
+        "tery,"
+      ]
+    },
+    {
+      "block": 545,
+      "words": [
+        "Prenestina."
+      ]
+    },
+    {
+      "block": 546,
+      "words": [
+        "Agnellus,"
+      ]
+    },
+    {
+      "block": 548,
+      "words": [
+        "Narsus,",
+        "Narsus,"
+      ]
+    },
+    {
+      "block": 553,
+      "words": [
+        "troubleth"
+      ]
+    },
+    {
+      "block": 560,
+      "words": [
+        "Rl",
+        "iscan"
+      ]
+    },
+    {
+      "block": 572,
+      "words": [
+        "Syracusis,"
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "magnifically:"
+      ]
+    },
+    {
+      "block": 579,
+      "words": [
+        "Tirsus,"
+      ]
+    },
+    {
+      "block": 584,
+      "words": [
+        "Sclavonion,",
+        "Evasa:"
+      ]
+    },
+    {
+      "block": 585,
+      "words": [
+        "magnifical"
+      ]
+    },
+    {
+      "block": 589,
+      "words": [
+        "leasant"
+      ]
+    },
+    {
+      "block": 597,
+      "words": [
+        "loaden"
+      ]
+    },
+    {
+      "block": 598,
+      "words": [
+        "ofthe",
+        "Aconia,"
+      ]
+    },
+    {
+      "block": 599,
+      "words": [
+        "Thongolaton,"
+      ]
+    },
+    {
+      "block": 604,
+      "words": [
+        "JPaschasius"
+      ]
+    },
+    {
+      "block": 607,
+      "words": [
+        "nants"
+      ]
+    },
+    {
+      "block": 610,
+      "words": [
+        "agreeth,"
+      ]
+    },
+    {
+      "block": 612,
+      "words": [
+        "manp.",
+        "(©rcgorp."
+      ]
+    },
+    {
+      "block": 623,
+      "words": [
+        "Roirit"
+      ]
+    },
+    {
+      "block": 632,
+      "words": [
+        "statua:",
+        "statua"
+      ]
+    },
+    {
+      "block": 641,
+      "words": [
+        "Bressa,"
+      ]
+    },
+    {
+      "block": 643,
+      "words": [
+        "Genua,",
+        "Sirus."
+      ]
+    },
+    {
+      "block": 644,
+      "words": [
+        "dper"
+      ]
+    },
+    {
+      "block": 647,
+      "words": [
+        "calledTauriana,"
+      ]
+    },
+    {
+      "block": 652,
+      "words": [
+        "Agathus,"
+      ]
+    },
+    {
+      "block": 654,
+      "words": [
+        "Ostica:",
+        "rigged,",
+        "Qppsterp",
+        "Ostica"
+      ]
+    },
+    {
+      "block": 661,
+      "words": [
+        "Sirty:"
+      ]
+    },
+    {
+      "block": 663,
+      "words": [
+        "examineth"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "Formia."
+      ]
+    },
+    {
+      "block": 668,
+      "words": [
+        "Teias,",
+        "Leutharand",
+        "Butilin",
+        "Alamanni,",
+        "Butilin"
+      ]
+    },
+    {
+      "block": 669,
+      "words": [
+        "appellatur",
+        "Ciceronis",
+        "Liri"
+      ]
+    },
+    {
+      "block": 670,
+      "words": [
+        "Amiternum,",
+        "Vittorino."
+      ]
+    },
+    {
+      "block": 671,
+      "words": [
+        "(Reatinae"
+      ]
+    },
+    {
+      "block": 672,
+      "words": [
+        "Moroni,",
+        "Dlzionario",
+        "Erudizione"
+      ]
+    },
+    {
+      "block": 676,
+      "words": [
+        "Castellana."
+      ]
+    },
+    {
+      "block": 678,
+      "words": [
+        "Ferentinum",
+        "(Ferentino),",
+        "Frosinone,"
+      ]
+    },
+    {
+      "block": 680,
+      "words": [
+        "Interor'ina",
+        "nominatur.\"",
+        "Interocrea,",
+        "Intocrium,",
+        "Antrodoco,"
+      ]
+    },
+    {
+      "block": 682,
+      "words": [
+        "Enfde,",
+        "Affile,",
+        "Olevano"
+      ]
+    },
+    {
+      "block": 683,
+      "words": [
+        "Lanciani,",
+        "Sagro"
+      ]
+    },
+    {
+      "block": 685,
+      "words": [
+        "Sagro"
+      ]
+    },
+    {
+      "block": 686,
+      "words": [
+        "Vicovaro),",
+        "Mandela."
+      ]
+    },
+    {
+      "block": 687,
+      "words": [
+        "egregius",
+        "praedicator."
+      ]
+    },
+    {
+      "block": 688,
+      "words": [
+        "Euticius;",
+        "\"Tertullius"
+      ]
+    },
+    {
+      "block": 691,
+      "words": [
+        "frequentato",
+        "ingannata",
+        "disposta."
+      ]
+    },
+    {
+      "block": 692,
+      "words": [
+        "portai",
+        "addusse",
+        "verita",
+        "sublima;"
+      ]
+    },
+    {
+      "block": 693,
+      "words": [
+        "rilusse,",
+        "ritrassi",
+        "circostanti",
+        "Dall'",
+        "empio",
+        "sedusse.\""
+      ]
+    },
+    {
+      "block": 697,
+      "words": [
+        "Ruderic,"
+      ]
+    },
+    {
+      "block": 698,
+      "words": [
+        "Canusium,",
+        "Canosa"
+      ]
+    },
+    {
+      "block": 702,
+      "words": [
+        "defensoris",
+        "Civitatum"
+      ]
+    },
+    {
+      "block": 703,
+      "words": [
+        "Tarracina,",
+        "Volscian",
+        "Anxur,"
+      ]
+    },
+    {
+      "block": 704,
+      "words": [
+        "Zalla."
+      ]
+    },
+    {
+      "block": 707,
+      "words": [
+        "Tnugdali,"
+      ]
+    },
+    {
+      "block": 708,
+      "words": [
+        "discretione",
+        "praecipuam,",
+        "luculentam,",
+        "magisteria",
+        "disciplinae",
+        "exterioris",
+        "insinuani);",
+        "Leandrutn"
+      ],
+      "n": 15
+    },
+    {
+      "block": 709,
+      "words": [
+        "(Meropius",
+        "Baudrillart"
+      ]
+    },
+    {
+      "block": 712,
+      "words": [
+        "Giustiniano,",
+        "sento,",
+        "leggi",
+        "trassi",
+        "vano."
+      ]
+    },
+    {
+      "block": 713,
+      "words": [
+        "all'opra",
+        "fossi",
+        "attento,",
+        "piüe,",
+        "Credeva,",
+        "tal",
+        "fedc",
+        "contento;"
+      ]
+    },
+    {
+      "block": 714,
+      "words": [
+        "Agapito,",
+        "fue",
+        "pastore,",
+        "fede",
+        "dirizzo"
+      ]
+    },
+    {
+      "block": 715,
+      "words": [
+        "crcdetti,",
+        "cio",
+        "fede",
+        "Veggio",
+        "vedi",
+        "contraddizion"
+      ]
+    },
+    {
+      "block": 717,
+      "words": [
+        "Canosa"
+      ]
+    },
+    {
+      "block": 719,
+      "words": [
+        "Frigdianus"
+      ]
+    },
+    {
+      "block": 721,
+      "words": [
+        "Piombino"
+      ]
+    },
+    {
+      "block": 722,
+      "words": [
+        "(Ocriculum)"
+      ]
+    },
+    {
+      "block": 723,
+      "words": [
+        "Perusia"
+      ]
+    },
+    {
+      "block": 724,
+      "words": [
+        "(Teias,",
+        "Chabot,",
+        "Isaaci",
+        "Ninivitae",
+        "aoctrina",
+        "contemplativa",
+        "Collazione",
+        "Sorio,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 726,
+      "words": [
+        "Marsicus",
+        "Marsicano"
+      ]
+    },
+    {
+      "block": 727,
+      "words": [
+        "Buxentum,",
+        "Lucania,",
+        "Pisciotta",
+        "Policastro"
+      ]
+    },
+    {
+      "block": 729,
+      "words": [
+        "\"Antharicus\"",
+        "Autharicus.",
+        "Authari,",
+        "Athesis",
+        "Galienus"
+      ]
+    },
+    {
+      "block": 730,
+      "words": [
+        "Valentio."
+      ]
+    },
+    {
+      "block": 732,
+      "words": [
+        "Gepidae,"
+      ]
+    },
+    {
+      "block": 733,
+      "words": [
+        "Subura,",
+        "Goti.",
+        "Visigothic",
+        "Agathae",
+        "Subora,",
+        "spelunca",
+        "pravitatis",
+        "hereticae,"
+      ],
+      "n": 15
+    },
+    {
+      "block": 734,
+      "words": [
+        "Rechared.",
+        "Ingunthis",
+        "Rechared,"
+      ]
+    },
+    {
+      "block": 737,
+      "words": [
+        "\"Cothronum\"",
+        "Cotrone,"
+      ]
+    },
+    {
+      "block": 738,
+      "words": [
+        "(Ferentino),"
+      ]
+    },
+    {
+      "block": 742,
+      "words": [
+        "Clitunno,"
+      ]
+    },
+    {
+      "block": 744,
+      "words": [
+        "viduarum"
+      ]
+    },
+    {
+      "block": 745,
+      "words": [
+        "(Homiliarum"
+      ]
+    },
+    {
+      "block": 746,
+      "words": [
+        "Homiliarum"
+      ]
+    },
+    {
+      "block": 748,
+      "words": [
+        "Tharsilla,",
+        "Tharsilla,",
+        "Gordiana,",
+        "Gordiana,"
+      ]
+    },
+    {
+      "block": 750,
+      "words": [
+        "Reatinae",
+        "moenia",
+        "constituti.\""
+      ]
+    },
+    {
+      "block": 753,
+      "words": [
+        "(Eccksia",
+        "Marsorum)."
+      ]
+    },
+    {
+      "block": 755,
+      "words": [
+        "nuove",
+        "scritture",
+        "Pongono",
+        "segno,",
+        "esso",
+        "addita."
+      ]
+    },
+    {
+      "block": 756,
+      "words": [
+        "fatte",
+        "amiche",
+        "Isaia",
+        "ciascuna",
+        "fia",
+        "doppia",
+        "questa"
+      ]
+    },
+    {
+      "block": 757,
+      "words": [
+        "fratello",
+        "digesta,",
+        "tratta",
+        "bianche",
+        "Questa",
+        "rivelazion",
+        "manifesta.\""
+      ]
+    },
+    {
+      "block": 758,
+      "words": [
+        "Praenestina",
+        "Praenestina)"
+      ]
+    },
+    {
+      "block": 759,
+      "words": [
+        "Traiani)"
+      ]
+    },
+    {
+      "block": 760,
+      "words": [
+        "Narsae"
+      ]
+    },
+    {
+      "block": 761,
+      "words": [
+        "Centumcellae"
+      ]
+    },
+    {
+      "block": 763,
+      "words": [
+        "Ostrogothic",
+        "Agnellus",
+        "Pontificalis,",
+        "(Cronica,",
+        "Stromboli,"
+      ]
+    },
+    {
+      "block": 769,
+      "words": [
+        "optio"
+      ]
+    },
+    {
+      "block": 771,
+      "words": [
+        "Evasa",
+        "Iviza",
+        "Balearic"
+      ]
+    },
+    {
+      "block": 772,
+      "words": [
+        "Tnugdali,"
+      ]
+    },
+    {
+      "block": 773,
+      "words": [
+        "Chrysaorius"
+      ]
+    },
+    {
+      "block": 775,
+      "words": [
+        "Chrysaorius"
+      ]
+    },
+    {
+      "block": 776,
+      "words": [
+        "TdXitTioy,"
+      ]
+    },
+    {
+      "block": 777,
+      "words": [
+        "Sardinian",
+        "(Synodus",
+        "palmaris)",
+        "nemlne",
+        "judicatur.",
+        "Grisar,",
+        "Mittelalter,",
+        "rectissimi"
+      ],
+      "n": 16
+    },
+    {
+      "block": 778,
+      "words": [
+        "prosint."
+      ]
+    },
+    {
+      "block": 779,
+      "words": [
+        "grida"
+      ]
+    },
+    {
+      "block": 781,
+      "words": [
+        "praefectorum",
+        "Bressa",
+        "(Brixia)"
+      ]
+    },
+    {
+      "block": 782,
+      "words": [
+        "Mediolanensis"
+      ]
+    },
+    {
+      "block": 783,
+      "words": [
+        "oblationum"
+      ]
+    }
+  ],
+  "corrections": 25,
+  "correctionList": [
+    {
+      "ocr": "Mame",
+      "reading": "Marne"
+    },
+    {
+      "ocr": "tare",
+      "reading": "fare"
+    },
+    {
+      "ocr": "uniearned",
+      "reading": "unlearned"
+    },
+    {
+      "ocr": "beaven",
+      "reading": "heaven"
+    },
+    {
+      "ocr": "Pictro",
+      "reading": "Pietro"
+    },
+    {
+      "ocr": "Jobn",
+      "reading": "John"
+    },
+    {
+      "ocr": "tbat",
+      "reading": "that"
+    },
+    {
+      "ocr": "ballowing",
+      "reading": "hallowing"
+    },
+    {
+      "ocr": "Bome",
+      "reading": "Borne"
+    },
+    {
+      "ocr": "OtberS",
+      "reading": "OtherS"
+    },
+    {
+      "ocr": "Parsori",
+      "reading": "Parson"
+    },
+    {
+      "ocr": "tare",
+      "reading": "fare"
+    },
+    {
+      "ocr": "Deatb",
+      "reading": "Death"
+    },
+    {
+      "ocr": "Cbapter",
+      "reading": "Chapter"
+    },
+    {
+      "ocr": "trom",
+      "reading": "from"
+    },
+    {
+      "ocr": "Deatb",
+      "reading": "Death"
+    },
+    {
+      "ocr": "bowel",
+      "reading": "howel"
+    },
+    {
+      "ocr": "fanner",
+      "reading": "tanner"
+    },
+    {
+      "ocr": "Deatbs",
+      "reading": "Deaths"
+    },
+    {
+      "ocr": "tbeir",
+      "reading": "their"
+    },
+    {
+      "ocr": "tbat",
+      "reading": "that"
+    },
+    {
+      "ocr": "bere",
+      "reading": "here"
+    },
+    {
+      "ocr": "Monophysitc",
+      "reading": "Monophysite"
+    },
+    {
+      "ocr": "Odoaccr",
+      "reading": "Odoacer"
+    },
+    {
+      "ocr": "medizval",
+      "reading": "mediæval"
+    }
+  ],
+  "text": "data/texts/ia-dialoguesofsaint00greg-ocr2-r4.txt",
+  "sha256": "05116276fa962792a0f18b20e9199c42c5b942cfcd03369b3f55319907cd51d6",
+  "checked": "2026-12-26",
+  "handFixes": [
+    {
+      "leaf": 10,
+      "page": null,
+      "ocr": "trii Grafton ^t.,15onD $t,©&. mDccccri",
+      "reading": "trii Grafton t.,15onD $t,©&. mDccccri"
+    },
+    {
+      "leaf": 14,
+      "page": null,
+      "ocr": "XIII. Of Herculanus, Bishop of Perusium ■.",
+      "reading": "XIII. Of Herculanus, Bishop of Perusium"
+    },
+    {
+      "leaf": 16,
+      "page": null,
+      "ocr": "XV^II. Of the departure of a young maid called Musa . 198",
+      "reading": "XVII. Of the departure of a young maid called Musa . 198"
+    },
+    {
+      "leaf": 21,
+      "page": null,
+      "ocr": "Of the twenty-eigkt ideal portraits of philosopher^ heroes and",
+      "reading": "Of the twenty-eigkt ideal portraits of philosopher heroes and"
+    },
+    {
+      "leaf": 22,
+      "page": null,
+      "ocr": "Saint holds a bundle of rods, indicating the severity of his rule, and >",
+      "reading": "Saint holds a bundle of rods, indicating the severity of his rule, and"
+    },
+    {
+      "leaf": 24,
+      "page": null,
+      "ocr": "Ghirlandaio. San Gimignano • . . . . . 198",
+      "reading": "Ghirlandaio. San Gimignano . . . . . 198"
+    },
+    {
+      "leaf": 25,
+      "page": null,
+      "ocr": "^lustrations",
+      "reading": "lustrations"
+    },
+    {
+      "leaf": 26,
+      "page": null,
+      "ocr": "I < > I I H1US",
+      "reading": "I I I H1US"
+    },
+    {
+      "leaf": 39,
+      "page": null,
+      "ocr": "think upon nothing but heavenly things ; and though it |",
+      "reading": "think upon nothing but heavenly things ; and though it"
+    },
+    {
+      "leaf": 42,
+      "page": null,
+      "ocr": "| Barberini Palace^ R\\ n",
+      "reading": "Barberini Palace R\\ n"
+    },
+    {
+      "leaf": 45,
+      "page": null,
+      "ocr": "j^0t0t» I suppose so notable a man as he was, and who",
+      "reading": "j0t0t» I suppose so notable a man as he was, and who"
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "J^)0t0t- 1 have hitherto, as I now perceive, lived in an",
+      "reading": "J)0t0t- 1 have hitherto, as I now perceive, lived in an"
+    },
+    {
+      "leaf": 72,
+      "page": null,
+      "ocr": "he taught us by his own example^",
+      "reading": "he taught us by his own example"
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "ing me forward : { Carry him back again ; for Severus",
+      "reading": "ing me forward : Carry him back again ; for Severus"
+    },
+    {
+      "leaf": 94,
+      "page": null,
+      "ocr": "■",
+      "reading": ""
+    },
+    {
+      "leaf": 107,
+      "page": null,
+      "ocr": "Of <£>0D. ^ Amongst the monasteries which he had built",
+      "reading": "Of <£>0D. Amongst the monasteries which he had built"
+    },
+    {
+      "leaf": 108,
+      "page": null,
+      "ocr": "again* ^ At another time, a certain Goth, poor of",
+      "reading": "again* At another time, a certain Goth, poor of"
+    },
+    {
+      "leaf": 116,
+      "page": null,
+      "ocr": "< Q",
+      "reading": "Q"
+    },
+    {
+      "leaf": 116,
+      "page": null,
+      "ocr": "im ■VUtiniii 'i*i% 'n-°- ^S",
+      "reading": "im ■VUtiniii 'i*i% 'n-°- S"
+    },
+    {
+      "leaf": 116,
+      "page": null,
+      "ocr": "•W^.",
+      "reading": "•W."
+    },
+    {
+      "leaf": 120,
+      "page": null,
+      "ocr": "t!)e Q^OnaStetp. ^ Among other miracles which the",
+      "reading": "t!)e Q^OnaStetp. Among other miracles which the"
+    },
+    {
+      "leaf": 130,
+      "page": null,
+      "ocr": "feetCf)ief0, ^ Not far from his Abbey, there was a",
+      "reading": "feetCf)ief0, Not far from his Abbey, there was a"
+    },
+    {
+      "leaf": 139,
+      "page": null,
+      "ocr": "\\",
+      "reading": ""
+    },
+    {
+      "leaf": 156,
+      "page": null,
+      "ocr": "<",
+      "reading": ""
+    },
+    {
+      "leaf": 158,
+      "page": null,
+      "ocr": "said : If I do not depart^ the Comforter will not come unto",
+      "reading": "said : If I do not depart the Comforter will not come unto"
+    },
+    {
+      "leaf": 176,
+      "page": null,
+      "ocr": "^ But I must not forget to tell you what 1 heard of the",
+      "reading": "But I must not forget to tell you what 1 heard of the"
+    },
+    {
+      "leaf": 179,
+      "page": null,
+      "ocr": "HDttiCOli. ^ The very same miracle, which I told you",
+      "reading": "HDttiCOli. The very same miracle, which I told you"
+    },
+    {
+      "leaf": 182,
+      "page": null,
+      "ocr": "wia, Perugia \\",
+      "reading": "wia, Perugia"
+    },
+    {
+      "leaf": 182,
+      "page": null,
+      "ocr": "■",
+      "reading": ""
+    },
+    {
+      "leaf": 191,
+      "page": null,
+      "ocr": "K^0tCt» What ? is it any great sin, if in our anger we",
+      "reading": "K0tCt» What ? is it any great sin, if in our anger we"
+    },
+    {
+      "leaf": 192,
+      "page": null,
+      "ocr": "being silent^ because I am a man that have defiled lips : and",
+      "reading": "being silent because I am a man that have defiled lips : and"
+    },
+    {
+      "leaf": 196,
+      "page": null,
+      "ocr": "< ^",
+      "reading": ""
+    },
+    {
+      "leaf": 203,
+      "page": null,
+      "ocr": "not in» ^ Like unto this ancient miracle we had in our",
+      "reading": "not in» Like unto this ancient miracle we had in our"
+    },
+    {
+      "leaf": 212,
+      "page": null,
+      "ocr": "should help me of this my disease.'^ \" If you be sent by",
+      "reading": "should help me of this my disease.' \" If you be sent by"
+    },
+    {
+      "leaf": 214,
+      "page": null,
+      "ocr": "My chalice verily shall you drink^ but to sit at my right hand",
+      "reading": "My chalice verily shall you drink but to sit at my right hand"
+    },
+    {
+      "leaf": 215,
+      "page": null,
+      "ocr": "^ For about fifteen years since, as they report who",
+      "reading": "For about fifteen years since, as they report who"
+    },
+    {
+      "leaf": 223,
+      "page": null,
+      "ocr": "eternal Father : In the beginning was the Word^ and the",
+      "reading": "eternal Father : In the beginning was the Word and the"
+    },
+    {
+      "leaf": 230,
+      "page": null,
+      "ocr": "^anmianus of ®pracusi0",
+      "reading": "anmianus of ®pracusi0"
+    },
+    {
+      "leaf": 240,
+      "page": null,
+      "ocr": "Cl)e ^Dialogues of £>t. Gregory",
+      "reading": "Cl)e Dialogues of £>t. Gregory"
+    },
+    {
+      "leaf": 242,
+      "page": null,
+      "ocr": "£>t <&xt$ovps ^Dialogues",
+      "reading": "£>t <&xt$ovps Dialogues"
+    },
+    {
+      "leaf": 246,
+      "page": null,
+      "ocr": "mandments, for this is every man} For if in that book he",
+      "reading": "mandments, for this is every many For if in that book he"
+    },
+    {
+      "leaf": 248,
+      "page": null,
+      "ocr": "do ^instantly work: because with them in hell whither thou go est ^",
+      "reading": "do instantly work: because with them in hell whither thou go est"
+    },
+    {
+      "leaf": 248,
+      "page": null,
+      "ocr": "saith : To all men I became all things^ that I might save",
+      "reading": "saith : To all men I became all things that I might save"
+    },
+    {
+      "leaf": 254,
+      "page": null,
+      "ocr": "^ <£>reg;or|?. A little before, you complained for that",
+      "reading": "<£>reg;or|?. A little before, you complained for that"
+    },
+    {
+      "leaf": 255,
+      "page": null,
+      "ocr": "^ A certain religious man, and one of great credit (at",
+      "reading": "A certain religious man, and one of great credit (at"
+    },
+    {
+      "leaf": 256,
+      "page": null,
+      "ocr": "£be Departure of abbot ^ope",
+      "reading": "£be Departure of abbot ope"
+    },
+    {
+      "leaf": 256,
+      "page": null,
+      "ocr": "SOUl. ^ Whiles I lived as yet in my Monastery, I",
+      "reading": "SOUl. Whiles I lived as yet in my Monastery, I"
+    },
+    {
+      "leaf": 270,
+      "page": null,
+      "ocr": "Of <2POD CalleD ^>tepl)en+ J| By the relation of the",
+      "reading": "Of <2POD CalleD >tepl)en+ J| By the relation of the"
+    },
+    {
+      "leaf": 271,
+      "page": null,
+      "ocr": "8bt)0t l^aletltinUS* ^ For the virtuous man Valen-",
+      "reading": "8bt)0t l^aletltinUS* For the virtuous man Valen-"
+    },
+    {
+      "leaf": 274,
+      "page": null,
+      "ocr": "solved^ that we have a building of God ; an house not made",
+      "reading": "solved that we have a building of God ; an house not made"
+    },
+    {
+      "leaf": 284,
+      "page": null,
+      "ocr": "€f)c Deatb of l^ing: C&eoDoricus",
+      "reading": "€f)c Deatb of ling: C&eoDoricus"
+    },
+    {
+      "leaf": 284,
+      "page": null,
+      "ocr": "everlasting fire^ which is prepared for the devil and his",
+      "reading": "everlasting fire which is prepared for the devil and his"
+    },
+    {
+      "leaf": 285,
+      "page": null,
+      "ocr": "^ At the same time, when I first desired to lead a solitary",
+      "reading": "At the same time, when I first desired to lead a solitary"
+    },
+    {
+      "leaf": 288,
+      "page": null,
+      "ocr": "saying: Father Abraham, have ^mercy on me, and send",
+      "reading": "saying: Father Abraham, have mercy on me, and send"
+    },
+    {
+      "leaf": 295,
+      "page": null,
+      "ocr": "up the cockle^ and bind it into bundles to burn? For the",
+      "reading": "up the cockle and bind it into bundles to burn? For the"
+    },
+    {
+      "leaf": 300,
+      "page": null,
+      "ocr": "^ (£>te$Otp, What man of sense can think so ? but by",
+      "reading": "(£>te$Otp, What man of sense can think so ? but by"
+    },
+    {
+      "leaf": 320,
+      "page": null,
+      "ocr": "after. ^ As not long since it is most certain, that it",
+      "reading": "after. As not long since it is most certain, that it"
+    },
+    {
+      "leaf": 323,
+      "page": null,
+      "ocr": "^ For another thing also which happened in this city,",
+      "reading": "For another thing also which happened in this city,"
+    },
+    {
+      "leaf": 331,
+      "page": null,
+      "ocr": "^ But necessary it is that, when we do these things,",
+      "reading": "But necessary it is that, when we do these things,"
+    }
+  ],
+  "verifiedWords": [
+    "Abacuck",
+    "Accademia",
+    "Africk",
+    "Argentario",
+    "Baduila",
+    "Baraca",
+    "Bazzi",
+    "Bonfigli",
+    "Buccellinus",
+    "Camisina",
+    "Centumcellis",
+    "Cerbonius",
+    "Chrisorius",
+    "Enside",
+    "Eumorphius",
+    "Euthicius",
+    "Evitius",
+    "Ewald",
+    "Ferenti",
+    "Frigidianus",
+    "Funda",
+    "Gaiseric",
+    "Gimignano",
+    "Giov",
+    "Heliseus",
+    "Herculanus",
+    "Hermigildus",
+    "Homilia",
+    "Innsbruck",
+    "Laurio",
+    "Leuigildus",
+    "Libertinus",
+    "Marsori",
+    "Martirius",
+    "Merulus",
+    "Nepi",
+    "Neroccio",
+    "Nonnosus",
+    "Optio",
+    "Philosophiae",
+    "Pintoricchio",
+    "Populonium",
+    "Portua",
+    "Praeneste",
+    "Quadragesimus",
+    "Reate",
+    "Reatino",
+    "Redempta",
+    "Redemptus",
+    "Registrum",
+    "Romula",
+    "Sanctulus",
+    "Servandus",
+    "Servulus",
+    "Speciosus",
+    "Suppentonia",
+    "Tarsilla",
+    "Theodacus",
+    "Theodoricus",
+    "Theophanius",
+    "Theoprobus",
+    "Tuderti",
+    "Tundal",
+    "Tuscania",
+    "Valentius",
+    "Valerianus",
+    "Visegoths",
+    "affirmeth",
+    "greg",
+    "musick",
+    "reporteth",
+    "strook",
+    "strooken",
+    "worts"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 100794,
+    "unknown": 426,
+    "readRate": 0.9958,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "tesseract": 602,
+      "archive.org": 10477
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 429
+      },
+      "completeness": {
+        "ocr2Words": 100941,
+        "shortLeaves": [],
+        "leavesLostText": [
+          23,
+          94,
+          110,
+          116,
+          124,
+          156,
+          159,
+          161,
+          162,
+          174,
+          182,
+          196,
+          266,
+          292
+        ],
+        "outputWords": 100794,
+        "ratio": 0.9985,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 100794,
+        "unread": 426,
+        "readRate": 0.9958
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 100693,
+        "unread": 400,
+        "readByList": 0,
+        "readRate": 0.996
+      },
+      "it": {
+        "name": "Italian",
+        "words": 69,
+        "unread": 21,
+        "readByList": 0,
+        "readRate": 0.6957
+      },
+      "de": {
+        "name": "German",
+        "words": 17,
+        "unread": 4,
+        "readByList": 0,
+        "readRate": 0.7647
+      },
+      "fr": {
+        "name": "French",
+        "words": 10,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 5,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.8
+      }
+    },
+    "languageLists": [
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "la-vulgate.txt"
+    ],
+    "leavesScored": [
+      10,
+      351
+    ],
+    "omitted": [
+      {
+        "what": "the index",
+        "leaves": [
+          352,
+          358
+        ],
+        "pages": "269-275"
+      }
+    ],
+    "handFixes": 59,
+    "verifiedWords": 74,
+    "foreignWords": {},
+    "measured": "2026-12-17"
+  },
+  "omitted": [
+    {
+      "what": "the index",
+      "leaves": [
+        352,
+        358
+      ],
+      "pages": "269-275"
+    }
+  ],
+  "headingsRestored": {
+    "method": "title blocks read by Unlimited-OCR-2 inserted as their own paragraphs by docs/research/cm-rereads-2026-12/headings/restore_headings.py; no hand text",
+    "counts": {
+      "inserted": 11,
+      "present": 4,
+      "unanchored": 1
+    },
+    "report": "docs/research/cm-rereads-2026-12/headings/ia-dialoguesofsaint00greg-ocr2.rep.json"
+  },
+  "headingNote": "Heading order fixed after the build (chapter numbers and titles taken from the Unlimited-OCR-2 page reads; repeated heading lines removed). readRate and words are those of the build before this step.",
+  "bytes": 555866,
+  "correctedFrom": {
+    "edition": "ia-dialoguesofsaint00greg-ocr2-r3",
+    "text": "data/texts/ia-dialoguesofsaint00greg-ocr2-r3.txt",
+    "sha256": "0d95fd3e6044b634158eb6847660e047442b434b49386fd3a194875af7deda50",
+    "note": "The earlier edition, kept unchanged as the retired edition."
+  },
+  "pageCorrections": {
+    "count": 61,
+    "date": "2026-12-26",
+    "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-24/ia-dialoguesofsaint00greg-ocr2-r3.json."
+  }
+}

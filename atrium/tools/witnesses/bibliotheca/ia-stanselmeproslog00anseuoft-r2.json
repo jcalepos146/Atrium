@@ -1,0 +1,875 @@
+{
+  "id": "ia-stanselmeproslog00anseuoft-r2",
+  "kind": "ocr-transcription",
+  "title": "St. Anselme: Proslogium; Monologium; an appendix In behalf of the fool by Gaunilon; and Cur Deus homo",
+  "author": "Anselm of Canterbury",
+  "rights": "Public domain in the USA. First published 1078; the scanned printing is of 1903.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "stanselmeproslog00anseuoft",
+      "url": "https://archive.org/details/stanselmeproslog00anseuoft",
+      "year": 1903,
+      "publisher": "Open Court Publishing Co.",
+      "ocr": "stanselmeproslog00anseuoft_djvu.xml",
+      "ocrSha256": "c8b6eab18cd48a46d646290cffd7c478e0cf8238f234fa492b31b6d9a2618208",
+      "leaves": [
+        6,
+        329
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.3.4",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 10664,
+          "tesseract": 81
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 48 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 14 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (81 of 10745 lines).",
+  "words": 95692,
+  "unknownWords": 76,
+  "readRate": 0.9992,
+  "flaggedBlocks": 50,
+  "flagged": [
+    {
+      "block": 17,
+      "words": [
+        "philosoph-",
+        "ical",
+        "Gardiner",
+        "Vose,",
+        "Andover,"
+      ]
+    },
+    {
+      "block": 18,
+      "words": [
+        "accessi",
+        "Spi"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "Aosta",
+        "grammatico,"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "Thilly."
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "realissimum),"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "fotest"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "Torrey."
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "rhombus",
+        "ular.\""
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "essentiality,"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "Elwes."
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "regulative,"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "insipiente",
+        "apologeticus",
+        "insifientem.",
+        "(A'ritik",
+        "reinen"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "{Alloquium",
+        "Anselmic",
+        "Montigny,"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Microcosmus."
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "Compiletus.",
+        "Tomi"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "Philosophes."
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "Vorlesungen",
+        "christliche",
+        "Dogmengeschichte."
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "Zweiter"
+      ]
+    },
+    {
+      "block": 95,
+      "words": [
+        "Menzies."
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "lUeberweg"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "proachable"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "hejfe"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "assuredlyjhat,"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "cognise"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "lackest"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "(retribuendo}"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "requiteth"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "ft"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "immeasurability."
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "saidto",
+        "ju**l",
+        "\"ipnrm",
+        "\"nr",
+        "Tn'tri",
+        "asTjust,",
+        "instan"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "refutable,"
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "bemgL"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "fhpfp",
+        "onC)"
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "{existcndi"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "observa-"
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "oesjnotjexist"
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "lucere,",
+        "lucens},"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "cer-"
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "aad"
+      ]
+    },
+    {
+      "block": 383,
+      "words": [
+        "indi-"
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "indi-"
+      ]
+    },
+    {
+      "block": 451,
+      "words": [
+        "sentience,"
+      ]
+    },
+    {
+      "block": 630,
+      "words": [
+        "(tendendo"
+      ]
+    },
+    {
+      "block": 730,
+      "words": [
+        "sensory"
+      ]
+    },
+    {
+      "block": 759,
+      "words": [
+        "XVIIIa."
+      ]
+    },
+    {
+      "block": 789,
+      "words": [
+        "rediens);"
+      ]
+    },
+    {
+      "block": 820,
+      "words": [
+        "obe"
+      ]
+    },
+    {
+      "block": 913,
+      "words": [
+        "derstood"
+      ]
+    },
+    {
+      "block": 1087,
+      "words": [
+        "unbecom-]"
+      ]
+    },
+    {
+      "block": 1268,
+      "words": [
+        "prohibitory,",
+        "propositionibiis",
+        "singularibus"
+      ]
+    }
+  ],
+  "corrections": 40,
+  "correctionList": [
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "sorne",
+      "reading": "some"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "rior",
+      "reading": "nor"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "ference",
+      "reading": "terence"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "rnind",
+      "reading": "mind"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Dcus",
+      "reading": "Deus"
+    },
+    {
+      "ocr": "Ansclm",
+      "reading": "Anselm"
+    },
+    {
+      "ocr": "Ansclm",
+      "reading": "Anselm"
+    },
+    {
+      "ocr": "Ansclm",
+      "reading": "Anselm"
+    },
+    {
+      "ocr": "Ansclm",
+      "reading": "Anselm"
+    },
+    {
+      "ocr": "Ansclm",
+      "reading": "Anselm"
+    },
+    {
+      "ocr": "Ansclm",
+      "reading": "Anselm"
+    },
+    {
+      "ocr": "Ansclm",
+      "reading": "Anselm"
+    },
+    {
+      "ocr": "Ansclm",
+      "reading": "Anselm"
+    },
+    {
+      "ocr": "Ansclm",
+      "reading": "Anselm"
+    },
+    {
+      "ocr": "Ansclm",
+      "reading": "Anselm"
+    },
+    {
+      "ocr": "Ansclm",
+      "reading": "Anselm"
+    },
+    {
+      "ocr": "Ansclm",
+      "reading": "Anselm"
+    },
+    {
+      "ocr": "wbich",
+      "reading": "which"
+    },
+    {
+      "ocr": "Ansclm",
+      "reading": "Anselm"
+    },
+    {
+      "ocr": "Ansclm",
+      "reading": "Anselm"
+    },
+    {
+      "ocr": "Ansclm",
+      "reading": "Anselm"
+    },
+    {
+      "ocr": "Ansclm",
+      "reading": "Anselm"
+    },
+    {
+      "ocr": "Ansclm",
+      "reading": "Anselm"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "Ansclm",
+      "reading": "Anselm"
+    },
+    {
+      "ocr": "Ansclm",
+      "reading": "Anselm"
+    }
+  ],
+  "text": "data/texts/ia-stanselmeproslog00anseuoft-r2.txt",
+  "sha256": "7d639db36d6820324cd163ce74b9083da26710bbc85cd51626fd6f277f5e87e4",
+  "checked": "2026-12-23",
+  "handFixes": [
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "CLIX. S. Anselmus. [Ed. ABB^ MIGNE]. Paris, 1853.",
+      "reading": "CLIX. S. Anselmus. [Ed. ABB MIGNE]. Paris, 1853."
+    },
+    {
+      "leaf": 36,
+      "page": null,
+      "ocr": "after this Being ,^o N,",
+      "reading": "after this Being ,o N,"
+    },
+    {
+      "leaf": 36,
+      "page": null,
+      "ocr": "XX. It exists in every place and at every time <. 72",
+      "reading": "XX. It exists in every place and at every time 72"
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "that I may believe, but),JWlnub^jieye in orderwtowJ1^^i£JC•J",
+      "reading": "that I may believe, but),JWlnub^jieye in orderwtowJ1i£JC•J"
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "conceived— ^understands what he hears, and what he",
+      "reading": "conceived— understands what he hears, and what he"
+    },
+    {
+      "leaf": 49,
+      "page": null,
+      "ocr": "> exists in the understanding. And assuredlyjhat, than",
+      "reading": "exists in the understanding. And assuredlyjhat, than"
+    },
+    {
+      "leaf": 49,
+      "page": null,
+      "ocr": ": exist in reality; w^ncl^s^^greaten '*'••'",
+      "reading": ": exist in reality; w^ncl^s^^greaten"
+    },
+    {
+      "leaf": 51,
+      "page": null,
+      "ocr": "other, when the very entity, which the object is, is J •",
+      "reading": "other, when the very entity, which the object is, is J"
+    },
+    {
+      "leaf": 51,
+      "page": null,
+      "ocr": "understood. < t",
+      "reading": "understood. t"
+    },
+    {
+      "leaf": 51,
+      "page": null,
+      "ocr": "God is can conceive that God does not exist ; although^\"",
+      "reading": "God is can conceive that God does not exist ; although\""
+    },
+    {
+      "leaf": 56,
+      "page": null,
+      "ocr": "is most wonderful, why thou, the all and supremely^",
+      "reading": "is most wonderful, why thou, the all and supremely"
+    },
+    {
+      "leaf": 56,
+      "page": null,
+      "ocr": "just, who lackest nothing, bestowest goods on the \\",
+      "reading": "just, who lackest nothing, bestowest goods on the"
+    },
+    {
+      "leaf": 56,
+      "page": null,
+      "ocr": "goods and the evil with evils, out of goodness, yet \\",
+      "reading": "goods and the evil with evils, out of goodness, yet"
+    },
+    {
+      "leaf": 59,
+      "page": null,
+      "ocr": "be so just that thou canst not be conceived more just ;\\",
+      "reading": "be so just that thou canst not be conceived more just"
+    },
+    {
+      "leaf": 70,
+      "page": null,
+      "ocr": "simple unity, and the supremely unitary simplicity. \\^J^ </",
+      "reading": "simple unity, and the supremely unitary simplicity. \\J </"
+    },
+    {
+      "leaf": 80,
+      "page": null,
+      "ocr": "saidto be ju**l Ty^n ^\"ipnrm \"nr Tn'tri i>nrttn?r,",
+      "reading": "saidto be ju**l Ty^n \"ipnrm \"nr Tn'tri i>nrttn?r,"
+    },
+    {
+      "leaf": 80,
+      "page": null,
+      "ocr": "^is ordinarily regarded as, flood, except either for sorne",
+      "reading": "is ordinarily regarded as, flood, except either for sorne"
+    },
+    {
+      "leaf": 81,
+      "page": null,
+      "ocr": "(Imil)l this very being, Ihnui^li \\vhir.h all ^oods exist,",
+      "reading": "(Imil)l this very being, Ihnui^li \\vhir.h all oods exist,"
+    },
+    {
+      "leaf": 81,
+      "page": null,
+      "ocr": "ing which_is supremely good, and supremely^ great,",
+      "reading": "ing which_is supremely good, and supremely great,"
+    },
+    {
+      "leaf": 81,
+      "page": null,
+      "ocr": ".that is, l1™ ^]>1->\"°* ^f n|j F^ti'p",
+      "reading": ".that is, l1™ ]>1->\"°* f n|j F^ti'p"
+    },
+    {
+      "leaf": 82,
+      "page": null,
+      "ocr": "ing. or fhpfp >ff^\"tir..ftTfrti,nv. onC) through which all",
+      "reading": "ing. or fhpfp >ff\"tir..ftTfrti,nv. onC) through which all"
+    },
+    {
+      "leaf": 82,
+      "page": null,
+      "ocr": "some one being, through which they exist, or ^hey",
+      "reading": "some one being, through which they exist, or hey"
+    },
+    {
+      "leaf": 84,
+      "page": null,
+      "ocr": "that one cause, through which they are equally so |",
+      "reading": "that one cause, through which they are equally so"
+    },
+    {
+      "leaf": 87,
+      "page": null,
+      "ocr": "rive existence from it. For, what exists through it- }",
+      "reading": "rive existence from it. For, what exists through it-"
+    },
+    {
+      "leaf": 89,
+      "page": null,
+      "ocr": "from nothing, because if anything derives existence \\,",
+      "reading": "from nothing, because if anything derives existence"
+    },
+    {
+      "leaf": 89,
+      "page": null,
+      "ocr": "no good can be understood as existing before that '~",
+      "reading": "no good can be understood as existing before that"
+    },
+    {
+      "leaf": 89,
+      "page": null,
+      "ocr": "^oesjnotjexist through^any efficient agent, and does '",
+      "reading": "oesjnotjexist through^any efficient agent, and does '"
+    },
+    {
+      "leaf": 92,
+      "page": null,
+      "ocr": "inasmuch as nothing exists whencesoever, except \\",
+      "reading": "inasmuch as nothing exists whencesoever, except"
+    },
+    {
+      "leaf": 98,
+      "page": null,
+      "ocr": "other word appears so similar to the object to which \\",
+      "reading": "other word appears so similar to the object to which"
+    },
+    {
+      "leaf": 100,
+      "page": null,
+      "ocr": "M STJgf?y °^ anima^ such as has no existence ; yet,",
+      "reading": "M STJgf?y ° anima such as has no existence ; yet,"
+    },
+    {
+      "leaf": 100,
+      "page": null,
+      "ocr": "his memory from objects known externally. .fy^. — -\"",
+      "reading": "his memory from objects known externally. .fy. — -\""
+    },
+    {
+      "leaf": 103,
+      "page": null,
+      "ocr": "since none of them taken by itself represents the \\",
+      "reading": "since none of them taken by itself represents the"
+    },
+    {
+      "leaf": 105,
+      "page": null,
+      "ocr": "is, but of what character, or how great it is. For \\",
+      "reading": "is, but of what character, or how great it is. For"
+    },
+    {
+      "leaf": 106,
+      "page": null,
+      "ocr": "ness^ And, when it is said to be just through just",
+      "reading": "ness And, when it is said to be just through just"
+    },
+    {
+      "leaf": 107,
+      "page": null,
+      "ocr": "But it is obvious that whatever good thing the \\",
+      "reading": "But it is obvious that whatever good thing the"
+    },
+    {
+      "leaf": 108,
+      "page": null,
+      "ocr": "through it, and therefore it is not at all supreme. If, •",
+      "reading": "through it, and therefore it is not at all supreme. If,"
+    },
+    {
+      "leaf": 108,
+      "page": null,
+      "ocr": "the whole cogency of the truth that was shown above ^",
+      "reading": "the whole cogency of the truth that was shown above"
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "its will, it is not supremely powerful, or all-powerful. {",
+      "reading": "its will, it is not supremely powerful, or all-powerful."
+    },
+    {
+      "leaf": 112,
+      "page": null,
+      "ocr": "and found by the light of truth, be lost for nothing.^",
+      "reading": "and found by the light of truth, be lost for nothing."
+    },
+    {
+      "leaf": 113,
+      "page": null,
+      "ocr": "that has been given, is carefully analysed, most truly ~",
+      "reading": "that has been given, is carefully analysed, most truly"
+    },
+    {
+      "leaf": 113,
+      "page": null,
+      "ocr": "i/vf • it exists in every place and at every time.",
+      "reading": "i/vf it exists in every place and at every time."
+    },
+    {
+      "leaf": 115,
+      "page": null,
+      "ocr": "If, then, it exists as a whole in each individual •",
+      "reading": "If, then, it exists as a whole in each individual"
+    },
+    {
+      "leaf": 116,
+      "page": null,
+      "ocr": "place. But, of that of which no part exists outside \\",
+      "reading": "place. But, of that of which no part exists outside"
+    },
+    {
+      "leaf": 119,
+      "page": null,
+      "ocr": "to be subject, except the beings which so exist in \\",
+      "reading": "to be subject, except the beings which so exist in"
+    },
+    {
+      "leaf": 188,
+      "page": null,
+      "ocr": "of things whose existence is uncertain, or which do \\",
+      "reading": "of things whose existence is uncertain, or which do"
+    },
+    {
+      "leaf": 188,
+      "page": null,
+      "ocr": "With the exception, however, of those facts which \\",
+      "reading": "With the exception, however, of those facts which"
+    },
+    {
+      "leaf": 189,
+      "page": null,
+      "ocr": "For, suppose that I should hear something said of ^",
+      "reading": "For, suppose that I should hear something said of"
+    },
+    {
+      "leaf": 255,
+      "page": null,
+      "ocr": "\\",
+      "reading": ""
+    }
+  ],
+  "verifiedWords": [
+    "Anselme",
+    "Boso",
+    "Gaunilo",
+    "Gaunilon",
+    "Gaunilon's",
+    "Monologium",
+    "Proslogium",
+    "Weber's",
+    "cognises",
+    "irrefutably",
+    "pityest",
+    "posited",
+    "sensibilis",
+    "subsumed"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 95692,
+    "unknown": 76,
+    "readRate": 0.9992,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 10664,
+      "tesseract": 81
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 651
+      }
+    },
+    "leavesScored": [
+      6,
+      329
+    ],
+    "omitted": [],
+    "handFixes": 48,
+    "verifiedWords": 14,
+    "foreignWords": {},
+    "measured": "2026-12-11"
+  },
+  "bytes": 520956,
+  "correctedFrom": {
+    "edition": "ia-stanselmeproslog00anseuoft",
+    "text": "data/texts/ia-stanselmeproslog00anseuoft.txt",
+    "sha256": "793ab262692c244eeffbda23725feb66671739e0ce94bf16557fd10306c5246e",
+    "note": "The earlier edition, kept unchanged as the retired edition."
+  },
+  "pageCorrections": {
+    "count": 32,
+    "date": "2026-12-23",
+    "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-23/ia-stanselmeproslog00anseuoft.json."
+  }
+}

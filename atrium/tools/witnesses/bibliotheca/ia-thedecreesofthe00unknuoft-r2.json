@@ -1,0 +1,326 @@
+{
+  "id": "ia-thedecreesofthe00unknuoft-r2",
+  "kind": "ocr-transcription",
+  "title": "The Decrees of the Vatican Council",
+  "author": "First Vatican Council",
+  "rights": "Public domain in the USA. First published 1907 (London: Burns and Oates), edited by Vincent McNabb; the scanned printing is of 1907.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "thedecreesofthe00unknuoft",
+      "url": "https://archive.org/details/thedecreesofthe00unknuoft",
+      "year": 1907,
+      "publisher": "London : Burns and Oates",
+      "ocr": "thedecreesofthe00unknuoft_djvu.xml",
+      "ocrSha256": "a2d31806af0460945966668517d9a39cb5294fed2e59a4a0defd73d804bca949",
+      "leaves": [
+        0,
+        55
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 1113,
+          "tesseract": 25
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 10 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (25 of 1138 lines).",
+  "words": 9042,
+  "unknownWords": 22,
+  "readRate": 0.9976,
+  "flaggedBlocks": 17,
+  "flagged": [
+    {
+      "block": 18,
+      "words": [
+        "Provincialis"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "Arindelensis"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "vj"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "Aterni"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "deprave"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "Denzinger's",
+        "Enchiri",
+        "Symbolorum,"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "(magisterio)"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "regiminis,”"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "(magisterio)"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "Ballerini,"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "(dispositio",
+        "accepta",
+        "erans),"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "Ro-"
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "leia,"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "soliditate,"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "(magisterii)"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "dox",
+        "apo"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "irreformable.*"
+      ]
+    }
+  ],
+  "corrections": 7,
+  "correctionList": [
+    {
+      "ocr": "Acla",
+      "reading": "Ada"
+    },
+    {
+      "ocr": "Acla",
+      "reading": "Ada"
+    },
+    {
+      "ocr": "Acla",
+      "reading": "Ada"
+    },
+    {
+      "ocr": "viij",
+      "reading": "viii"
+    },
+    {
+      "ocr": "mous",
+      "reading": "mons"
+    },
+    {
+      "ocr": "taith",
+      "reading": "faith"
+    },
+    {
+      "ocr": "vari",
+      "reading": "van"
+    }
+  ],
+  "text": "data/texts/ia-thedecreesofthe00unknuoft-r2.txt",
+  "sha256": "67fa2265d89292a2ce7abd7aee00f826025ec97ebaa58907bb4bf7f0d02ce0ca",
+  "checked": "2026-12-23",
+  "handFixes": [
+    {
+      "leaf": 0,
+      "page": null,
+      "ocr": "iru",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "Episcopus Arindelensh",
+      "reading": "Episcopus Arindelensis"
+    },
+    {
+      "leaf": 26,
+      "page": null,
+      "ocr": "dion Symbolorum,^. 50, Wurzburg, 1854.",
+      "reading": "dion Symbolorum, 50, Wurzburg, 1854."
+    },
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "* From the Bull of Pope Leo X, \"Apostolic! rcgiminis,\" read",
+      "reading": "* From the Bull of Pope Leo X, \"Apostolic! regiminis,” read"
+    },
+    {
+      "leaf": 42,
+      "page": null,
+      "ocr": "dlne petr<e perse']) erans], has not abandoned the di-",
+      "reading": "dlne petr<e perse']) erans), has not abandoned the di-"
+    },
+    {
+      "leaf": 45,
+      "page": null,
+      "ocr": "* From a Brief of Pius VI, Super soliditate., of November 28, I 786.",
+      "reading": "* From a Brief of Pius VI, Super soliditate, of November 28, I 786."
+    },
+    {
+      "leaf": 46,
+      "page": null,
+      "ocr": "(inagisteri'i] is also included in the apostolic",
+      "reading": "(magisterii) is also included in the apostolic"
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "Vat ican Counc 1 1 (1st",
+      "reading": "Vat 1 1 (1st"
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "Vat i can Counc i 1 /",
+      "reading": "Vat i can i 1 /"
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "AKD-4256 (mcab)",
+      "reading": "AKD-4256"
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 9042,
+    "unknown": 22,
+    "readRate": 0.9976,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 1113,
+      "tesseract": 25
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 85
+      },
+      "completeness": {
+        "ocr2Words": 8921,
+        "shortLeaves": [],
+        "leavesLostText": [
+          12
+        ],
+        "outputWords": 9042,
+        "ratio": 1.0136,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 9042,
+        "unread": 22,
+        "readRate": 0.9976
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 9042,
+        "unread": 22,
+        "readByList": 0,
+        "readRate": 0.9976
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      55
+    ],
+    "omitted": [],
+    "handFixes": 10,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-21"
+  },
+  "note": "C11: leaf range is the whole scan; read the title page before using the credit",
+  "bytes": 53526,
+  "correctedFrom": {
+    "edition": "ia-thedecreesofthe00unknuoft",
+    "text": "data/texts/ia-thedecreesofthe00unknuoft.txt",
+    "sha256": "c7161749a06541c27a8306fd2958b502c6e93f0e8422e461f3e3a7c7cc41c92b",
+    "note": "The earlier edition, kept unchanged as the retired edition."
+  },
+  "pageCorrections": {
+    "count": 11,
+    "date": "2026-12-23",
+    "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-23/ia-thedecreesofthe00unknuoft.json."
+  }
+}

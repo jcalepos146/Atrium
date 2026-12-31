@@ -48,7 +48,8 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
 ### 2026-12-30, Codex | Implementation
-- Add Bookshelves and immersive reading with verified paragraphs, notes, and local resume.\n- Wrap citation URLs and controls on phones. Check all citation formats at 320 and 390 pixels.
+- Walked 667 commits after 14959790 through 031fc983. Added 109 verified public-domain editions and retained the earlier review cursor.
+- Hold 48 additions, four same-ID changes, and 178 metadata changes. See pendingReview in bibliotheca-upstream.json.
 
 ### 2026-12-22, Codex | Implementation
 - Reviewed Bibliotheca `37716c5a` to `14959790`: 11 commits, complete pinned comparison, no divergence.

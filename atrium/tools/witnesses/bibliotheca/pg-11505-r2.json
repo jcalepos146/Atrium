@@ -1,0 +1,40 @@
+{
+  "id": "pg-11505-r2",
+  "kind": "public-domain-text",
+  "title": "All Things Considered",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1908",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/allthingsconside0000gkch_t0w6",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-11505-r2",
+  "derivedFrom": {
+    "edition": "pg-11505",
+    "text": "data/texts/pg-11505.txt",
+    "sha256": "b7c220b94c52d4e495b79551e5b604416899ca346490a03f32ac20d458850eef",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "b7c220b94c52d4e495b79551e5b604416899ca346490a03f32ac20d458850eef",
+  "iaWitness": {
+    "identifier": "allthingsconside0000gkch_t0w6",
+    "url": "https://archive.org/details/allthingsconside0000gkch_t0w6",
+    "year": 1915,
+    "publisher": "London: Methuen and Co., 1915",
+    "ocrSha256": "51e67d3fee0c65a77b2e8419635b30d7a1c60799ad408750e3366c77d01b7852",
+    "titlePageLeaf": 1,
+    "printingNote": "London: Methuen and Co., 1915. Title page: ninth edition; the verso dates the ninth edition November 1915."
+  },
+  "collation": {
+    "agreement": 0.9848,
+    "agreementHyphensJoined": null,
+    "sourceWords": 59999,
+    "wordCoverage": null,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-11505.json"
+  },
+  "sourceNotice": "[Illustration]\n\n\n\n\nALL THINGS CONSIDERED\n\nBY\nG. K. CHESTERTON\n\n\n\n\n_First Published (Eighth Edition) at IS. net September 2nd 1915_\n\n_Ninth Edition    November  1915_\n\n\n\n\nCONTENTS\n\n THE CASE FOR THE EPHEMERAL\n COCKNEYS AND THEIR JOKES\n THE FALLACY OF SUCCESS\n ON RUNNING AFTER ONE’S HAT\n THE VOTE AND THE HOUSE\n CONCEIT AND CARICATURE\n PATRIOTISM AND SPORT\n AN ESSAY ON TWO CITIES\n FRENCH AND ENGLISH\n THE ZOLA CONTROVERSY\n OXFORD FROM WITHOUT\n WOMAN\n THE MODERN MARTYR\n ON POLITICAL SECRECY\n EDWARD VII. AND SCOTLAND\n THOUGHTS AROUND KOEPENICK\n THE BOY\n LIMERICKS AND COUNSELS OF PERFECTION\n ANONYMITY AND FURTHER COUNSELS\n ON THE CRYPTIC AND THE ELLIPTIC\n THE WORSHIP OF THE WEALTHY\n SCIENCE AND RELIGION\n THE METHUSELAHITE\n SPIRITUALISM\n THE ERROR OF IMPARTIALITY\n PHONETIC SPELLING\n HUMANITARIANISM AND STRENGTH\n WINE WHEN IT IS RED\n DEMAGOGUES AND MYSTAGOGUES\n THE “EATANSWILL GAZETTE”\n FAIRY TALES\n TOM JONES AND MORALITY\n THE MAID OF ORLEANS\n A DEAD POET\n CHRISTMAS\n\n\n\n\nTHE CASE FOR THE EPHEMERAL\n\n\nI cannot understand the people who take literature seriously; but I can\nlove them, and I do. Out of my love I warn them to keep clear of this\nbook. It is a collection of crude and shapeless papers upon current or\nrather flying subjects; and they must be published pretty much as they\nstand. They were written, as a rule, at the last moment; they were\nhanded in the moment before it was too late, and I do not think that\nour commonwealth would have been shaken to its foundations if they had\nbeen",
+  "removedFromBody": [],
+  "sha256": "3820d4a7db70ca3ee90073c5b7cf9d6bcef38368b030e60dcd5faf9b6c50ab38",
+  "bytes": 335101,
+  "checked": "2026-12-22"
+}

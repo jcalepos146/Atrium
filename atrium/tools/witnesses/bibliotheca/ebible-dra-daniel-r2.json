@@ -1,0 +1,310 @@
+{
+  "id": "ebible-dra-daniel-r2",
+  "kind": "public-domain-text",
+  "title": "The Prophecy of Daniel (Douay-Rheims, American edition of 1899)",
+  "author": "English College at Douay (revised by Richard Challoner)",
+  "firstPublished": "1609 (Douay); revised by Richard Challoner, 1749-1752; eBible.org transcribes the American edition of 1899",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "eBible.org",
+  "sourceUrl": "https://ebible.org/engDRA/DAN01.htm",
+  "sourcePage": "https://ebible.org/engDRA/",
+  "sourceNotice": "The Book of\nDaniel\n\nDaniel 1\n\n1 In the third year of the reign of Joakim king of Juda, Nabuchodonosor king of Babylon came to Jerusalem, and besieged it.\n\n2 And the Lord delivered into his hands Joakim the king of Juda, and part of the vessels of the house of God: and he carried them away into the land of Sennaar, to the house of his god, and the vessels he brought into the treasure house of his god.\n\n3 And the king spoke to Asphenez the master of the eunuchs, that he should bring in some of the children of Israel, and of the king’s seed and of the princes,\n\n4 Children in whom there was no blemish, well favoured, and skillful in all wisdom, acute in knowledge, and instructed in science, and such as might stand in the king’s palace, that he might teach them the learning, and the tongue of the Chaldeans.\n\n5 And the king appointed them a daily provision, of his own meat, and of the wine of which he drank himself, that being nourished three years, afterwards they might stand before the king.\n\n6 Now there were among them of the children of Juda, Daniel, Ananias, Misael, and Azarias.\n\n7 And the master of the eunuchs gave them names: to Daniel, Baltassar: to Ananias, Sidrach: to Misael, Misach: and to Azarias, Abdenago.\n\n8 But Daniel purposed in his heart that he would not be defiled with the king’s table, nor with the wine which he drank: and he requested the master of the eunuchs that he might not be defiled.\n\n9 And God gave to Daniel grace and mercy in the sight of the prince of ",
+  "sourceFileSha256": "863db44d006b50b125f03020ffe14a79f86b8e2e9a29d11d4e59805b8a37bb0f",
+  "sourcePages": [
+    {
+      "url": "https://ebible.org/engDRA/DAN01.htm",
+      "sha256": "202a5ceb12fecb10e4667bc9eb385448ba020acf4e3c993b753640b4fb458cbd",
+      "file": "data/sources/html-pages/ebible-dra-daniel/01.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DAN02.htm",
+      "sha256": "248c656abc6c38c2f0d3fac9bc12bd474bf008ea5ba514cee44db317423ca035",
+      "file": "data/sources/html-pages/ebible-dra-daniel/02.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DAN03.htm",
+      "sha256": "454419a65e3267b8341c268e7dee6556eb2d83574d3c2e08390ae565575a7a19",
+      "file": "data/sources/html-pages/ebible-dra-daniel/03.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DAN04.htm",
+      "sha256": "bf2c415b01e205276fd8fac9ef96df166c51895868f214c06c3066e68d049cda",
+      "file": "data/sources/html-pages/ebible-dra-daniel/04.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DAN05.htm",
+      "sha256": "15a363c748fbb29f2b6ec1698d686add76fd2a3a075c0b094f3b54100ec6f6ac",
+      "file": "data/sources/html-pages/ebible-dra-daniel/05.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DAN06.htm",
+      "sha256": "493e416f2c85e03b487795edc974b28c770ee203657eac6933cec9553b743e66",
+      "file": "data/sources/html-pages/ebible-dra-daniel/06.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DAN07.htm",
+      "sha256": "727f341a3c15964190645cd30478115fc810fc8e42ed33d67a8f85b35a8c1e1b",
+      "file": "data/sources/html-pages/ebible-dra-daniel/07.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DAN08.htm",
+      "sha256": "efc4e3cb3654fa635973658c3407104d7c004435667153ac25b5b319eb8c3ec7",
+      "file": "data/sources/html-pages/ebible-dra-daniel/08.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DAN09.htm",
+      "sha256": "2c5d46963a124f1dcef0f8a322c3154db1a84a3723e0103b790ec89141ab84ea",
+      "file": "data/sources/html-pages/ebible-dra-daniel/09.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DAN10.htm",
+      "sha256": "fffecb0cb8ec406c08a2e5addec4c9980b8e975641cbea50183c349f623cee81",
+      "file": "data/sources/html-pages/ebible-dra-daniel/10.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DAN11.htm",
+      "sha256": "14b48f4de483037f993ba9d44b26c565bf5b5560f549feed0aaf0832e28d03cb",
+      "file": "data/sources/html-pages/ebible-dra-daniel/11.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DAN12.htm",
+      "sha256": "c4461ac76ab69ac4b8efe844cb05cade3b229659af9a59d58140abab1a32dc17",
+      "file": "data/sources/html-pages/ebible-dra-daniel/12.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DAN13.htm",
+      "sha256": "4f75487409b4d29f559dcfb0395f1ab70189dfc7fb557f698aea6403fc9fa684",
+      "file": "data/sources/html-pages/ebible-dra-daniel/13.html.gz"
+    },
+    {
+      "url": "https://ebible.org/engDRA/DAN14.htm",
+      "sha256": "0bdb539d2a96c0524c2e57ba0cf9a86d9666501d7c03a1acf8beb2d89c4e0a90",
+      "file": "data/sources/html-pages/ebible-dra-daniel/14.html.gz"
+    }
+  ],
+  "sourceFileNote": "sourceFileSha256 is the SHA-256 of the pages' bytes joined in order; each page is pinned in sourcePages",
+  "siteNotice": "eBible.org, \"Douay-Rheims 1899\" (engDRA): \"The Holy Bible in English, Douay-Rheims American Edition of 1899, translated from the Latin Vulgate. Public Domain.\" (https://ebible.org/engDRA/copyright.htm); each chapter page links \"Public Domain\" to that statement.",
+  "readGate": {
+    "words": 15746,
+    "unknown": 15,
+    "readRate": 0.999,
+    "gate": 0.995
+  },
+  "readGateUnknownWords": [
+    "Apadno",
+    "Asphenez",
+    "Astyages",
+    "Chaldeains",
+    "Elam",
+    "beast’s",
+    "dragon’s",
+    "husband’s",
+    "man’s",
+    "mastic",
+    "name’s",
+    "potter’s",
+    "subdueth",
+    "summer’s",
+    "thrashingfloor"
+  ],
+  "sourceFormat": "ebible",
+  "iaWitness": {
+    "identifier": "holybibletransla00denv",
+    "url": "https://archive.org/details/holybibletransla00denv",
+    "year": 1899,
+    "publisher": "New York : Benziger",
+    "ocr": "holybibletransla00denv_djvu.txt",
+    "ocrSha256": "ffef700ad2f15707952716a6e0aeacf5a392c003ece0140920b4f2426c74a911",
+    "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)",
+    "excerpt": {
+      "from": "PROPHECY OF DANIEL.",
+      "to": "PEOPHECY OF OSEE.",
+      "words": 19301,
+      "note": "compared with the OCR from the first occurrence of `from` up to the next occurrence of `to` (whitespace-insensitive)"
+    },
+    "printingNote": "Title page read on the home PC, 2026-12-20: Benziger Brothers, New York, Cincinnati, and Chicago; Dublin: M. H. Gill & Son; Denvir approbation; no year printed. 1899 is the archive.org catalogue date only."
+  },
+  "collation": {
+    "sourceWords": 16291,
+    "scanWords": 19301,
+    "matchedWords": 15775,
+    "agreement": 0.9683,
+    "sampleDifferences": [
+      {
+        "source": "the book of daniel daniel",
+        "scan": "prophecy of daniel dahikl"
+      },
+      {
+        "source": "part of the vessels of the house",
+        "scan": "part of the ves sels of the house"
+      },
+      {
+        "source": "of sennaar to the house of his",
+        "scan": "of sennaar to tlie house of his"
+      },
+      {
+        "source": "well favoured and skillful in all wisdom",
+        "scan": "well favoured and skilful in all wisdom"
+      },
+      {
+        "source": "and such as might stand in the",
+        "scan": "and such as mighc stand in the"
+      },
+      {
+        "source": "them the learning and the tongue of",
+        "scan": "them the learning ana the tongue of"
+      },
+      {
+        "source": "himself that being nourished three years afterwards",
+        "scan": "himself that being nou rished three years afterwards"
+      },
+      {
+        "source": "them of the children of juda daniel",
+        "scan": "them of the chil dren of juda daniel"
+      },
+      {
+        "source": "daniel baltassar to ananias sidrach to misael",
+        "scan": "daniel baltassar to ana nias sidrach to misael"
+      },
+      {
+        "source": "would not be defiled with the kings",
+        "scan": "would not be detiled with the kings"
+      },
+      {
+        "source": "might not be defiled 9 and god",
+        "scan": "might not be detiled 9 and god"
+      },
+      {
+        "source": "and god gave to daniel grace and",
+        "scan": "and god gave ito daniel grace and"
+      },
+      {
+        "source": "equals you shall endanger my head to",
+        "scan": "equals you shall en danger my head to"
+      },
+      {
+        "source": "azarias 12 try i beseech thee thy",
+        "scan": "azarias 12 try 1 beseech thee thy"
+      },
+      {
+        "source": "all the children that ate of the kings",
+        "scan": "all the children tiiat eat of the kings"
+      },
+      {
+        "source": "the kings meat 16 so malasar took",
+        "scan": "the kings meat lb so malasar took"
+      },
+      {
+        "source": "children god gave knowledge and understanding in",
+        "scan": "children god gave know ledge and understanding in"
+      },
+      {
+        "source": "brought in the prince of the eunuchs",
+        "scan": "brought in the jprince of the eunuchs"
+      },
+      {
+        "source": "ananias misael and azarias and they stood",
+        "scan": "ananias misael and aza rias and they stood"
+      },
+      {
+        "source": "in the kings presence 20 and in",
+        "scan": "in the kings pre sence 20 and ill"
+      },
+      {
+        "source": "presence 20 and in all matters of",
+        "scan": "sence 20 and ill all matters of"
+      },
+      {
+        "source": "of wisdom and understanding that the king",
+        "scan": "of wisdom and un derstanding that the king"
+      },
+      {
+        "source": "them ten times better than all the",
+        "scan": "them ten times oetier than all the"
+      },
+      {
+        "source": "the reign of nabuchodonosor nabuchodonosor had a",
+        "scan": "the reign of na buchodonosor nabuchodonosor had a"
+      },
+      {
+        "source": "commanded to call together the diviners and",
+        "scan": "commanded to call toge ther the diviners and"
+      },
+      {
+        "source": "declare to the king his dreams so they",
+        "scan": "declare to the kingiiis dreams so they"
+      },
+      {
+        "source": "said to them i saw a dream",
+        "scan": "said to them 1 saw a dream"
+      },
+      {
+        "source": "dream and the meaning thereof you shall",
+        "scan": "dream and the inaeaning thereof you shall"
+      },
+      {
+        "source": "dream and the meaning of it you",
+        "scan": "dream and the mean ing of it you"
+      },
+      {
+        "source": "me till the time pass away tell me",
+        "scan": "me till the timepass away tell me"
+      },
+      {
+        "source": "10 then the chaldeains answered before the",
+        "scan": "10 then the chaldeans answered before the"
+      },
+      {
+        "source": "neither doth any king though great and",
+        "scan": "neither doth any kin though great and"
+      },
+      {
+        "source": "death 13 and the decree being gone",
+        "scan": "death 13 and tne decree being gone"
+      },
+      {
+        "source": "sought for to be put to death",
+        "scan": "sought for to bo put to death"
+      },
+      {
+        "source": "of arioch the general of the kings",
+        "scan": "of arioch the genera of the kings"
+      },
+      {
+        "source": "so cruel a sentence was gone forth",
+        "scan": "so cruel a sen tence was gone forth"
+      },
+      {
+        "source": "had told the matter to daniel 16",
+        "scan": "had told the mat ter to daniel 16"
+      },
+      {
+        "source": "and misael and azarias his companions 18",
+        "scan": "and misael and aza rias his companions 18"
+      },
+      {
+        "source": "daniel and his companions might not perish",
+        "scan": "daniel and his compa nions might not perish"
+      },
+      {
+        "source": "mystery revealed to daniel by a vision",
+        "scan": "mystery revealed to da niel by a vision"
+      }
+    ],
+    "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
+  },
+  "sha256": "6bec98b7f631f769973de38b9d6fa2a21878b5c668a8a44a260e1966e4a402b8",
+  "bytes": 85999,
+  "checked": "2026-12-24",
+  "text": "data/texts/ebible-dra-daniel-r2.txt",
+  "correctedFrom": "ebible-dra-daniel",
+  "typoCorrections": [
+    {
+      "old": "Chaldeains",
+      "new": "Chaldeans",
+      "place": "daniel line 77"
+    }
+  ],
+  "typoCorrectionMethod": "Each word was found by matching the words around it in both Internet Archive scans of the Douay-Rheims Bible (holybibletransla00denv, 1899; holybibletransla00soui, 1912); both OCR texts print the same word, which differs from the eBible text. Not checked against the page images. Ledger: data/sources/ebible-dra-daniel-r2.json (typoCorrections)."
+}

@@ -1,0 +1,1652 @@
+{
+  "id": "ia-divineeuchariste00eyma-r2",
+  "kind": "ocr-transcription",
+  "title": "The divine eucharist : extracts from the writings and sermons of Pierre-Julien Eymard",
+  "author": "Peter Julian Eymard",
+  "rights": "Public domain in the USA. First published 1912; the scanned printing is of 1912.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "divineeuchariste00eyma",
+      "url": "https://archive.org/details/divineeuchariste00eyma",
+      "year": 1912,
+      "publisher": "New York: Fathers of the Blessed Sacrament",
+      "ocr": "divineeuchariste00eyma_djvu.xml",
+      "ocrSha256": "33a18ba7089352fe9193d207af6cf46b3257bc780d4fb3428d38775ddc1938f0",
+      "leaves": [
+        18,
+        696
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 16026,
+          "tesseract": 797
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 29 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (797 of 16823 lines).",
+  "words": 121287,
+  "unknownWords": 123,
+  "readRate": 0.999,
+  "flaggedBlocks": 107,
+  "flagged": [
+    {
+      "block": 5,
+      "words": [
+        "tf",
+        "iiiilllimillilnrmimiiiB"
+      ]
+    },
+    {
+      "block": 14,
+      "words": [
+        "Eymard"
+      ]
+    },
+    {
+      "block": 18,
+      "words": [
+        "Turonensis.",
+        "Turonibus,"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "Eymard"
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "Eymard"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "oj"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "fn"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "Eymard"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "Eymard"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "Prevost,"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Planchat,"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "Eymard"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "TheGRACEof"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "mollusks"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "gangrened"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "deficree."
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "supernaturalize"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "contem-"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "supernaturalizing"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "contumacem."
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "Manete"
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "JDeus!"
+      ]
+    },
+    {
+      "block": 247,
+      "words": [
+        "nimiam"
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "Dilata",
+        "implebo"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "humiliayitis"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "Sacrificat"
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "viator,"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "commendatur,''"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "Rursum",
+        "humiliat,"
+      ]
+    },
+    {
+      "block": 356,
+      "words": [
+        "supernaturalize"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "Spera"
+      ]
+    },
+    {
+      "block": 414,
+      "words": [
+        "venio",
+        "movebo"
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "Elegi"
+      ]
+    },
+    {
+      "block": 458,
+      "words": [
+        "Eymard"
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "Eymard"
+      ]
+    },
+    {
+      "block": 467,
+      "words": [
+        "localizes"
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "lota",
+        "luti;"
+      ]
+    },
+    {
+      "block": 501,
+      "words": [
+        "Cayenne,"
+      ]
+    },
+    {
+      "block": 510,
+      "words": [
+        "'submerge"
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "Gommorrha,"
+      ]
+    },
+    {
+      "block": 552,
+      "words": [
+        "Flantatus"
+      ]
+    },
+    {
+      "block": 563,
+      "words": [
+        "elegistis,",
+        "elegi"
+      ]
+    },
+    {
+      "block": 597,
+      "words": [
+        "eges."
+      ]
+    },
+    {
+      "block": 616,
+      "words": [
+        "yocation,"
+      ]
+    },
+    {
+      "block": 625,
+      "words": [
+        "crucifies"
+      ]
+    },
+    {
+      "block": 630,
+      "words": [
+        "appro'",
+        "priate"
+      ]
+    },
+    {
+      "block": 688,
+      "words": [
+        "befoul"
+      ]
+    },
+    {
+      "block": 769,
+      "words": [
+        "Worldings"
+      ]
+    },
+    {
+      "block": 774,
+      "words": [
+        "gourmandir"
+      ]
+    },
+    {
+      "block": 795,
+      "words": [
+        "Subsannabo"
+      ]
+    },
+    {
+      "block": 803,
+      "words": [
+        "poignards,"
+      ]
+    },
+    {
+      "block": 806,
+      "words": [
+        "Saprise,"
+      ]
+    },
+    {
+      "block": 858,
+      "words": [
+        "consumpti!"
+      ]
+    },
+    {
+      "block": 873,
+      "words": [
+        "Cenacle,"
+      ]
+    },
+    {
+      "block": 879,
+      "words": [
+        "intermedium"
+      ]
+    },
+    {
+      "block": 929,
+      "words": [
+        "indepen-"
+      ]
+    },
+    {
+      "block": 934,
+      "words": [
+        "wole"
+      ]
+    },
+    {
+      "block": 938,
+      "words": [
+        "*yi?'",
+        "Durus"
+      ]
+    },
+    {
+      "block": 960,
+      "words": [
+        "tify"
+      ]
+    },
+    {
+      "block": 980,
+      "words": [
+        "legitimatize"
+      ]
+    },
+    {
+      "block": 989,
+      "words": [
+        "sensualistic"
+      ]
+    },
+    {
+      "block": 1017,
+      "words": [
+        "ct",
+        "iradidit"
+      ]
+    },
+    {
+      "block": 1018,
+      "words": [
+        "ct"
+      ]
+    },
+    {
+      "block": 1019,
+      "words": [
+        "sitperamus"
+      ]
+    },
+    {
+      "block": 1025,
+      "words": [
+        "rainishes"
+      ]
+    },
+    {
+      "block": 1036,
+      "words": [
+        "soiiality"
+      ]
+    },
+    {
+      "block": 1077,
+      "words": [
+        "defectu"
+      ]
+    },
+    {
+      "block": 1089,
+      "words": [
+        "Eymard"
+      ]
+    },
+    {
+      "block": 1090,
+      "words": [
+        "praticable."
+      ]
+    },
+    {
+      "block": 1100,
+      "words": [
+        "eclat,"
+      ]
+    },
+    {
+      "block": 1110,
+      "words": [
+        "contemnunt",
+        "ignobiles.\""
+      ]
+    },
+    {
+      "block": 1115,
+      "words": [
+        "martyrize"
+      ]
+    },
+    {
+      "block": 1130,
+      "words": [
+        "repetoire"
+      ]
+    },
+    {
+      "block": 1234,
+      "words": [
+        "conservahat"
+      ]
+    },
+    {
+      "block": 1240,
+      "words": [
+        "cusiodi."
+      ]
+    },
+    {
+      "block": 1242,
+      "words": [
+        "qiKzrens"
+      ]
+    },
+    {
+      "block": 1256,
+      "words": [
+        "Lahora"
+      ]
+    },
+    {
+      "block": 1292,
+      "words": [
+        "BeruUe"
+      ]
+    },
+    {
+      "block": 1299,
+      "words": [
+        "Grou",
+        "Condren^",
+        "Vlticarnation"
+      ]
+    },
+    {
+      "block": 1301,
+      "words": [
+        "Chaiiffardt"
+      ]
+    },
+    {
+      "block": 1308,
+      "words": [
+        "adoratrices,"
+      ]
+    },
+    {
+      "block": 1354,
+      "words": [
+        "ious"
+      ]
+    },
+    {
+      "block": 1391,
+      "words": [
+        "fibs"
+      ]
+    },
+    {
+      "block": 1413,
+      "words": [
+        "knowl-"
+      ]
+    },
+    {
+      "block": 1419,
+      "words": [
+        "wheaifield,"
+      ]
+    },
+    {
+      "block": 1459,
+      "words": [
+        "superexnltat"
+      ]
+    },
+    {
+      "block": 1515,
+      "words": [
+        "adoratrice.",
+        "adoratrice,"
+      ]
+    },
+    {
+      "block": 1537,
+      "words": [
+        "adoratrices"
+      ]
+    },
+    {
+      "block": 1540,
+      "words": [
+        "condemnable"
+      ]
+    },
+    {
+      "block": 1547,
+      "words": [
+        "yourse"
+      ]
+    },
+    {
+      "block": 1564,
+      "words": [
+        "commovebitur."
+      ]
+    },
+    {
+      "block": 1571,
+      "words": [
+        "Jeisus"
+      ]
+    },
+    {
+      "block": 1587,
+      "words": [
+        "adoratnce"
+      ]
+    },
+    {
+      "block": 1597,
+      "words": [
+        "adoratnce,"
+      ]
+    },
+    {
+      "block": 1628,
+      "words": [
+        "af"
+      ]
+    },
+    {
+      "block": 1649,
+      "words": [
+        "adoratnces,",
+        "adoratrices,"
+      ]
+    },
+    {
+      "block": 1650,
+      "words": [
+        "sullies"
+      ]
+    },
+    {
+      "block": 1672,
+      "words": [
+        "perionality."
+      ]
+    },
+    {
+      "block": 1677,
+      "words": [
+        "recommense,"
+      ]
+    },
+    {
+      "block": 1684,
+      "words": [
+        "ccssantly"
+      ]
+    },
+    {
+      "block": 1685,
+      "words": [
+        "supernaturalize"
+      ]
+    },
+    {
+      "block": 1692,
+      "words": [
+        "supernaturaliiing"
+      ]
+    },
+    {
+      "block": 1700,
+      "words": [
+        "tha!"
+      ]
+    },
+    {
+      "block": 1729,
+      "words": [
+        "vinlty,",
+        "on'y"
+      ]
+    },
+    {
+      "block": 1733,
+      "words": [
+        "miMntion."
+      ]
+    },
+    {
+      "block": 1763,
+      "words": [
+        "mcessantly"
+      ]
+    },
+    {
+      "block": 1786,
+      "words": [
+        "adoratrices,"
+      ]
+    }
+  ],
+  "corrections": 167,
+  "correctionList": [
+    {
+      "ocr": "info",
+      "reading": "into"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "liowever",
+      "reading": "however"
+    },
+    {
+      "ocr": "rior",
+      "reading": "nor"
+    },
+    {
+      "ocr": "imder",
+      "reading": "under"
+    },
+    {
+      "ocr": "falhng",
+      "reading": "falling"
+    },
+    {
+      "ocr": "subhme",
+      "reading": "sublime"
+    },
+    {
+      "ocr": "yoiu",
+      "reading": "your"
+    },
+    {
+      "ocr": "judgnients",
+      "reading": "judgments"
+    },
+    {
+      "ocr": "agaiust",
+      "reading": "against"
+    },
+    {
+      "ocr": "lieart",
+      "reading": "heart"
+    },
+    {
+      "ocr": "liot",
+      "reading": "hot"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "fatignes",
+      "reading": "fatigues"
+    },
+    {
+      "ocr": "rior",
+      "reading": "nor"
+    },
+    {
+      "ocr": "ione",
+      "reading": "lone"
+    },
+    {
+      "ocr": "morc",
+      "reading": "more"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "clieeks",
+      "reading": "cheeks"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "fidehty",
+      "reading": "fidelity"
+    },
+    {
+      "ocr": "maister",
+      "reading": "master"
+    },
+    {
+      "ocr": "tmion",
+      "reading": "union"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "itseif",
+      "reading": "itself"
+    },
+    {
+      "ocr": "yoiir",
+      "reading": "your"
+    },
+    {
+      "ocr": "thaf",
+      "reading": "that"
+    },
+    {
+      "ocr": "mihtary",
+      "reading": "military"
+    },
+    {
+      "ocr": "imderstand",
+      "reading": "understand"
+    },
+    {
+      "ocr": "Tliat",
+      "reading": "That"
+    },
+    {
+      "ocr": "simshine",
+      "reading": "sunshine"
+    },
+    {
+      "ocr": "Hini",
+      "reading": "Him"
+    },
+    {
+      "ocr": "hini",
+      "reading": "him"
+    },
+    {
+      "ocr": "foimdation",
+      "reading": "foundation"
+    },
+    {
+      "ocr": "ordinaiy",
+      "reading": "ordinary"
+    },
+    {
+      "ocr": "Tliat",
+      "reading": "That"
+    },
+    {
+      "ocr": "canries",
+      "reading": "cannes"
+    },
+    {
+      "ocr": "niind",
+      "reading": "mind"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "niuch",
+      "reading": "much"
+    },
+    {
+      "ocr": "cari",
+      "reading": "can"
+    },
+    {
+      "ocr": "yoii",
+      "reading": "you"
+    },
+    {
+      "ocr": "liowever",
+      "reading": "however"
+    },
+    {
+      "ocr": "Churcli",
+      "reading": "Church"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "woid",
+      "reading": "wold"
+    },
+    {
+      "ocr": "one*s",
+      "reading": "ones"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "oiit",
+      "reading": "out"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "imrnortal",
+      "reading": "immortal"
+    },
+    {
+      "ocr": "Biit",
+      "reading": "But"
+    },
+    {
+      "ocr": "apostohc",
+      "reading": "apostolic"
+    },
+    {
+      "ocr": "Hini",
+      "reading": "Him"
+    },
+    {
+      "ocr": "imion",
+      "reading": "union"
+    },
+    {
+      "ocr": "tinkhng",
+      "reading": "tinkling"
+    },
+    {
+      "ocr": "Wlio",
+      "reading": "Who"
+    },
+    {
+      "ocr": "rnay",
+      "reading": "may"
+    },
+    {
+      "ocr": "wliom",
+      "reading": "whom"
+    },
+    {
+      "ocr": "foUow",
+      "reading": "follow"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "casy",
+      "reading": "easy"
+    },
+    {
+      "ocr": "aint",
+      "reading": "ant"
+    },
+    {
+      "ocr": "becausc",
+      "reading": "because"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "hini",
+      "reading": "him"
+    },
+    {
+      "ocr": "sinf",
+      "reading": "sint"
+    },
+    {
+      "ocr": "unworthincss",
+      "reading": "unworthiness"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "vvayside",
+      "reading": "wayside"
+    },
+    {
+      "ocr": "Heait",
+      "reading": "Heat"
+    },
+    {
+      "ocr": "maice",
+      "reading": "mace"
+    },
+    {
+      "ocr": "pimishments",
+      "reading": "punishments"
+    },
+    {
+      "ocr": "crinies",
+      "reading": "crimes"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "seciire",
+      "reading": "secure"
+    },
+    {
+      "ocr": "merc",
+      "reading": "mere"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "pubhc",
+      "reading": "public"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "Aposties",
+      "reading": "Apostles"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Clirist",
+      "reading": "Christ"
+    },
+    {
+      "ocr": "regniim",
+      "reading": "regnum"
+    },
+    {
+      "ocr": "tbis",
+      "reading": "this"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "lieart",
+      "reading": "heart"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "equail",
+      "reading": "equal"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "vvith",
+      "reading": "with"
+    },
+    {
+      "ocr": "servecl",
+      "reading": "served"
+    },
+    {
+      "ocr": "niitigates",
+      "reading": "mitigates"
+    },
+    {
+      "ocr": "Hirn",
+      "reading": "Him"
+    },
+    {
+      "ocr": "wliose",
+      "reading": "whose"
+    },
+    {
+      "ocr": "wliole",
+      "reading": "whole"
+    },
+    {
+      "ocr": "beart",
+      "reading": "heart"
+    },
+    {
+      "ocr": "Heait",
+      "reading": "Heat"
+    },
+    {
+      "ocr": "Eucliaristic",
+      "reading": "Eucharistic"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "supcrnaturally",
+      "reading": "supernaturally"
+    },
+    {
+      "ocr": "nion",
+      "reading": "mon"
+    },
+    {
+      "ocr": "theu",
+      "reading": "then"
+    },
+    {
+      "ocr": "ernploying",
+      "reading": "employing"
+    },
+    {
+      "ocr": "qiiem",
+      "reading": "quem"
+    },
+    {
+      "ocr": "yonr",
+      "reading": "your"
+    },
+    {
+      "ocr": "wori",
+      "reading": "won"
+    },
+    {
+      "ocr": "rnanners",
+      "reading": "manners"
+    },
+    {
+      "ocr": "lieart",
+      "reading": "heart"
+    },
+    {
+      "ocr": "liave",
+      "reading": "have"
+    },
+    {
+      "ocr": "yonr",
+      "reading": "your"
+    },
+    {
+      "ocr": "eftect",
+      "reading": "effect"
+    },
+    {
+      "ocr": "scat",
+      "reading": "seat"
+    },
+    {
+      "ocr": "tixed",
+      "reading": "fixed"
+    },
+    {
+      "ocr": "humihty",
+      "reading": "humility"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "dihgence",
+      "reading": "diligence"
+    },
+    {
+      "ocr": "souT",
+      "reading": "sonT"
+    },
+    {
+      "ocr": "Wliat",
+      "reading": "What"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "mosf",
+      "reading": "most"
+    },
+    {
+      "ocr": "gricvousness",
+      "reading": "grievousness"
+    },
+    {
+      "ocr": "consfitutes",
+      "reading": "constitutes"
+    },
+    {
+      "ocr": "yoii",
+      "reading": "you"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "eveu",
+      "reading": "even"
+    },
+    {
+      "ocr": "livcth",
+      "reading": "liveth"
+    },
+    {
+      "ocr": "caust",
+      "reading": "canst"
+    },
+    {
+      "ocr": "whieh",
+      "reading": "which"
+    },
+    {
+      "ocr": "niihi",
+      "reading": "mihi"
+    },
+    {
+      "ocr": "tunm",
+      "reading": "tuum"
+    },
+    {
+      "ocr": "Deiis",
+      "reading": "Deus"
+    },
+    {
+      "ocr": "uniori",
+      "reading": "union"
+    },
+    {
+      "ocr": "accomphshment",
+      "reading": "accomplishment"
+    },
+    {
+      "ocr": "umted",
+      "reading": "united"
+    },
+    {
+      "ocr": "yoiir",
+      "reading": "your"
+    },
+    {
+      "ocr": "liuman",
+      "reading": "human"
+    },
+    {
+      "ocr": "glonfy",
+      "reading": "glorify"
+    },
+    {
+      "ocr": "yoii",
+      "reading": "you"
+    },
+    {
+      "ocr": "faitlifully",
+      "reading": "faithfully"
+    },
+    {
+      "ocr": "wliatever",
+      "reading": "whatever"
+    },
+    {
+      "ocr": "vovvs",
+      "reading": "vows"
+    },
+    {
+      "ocr": "humihty",
+      "reading": "humility"
+    },
+    {
+      "ocr": "theu",
+      "reading": "then"
+    },
+    {
+      "ocr": "nder",
+      "reading": "rider"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "yoii",
+      "reading": "you"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "ariy",
+      "reading": "any"
+    },
+    {
+      "ocr": "punty",
+      "reading": "purity"
+    },
+    {
+      "ocr": "tliese",
+      "reading": "these"
+    },
+    {
+      "ocr": "huniiliation",
+      "reading": "humiliation"
+    },
+    {
+      "ocr": "Hini",
+      "reading": "Him"
+    },
+    {
+      "ocr": "obhged",
+      "reading": "obliged"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "Oiir",
+      "reading": "Our"
+    },
+    {
+      "ocr": "yoiir",
+      "reading": "your"
+    },
+    {
+      "ocr": "vvait",
+      "reading": "wait"
+    },
+    {
+      "ocr": "oiir",
+      "reading": "our"
+    },
+    {
+      "ocr": "oughf",
+      "reading": "ought"
+    },
+    {
+      "ocr": "wornen",
+      "reading": "women"
+    }
+  ],
+  "text": "data/texts/ia-divineeuchariste00eyma-r2.txt",
+  "sha256": "f1bcbc100b73615d0e4db2abd772e578cb1176e00b34165e6044147ed0991eef",
+  "checked": "2026-12-23",
+  "handFixes": [
+    {
+      "leaf": 18,
+      "page": null,
+      "ocr": "■^■^■^■^^■^■^■^■^3",
+      "reading": ""
+    },
+    {
+      "leaf": 18,
+      "page": null,
+      "ocr": "^»-V<l THE >-{-^«»",
+      "reading": ""
+    },
+    {
+      "leaf": 20,
+      "page": null,
+      "ocr": "^■«&:&^*H^i&.i&^^^iS&*!^^i&^^iii^^^M",
+      "reading": ""
+    },
+    {
+      "leaf": 22,
+      "page": null,
+      "ocr": "gfj^^S'^^^ «p\"«« \"t^ sQif -Wit iflsr«i: «if'*9? •**%\"•%■ «9sf^<^\"^",
+      "reading": ""
+    },
+    {
+      "leaf": 28,
+      "page": null,
+      "ocr": "^^^^^^^^^4^",
+      "reading": ""
+    },
+    {
+      "leaf": 89,
+      "page": null,
+      "ocr": "•a&^«&2&^!&^!&«&9£2&*£*&*&^!i&2i^Sa&Sa&",
+      "reading": ""
+    },
+    {
+      "leaf": 89,
+      "page": null,
+      "ocr": "i\\ . ^",
+      "reading": ""
+    },
+    {
+      "leaf": 103,
+      "page": null,
+      "ocr": "-A5>^<^^<S>^",
+      "reading": ""
+    },
+    {
+      "leaf": 104,
+      "page": null,
+      "ocr": "^^^^«^4^^^^^^^4^^^j&^^",
+      "reading": ""
+    },
+    {
+      "leaf": 172,
+      "page": null,
+      "ocr": ".♦^.",
+      "reading": ""
+    },
+    {
+      "leaf": 173,
+      "page": null,
+      "ocr": "*&1&*ii&2&2i&2&*;&J&J!&!&<^*i&2&!&*&^^«3g^^",
+      "reading": ""
+    },
+    {
+      "leaf": 173,
+      "page": null,
+      "ocr": "^^^5^^f^^^W^'^W^*^'^^W^W^^",
+      "reading": ""
+    },
+    {
+      "leaf": 222,
+      "page": null,
+      "ocr": "5ts;&s£&^Sjii&!^^^5&*&^!£ig^!&^^S£^^3",
+      "reading": ""
+    },
+    {
+      "leaf": 232,
+      "page": null,
+      "ocr": "^^^^!^^^^^^^^^^j&^^^*3&^j",
+      "reading": ""
+    },
+    {
+      "leaf": 265,
+      "page": null,
+      "ocr": "<^^-¥0^r<^",
+      "reading": ""
+    },
+    {
+      "leaf": 266,
+      "page": null,
+      "ocr": "^W^^*^^*^^*!^'^*^«K SS^'M",
+      "reading": ""
+    },
+    {
+      "leaf": 278,
+      "page": null,
+      "ocr": "^4&*&4&^«&^*&3i&»&^4&4&^*&ji&«&«&*2&4&^",
+      "reading": ""
+    },
+    {
+      "leaf": 291,
+      "page": null,
+      "ocr": "t*&*&*£^*£j^«&s£<ii&^s3&*&«&^2&*&*2&*&j&1",
+      "reading": ""
+    },
+    {
+      "leaf": 308,
+      "page": null,
+      "ocr": "^ ■ j^",
+      "reading": ""
+    },
+    {
+      "leaf": 360,
+      "page": null,
+      "ocr": "I— &",
+      "reading": ""
+    },
+    {
+      "leaf": 432,
+      "page": null,
+      "ocr": "^•i^5&*^^;dS2&!^^S&S&:^^fi&!a^»^S^5^a^:",
+      "reading": ""
+    },
+    {
+      "leaf": 432,
+      "page": null,
+      "ocr": "'Pf'W^^'^^'^'^'^^'^'^^'^'^'^WW^W^^^f^",
+      "reading": ""
+    },
+    {
+      "leaf": 476,
+      "page": null,
+      "ocr": "'^-^^^^i^^s&^^^y^",
+      "reading": ""
+    },
+    {
+      "leaf": 489,
+      "page": null,
+      "ocr": "^ 2&^^ j^,^^ •^.^^S&j^ ^ ^d& ^^^2^^^^",
+      "reading": ""
+    },
+    {
+      "leaf": 543,
+      "page": null,
+      "ocr": "^^S? «0S'' * «*f\" •*■' *!■\" •^c' «^^»^ ?5'W*^'^ 5^ •5?3^ »^»^:",
+      "reading": ""
+    },
+    {
+      "leaf": 569,
+      "page": null,
+      "ocr": "^i2.*^^!&*^!&i&5afe!i&«&5a&«&5SaJ&a^s£»;&5a&&^",
+      "reading": ""
+    },
+    {
+      "leaf": 579,
+      "page": null,
+      "ocr": "^ -\\^",
+      "reading": ""
+    },
+    {
+      "leaf": 602,
+      "page": null,
+      "ocr": "^^^^i&i&^^iS&g&^^^^Si^^",
+      "reading": ""
+    },
+    {
+      "leaf": 683,
+      "page": null,
+      "ocr": "c^^-X]>^-^$>4.",
+      "reading": ""
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 121287,
+    "unknown": 123,
+    "readRate": 0.999,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 16026,
+      "tesseract": 797
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 191
+      },
+      "completeness": {
+        "ocr2Words": 123389,
+        "shortLeaves": [
+          21
+        ],
+        "leavesLostText": [
+          21,
+          199,
+          475,
+          683
+        ],
+        "outputWords": 121287,
+        "ratio": 0.983,
+        "leavesMissingRuns": [
+          21
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 121287,
+        "unread": 123,
+        "readRate": 0.999
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 121272,
+        "unread": 122,
+        "readByList": 0,
+        "readRate": 0.999
+      },
+      "fr": {
+        "name": "French",
+        "words": 10,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.9
+      },
+      "la": {
+        "name": "Latin",
+        "words": 6,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      18,
+      696
+    ],
+    "omitted": [],
+    "handFixes": 29,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-22"
+  },
+  "note": "The title page carries no year; the imprimatur is dated New York, January 4, 1912. Extracts from the writings and sermons of Venerable Pierre-Julien Eymard, from the sixth French edition.",
+  "bytes": 660425,
+  "correctedFrom": {
+    "edition": "ia-divineeuchariste00eyma",
+    "text": "data/texts/ia-divineeuchariste00eyma.txt",
+    "sha256": "a193adf8db50f33d8390ac6234b107af194a105c43a6cb425028b2da7f8e736d",
+    "note": "The earlier edition, kept unchanged as the retired edition."
+  },
+  "pageCorrections": {
+    "count": 9,
+    "date": "2026-12-23",
+    "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-23/ia-divineeuchariste00eyma.json."
+  }
+}
