@@ -1,0 +1,366 @@
+{
+  "id": "ia-catechismonmoder00lemiuoft",
+  "kind": "ocr-transcription",
+  "title": "Catechism on Modernism according to the encyclical 'Pascendi dominici gregis' of his Holiness Pius X",
+  "author": "Jean Baptiste Lemius",
+  "rights": "Public domain in the USA. First published 1908; the scanned printing is of 1908.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "catechismonmoder00lemiuoft",
+      "url": "https://archive.org/details/catechismonmoder00lemiuoft",
+      "year": 1908,
+      "publisher": "London : R. & T. Washbourne",
+      "ocr": "catechismonmoder00lemiuoft_djvu.xml",
+      "ocrSha256": "193f0256b1e86ee417690050c2a8b45bab486281fcf37b0c6bb8dc164ac8e3d6",
+      "leaves": [
+        0,
+        161
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4284,
+          "tesseract": 52
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (52 of 4336 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 33908,
+  "unknownWords": 44,
+  "readRate": 0.9986,
+  "flaggedBlocks": 35,
+  "flagged": [
+    {
+      "block": 27,
+      "words": [
+        "Pascendi",
+        "Gregis.\""
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Pascendi",
+        "Gregis,\"",
+        "Lemius,"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "rAOB"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "se-ducers,\"f"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "d'erreurs.'"
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "Encycl."
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "Wratislau,"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "Exsurge"
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "indi"
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "fluous",
+        "conscientia",
+        "sciousness.'"
+      ]
+    },
+    {
+      "block": 384,
+      "words": [
+        "collectivity"
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "collectivity"
+      ]
+    },
+    {
+      "block": 411,
+      "words": [
+        "souls-umlerstood"
+      ]
+    },
+    {
+      "block": 416,
+      "words": [
+        "terium"
+      ]
+    },
+    {
+      "block": 432,
+      "words": [
+        "perfusion"
+      ]
+    },
+    {
+      "block": 453,
+      "words": [
+        "ivhen"
+      ]
+    },
+    {
+      "block": 464,
+      "words": [
+        "Encycl.",
+        "Syll"
+      ]
+    },
+    {
+      "block": 488,
+      "words": [
+        "delete"
+      ]
+    },
+    {
+      "block": 489,
+      "words": [
+        "complexus"
+      ]
+    },
+    {
+      "block": 527,
+      "words": [
+        "apriorism"
+      ]
+    },
+    {
+      "block": 535,
+      "words": [
+        "Penta-teuch",
+        "redaction?"
+      ]
+    },
+    {
+      "block": 556,
+      "words": [
+        "overbearance"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "bestoiv"
+      ]
+    },
+    {
+      "block": 570,
+      "words": [
+        "getics.'"
+      ]
+    },
+    {
+      "block": 579,
+      "words": [
+        "comi"
+      ]
+    },
+    {
+      "block": 634,
+      "words": [
+        "decentralized.'"
+      ]
+    },
+    {
+      "block": 688,
+      "words": [
+        "Encycl."
+      ]
+    },
+    {
+      "block": 714,
+      "words": [
+        "SylL,"
+      ]
+    },
+    {
+      "block": 730,
+      "words": [
+        "belaud"
+      ]
+    },
+    {
+      "block": 760,
+      "words": [
+        "Encycl.",
+        "Mterni"
+      ]
+    },
+    {
+      "block": 767,
+      "words": [
+        "Alloc.,"
+      ]
+    },
+    {
+      "block": 777,
+      "words": [
+        "doctorate"
+      ]
+    },
+    {
+      "block": 778,
+      "words": [
+        "doctorate"
+      ]
+    },
+    {
+      "block": 817,
+      "words": [
+        "Encycl.",
+        "Nobilissvma"
+      ]
+    },
+    {
+      "block": 859,
+      "words": [
+        "Lemius,"
+      ]
+    }
+  ],
+  "corrections": 2,
+  "correctionList": [
+    {
+      "ocr": "D0eS",
+      "reading": "DoeS"
+    },
+    {
+      "ocr": "tolie",
+      "reading": "tolle"
+    }
+  ],
+  "text": "data/texts/ia-catechismonmoder00lemiuoft.txt",
+  "sha256": "cdbe7782512e27690f8eb197e84f87ca9dec45e14cd034508c47280d52cec12f",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 32276,
+    "unknown": 44,
+    "readRate": 0.9986,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4284,
+      "tesseract": 52
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 116
+      },
+      "completeness": {
+        "ocr2Words": 32100,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 32276,
+        "ratio": 1.0055,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 32276,
+        "unread": 44,
+        "readRate": 0.9986
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 32277,
+        "unread": 44,
+        "readByList": 0,
+        "readRate": 0.9986
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      161
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "Title page: London: R. & T. Washbourne, Benziger Bros., 1908; imprimatur 13 May 1908.",
+  "pageCheck": {
+    "date": "2026-12-30",
+    "leaves": [
+      20,
+      23,
+      40,
+      68,
+      90,
+      102,
+      105,
+      112,
+      118,
+      145
+    ],
+    "wordsRead": 2180,
+    "wordErrorsFound": 5,
+    "rate": 0.9977,
+    "method": "Ten leaves spread through the book read in full against the page images by a second reader (no OCR); errors found were fixed; ledger docs/research/passing20-2026-12-30/catechismonmoder00lemiuoft.json"
+  }
+}

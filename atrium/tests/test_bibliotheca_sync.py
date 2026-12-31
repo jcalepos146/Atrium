@@ -36,10 +36,10 @@ class BibliothecaSync(unittest.TestCase):
         nworks = len(self.doc['works'])
         apply(ROOT, self.stage, self.doc)
         after = {e['id']: e for w in self.doc['works'] for e in w['editions']}
-        self.assertEqual(len(self.doc['works']), nworks + 132)
-        self.assertEqual(len(after), len(before) + 306)
+        self.assertEqual(len(self.doc['works']), nworks + 138)
+        self.assertEqual(len(after), len(before) + 312)
         self.assertEqual({k: after[k] for k in before}, before)
-        self.assertEqual(sum(e['language'] == 'Latin' for k,e in after.items() if k not in before),74)
+        self.assertEqual(sum(e['language'] == 'Latin' for k,e in after.items() if k not in before),75)
         self.assertEqual(len(self.manifest['heldSameId']),7)
         self.assertEqual(len(self.manifest['reviewedDeferred']),46)
         evidence_revisions = {i['evidence']['revision'] for r in self.manifest['works'] for i in r['editions']}
@@ -97,6 +97,23 @@ class BibliothecaSync(unittest.TestCase):
             self.assertNotIn('bc:edition/' + eid, after)
         for eid in delta['removedEditions']:
             self.assertIn('bc:edition/' + eid, after)
+        latest = self.manifest['pendingIncrements'][1]
+        self.assertEqual(latest['base'], delta['head'])
+        self.assertFalse(latest['complete'])
+        self.assertEqual(len(latest['heldAdditions']), 8)
+        self.assertEqual(len(set(latest['addedInBatch'])), 6)
+        self.assertEqual(latest['addedEditions'], len(latest['addedInBatch']) + len(latest['heldAdditions']))
+        for eid in latest['addedInBatch']:
+            self.assertNotIn('bc:edition/' + eid, before)
+            self.assertIn('bc:edition/' + eid, after)
+        for eid in latest['heldAdditions']:
+            self.assertNotIn('bc:edition/' + eid, after)
+        self.assertEqual(set(latest['heldSameIdChanges']), set(latest['changedHashes']))
+        self.assertEqual(len(latest['changedHashes']), 2)
+        for eid, hashes in latest['changedHashes'].items():
+            self.assertNotEqual(hashes['previous'], hashes['incoming'])
+            if 'bc:edition/' + eid in after:
+                self.assertEqual(after['bc:edition/' + eid]['text']['sha256'], hashes['previous'])
         status=json.loads((self.stage/'data/status.json').read_bytes())
         self.assertEqual(status['metrics']['hostedEditions'],sum(x['rights']['hosting']=='hosted' for x in after.values()))
         self.assertEqual(status['metrics']['works'],len(self.doc['works']))

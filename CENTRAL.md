@@ -47,6 +47,10 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-31, Codex | Implementation
+- Walked 35 commits from 03882159 to 144ca744 after PR #45. Added six dated OCR editions and six works.
+- Keep eight new editions external and two changed hashes on hold. See pendingIncrements. Leave revision 14959790 unchanged.
+
 ### 2026-12-30, Codex | Implementation
 - Compared 031fc983 through 03882159 across 95 commits. Added four OCR editions and two works after PR #43.
 - See pendingIncrements for five holds, five retirement edits, and 13 removals awaiting review. Preserve revision 14959790.
@@ -54,10 +58,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 ### 2026-12-30, Codex | Implementation
 - Walked 667 commits after 14959790 through 031fc983. Added 109 verified public-domain editions and retained the earlier review cursor.
 - Hold 48 additions, four same-ID changes, and 178 metadata changes. See pendingReview in bibliotheca-upstream.json.
-
-### 2026-12-22, Codex | Implementation
-- Reviewed Bibliotheca `37716c5a` to `14959790`: 11 commits, complete pinned comparison, no divergence.
-- Add both 1921 French *La vie intellectuelle* reads and nine verified `pd-date` transcriptions; hold the unreviewed machine translation link-only. Exclude upstream code, generated media, and operations changes.
 
 ## Open items
 

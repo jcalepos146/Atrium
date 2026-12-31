@@ -1,0 +1,492 @@
+{
+  "id": "ia-yearechrists00rickuoft",
+  "kind": "ocr-transcription",
+  "title": "Ye Are Christ's",
+  "author": "Joseph Rickaby",
+  "rights": "Public domain in the USA. This is the third edition, printed in 1909 (the year is on the title page).",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "yearechrists00rickuoft",
+      "url": "https://archive.org/details/yearechrists00rickuoft",
+      "year": 1909,
+      "publisher": "London : Burns and Oates",
+      "ocr": "yearechrists00rickuoft_djvu.xml",
+      "ocrSha256": "f2699742d168ce34a49e735a54ad05cdc0f526240647eb989224af459f167242",
+      "leaves": [
+        0,
+        195
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5352,
+          "tesseract": 61
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (61 of 5413 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 49524,
+  "unknownWords": 67,
+  "readRate": 0.9986,
+  "flaggedBlocks": 44,
+  "flagged": [
+    {
+      "block": 7,
+      "words": [
+        "TRíbil"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "rigidi"
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "Confessio",
+        "fucata......19"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "Olivain."
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "sanctimonious"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "cocci",
+        "bacilli"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "schoolmates.",
+        "vfipis,",
+        "vftpis"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "Fucus",
+        "Fucus",
+        "confessio",
+        "fucata"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "Ayfocrit-s"
+      ]
+    },
+    {
+      "block": 95,
+      "words": [
+        "wafit?"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "Premonstratensian,"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "earthern"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "shechinah,",
+        "inhabitet",
+        "Shechinah"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "all-sufficient,and"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "Laudari"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "(Pss."
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "uncanonisable,"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "Spera",
+        "confit-ebor"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "returnable"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "combatted"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "auxilia",
+        "uberiora,",
+        "functorily,"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "controllable"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "Highpriest",
+        "Antisacerdotalism",
+        "Antichristianity."
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "rantable"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "Olivaint."
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "Olivaint,",
+        "sq.",
+        "Olivaint"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "ignobly,"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "amaranthine"
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "breadwinning"
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "Redetnptor,"
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "'muff'",
+        "canonisable",
+        "muff'"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "d'Ars"
+      ]
+    },
+    {
+      "block": 239,
+      "words": [
+        "cupidities,"
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "know'th"
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "hippishness"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "surdo!"
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "lacrimarum"
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "Otium,",
+        "Grosphe,",
+        "dormouse:"
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "Pelee",
+        "Martinique,"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "Villano"
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "sq.,"
+      ]
+    },
+    {
+      "block": 279,
+      "words": [
+        "intimis,",
+        "refulge",
+        "mentibus"
+      ]
+    },
+    {
+      "block": 286,
+      "words": [
+        "deepfelt"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "vilifies"
+      ]
+    }
+  ],
+  "corrections": 15,
+  "correctionList": [
+    {
+      "ocr": "transiate",
+      "reading": "translate"
+    },
+    {
+      "ocr": "hoys",
+      "reading": "boys"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "fiudeth",
+      "reading": "findeth"
+    },
+    {
+      "ocr": "liome",
+      "reading": "home"
+    },
+    {
+      "ocr": "Jiis",
+      "reading": "Jus"
+    },
+    {
+      "ocr": "dence",
+      "reading": "deuce"
+    },
+    {
+      "ocr": "wben",
+      "reading": "when"
+    },
+    {
+      "ocr": "vvring",
+      "reading": "wring"
+    },
+    {
+      "ocr": "dien",
+      "reading": "dieu"
+    },
+    {
+      "ocr": "sliall",
+      "reading": "shall"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "gavcst",
+      "reading": "gavest"
+    }
+  ],
+  "text": "data/texts/ia-yearechrists00rickuoft.txt",
+  "sha256": "e89bcc68469d43a7f8052a800c7a49c964389242370218f0b2983eab843f3aac",
+  "checked": "2026-12-30",
+  "readGate": {
+    "gate": 0.995,
+    "words": 49519,
+    "unknown": 67,
+    "readRate": 0.9986,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5352,
+      "tesseract": 61
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 123
+      },
+      "completeness": {
+        "ocr2Words": 49434,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 49519,
+        "ratio": 1.0017,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 49516,
+        "unread": 67,
+        "readRate": 0.9986
+      },
+      "grc": {
+        "words": 3,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 49516,
+        "unread": 67,
+        "readByList": 0,
+        "readRate": 0.9986
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      195
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "Third edition; title page 1909; Imprimatur 19 March 1903.",
+  "pageCheck": {
+    "date": "2026-12-30",
+    "leaves": [
+      26,
+      37,
+      47,
+      67,
+      82,
+      108,
+      116,
+      133,
+      157,
+      168
+    ],
+    "wordsRead": 2346,
+    "wordErrorsFound": 6,
+    "rate": 0.9974,
+    "method": "Ten spots in the book read in full against the page images by a second reader (no OCR); errors found were fixed; ledger docs/research/passing20-2026-12-30/yearechrists00rickuoft.json"
+  }
+}
