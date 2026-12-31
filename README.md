@@ -4,6 +4,10 @@
 
 [Open the web edition](https://jcalepos146.github.io/Atrium/) · [App library](https://jcalepos146.github.io/Atrium/#/apps) · [Lounge](https://jcalepos146.github.io/Atrium/#/lounge) · [Run locally](#run-atrium) · [Submit an app](atrium/docs/CONTRIBUTING-APPS.md) · [Verify this update](atrium/docs/VERIFY.md)
 
+## Reasoning tools preview
+
+[Start Atrium Logica](atrium/logica/README.md) to test arguments, search a verified public library and connect a local AI agent. This optional Python tool runs separately from the Windows reader.
+
 ## Windows x64
 
 Download [install.ps1](https://github.com/jcalepos146/Atrium/releases/latest/download/install.ps1) from the [latest stable release](https://github.com/jcalepos146/Atrium/releases/latest). Review the unsigned script and follow your local PowerShell policy. In its download directory, run:
