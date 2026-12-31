@@ -1,0 +1,770 @@
+{
+ "id": "ia-thingwhyiamcatho00ches-0-r2-ocr2",
+ "kind": "ocr-transcription",
+ "title": "The Thing: Why I Am a Catholic",
+ "author": "Chesterton, G. K. (Gilbert Keith), 1874-1936",
+ "rights": "Public domain in the USA. First published 1930; the scanned printing is of 1930.",
+ "rightsBasis": "pd-date",
+ "volumes": [
+  {
+   "identifier": "thingwhyiamcatho00ches_0",
+   "url": "https://archive.org/details/thingwhyiamcatho00ches_0",
+   "year": 1930,
+   "publisher": "New York : Dodd, Mead & company",
+   "ocr": "thingwhyiamcatho00ches_0_djvu.xml",
+   "ocrSha256": "cd8176096420f9147d9b410632c09a9dc827461876f20ca3a508ead12b037fd0",
+   "leaves": [
+    8,
+    273
+   ],
+   "secondOcr": {
+    "engine": "tesseract 5.3.4",
+    "langs": "eng",
+    "scale": 1,
+    "lineChoices": {
+     "archive.org": 7513,
+     "tesseract": 25
+    }
+   }
+  }
+ ],
+ "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.3.4, eng) was run on the scan's page images and its reading taken for a line only where it read more words (25 of 7538 lines).",
+ "words": 75779,
+ "unknownWords": 142,
+ "readRate": 0.9981,
+ "flaggedBlocks": 86,
+ "flagged": [
+  {
+   "block": 48,
+   "words": [
+    "CouracE"
+   ]
+  },
+  {
+   "block": 49,
+   "words": [
+    "Norpic",
+    "Hinpoo",
+    "Sprrituatist",
+    "Looxs",
+    "MinpD",
+    "Tuinx",
+    "Apourt.",
+    "FALy"
+   ],
+   "n": 10
+  },
+  {
+   "block": 54,
+   "words": [
+    "ee"
+   ]
+  },
+  {
+   "block": 60,
+   "words": [
+    "Babbitt",
+    "Babbitt"
+   ]
+  },
+  {
+   "block": 62,
+   "words": [
+    "Babbitt,”"
+   ]
+  },
+  {
+   "block": 63,
+   "words": [
+    "Freudian"
+   ]
+  },
+  {
+   "block": 65,
+   "words": [
+    "katharsis",
+    "Walkurie,",
+    "bloodied.",
+    "wallops"
+   ]
+  },
+  {
+   "block": 67,
+   "words": [
+    "Dreiser,"
+   ]
+  },
+  {
+   "block": 69,
+   "words": [
+    "katharsis."
+   ]
+  },
+  {
+   "block": 70,
+   "words": [
+    "Dreiser,",
+    "Dreiser",
+    "linoleum"
+   ]
+  },
+  {
+   "block": 71,
+   "words": [
+    "Dreiser."
+   ]
+  },
+  {
+   "block": 72,
+   "words": [
+    "katharsis,"
+   ]
+  },
+  {
+   "block": 73,
+   "words": [
+    "hamstrung"
+   ]
+  },
+  {
+   "block": 75,
+   "words": [
+    "ovo."
+   ]
+  },
+  {
+   "block": 76,
+   "words": [
+    "Babbitt",
+    "Babbitt"
+   ]
+  },
+  {
+   "block": 77,
+   "words": [
+    "fossilizing"
+   ]
+  },
+  {
+   "block": 84,
+   "words": [
+    "Foerster",
+    "millennial",
+    "suffuse"
+   ]
+  },
+  {
+   "block": 86,
+   "words": [
+    "nauseated",
+    "moron,"
+   ]
+  },
+  {
+   "block": 89,
+   "words": [
+    "yawp"
+   ]
+  },
+  {
+   "block": 92,
+   "words": [
+    "Dreiser."
+   ]
+  },
+  {
+   "block": 93,
+   "words": [
+    "Foerster"
+   ]
+  },
+  {
+   "block": 97,
+   "words": [
+    "Grandmamma"
+   ]
+  },
+  {
+   "block": 99,
+   "words": [
+    "Robot",
+    "Robot"
+   ]
+  },
+  {
+   "block": 103,
+   "words": [
+    "jazz",
+    "Fitzdragon"
+   ]
+  },
+  {
+   "block": 104,
+   "words": [
+    "shoplifters"
+   ]
+  },
+  {
+   "block": 111,
+   "words": [
+    "Slovak"
+   ]
+  },
+  {
+   "block": 116,
+   "words": [
+    "venue"
+   ]
+  },
+  {
+   "block": 119,
+   "words": [
+    "ficticious"
+   ]
+  },
+  {
+   "block": 121,
+   "words": [
+    "focussing"
+   ]
+  },
+  {
+   "block": 122,
+   "words": [
+    "Vorticism"
+   ]
+  },
+  {
+   "block": 128,
+   "words": [
+    "dif-"
+   ]
+  },
+  {
+   "block": 130,
+   "words": [
+    "chloral,"
+   ]
+  },
+  {
+   "block": 134,
+   "words": [
+    "Arlen",
+    "Hannen",
+    "Swaffer,"
+   ]
+  },
+  {
+   "block": 143,
+   "words": [
+    "Uniats,"
+   ]
+  },
+  {
+   "block": 145,
+   "words": [
+    "bestrew",
+    "Baphomet"
+   ]
+  },
+  {
+   "block": 146,
+   "words": [
+    "Kiev"
+   ]
+  },
+  {
+   "block": 147,
+   "words": [
+    "Db",
+    "Yi"
+   ]
+  },
+  {
+   "block": 150,
+   "words": [
+    "Uniats,"
+   ]
+  },
+  {
+   "block": 155,
+   "words": [
+    "mystagogy.",
+    "Berkleyan"
+   ]
+  },
+  {
+   "block": 157,
+   "words": [
+    "bluebooks."
+   ]
+  },
+  {
+   "block": 159,
+   "words": [
+    "Spencerian"
+   ]
+  },
+  {
+   "block": 161,
+   "words": [
+    "Vialleton",
+    "Vialleton."
+   ]
+  },
+  {
+   "block": 164,
+   "words": [
+    "spotlight"
+   ]
+  },
+  {
+   "block": 166,
+   "words": [
+    "Antiochi"
+   ]
+  },
+  {
+   "block": 172,
+   "words": [
+    "Benn;"
+   ]
+  },
+  {
+   "block": 176,
+   "words": [
+    "Jezreelites."
+   ]
+  },
+  {
+   "block": 181,
+   "words": [
+    "fossilize",
+    "chockful",
+    "traduce."
+   ]
+  },
+  {
+   "block": 186,
+   "words": [
+    "Iio",
+    "Borealic."
+   ]
+  },
+  {
+   "block": 188,
+   "words": [
+    "Bebe,"
+   ]
+  },
+  {
+   "block": 189,
+   "words": [
+    "Thibetan"
+   ]
+  },
+  {
+   "block": 192,
+   "words": [
+    "Fitzgorgon",
+    "Fitzgorgon"
+   ]
+  },
+  {
+   "block": 193,
+   "words": [
+    "Fitzgorgon,"
+   ]
+  },
+  {
+   "block": 194,
+   "words": [
+    "Fitzgorgon"
+   ]
+  },
+  {
+   "block": 197,
+   "words": [
+    "popularizing",
+    "Fitzgorgon"
+   ]
+  },
+  {
+   "block": 198,
+   "words": [
+    "communiqués"
+   ]
+  },
+  {
+   "block": 213,
+   "words": [
+    "macaroons,",
+    "macaroons?"
+   ]
+  },
+  {
+   "block": 214,
+   "words": [
+    "Mafia"
+   ]
+  },
+  {
+   "block": 216,
+   "words": [
+    "Kleagle",
+    "Klemperor,",
+    "klare",
+    "klam",
+    "macaroons",
+    "Kleagles",
+    "Klosed"
+   ]
+  },
+  {
+   "block": 221,
+   "words": [
+    "Bernadone,",
+    "Bernadone,"
+   ]
+  },
+  {
+   "block": 225,
+   "words": [
+    "Malvern"
+   ]
+  },
+  {
+   "block": 232,
+   "words": [
+    "crossword",
+    "crossword",
+    "crossword",
+    "crosswords"
+   ]
+  },
+  {
+   "block": 238,
+   "words": [
+    "tombé"
+   ]
+  },
+  {
+   "block": 240,
+   "words": [
+    "unctous"
+   ]
+  },
+  {
+   "block": 245,
+   "words": [
+    "Jix."
+   ]
+  },
+  {
+   "block": 250,
+   "words": [
+    "Labouchere,"
+   ]
+  },
+  {
+   "block": 268,
+   "words": [
+    "Houston"
+   ]
+  },
+  {
+   "block": 269,
+   "words": [
+    "Mussolini."
+   ]
+  },
+  {
+   "block": 276,
+   "words": [
+    "Coné"
+   ]
+  },
+  {
+   "block": 297,
+   "words": [
+    "Voronoff"
+   ]
+  },
+  {
+   "block": 299,
+   "words": [
+    "Anthroposophy,"
+   ]
+  },
+  {
+   "block": 303,
+   "words": [
+    "rumptifoo.",
+    "sartorial"
+   ]
+  },
+  {
+   "block": 306,
+   "words": [
+    "jibberish",
+    "“oj”"
+   ]
+  },
+  {
+   "block": 307,
+   "words": [
+    "“doux”",
+    "“douce.”",
+    "doulce",
+    "tabloids",
+    "saccharine"
+   ]
+  },
+  {
+   "block": 313,
+   "words": [
+    "Drummossie."
+   ]
+  },
+  {
+   "block": 314,
+   "words": [
+    "Darnley."
+   ]
+  },
+  {
+   "block": 324,
+   "words": [
+    "Miggles"
+   ]
+  },
+  {
+   "block": 326,
+   "words": [
+    "sentimentalizing"
+   ]
+  },
+  {
+   "block": 329,
+   "words": [
+    "outface"
+   ]
+  },
+  {
+   "block": 331,
+   "words": [
+    "@eoroxos,",
+    "Cotytto."
+   ]
+  },
+  {
+   "block": 334,
+   "words": [
+    "Clarence",
+    "Darrow,",
+    "Darrow"
+   ]
+  },
+  {
+   "block": 337,
+   "words": [
+    "Clarence",
+    "Darrow"
+   ]
+  },
+  {
+   "block": 338,
+   "words": [
+    "rearguard"
+   ]
+  },
+  {
+   "block": 340,
+   "words": [
+    "dahlia"
+   ]
+  },
+  {
+   "block": 347,
+   "words": [
+    "gb"
+   ]
+  },
+  {
+   "block": 371,
+   "words": [
+    "focal",
+    "Rango",
+    "Dango"
+   ]
+  },
+  {
+   "block": 374,
+   "words": [
+    "aaa",
+    "iam"
+   ]
+  }
+ ],
+ "corrections": 22,
+ "correctionList": [
+  {
+   "ocr": "Simpie",
+   "reading": "Simple"
+  },
+  {
+   "ocr": "Wuat",
+   "reading": "What"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "ference",
+   "reading": "terence"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "meckly",
+   "reading": "meekly"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "Peruaps",
+   "reading": "Perhaps"
+  },
+  {
+   "ocr": "Tuat",
+   "reading": "That"
+  },
+  {
+   "ocr": "medizvalism",
+   "reading": "mediævalism"
+  },
+  {
+   "ocr": "medizvalism",
+   "reading": "mediævalism"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "seck",
+   "reading": "seek"
+  }
+ ],
+ "text": "data/texts/ia-thingwhyiamcatho00ches-0-r2-ocr2.txt",
+ "sha256": "769ebab72ccf5af0086e90bcd68a7443fc0ca1190f2d314d042b649c87691523",
+ "checked": "2026-12-19",
+ "readGate": {
+  "gate": 0.995,
+  "words": 75779,
+  "unknown": 142,
+  "readRate": 0.9981,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 7513,
+   "tesseract": 25
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 32
+   },
+   "completeness": {
+    "ocr2Words": 75750,
+    "shortLeaves": [],
+    "leavesLostText": [],
+    "outputWords": 75779,
+    "ratio": 1.0004,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 75779,
+    "unread": 142,
+    "readRate": 0.9981
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 75774,
+    "unread": 141,
+    "readByList": 0,
+    "readRate": 0.9981
+   },
+   "fr": {
+    "name": "French",
+    "words": 5,
+    "unread": 1,
+    "readByList": 0,
+    "readRate": 0.8
+   }
+  },
+  "languageLists": [
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "la-vulgate.txt"
+  ],
+  "leavesScored": [
+   8,
+   273
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-19"
+ },
+ "headingNote": "Printed headings placed or restored from Unlimited-OCR-2 (local model) page reads after the build; readRate and words are those of the build before this step."
+}
