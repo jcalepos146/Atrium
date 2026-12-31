@@ -47,6 +47,10 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-31, Codex | Implementation
+- Added an opt-in Atrium Logica preview with local search, propositional checks and four agent tools.
+- See atrium/logica/README.md for setup and verification. Existing reading and distribution paths are unchanged.
+
 ### 2026-12-30, Codex | Implementation
 - Walked 667 commits after 14959790 through 031fc983. Added 109 verified public-domain editions and retained the earlier review cursor.
 - Hold 48 additions, four same-ID changes, and 178 metadata changes. See pendingReview in bibliotheca-upstream.json.
@@ -54,9 +58,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 ### 2026-12-22, Codex | Implementation
 - Reviewed Bibliotheca `37716c5a` to `14959790`: 11 commits, complete pinned comparison, no divergence.
 - Add both 1921 French *La vie intellectuelle* reads and nine verified `pd-date` transcriptions; hold the unreviewed machine translation link-only. Exclude upstream code, generated media, and operations changes.
-
-### 2026-12-21, Codex | Implementation
-- Reviewed `b9de2755` to `4e20f2f0`; add ten `pd-date` editions and nine works, with 55 candidates pending or held.
 
 ## Open items
 
