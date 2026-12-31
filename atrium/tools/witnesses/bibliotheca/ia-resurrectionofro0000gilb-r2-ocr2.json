@@ -1,0 +1,1093 @@
+{
+ "id": "ia-resurrectionofro0000gilb-r2-ocr2",
+ "kind": "ocr-transcription",
+ "title": "The Resurrection of Rome",
+ "author": "G. K. Chesterton",
+ "rights": "Public domain in the USA. First published 1930; the scanned printing is of 1930.",
+ "rightsBasis": "pd-date",
+ "volumes": [
+  {
+   "identifier": "resurrectionofro0000gilb",
+   "url": "https://archive.org/details/resurrectionofro0000gilb",
+   "year": 1930,
+   "publisher": "Dodd, Mead & Company",
+   "ocr": "resurrectionofro0000gilb_djvu.xml",
+   "ocrSha256": "4188c805b442b64fefb90a50ec727f13dfb2f3420b0865181c0769a940e4435d",
+   "leaves": [
+    10,
+    305
+   ],
+   "secondOcr": {
+    "engine": "tesseract 5.3.4",
+    "langs": "eng",
+    "scale": 1,
+    "lineChoices": {
+     "archive.org": 8396,
+     "tesseract": 21
+    }
+   }
+  }
+ ],
+ "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.3.4, eng) was run on the scan's page images and its reading taken for a line only where it read more words (21 of 8417 lines).",
+ "words": 76171,
+ "unknownWords": 203,
+ "readRate": 0.9973,
+ "flaggedBlocks": 111,
+ "flagged": [
+  {
+   "block": 1,
+   "words": [
+    "ie"
+   ]
+  },
+  {
+   "block": 2,
+   "words": [
+    "loiter"
+   ]
+  },
+  {
+   "block": 13,
+   "words": [
+    "mortuary"
+   ]
+  },
+  {
+   "block": 19,
+   "words": [
+    "Paganizing"
+   ]
+  },
+  {
+   "block": 20,
+   "words": [
+    "xsthetes"
+   ]
+  },
+  {
+   "block": 21,
+   "words": [
+    "asthetes"
+   ]
+  },
+  {
+   "block": 25,
+   "words": [
+    "procreative"
+   ]
+  },
+  {
+   "block": 30,
+   "words": [
+    "Sceasieeneennseiieemennetnettineniemnietsimmiieeemnemetmetmes",
+    "ener",
+    "ee",
+    "derground"
+   ]
+  },
+  {
+   "block": 33,
+   "words": [
+    "variegation,",
+    "gaudiest",
+    "entablatures",
+    "ie",
+    "ee",
+    "ee"
+   ]
+  },
+  {
+   "block": 38,
+   "words": [
+    "urbi",
+    "orbi;"
+   ]
+  },
+  {
+   "block": 39,
+   "words": [
+    "Apollonian"
+   ]
+  },
+  {
+   "block": 41,
+   "words": [
+    "eee",
+    "meee"
+   ]
+  },
+  {
+   "block": 43,
+   "words": [
+    "hydrogen"
+   ]
+  },
+  {
+   "block": 49,
+   "words": [
+    "Ee",
+    "Ue",
+    "ee"
+   ]
+  },
+  {
+   "block": 52,
+   "words": [
+    "Mani",
+    "contributory"
+   ]
+  },
+  {
+   "block": 59,
+   "words": [
+    "Porsena;"
+   ]
+  },
+  {
+   "block": 60,
+   "words": [
+    "anthill."
+   ]
+  },
+  {
+   "block": 61,
+   "words": [
+    "Pindaric"
+   ]
+  },
+  {
+   "block": 63,
+   "words": [
+    "outcrop"
+   ]
+  },
+  {
+   "block": 64,
+   "words": [
+    "Danzig"
+   ]
+  },
+  {
+   "block": 70,
+   "words": [
+    "provincialized"
+   ]
+  },
+  {
+   "block": 71,
+   "words": [
+    "Lutetia."
+   ]
+  },
+  {
+   "block": 76,
+   "words": [
+    "EnEEIE",
+    "Sn"
+   ]
+  },
+  {
+   "block": 77,
+   "words": [
+    "flamboyance"
+   ]
+  },
+  {
+   "block": 82,
+   "words": [
+    "tne",
+    "Sealine",
+    "aaa",
+    "Ee"
+   ]
+  },
+  {
+   "block": 94,
+   "words": [
+    "Carolingian"
+   ]
+  },
+  {
+   "block": 95,
+   "words": [
+    "Ee",
+    "ee",
+    "ie",
+    "ee",
+    "ee"
+   ]
+  },
+  {
+   "block": 97,
+   "words": [
+    "Mussolini;"
+   ]
+  },
+  {
+   "block": 101,
+   "words": [
+    "canyons",
+    "foun-"
+   ]
+  },
+  {
+   "block": 102,
+   "words": [
+    "effervescence",
+    "soapy"
+   ]
+  },
+  {
+   "block": 107,
+   "words": [
+    "epee",
+    "Sk"
+   ]
+  },
+  {
+   "block": 109,
+   "words": [
+    "Hoover."
+   ]
+  },
+  {
+   "block": 110,
+   "words": [
+    "Peete"
+   ]
+  },
+  {
+   "block": 115,
+   "words": [
+    "rox",
+    "Torquilstone",
+    "monkeries"
+   ]
+  },
+  {
+   "block": 118,
+   "words": [
+    "medizvalists",
+    "iSelis",
+    "TDi"
+   ]
+  },
+  {
+   "block": 120,
+   "words": [
+    "mts"
+   ]
+  },
+  {
+   "block": 121,
+   "words": [
+    "decentralized"
+   ]
+  },
+  {
+   "block": 126,
+   "words": [
+    "Mohacs"
+   ]
+  },
+  {
+   "block": 127,
+   "words": [
+    "cepa",
+    "ie",
+    "ht"
+   ]
+  },
+  {
+   "block": 139,
+   "words": [
+    "ht"
+   ]
+  },
+  {
+   "block": 140,
+   "words": [
+    "theodicy,"
+   ]
+  },
+  {
+   "block": 144,
+   "words": [
+    "errancy."
+   ]
+  },
+  {
+   "block": 148,
+   "words": [
+    "conic",
+    "Fiji",
+    "Epstein.",
+    "Epstein."
+   ]
+  },
+  {
+   "block": 152,
+   "words": [
+    "myopic"
+   ]
+  },
+  {
+   "block": 155,
+   "words": [
+    "Mod."
+   ]
+  },
+  {
+   "block": 158,
+   "words": [
+    "Bernadone"
+   ]
+  },
+  {
+   "block": 160,
+   "words": [
+    "Triumphalis,"
+   ]
+  },
+  {
+   "block": 161,
+   "words": [
+    "Karel",
+    "Capek"
+   ]
+  },
+  {
+   "block": 162,
+   "words": [
+    "Capek,"
+   ]
+  },
+  {
+   "block": 169,
+   "words": [
+    "ee"
+   ]
+  },
+  {
+   "block": 173,
+   "words": [
+    "Pincio"
+   ]
+  },
+  {
+   "block": 174,
+   "words": [
+    "Fiume"
+   ]
+  },
+  {
+   "block": 176,
+   "words": [
+    "Houston"
+   ]
+  },
+  {
+   "block": 177,
+   "words": [
+    "Revanche.",
+    "Steenkirk;",
+    "Revanche,",
+    "depopulation,"
+   ]
+  },
+  {
+   "block": 180,
+   "words": [
+    "nner",
+    "nn",
+    "aaa"
+   ]
+  },
+  {
+   "block": 183,
+   "words": [
+    "ee",
+    "ee"
+   ]
+  },
+  {
+   "block": 185,
+   "words": [
+    "exported",
+    "standardization;",
+    "foreclose."
+   ]
+  },
+  {
+   "block": 186,
+   "words": [
+    "einen",
+    "ee",
+    "ee"
+   ]
+  },
+  {
+   "block": 188,
+   "words": [
+    "“Hengst.”"
+   ]
+  },
+  {
+   "block": 200,
+   "words": [
+    "revivification"
+   ]
+  },
+  {
+   "block": 201,
+   "words": [
+    "/abellum"
+   ]
+  },
+  {
+   "block": 202,
+   "words": [
+    "interlocking"
+   ]
+  },
+  {
+   "block": 203,
+   "words": [
+    "Mussolini"
+   ]
+  },
+  {
+   "block": 204,
+   "words": [
+    "Mussolini",
+    "Mussolini."
+   ]
+  },
+  {
+   "block": 207,
+   "words": [
+    "Rotarian,",
+    "iy",
+    "Rotarian,"
+   ]
+  },
+  {
+   "block": 208,
+   "words": [
+    "Mussolini,",
+    "Mussolini.",
+    "Sadie",
+    "Clytie"
+   ]
+  },
+  {
+   "block": 210,
+   "words": [
+    "Sadie"
+   ]
+  },
+  {
+   "block": 212,
+   "words": [
+    "Benito",
+    "Mussolini",
+    "Mussolini.",
+    "Mussolini",
+    "Mussolini."
+   ]
+  },
+  {
+   "block": 213,
+   "words": [
+    "Mussolini?”",
+    "Mussolini,"
+   ]
+  },
+  {
+   "block": 214,
+   "words": [
+    "pardonnez,",
+    "parlez"
+   ]
+  },
+  {
+   "block": 215,
+   "words": [
+    "Mussolini;"
+   ]
+  },
+  {
+   "block": 217,
+   "words": [
+    "Mussolini",
+    "Mussolini"
+   ]
+  },
+  {
+   "block": 219,
+   "words": [
+    "Mussolini;",
+    "Mussolini"
+   ]
+  },
+  {
+   "block": 220,
+   "words": [
+    "Mussolini"
+   ]
+  },
+  {
+   "block": 221,
+   "words": [
+    "Thaxted."
+   ]
+  },
+  {
+   "block": 222,
+   "words": [
+    "Mussolini",
+    "Mussolini"
+   ]
+  },
+  {
+   "block": 225,
+   "words": [
+    "Hisdie",
+    "Sanh",
+    "eee"
+   ]
+  },
+  {
+   "block": 227,
+   "words": [
+    "equidistant"
+   ]
+  },
+  {
+   "block": 229,
+   "words": [
+    "Mussolini",
+    "Mussolini.",
+    "Mussolini",
+    "ek"
+   ]
+  },
+  {
+   "block": 230,
+   "words": [
+    "paymaster;",
+    "Baccho,"
+   ]
+  },
+  {
+   "block": 231,
+   "words": [
+    "Mussolini"
+   ]
+  },
+  {
+   "block": 232,
+   "words": [
+    "Mussolini"
+   ]
+  },
+  {
+   "block": 233,
+   "words": [
+    "Mussolini"
+   ]
+  },
+  {
+   "block": 241,
+   "words": [
+    "Mussolini"
+   ]
+  },
+  {
+   "block": 248,
+   "words": [
+    "ee"
+   ]
+  },
+  {
+   "block": 250,
+   "words": [
+    "Mussolini",
+    "Mussolini"
+   ]
+  },
+  {
+   "block": 252,
+   "words": [
+    "Mussolini"
+   ]
+  },
+  {
+   "block": 253,
+   "words": [
+    "Mussolini"
+   ]
+  },
+  {
+   "block": 254,
+   "words": [
+    "Blackshirt"
+   ]
+  },
+  {
+   "block": 256,
+   "words": [
+    "Mussolini",
+    "Mussolini",
+    "Mussolini"
+   ]
+  },
+  {
+   "block": 258,
+   "words": [
+    "Hatry",
+    "Hooley",
+    "Bottomley."
+   ]
+  },
+  {
+   "block": 260,
+   "words": [
+    "Mussolini."
+   ]
+  },
+  {
+   "block": 263,
+   "words": [
+    "Mussolini"
+   ]
+  },
+  {
+   "block": 265,
+   "words": [
+    "Maurras,",
+    "Mussolini,",
+    "Maurras,"
+   ]
+  },
+  {
+   "block": 266,
+   "words": [
+    "Blackshirts"
+   ]
+  },
+  {
+   "block": 270,
+   "words": [
+    "Punchinello.",
+    "eee",
+    "tastic"
+   ]
+  },
+  {
+   "block": 271,
+   "words": [
+    "comicalities"
+   ]
+  },
+  {
+   "block": 273,
+   "words": [
+    "Oia"
+   ]
+  },
+  {
+   "block": 274,
+   "words": [
+    "rane",
+    "ied"
+   ]
+  },
+  {
+   "block": 276,
+   "words": [
+    "sublimate"
+   ]
+  },
+  {
+   "block": 283,
+   "words": [
+    "Mussolini",
+    "Pilsudski."
+   ]
+  },
+  {
+   "block": 285,
+   "words": [
+    "Mussolini",
+    "“Mussolini",
+    "mange",
+    "meurt;"
+   ]
+  },
+  {
+   "block": 289,
+   "words": [
+    "Mussolini,",
+    "benissons,”"
+   ]
+  },
+  {
+   "block": 293,
+   "words": [
+    "Baldacchino"
+   ]
+  },
+  {
+   "block": 294,
+   "words": [
+    "Nemi,",
+    "Nemi",
+    "Nemi",
+    "Nemi"
+   ]
+  },
+  {
+   "block": 295,
+   "words": [
+    "Nemi;"
+   ]
+  },
+  {
+   "block": 296,
+   "words": [
+    "rane",
+    "ert",
+    "pe",
+    "lll",
+    "ecm"
+   ]
+  },
+  {
+   "block": 302,
+   "words": [
+    "elec",
+    "eet",
+    "haan",
+    "alicocaneeseieia",
+    "enea"
+   ]
+  },
+  {
+   "block": 309,
+   "words": [
+    "Mussolini."
+   ]
+  },
+  {
+   "block": 312,
+   "words": [
+    "jazz"
+   ]
+  },
+  {
+   "block": 313,
+   "words": [
+    "yp",
+    "Ciicaceauees]"
+   ]
+  }
+ ],
+ "corrections": 56,
+ "correctionList": [
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "medizvalism",
+   "reading": "mediævalism"
+  },
+  {
+   "ocr": "Czsars",
+   "reading": "Cæsars"
+  },
+  {
+   "ocr": "Czsar",
+   "reading": "Cæsar"
+  },
+  {
+   "ocr": "Czsars",
+   "reading": "Cæsars"
+  },
+  {
+   "ocr": "Czsar",
+   "reading": "Cæsar"
+  },
+  {
+   "ocr": "Czsar",
+   "reading": "Cæsar"
+  },
+  {
+   "ocr": "Czsar",
+   "reading": "Cæsar"
+  },
+  {
+   "ocr": "Manichzan",
+   "reading": "Manichæan"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "Czsar",
+   "reading": "Cæsar"
+  },
+  {
+   "ocr": "Czsars",
+   "reading": "Cæsars"
+  },
+  {
+   "ocr": "Czsars",
+   "reading": "Cæsars"
+  },
+  {
+   "ocr": "Czsars",
+   "reading": "Cæsars"
+  },
+  {
+   "ocr": "Czsars",
+   "reading": "Cæsars"
+  },
+  {
+   "ocr": "Czsar",
+   "reading": "Cæsar"
+  },
+  {
+   "ocr": "Czsars",
+   "reading": "Cæsars"
+  },
+  {
+   "ocr": "Czsar",
+   "reading": "Cæsar"
+  },
+  {
+   "ocr": "Czsar",
+   "reading": "Cæsar"
+  },
+  {
+   "ocr": "Czsar",
+   "reading": "Cæsar"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "medizvalism",
+   "reading": "mediævalism"
+  },
+  {
+   "ocr": "Medizval",
+   "reading": "Mediæval"
+  },
+  {
+   "ocr": "Medizvalism",
+   "reading": "Mediævalism"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "medizvalist",
+   "reading": "mediævalist"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "Czsars",
+   "reading": "Cæsars"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "medizvalism",
+   "reading": "mediævalism"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "Manichzan",
+   "reading": "Manichæan"
+  },
+  {
+   "ocr": "Czsars",
+   "reading": "Cæsars"
+  },
+  {
+   "ocr": "zsthete",
+   "reading": "æsthete"
+  },
+  {
+   "ocr": "zsthete",
+   "reading": "æsthete"
+  },
+  {
+   "ocr": "medizvalist",
+   "reading": "mediævalist"
+  },
+  {
+   "ocr": "specialiy",
+   "reading": "specially"
+  },
+  {
+   "ocr": "medizval",
+   "reading": "mediæval"
+  },
+  {
+   "ocr": "Czsar",
+   "reading": "Cæsar"
+  },
+  {
+   "ocr": "Czsars",
+   "reading": "Cæsars"
+  },
+  {
+   "ocr": "Czsar",
+   "reading": "Cæsar"
+  },
+  {
+   "ocr": "Czsar",
+   "reading": "Cæsar"
+  },
+  {
+   "ocr": "couid",
+   "reading": "could"
+  },
+  {
+   "ocr": "rnore",
+   "reading": "more"
+  },
+  {
+   "ocr": "anes",
+   "reading": "aries"
+  }
+ ],
+ "text": "data/texts/ia-resurrectionofro0000gilb-r2-ocr2.txt",
+ "sha256": "c8eb1aab2f7d75eceae7d526a56228909c415cf22db8dedca92150cdbd89f490",
+ "checked": "2026-12-19",
+ "readGate": {
+  "gate": 0.995,
+  "words": 76171,
+  "unknown": 203,
+  "readRate": 0.9973,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 8396,
+   "tesseract": 21
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 32
+   },
+   "completeness": {
+    "ocr2Words": 75829,
+    "shortLeaves": [],
+    "leavesLostText": [],
+    "outputWords": 76171,
+    "ratio": 1.0045,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 76171,
+    "unread": 203,
+    "readRate": 0.9973
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 76169,
+    "unread": 203,
+    "readByList": 0,
+    "readRate": 0.9973
+   },
+   "fr": {
+    "name": "French",
+    "words": 2,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "la-vulgate.txt"
+  ],
+  "leavesScored": [
+   10,
+   305
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-19"
+ },
+ "headingNote": "Printed headings placed or restored from Unlimited-OCR-2 (local model) page reads after the build; readRate and words are those of the build before this step."
+}

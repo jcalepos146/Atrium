@@ -1,0 +1,39 @@
+{
+  "id": "pg-62048-r2",
+  "kind": "public-domain-text",
+  "title": "London",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1914",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/bwb_S0-BSF-371",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-62048-r2",
+  "derivedFrom": {
+    "edition": "pg-62048",
+    "text": "data/texts/pg-62048.txt",
+    "sha256": "5aad738867afd1bc81784d838d51a1d368765a84c787d4a3a00ee80c2f9b74d6",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "5aad738867afd1bc81784d838d51a1d368765a84c787d4a3a00ee80c2f9b74d6",
+  "iaWitness": {
+    "identifier": "bwb_S0-BSF-371",
+    "url": "https://archive.org/details/bwb_S0-BSF-371",
+    "year": 1914,
+    "publisher": "London: privately printed for Edmund D. Brooks and Alvin Langdon Coburn, 1914",
+    "ocrSha256": "75a235d2067cf1c4280974debe35cd05442dc403c9236d6a5d1bd24169f5d555",
+    "titlePageLeaf": null,
+    "printingNote": "London: privately printed for Edmund D. Brooks and Alvin Langdon Coburn, 1914. The title page adds Minneapolis."
+  },
+  "collation": {
+    "agreement": 0.958,
+    "agreementHyphensJoined": null,
+    "sourceWords": 1974,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-62048.json"
+  },
+  "sourceNotice": "                                LONDON\n\n                            [Illustration]\n\n\n\n\n                                LONDON\n\n                                  BY\n                           G. K. CHESTERTON\n\n                        WITH TEN PHOTOGRAPHS BY\n                         ALVIN LANGDON COBURN\n\n                            [Illustration]\n\n                     LONDON: PRIVATELY PRINTED FOR\n                       ALVIN LANGDON COBURN AND\n                   EDMUND D. BROOKS & THEIR FRIENDS\n\n                                 1914\n\n\n\n\nLONDON\n\n\nThere is an old London story that has never lost its loveliness for me.\nIt was about a stout old lady from the country, who travelled round and\nround the Underground Railway in a circle, because at each station she\ntried to get out backwards, and at each station the guard pitched her in\nagain, under the impression that she was trying to get in. It is a\nbeautiful story; doing honour alike to the patience of the female sex\nand the prompt courtesy of the male; it is a song without words. But\nthere is another and milder version (perhaps we might dare to say a more\nprobable version) of the same story. It describes an aged farmer and his\ndaughter travelling the same sad circle, and failing to alight anywhere,\npartly because of the _impedimenta_ of country parcels, but partly also\nbecause they were almost satisfied with the staring names of the places\nset up on the Underground Railway. They thought the “Mansion House” was\nrather a dark place ",
+  "removedFromBody": [],
+  "sha256": "792e7cee771415cb226686efc1f265fc25ce4f1bd22f726bca984533d913d485",
+  "bytes": 12105,
+  "checked": "2026-12-20"
+}

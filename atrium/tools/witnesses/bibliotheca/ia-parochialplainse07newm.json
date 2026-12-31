@@ -1,0 +1,324 @@
+{
+  "id": "ia-parochialplainse07newm",
+  "kind": "ocr-transcription",
+  "title": "Parochial and plain sermons, Vol. VII",
+  "author": "John Henry Newman",
+  "rights": "Public domain in the USA. First published 1842; the scanned printing is of 1882.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "parochialplainse07newm",
+      "url": "https://archive.org/details/parochialplainse07newm",
+      "year": 1882,
+      "publisher": "Rivingtons",
+      "ocr": "parochialplainse07newm_djvu.xml",
+      "ocrSha256": "d324ffdff5ee9a5155d848409feb696365d3b69f099c5b5545b6880d7a45896a",
+      "leaves": [
+        4,
+        270
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7121,
+          "tesseract": 85
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 8 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (85 of 7206 lines).",
+  "words": 66135,
+  "unknownWords": 22,
+  "readRate": 0.9997,
+  "flaggedBlocks": 17,
+  "flagged": [
+    {
+      "block": 26,
+      "words": [
+        "Wt*."
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "Weligion",
+        "Leligiona,"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "elegancies"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "aggrandizing"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "rightminded",
+        "Milcom,"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "waterflood,",
+        "acob"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "g*irdedst",
+        "walkedst"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "reli-"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "gion,"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "oondage"
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "wno"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "Jezreel.",
+        "Jezreel"
+      ]
+    },
+    {
+      "block": 348,
+      "words": [
+        "Shittim"
+      ]
+    },
+    {
+      "block": 356,
+      "words": [
+        "Frov."
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "danceth"
+      ]
+    },
+    {
+      "block": 490,
+      "words": [
+        "Balak,"
+      ]
+    },
+    {
+      "block": 493,
+      "words": [
+        "MaUv-4"
+      ]
+    }
+  ],
+  "corrections": 12,
+  "correctionList": [
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "tbem",
+      "reading": "them"
+    },
+    {
+      "ocr": "mucb",
+      "reading": "much"
+    },
+    {
+      "ocr": "wben",
+      "reading": "when"
+    },
+    {
+      "ocr": "npon",
+      "reading": "upon"
+    },
+    {
+      "ocr": "Zeehariah",
+      "reading": "Zechariah"
+    },
+    {
+      "ocr": "witbout",
+      "reading": "without"
+    },
+    {
+      "ocr": "bave",
+      "reading": "have"
+    },
+    {
+      "ocr": "bave",
+      "reading": "have"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Micali",
+      "reading": "Micah"
+    }
+  ],
+  "text": "data/texts/ia-parochialplainse07newm.txt",
+  "sha256": "cd4235b91ff63ee011167bf47d36509f461d148fdd0259b938e81474c1022609",
+  "checked": "2026-12-21",
+  "handFixes": [
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "Eelt'ston a WLtSLXxwm to tfje Natural plan.",
+      "reading": "Religion a Weariness to the Natural plan."
+    },
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "E%z ^um of jftnu",
+      "reading": "E%z ^um of Men."
+    },
+    {
+      "leaf": 9,
+      "page": null,
+      "ocr": "temporal ^ofcantaps.",
+      "reading": "temporal Advantages."
+    },
+    {
+      "leaf": 11,
+      "page": null,
+      "ocr": "E\\)t Units of tit CJurrfj.",
+      "reading": "E\\)t Units of tit Church."
+    },
+    {
+      "leaf": 131,
+      "page": null,
+      "ocr": "<$m$ tI)C %y$z of CJrttt*",
+      "reading": "<$m$ tI)C %y$z of Christ."
+    },
+    {
+      "leaf": 146,
+      "page": null,
+      "ocr": "Cmctfunom",
+      "reading": "Crucifixion."
+    },
+    {
+      "leaf": 244,
+      "page": null,
+      "ocr": "1 1 xim. iii. 15. 2 Easter and Whitsuntide",
+      "reading": "1 1 Tim. iii. 15. 2 Easter and Whitsuntide"
+    },
+    {
+      "leaf": 256,
+      "page": null,
+      "ocr": "J or yovir souls. ' ' — J er. v i. 1 6.",
+      "reading": "J or your souls. ' ' — J er. v i. 1 6."
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 66135,
+    "unknown": 22,
+    "readRate": 0.9997,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7121,
+      "tesseract": 85
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 16
+      },
+      "completeness": {
+        "ocr2Words": 73743,
+        "shortLeaves": [
+          253
+        ],
+        "leavesLostText": [
+          256
+        ],
+        "outputWords": 66135,
+        "ratio": 0.8968,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 66135,
+        "unread": 22,
+        "readRate": 0.9997
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 66135,
+        "unread": 22,
+        "readByList": 0,
+        "readRate": 0.9997
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      4,
+      270
+    ],
+    "omitted": [],
+    "handFixes": 8,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-21"
+  },
+  "note": "The title page of this scan is dated 1882; the archive.org catalogue date differs."
+}
