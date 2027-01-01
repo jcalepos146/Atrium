@@ -48,6 +48,10 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
 ### 2027-01-01, Codex | Implementation
+- Bibliotheca 3eecfb13 to 005c8080. Removed duplicate wording from 11 credits. No text changes. Verified revision stays at 14959790.
+- Manning's Grounds of Faith remains held after withdrawal. Review five author IDs and application changes separately.
+
+### 2027-01-01, Codex | Implementation
 - Bring 30 reviewed editions from #45 to #48 onto current main with their original witnesses. These PRs merged into intermediate branches.
 - Compared 144ca744 to 3eecfb13. Hold three new editions and the Latin Cornaeus correction. Leave the verified revision at 14959790.
 - See pendingIncrements in bibliotheca-upstream.json. Review author links, the English retirement, and application changes separately.
@@ -56,10 +60,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 ### 2026-12-31, Codex | Implementation
 - Added an opt-in Atrium Logica preview with local search, propositional checks and four agent tools.
 - See atrium/logica/README.md for setup and verification. Existing reading and distribution paths are unchanged.
-
-### 2026-12-30, Codex | Implementation
-- Walked 667 commits after 14959790 through 031fc983. Added 109 verified public-domain editions and retained the earlier review cursor.
-- Hold 48 additions, four same-ID changes, and 178 metadata changes. See pendingReview in bibliotheca-upstream.json.
 
 ## Open items
 

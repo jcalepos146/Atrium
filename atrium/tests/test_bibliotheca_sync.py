@@ -163,6 +163,21 @@ class BibliothecaSync(unittest.TestCase):
         hashes = evening['changedHashes'][latin]
         self.assertEqual(after['bc:edition/' + latin]['text']['sha256'], hashes['previous'])
         self.assertNotEqual(hashes['previous'], hashes['incoming'])
+        audit = self.manifest['pendingIncrements'][3]
+        self.assertEqual(audit['base'], evening['head'])
+        self.assertFalse(audit['complete'])
+        self.assertEqual(len(set(audit['metadataOnlyEditionChanges'])), 11)
+        for eid in audit['metadataOnlyEditionChanges']:
+            credit = after['bc:edition/' + eid]['credit']
+            self.assertTrue(credit.endswith(' and corrected'))
+            self.assertEqual(credit.count(' and corrected'), 1)
+        manning = 'ia-thegroundsoffait00edwauoft'
+        self.assertIn(manning, latest['heldAdditions'])
+        self.assertIn(manning, audit['withdrawnTexts'])
+        self.assertIsNone(audit['changedHashes'][manning]['incoming'])
+        self.assertNotIn('bc:edition/' + manning, after)
+        self.assertNotIn(audit['changedHashes'][manning]['previous'],
+                         {e.get('text', {}).get('sha256') for e in after.values() if e.get('text')})
         status=json.loads((self.stage/'data/status.json').read_bytes())
         self.assertEqual(status['metrics']['hostedEditions'],sum(x['rights']['hosting']=='hosted' for x in after.values()))
         self.assertEqual(status['metrics']['works'],len(self.doc['works']))
