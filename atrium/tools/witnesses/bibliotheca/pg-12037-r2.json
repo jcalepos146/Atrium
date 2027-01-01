@@ -1,0 +1,39 @@
+{
+  "id": "pg-12037-r2",
+  "kind": "public-domain-text",
+  "title": "The Wild Knight and Other Poems",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1900",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/wildknightotherp0000unse",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-12037-r2",
+  "derivedFrom": {
+    "edition": "pg-12037",
+    "text": "data/texts/pg-12037.txt",
+    "sha256": "5381f4da162a4ae06a3d635d17cc0c4d04c9f38a1520fb16741c2d8730077ff8",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "5381f4da162a4ae06a3d635d17cc0c4d04c9f38a1520fb16741c2d8730077ff8",
+  "iaWitness": {
+    "identifier": "wildknightotherp0000unse",
+    "url": "https://archive.org/details/wildknightotherp0000unse",
+    "year": 1900,
+    "publisher": "London: Grant Richards, 1900",
+    "ocrSha256": "3caa90ffe0b354b73dc19954ac9120a38fc4d3cb6c86fdc21663499dca56d52d",
+    "titlePageLeaf": null,
+    "printingNote": "London: Grant Richards, 1900."
+  },
+  "collation": {
+    "agreement": 0.9832,
+    "agreementHyphensJoined": null,
+    "sourceWords": 12326,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-12037.json"
+  },
+  "sourceNotice": "THE WILD KNIGHT\n\nAND OTHER POEMS\n\n\nBY\n\nGILBERT CHESTERTON\n\n\n1900\n\n\n\n\nNOTE\n\n\nMy thanks are due to the Editors of the _Outlook_ and the _Speaker_ for\nthe kind permission they have given me to reprint a considerable number\nof the following poems. They have been selected and arranged rather with\na view to unity of spirit than to unity of time or value; many of them\nbeing juvenile.\n\n\n\n\nCONTENTS\n\n\nBY THE BABE UNBORN\n\nTHE WORLD'S LOVER\n\nTHE SKELETON\n\nA CHORD OF COLOUR\n\nTHE HAPPY MAN\n\nTHE UNPARDONABLE SIN\n\nA NOVELTY\n\nULTIMATE\n\nTHE DONKEY\n\nTHE BEATIFIC VISION\n\nTHE HOPE OF THE STREETS\n\nECCLESIASTES\n\nSONG OF THE CHILDREN\n\nTHE FISH\n\nGOLD LEAVES\n\nTHOU SHALT NOT KILL A CERTAIN EVENING\n\nA MAN AND HIS IMAGE\n\nTHE MARINER\n\nTHE TRIUMPH OF MAN\n\nCYCLOPEAN\n\nJOSEPH\n\nMODERN ELFLAND\n\nETERNITIES\n\nA CHRISTMAS CAROL\n\nALONE\n\nKING'S CROSS STATION\n\nTHE HUMAN TREE\n\nTO THEM THAT MOURN\n\nTHE OUTLAW\n\nBEHIND\n\nTHE END OF FEAR\n\nTHE HOLY OF HOLIES\n\nTHE MIRROR OF MADMEN\n\nE. C. B.\n\nTHE DESECRATERS\n\nAN ALLIANCE\n\nTHE ANCIENT OF DAYS\n\nTHE LAST MASQUERADE\n\nTHE EARTH'S SHAME\n\nVANITY\n\nTHE LAMP POST\n\nTHE PESSIMIST\n\nA FAIRY TALE\n\nA PORTRAIT\n\nFEMINA CONTRA MUNDUM\n\nTO A CERTAIN NATION\n\nTHE PRAISE OF DUST\n\nTHE BALLAD OF THE BATTLE OF GIBEON\n\n'VULGARISED'\n\nTHE BALLAD OF GOD-MAKERS\n\nAT NIGHT\n\nTHE WOODCUTTER\n\nART COLOURS\n\nTHE TWO WOMEN\n\nTHE WILD KNIGHT\n\n\n\n\n_Another tattered rhymster in the ring,\n  With but the old plea to the sneering schools,\nThat on him too, some secret night in spring\n  Came the old frenzy of a hundred fools\n\nT",
+  "removedFromBody": [],
+  "sha256": "ef2a3e9bcaf4738484939d0b2567e56abcd592eec0b3fa43927abd50dcbe363e",
+  "bytes": 67652,
+  "checked": "2026-12-20"
+}

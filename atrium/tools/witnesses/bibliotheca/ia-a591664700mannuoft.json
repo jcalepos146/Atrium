@@ -1,0 +1,282 @@
+{
+  "id": "ia-a591664700mannuoft",
+  "kind": "ocr-transcription",
+  "title": "The Four Great Evils of the Day",
+  "author": "Henry Edward Manning",
+  "rights": "Public domain in the USA. Second edition, 1871 (the year is on the title page).",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "a591664700mannuoft",
+      "url": "https://archive.org/details/a591664700mannuoft",
+      "year": 1871,
+      "publisher": "London : Burns, Oates",
+      "ocr": "a591664700mannuoft_djvu.xml",
+      "ocrSha256": "e4ab4d6f9b999cfa588034d4cb74a57b8fc8a896f9a1441f997ef427730f716e",
+      "leaves": [
+        0,
+        163
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3647,
+          "tesseract": 22
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (22 of 3669 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 30120,
+  "unknownWords": 34,
+  "readRate": 0.9989,
+  "flaggedBlocks": 19,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "Kmw",
+        "i'lwli",
+        "fli-if",
+        "«:llll",
+        "mmwm",
+        "fiwHSpi"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "intelli-"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "self-con-stituted"
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "Christianities",
+        "Christianities"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "understate"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "miner-alogy,",
+        "mineralogy,"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "self-indulg-ent."
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "vate"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "self-indul-gent;"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "Propp."
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "patrimonies"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "fe-derated"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "Mef"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "diametrical",
+        "ascendent",
+        "as-cendent."
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "ex-Bene-dictine"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "self-accu-sation"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "self-in-dulgeice",
+        "Antich]",
+        "stiaii",
+        "Antichis-tian"
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "phe-nomenon—generation",
+        "trammelled"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        ":,jB4",
+        "^yiHM'iw-WiT",
+        "i4r«fe"
+      ]
+    }
+  ],
+  "corrections": 4,
+  "correctionList": [
+    {
+      "ocr": "c^Hicism",
+      "reading": "cHicism"
+    },
+    {
+      "ocr": "conies",
+      "reading": "comes"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "foui",
+      "reading": "foul"
+    }
+  ],
+  "text": "data/texts/ia-a591664700mannuoft.txt",
+  "sha256": "ffdb299826f9632d008e293bc86632dbc74d1e2815a3cf79bee6cb9ea6b42de1",
+  "checked": "2026-12-30",
+  "readGate": {
+    "gate": 0.995,
+    "words": 29662,
+    "unknown": 34,
+    "readRate": 0.9989,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3647,
+      "tesseract": 22
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 15
+      },
+      "completeness": {
+        "ocr2Words": 29682,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 29662,
+        "ratio": 0.9993,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 29662,
+        "unread": 34,
+        "readRate": 0.9989
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 29663,
+        "unread": 34,
+        "readByList": 0,
+        "readRate": 0.9989
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      163
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "Second edition, 1871.",
+  "pageCheck": {
+    "date": "2026-12-30",
+    "leaves": [
+      20,
+      24,
+      27,
+      37,
+      52,
+      77,
+      91,
+      103,
+      125,
+      128
+    ],
+    "wordsRead": 1622,
+    "wordErrorsFound": 0,
+    "rate": 1.0,
+    "method": "Ten spots in the book read in full against the page images by a second reader (no OCR); errors found were fixed; ledger docs/research/passing20-2026-12-30/a591664700mannuoft.json"
+  }
+}

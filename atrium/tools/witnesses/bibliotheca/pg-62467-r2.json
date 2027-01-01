@@ -1,0 +1,41 @@
+{
+  "id": "pg-62467-r2",
+  "kind": "public-domain-text",
+  "title": "Divorce versus Democracy",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1916",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/divorceversusdem00chesuoft",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-62467-r2",
+  "derivedFrom": {
+    "edition": "pg-62467",
+    "text": "data/texts/pg-62467.txt",
+    "sha256": "d7ef8dd12d62aa98ff211857f1bec97b48a4e40137c85faf44236b8c8ae0ba69",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "d7ef8dd12d62aa98ff211857f1bec97b48a4e40137c85faf44236b8c8ae0ba69",
+  "iaWitness": {
+    "identifier": "divorceversusdem00chesuoft",
+    "url": "https://archive.org/details/divorceversusdem00chesuoft",
+    "year": 1916,
+    "publisher": "London: The Society of SS. Peter & Paul, 1916",
+    "ocrSha256": "b70775f20e07e43f5977d2440287884d69ade1fa6d86c577a6aadf0ce1ec2150",
+    "titlePageLeaf": null,
+    "printingNote": "London: The Society of SS. Peter & Paul, 1916."
+  },
+  "collation": {
+    "agreement": 0.9886,
+    "agreementHyphensJoined": null,
+    "sourceWords": 4038,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-62467.json"
+  },
+  "sourceNotice": "                                DIVORCE\n                               _versus_\n                               DEMOCRACY\n\n                                  BY\n                           G. K. CHESTERTON\n\n                  _Reprinted from “Nash’s Magazine”_\n\n                          [Illustration: IHS\n\n                         Loqure ut profifiliis\n                               ciscantur\n                                Israel]\n\n                                London\n                            THE SOCIETY OF\n                           SS. PETER & PAUL\n                 _Publishers to the Church of England_\n\n                    32 George St., Hanover Square,\n                        and 302 Regent St., W.\n                                 1916\n\n\n\n\nPreface\n\n\nI have been asked to put forward in pamphlet form this rather hasty\nessay as it appeared in “Nash’s Magazine”; and I do so by the kind\npermission of the editor. The rather chaotic quality of its journalism\nit is now impossible to alter. The convictions upon which it is based\nare unaltered and unalterable. Indeed, in so far as circumstances have\nsince affected them, they are greatly strengthened. In so far as there\nwas something sporadic and seemingly irrelevant in the writing, it was\npartly because I was contending against an evil that was diffused and\nindefinable, at once tentative and ubiquitous. Since then that disease\nhas come to a head and burst; primarily in the North of Europe. By that\nhistoric habit which generally ma",
+  "removedFromBody": [
+    "End of Project Gutenberg's Divorce versus Democracy, by G. K. Chesterton"
+  ],
+  "sha256": "ccfbd9e5ee1890ff1eef3a20d625edd20786beb915a28ba3e602d9606b25bc4d",
+  "bytes": 23710,
+  "checked": "2026-12-20"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "pg-32167-r2",
+  "kind": "public-domain-text",
+  "title": "The Ballad of St. Barbara, and Other Verses",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1922",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/balladofstbarbar00chesiala",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-32167-r2",
+  "derivedFrom": {
+    "edition": "pg-32167",
+    "text": "data/texts/pg-32167.txt",
+    "sha256": "560e7c00f367003fd3d4a634262c802fbfba51a9124a1096ce28e5d95d6a24f5",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "560e7c00f367003fd3d4a634262c802fbfba51a9124a1096ce28e5d95d6a24f5",
+  "iaWitness": {
+    "identifier": "balladofstbarbar00chesiala",
+    "url": "https://archive.org/details/balladofstbarbar00chesiala",
+    "year": 1922,
+    "publisher": "London: Cecil Palmer, 1922",
+    "ocrSha256": "531becb1c7b352fb60fcdb93a3bcd9bd8f4513860a290e0cee081a08a997aa86",
+    "titlePageLeaf": null,
+    "printingNote": "London: Cecil Palmer, 1922. First edition."
+  },
+  "collation": {
+    "agreement": 0.993,
+    "agreementHyphensJoined": null,
+    "sourceWords": 9730,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-32167.json"
+  },
+  "sourceNotice": "                       The Ballad of St. Barbara\n                           AND OTHER VERSES\n\n                                  BY\n                       GILBERT KEITH CHESTERTON\n\n\n                                LONDON\n                             CECIL PALMER\n                 OAKLEY HOUSE BLOOMSBURY STREET W.C.1.\n\n\n\n                                 FIRST\n                                EDITION\n                                 1922\n                               COPYRIGHT\n\n\n\n\n    TO F. C. IN MEMORIAM PALESTINE, '19\n\n\n    Do you remember one immortal\n    Lost moment out of time and space,\n    What time we thought, who passed the portal\n    Of that divine disastrous place\n    Where Life was slain and Truth was slandered\n    On that one holier hill than Rome,\n    How far abroad our bodies wandered\n    That evening when our souls came home?\n\n    The mystic city many-gated,\n    With monstrous columns, was your own:\n    Herodian stones fell down and waited\n    Two thousand years to be your throne.\n    In the grey rocks the burning blossom\n    Glowed terrible as the sacred blood:\n    It was no stranger to your bosom\n    Than bluebells of an English wood.\n\n    Do you remember a road that follows\n    The way of unforgotten feet,\n    Where from the waste of rocks and hollows\n    Climb up the crawling crooked street\n    The stages of one towering drama\n    Always ahead and out of sight ...\n    Do you remember Aceldama\n    And the jackal barking in the night?\n\n    Life is not void or st",
+  "removedFromBody": [
+    "Produced by Irma Spehar, Markus Brenner and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries)"
+  ],
+  "sha256": "811de53b7edff9202416e87aa2914b212df675862c95c975ff28d87fa7a737cf",
+  "bytes": 59468,
+  "checked": "2026-12-20"
+}

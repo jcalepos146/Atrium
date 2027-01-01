@@ -1,0 +1,44 @@
+{
+ "id": "hab-413-theol-2f-de-pace-fidei-ne",
+ "kind": "ocr-transcription",
+ "title": "De pace fidei",
+ "author": "Nicholas of Cusa",
+ "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. The page images are credited to the Herzog August Bibliothek Wolfenbüttel (CC BY-SA 3.0 DE); the transcription is of a public-domain text.",
+ "rightsBasis": "pd-date",
+ "volumes": [
+  {
+   "identifier": "hab-413-theol-2f",
+   "url": "https://diglib.hab.de/drucke/413-theol-2f/start.htm",
+   "year": 1565,
+   "publisher": "Basel (Opera of Nicholas of Cusa)",
+   "ocr": "Lector engine reading of page images 00962 to 00979 (home PC, December 29, 2026)",
+   "ocrSha256": "5d613d75772ed3e1821e3b33ea4a72d243bab75f1d72c2dfb3816b26f43cc3d3",
+   "ocrNote": "The checksum is of de-pace-fidei-1565-as-printed.txt, the corrected text letter for letter as printed with abbreviations (kept with the project files), not of the raw Lector output. The scan is from the Herzog August Bibliothek Wolfenbüttel; De pace fidei fills 18 images, 00962 to 00979.",
+   "leaves": [
+    962,
+    979
+   ]
+  }
+ ],
+ "method": "First reading by the Lector engine on page images (December 29, 2026, run for the project by the AG agent). Two independent readers (Claude Sonnet 5.5) compared every line with the page images; 146 corrections both agreed on were applied; a third reader settled the rest on the images (about 274 corrections, 85 printed abbreviations put back, 2 unclear places); a fourth reader read every page again (208 changes, almost all notation, accents and u/v; one wrong ending, seven lost strokes, no lost words or lines). Lost lines were restored from the images. Then abbreviations were written out (1,016 expansions, logged; 26 marked unsure) and the long s modernised for the reading text; the as-printed text is kept. A fresh reader read two random pages (968 and 969, 1,186 words) blind against the text: 1 wrong word (nos for uos), 4 punctuation slips, 5 accent shapes, no lost or added words; all corrected. No wording was taken from another edition. Not a manual proofread.",
+ "words": 10409,
+ "unknownWords": 0,
+ "readRate": 0.9992,
+ "flaggedBlocks": 0,
+ "text": "data/texts/hab-413-theol-2f-de-pace-fidei-ne.txt",
+ "sha256": "e78f9aaf8017f289bcfec21b1f12cf79e72d9d13d54d91687830eb339f4ab3d7",
+ "checked": "2026-12-30",
+ "hostedText": {
+  "basis": "The corrected Lector reading with abbreviations written out (reading text, December 30, 2026); not scored by word list."
+ },
+ "readGate": {
+  "gate": 0.995,
+  "scoring": "page sample read in full by a fresh reader against the page images (two random pages, 968 and 969; 1,186 words, 1 wrong word); not a word-list score",
+  "words": 1186,
+  "unread": 1,
+  "readRate": 0.9992,
+  "scorer": "Claude, fresh reader on page images, Dec 30 2026",
+  "note": "Punctuation slips (4 in the sample, about 1 in 300 words) are not counted as word errors; all were corrected. The sample is two pages of eighteen."
+ },
+ "note": "Nicholas of Cusa, De pace fidei, from the Basel Opera of 1565 as scanned by the Herzog August Bibliothek Wolfenbüttel (images 00962 to 00979). Abbreviations of the printing are written out and the long s is modernised; the printer's spelling is kept. The margin notes of the print (speaker and subject labels) are left out of the text. Chapters XII and XIIII are printed twice. Fifteen places of unclear ink are left as they stand; 26 expansions are marked unsure (listed in the project files). The Cribratio Alkorani that follows on the last image is not included."
+}
