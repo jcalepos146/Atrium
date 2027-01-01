@@ -36,12 +36,50 @@ class BibliothecaSync(unittest.TestCase):
         nworks = len(self.doc['works'])
         apply(ROOT, self.stage, self.doc)
         after = {e['id']: e for w in self.doc['works'] for e in w['editions']}
-        self.assertEqual(len(self.doc['works']), nworks + 130)
-        self.assertEqual(len(after), len(before) + 302)
+        self.assertEqual(len(self.doc['works']), nworks + 146)
+        self.assertEqual(len(after), len(before) + 332)
         self.assertEqual({k: after[k] for k in before}, before)
-        self.assertEqual(sum(e['language'] == 'Latin' for k,e in after.items() if k not in before),74)
+        self.assertEqual(sum(e['language'] == 'Latin' for k,e in after.items() if k not in before),75)
         self.assertEqual(len(self.manifest['heldSameId']),7)
         self.assertEqual(len(self.manifest['reviewedDeferred']),46)
+        deferred = {r['id']: r for r in self.manifest['reviewedDeferred']}
+        batch = self.manifest['deferredBatches'][0]
+        self.assertEqual(batch['revision'], self.manifest['pendingIncrements'][1]['head'])
+        self.assertEqual(len(set(batch['addedInBatch'])), 9)
+        self.assertEqual(len(set(batch['held'])), 17)
+        for eid in batch['addedInBatch']:
+            key = 'bc:edition/' + eid
+            self.assertEqual(deferred[eid]['status'], 'staged')
+            self.assertNotIn(key, before)
+            self.assertIn(key, after)
+            witness = ROOT / 'atrium/tools/witnesses/bibliotheca' / (eid + '.json')
+            source = json.loads(witness.read_bytes())['derivedFrom']
+            original = before['bc:edition/' + source['edition']]
+            self.assertEqual(original['text']['sha256'], source['sha256'])
+            self.assertNotEqual(after[key]['text']['sha256'], source['sha256'])
+        for eid in batch['held']:
+            self.assertEqual(deferred[eid]['status'], 'held')
+            self.assertNotIn('bc:edition/' + eid, after)
+        ocr = self.manifest['deferredBatches'][1]
+        self.assertEqual(ocr['revision'], batch['revision'])
+        self.assertEqual(len(set(ocr['addedInBatch'])), 11)
+        self.assertEqual(ocr['held'], ['ia-cu31924029359332-vatican-i-english'])
+        self.assertEqual(deferred[ocr['held'][0]]['status'], 'held')
+        self.assertNotIn('bc:edition/' + ocr['held'][0], after)
+        self.assertFalse(set(ocr['addedInBatch']) & set(batch['addedInBatch']))
+        for eid in ocr['addedInBatch']:
+            key = 'bc:edition/' + eid
+            self.assertEqual(deferred[eid]['status'], 'staged')
+            self.assertNotIn(key, before)
+            witness = ROOT / 'atrium/tools/witnesses/bibliotheca' / (eid + '.json')
+            record = json.loads(witness.read_bytes())
+            self.assertEqual(record['kind'], 'ocr-transcription')
+            self.assertEqual(after[key]['source'], record['volumes'][0]['url'])
+            self.assertEqual(after[key]['text']['sha256'], record['sha256'])
+        for original in ('ia-thingwhyiamcatho00ches-0-r2', 'ia-resurrectionofro0000gilb-r2',
+                         'ia-thespiritualcombat-nb'):
+            key = 'bc:edition/' + original
+            self.assertNotEqual(after[key]['text']['sha256'], after[key + '-ocr2']['text']['sha256'])
         evidence_revisions = {i['evidence']['revision'] for r in self.manifest['works'] for i in r['editions']}
         self.assertIn(self.manifest['review']['evidenceHead'], evidence_revisions)
         self.assertTrue(all(re.fullmatch(r'[0-9a-f]{40}', revision) for revision in evidence_revisions))
@@ -78,6 +116,53 @@ class BibliothecaSync(unittest.TestCase):
             self.assertIn('bc:edition/' + eid, after)
         for eid in pending['heldAdditions']:
             self.assertNotIn('bc:edition/' + eid, after)
+        delta = self.manifest['pendingIncrements'][0]
+        self.assertEqual(delta['base'], pending['head'])
+        self.assertFalse(delta['complete'])
+        self.assertEqual(len(delta['removedEditions']), 13)
+        self.assertEqual(len(delta['metadataOnlyEditionChanges']), 5)
+        self.assertEqual(len(delta['heldAdditions']), 5)
+        self.assertEqual(set(delta['addedInBatch']), {
+            'ia-generallyspeakin00ches-r2-ocr2-r2',
+            'ia-explanationofbal00kink-r3',
+            'ia-theexcellenceoft00frinuoft',
+            'ia-sacramentoffrien00schuuoft',
+        })
+        for eid in delta['addedInBatch']:
+            self.assertNotIn('bc:edition/' + eid, before)
+            self.assertIn('bc:edition/' + eid, after)
+        for eid in delta['heldAdditions']:
+            self.assertNotIn('bc:edition/' + eid, after)
+        for eid in delta['removedEditions']:
+            self.assertIn('bc:edition/' + eid, after)
+        latest = self.manifest['pendingIncrements'][1]
+        self.assertEqual(latest['base'], delta['head'])
+        self.assertFalse(latest['complete'])
+        self.assertEqual(len(latest['heldAdditions']), 8)
+        self.assertEqual(len(set(latest['addedInBatch'])), 6)
+        self.assertEqual(latest['addedEditions'], len(latest['addedInBatch']) + len(latest['heldAdditions']))
+        for eid in latest['addedInBatch']:
+            self.assertNotIn('bc:edition/' + eid, before)
+            self.assertIn('bc:edition/' + eid, after)
+        for eid in latest['heldAdditions']:
+            self.assertNotIn('bc:edition/' + eid, after)
+        self.assertEqual(set(latest['heldSameIdChanges']), set(latest['changedHashes']))
+        self.assertEqual(len(latest['changedHashes']), 2)
+        for eid, hashes in latest['changedHashes'].items():
+            self.assertNotEqual(hashes['previous'], hashes['incoming'])
+            if 'bc:edition/' + eid in after:
+                self.assertEqual(after['bc:edition/' + eid]['text']['sha256'], hashes['previous'])
+        evening = self.manifest['pendingIncrements'][2]
+        self.assertEqual(evening['base'], latest['head'])
+        self.assertFalse(evening['complete'])
+        self.assertEqual(evening['addedInBatch'], [])
+        self.assertEqual(len(evening['heldAdditions']), 3)
+        for eid in evening['heldAdditions']:
+            self.assertNotIn('bc:edition/' + eid, after)
+        latin = 'mdz-bsb11207929-ne'
+        hashes = evening['changedHashes'][latin]
+        self.assertEqual(after['bc:edition/' + latin]['text']['sha256'], hashes['previous'])
+        self.assertNotEqual(hashes['previous'], hashes['incoming'])
         status=json.loads((self.stage/'data/status.json').read_bytes())
         self.assertEqual(status['metrics']['hostedEditions'],sum(x['rights']['hosting']=='hosted' for x in after.values()))
         self.assertEqual(status['metrics']['works'],len(self.doc['works']))

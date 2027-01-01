@@ -1,0 +1,41 @@
+{
+  "id": "pg-22362-r2",
+  "kind": "public-domain-text",
+  "title": "Appreciations and Criticisms of the Works of Charles Dickens",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1911",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/appreciations00chesuoft",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-22362-r2",
+  "derivedFrom": {
+    "edition": "pg-22362",
+    "text": "data/texts/pg-22362.txt",
+    "sha256": "825317f4f8507f500c6c1ac0d489dc3a45336f3a31323c86589a373747ca0db2",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "825317f4f8507f500c6c1ac0d489dc3a45336f3a31323c86589a373747ca0db2",
+  "iaWitness": {
+    "identifier": "appreciations00chesuoft",
+    "url": "https://archive.org/details/appreciations00chesuoft",
+    "year": 1911,
+    "publisher": "London: J. M. Dent & Sons, 1911",
+    "ocrSha256": "a7c024c6f7e7ef5568269680fb971ddf2f0e5f05e77aea8fdcd3f50d9e3f2cd2",
+    "titlePageLeaf": null,
+    "printingNote": "London: J. M. Dent & Sons, 1911."
+  },
+  "collation": {
+    "agreement": 0.9881,
+    "agreementHyphensJoined": null,
+    "sourceWords": 75127,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-22362.json"
+  },
+  "sourceNotice": "  [Illustration: Charles Dickens, Circa 1840\n  From an oil painting by R. J. Lane.]\n\nAPPRECIATIONS AND CRITICISMS OF THE WORKS OF CHARLES DICKENS\n\nBY\n\nG. K. CHESTERTON\n\n[Illustration]\n\n1911\n\nLONDON: J. M. DENT & SONS, LTD.\nNEW YORK: E. P. DUTTON & CO.\n\n_All rights reserved_\n\n\n\n\nCONTENTS\n\n\n  CHAPTER                             PAGE\n\n     I. INTRODUCTION                   vii\n    II. SKETCHES BY BOZ                  1\n   III. PICKWICK PAPERS                 13\n    IV. NICHOLAS NICKLEBY               26\n     V. OLIVER TWIST                    38\n    VI. OLD CURIOSITY SHOP              50\n   VII. BARNABY RUDGE                   65\n  VIII. AMERICAN NOTES                  76\n    IX. PICTURES FROM ITALY             87\n     X. MARTIN CHUZZLEWIT               90\n    XI. CHRISTMAS BOOKS                103\n   XII. DOMBEY AND SON                 114\n  XIII. DAVID COPPERFIELD              129\n   XIV. CHRISTMAS STORIES              140\n    XV. BLEAK HOUSE                    148\n   XVI. CHILD'S HISTORY OF ENGLAND     160\n   XVII. HARD TIMES                    169\n  XVIII. LITTLE DORRIT                 178\n    XIX. A TALE OF TWO CITIES          188\n     XX. GREAT EXPECTATIONS            197\n    XXI. OUR MUTUAL FRIEND             207\n   XXII. EDWIN DROOD                   218\n  XXIII. MASTER HUMPHREY'S CLOCK       229\n   XXIV. REPRINTED PIECES              239\n\n\n\n\nILLUSTRATIONS\n\n\n                                                                    PAGE\n\n  CHARLES DICKENS, CIRCA 1840           ",
+  "removedFromBody": [
+    "Produced by Sigal Alon, LN Yaddanapudi and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries)"
+  ],
+  "sha256": "bf3e21bc65e4b8d854a8b4aa0bf3797b3ab24211a1932646d4dcd0628d835cef",
+  "bytes": 425292,
+  "checked": "2026-12-20"
+}

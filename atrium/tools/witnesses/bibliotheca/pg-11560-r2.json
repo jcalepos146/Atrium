@@ -1,0 +1,39 @@
+{
+  "id": "pg-11560-r2",
+  "kind": "public-domain-text",
+  "title": "The Barbarism of Berlin",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1914",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/barbarismofberli00ches",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-11560-r2",
+  "derivedFrom": {
+    "edition": "pg-11560",
+    "text": "data/texts/pg-11560.txt",
+    "sha256": "89b8284f8e2be4c225648d1d5d94d36a5b266b1e673e67b80b1fbc9579655830",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "89b8284f8e2be4c225648d1d5d94d36a5b266b1e673e67b80b1fbc9579655830",
+  "iaWitness": {
+    "identifier": "barbarismofberli00ches",
+    "url": "https://archive.org/details/barbarismofberli00ches",
+    "year": 1914,
+    "publisher": "London; New York; Toronto; Melbourne: Cassell and Company, 1914",
+    "ocrSha256": "e68cf648fcf033755ea4be69afc21fb5478efc7f471ca877ee164dd199bb398e",
+    "titlePageLeaf": null,
+    "printingNote": "London; New York; Toronto; Melbourne: Cassell and Company, 1914. The imprint page reads \"First Published 1914\"."
+  },
+  "collation": {
+    "agreement": 0.9842,
+    "agreementHyphensJoined": null,
+    "sourceWords": 11733,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-11560.json"
+  },
+  "sourceNotice": "THE BARBARISM OF BERLIN\n\nBY\n\nG.K. CHESTERTON\n\nFirst Published 1914\n\n\n\n\n\n\nContents\n\n\nINTRODUCTION: THE FACTS OF THE CASE\n\n  I. THE WAR ON THE WORD\n\n II. THE REFUSAL OF RECIPROCITY\n\nIII. THE APPETITE OF TYRANNY\n\n IV. THE ESCAPE OF FOLLY",
+  "removedFromBody": [],
+  "sha256": "7289b902743b47ae588e275bbae9830bb0f400e8027b9e82273b16142f4596a2",
+  "bytes": 66486,
+  "checked": "2026-12-20"
+}

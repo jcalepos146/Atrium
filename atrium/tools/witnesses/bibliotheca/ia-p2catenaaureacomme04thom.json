@@ -1,0 +1,6442 @@
+{
+  "id": "ia-p2catenaaureacomme04thom",
+  "kind": "ocr-transcription",
+  "title": "Catena aurea : commentary on the four Gospels, collected out of the Fathers (Vol. IV, Part II: St. John)",
+  "author": "Thomas Aquinas",
+  "rights": "Public domain in the USA. First published 1264; the scanned printing is of 1845.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "p2catenaaureacomme04thom",
+      "url": "https://archive.org/details/p2catenaaureacomme04thom",
+      "year": 1845,
+      "publisher": "John Henry and James Parker",
+      "ocr": "p2catenaaureacomme04thom_djvu.xml",
+      "ocrSha256": "157645c63f2b990682bd6e309afde99d697967d87b949749fe6a1b3dc8a71cec",
+      "leaves": [
+        4,
+        273
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "tesseract": 410,
+          "archive.org": 10014
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 896 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (410 of 10424 lines).",
+  "words": 106087,
+  "unknownWords": 118,
+  "readRate": 0.9989,
+  "flaggedBlocks": 86,
+  "flagged": [
+    {
+      "block": 32,
+      "words": [
+        "Cassion",
+        "Bostrum"
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "Areopagita"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Geometer"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "copulative;,"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "fellowdisciples,"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "dormit,",
+        "surgit."
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "lifeb;"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "cus-"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "graveclothes:"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "riously"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "besetments"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "uthat"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "phas,",
+        "phas,",
+        "gelists",
+        "Caia-"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "pistici",
+        "pistici"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "approachest"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "(pistici)"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "praisest,"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "occ."
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "grudgeth"
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "recon-"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "Aqu."
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "Augparticularly",
+        "nauryiw,"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "Mys-"
+      ]
+    },
+    {
+      "block": 279,
+      "words": [
+        "Wovioif."
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "extolleth"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "tality."
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "tiâ",
+        "spi-"
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "cence,"
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "secre-"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "prinprincipalities"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "dispensatione."
+      ]
+    },
+    {
+      "block": 344,
+      "words": [
+        "hastenest",
+        "presumest"
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "viseen,"
+      ]
+    },
+    {
+      "block": 373,
+      "words": [
+        "propri-"
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "consub-",
+        "stantiality,"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "justithe"
+      ]
+    },
+    {
+      "block": 383,
+      "words": [
+        "descension."
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "Didym.",
+        "legati",
+        "legati"
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "consub-",
+        "stantial"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "manebit"
+      ]
+    },
+    {
+      "block": 394,
+      "words": [
+        "consub-",
+        "stantiality."
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "Theophyl."
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "Scariot,",
+        "lract-"
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "Didym.",
+        "usedgerft"
+      ]
+    },
+    {
+      "block": 437,
+      "words": [
+        "assertors,"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "mandments,"
+      ]
+    },
+    {
+      "block": 465,
+      "words": [
+        "tribula-"
+      ]
+    },
+    {
+      "block": 469,
+      "words": [
+        "municated",
+        "stle"
+      ]
+    },
+    {
+      "block": 475,
+      "words": [
+        "Chry.",
+        "fusest"
+      ]
+    },
+    {
+      "block": 476,
+      "words": [
+        "vabit,"
+      ]
+    },
+    {
+      "block": 500,
+      "words": [
+        "xs",
+        "jj.■>•/"
+      ]
+    },
+    {
+      "block": 518,
+      "words": [
+        "TTrl"
+      ]
+    },
+    {
+      "block": 534,
+      "words": [
+        "Didym.",
+        "usurpeth"
+      ]
+    },
+    {
+      "block": 545,
+      "words": [
+        "parison"
+      ]
+    },
+    {
+      "block": 558,
+      "words": [
+        "tiam"
+      ]
+    },
+    {
+      "block": 571,
+      "words": [
+        "manente"
+      ]
+    },
+    {
+      "block": 644,
+      "words": [
+        "ciples"
+      ]
+    },
+    {
+      "block": 657,
+      "words": [
+        "mands"
+      ]
+    },
+    {
+      "block": 664,
+      "words": [
+        "andmade"
+      ]
+    },
+    {
+      "block": 670,
+      "words": [
+        "porteress."
+      ]
+    },
+    {
+      "block": 677,
+      "words": [
+        "smitest"
+      ]
+    },
+    {
+      "block": 679,
+      "words": [
+        "smitest",
+        "ragest",
+        "smitest",
+        "admiredst?"
+      ]
+    },
+    {
+      "block": 691,
+      "words": [
+        "Caiato",
+        "vn."
+      ]
+    },
+    {
+      "block": 692,
+      "words": [
+        "contradic-"
+      ]
+    },
+    {
+      "block": 710,
+      "words": [
+        "hâc",
+        "hâc"
+      ]
+    },
+    {
+      "block": 732,
+      "words": [
+        "coccinea,",
+        "coccula,"
+      ]
+    },
+    {
+      "block": 751,
+      "words": [
+        "Lithostraton,"
+      ]
+    },
+    {
+      "block": 761,
+      "words": [
+        "Arbah."
+      ]
+    },
+    {
+      "block": 768,
+      "words": [
+        "physicæ,"
+      ]
+    },
+    {
+      "block": 773,
+      "words": [
+        "Aav)?"
+      ]
+    },
+    {
+      "block": 784,
+      "words": [
+        "spunge"
+      ]
+    },
+    {
+      "block": 787,
+      "words": [
+        "spunge",
+        "spunge",
+        "spunge",
+        "spunge"
+      ]
+    },
+    {
+      "block": 796,
+      "words": [
+        "Parasceue,"
+      ]
+    },
+    {
+      "block": 797,
+      "words": [
+        "approachest"
+      ]
+    },
+    {
+      "block": 805,
+      "words": [
+        "Elkanah,"
+      ]
+    },
+    {
+      "block": 808,
+      "words": [
+        "avaritious,"
+      ]
+    },
+    {
+      "block": 830,
+      "words": [
+        "sepul-"
+      ]
+    },
+    {
+      "block": 879,
+      "words": [
+        "¹disposi-",
+        "raculum"
+      ]
+    },
+    {
+      "block": 881,
+      "words": [
+        "Thamian"
+      ]
+    },
+    {
+      "block": 889,
+      "words": [
+        "tiplied"
+      ]
+    },
+    {
+      "block": 895,
+      "words": [
+        "septenary"
+      ]
+    },
+    {
+      "block": 902,
+      "words": [
+        "deVerb."
+      ]
+    },
+    {
+      "block": 903,
+      "words": [
+        "nonocc."
+      ]
+    },
+    {
+      "block": 905,
+      "words": [
+        "girdedst",
+        "walkedst"
+      ]
+    },
+    {
+      "block": 907,
+      "words": [
+        "girdedst",
+        "walkedst"
+      ]
+    },
+    {
+      "block": 921,
+      "words": [
+        "mony:"
+      ]
+    }
+  ],
+  "corrections": 78,
+  "correctionList": [
+    {
+      "ocr": "Laufranc",
+      "reading": "Lanfranc"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "badst",
+      "reading": "hadst"
+    },
+    {
+      "ocr": "m0uths",
+      "reading": "mouths"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "Tlien",
+      "reading": "Then"
+    },
+    {
+      "ocr": "l**xiii",
+      "reading": "lxiii"
+    },
+    {
+      "ocr": "sinnetb",
+      "reading": "sinneth"
+    },
+    {
+      "ocr": "ixxxiii",
+      "reading": "lxxxiii"
+    },
+    {
+      "ocr": "wouder",
+      "reading": "wonder"
+    },
+    {
+      "ocr": "tentli",
+      "reading": "tenth"
+    },
+    {
+      "ocr": "ratu",
+      "reading": "rath"
+    },
+    {
+      "ocr": "ixvii",
+      "reading": "lxvii"
+    },
+    {
+      "ocr": "ixvi",
+      "reading": "lxvi"
+    },
+    {
+      "ocr": "clraws",
+      "reading": "draws"
+    },
+    {
+      "ocr": "ixviii",
+      "reading": "lxviii"
+    },
+    {
+      "ocr": "mauy",
+      "reading": "many"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "iXviii",
+      "reading": "lXviii"
+    },
+    {
+      "ocr": "believetli",
+      "reading": "believeth"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "tence",
+      "reading": "fence"
+    },
+    {
+      "ocr": "feei",
+      "reading": "feel"
+    },
+    {
+      "ocr": "xxxu",
+      "reading": "xxxii"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "glonfying",
+      "reading": "glorifying"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "Hirn",
+      "reading": "Him"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "helieveth",
+      "reading": "believeth"
+    },
+    {
+      "ocr": "helieveth",
+      "reading": "believeth"
+    },
+    {
+      "ocr": "helieveth",
+      "reading": "believeth"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "ixxv",
+      "reading": "lxxv"
+    },
+    {
+      "ocr": "ixxvi",
+      "reading": "lxxvi"
+    },
+    {
+      "ocr": "weakuess",
+      "reading": "weakness"
+    },
+    {
+      "ocr": "DornT",
+      "reading": "DorriT"
+    },
+    {
+      "ocr": "ixxvi",
+      "reading": "lxxvi"
+    },
+    {
+      "ocr": "xxxj",
+      "reading": "xxxi"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "maus",
+      "reading": "mans"
+    },
+    {
+      "ocr": "Vuig",
+      "reading": "Vulg"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "meaus",
+      "reading": "means"
+    },
+    {
+      "ocr": "T*rin",
+      "reading": "Trin"
+    },
+    {
+      "ocr": "corneth",
+      "reading": "cometh"
+    },
+    {
+      "ocr": "eveiy",
+      "reading": "every"
+    },
+    {
+      "ocr": "leam",
+      "reading": "learn"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "ixxx",
+      "reading": "lxxx"
+    },
+    {
+      "ocr": "Tliy",
+      "reading": "Thy"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "thern",
+      "reading": "them"
+    },
+    {
+      "ocr": "lxxxli",
+      "reading": "lxxxii"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "ixxxii",
+      "reading": "lxxxii"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "Orit",
+      "reading": "Ont"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "lxXXlV",
+      "reading": "lxXXiV"
+    },
+    {
+      "ocr": "ixxxv",
+      "reading": "lxxxv"
+    },
+    {
+      "ocr": "g0es",
+      "reading": "goes"
+    },
+    {
+      "ocr": "Tlien",
+      "reading": "Then"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "spiri",
+      "reading": "spin"
+    },
+    {
+      "ocr": "frin",
+      "reading": "trin"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "ixxxiv",
+      "reading": "lxxxiv"
+    },
+    {
+      "ocr": "whjch",
+      "reading": "which"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "vvere",
+      "reading": "were"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    }
+  ],
+  "text": "data/texts/ia-p2catenaaureacomme04thom.txt",
+  "sha256": "d3ed174b2828a808d0b451b02eb2bf42e432152c0a20d35d12543f061e6a9309",
+  "checked": "2026-12-21",
+  "handFixes": [
+    {
+      "leaf": 13,
+      "page": null,
+      "ocr": "Ixii. l. pity by these words, Whom as'yet they thought to be a man",
+      "reading": "l. pity by these words, Whom as yet they thought to be a man"
+    },
+    {
+      "leaf": 13,
+      "page": null,
+      "ocr": "Horn. (]ie cause, but the event. The sickness sprang from natural",
+      "reading": "Horn. the cause, but the event. The sickness sprang from natural"
+    },
+    {
+      "leaf": 43,
+      "page": null,
+      "ocr": "ft",
+      "reading": ""
+    },
+    {
+      "leaf": 45,
+      "page": null,
+      "ocr": "non occthe consequences of our Lord's passion \\ It was not to no",
+      "reading": "non occ. the consequences of our Lord's passion \\ It was not to no"
+    },
+    {
+      "leaf": 46,
+      "page": null,
+      "ocr": "crowd was disturbed by the crowd. But why grudgelh that^^'\"",
+      "reading": "crowd was disturbed by the crowd. But why grudgeth that^^'\""
+    },
+    {
+      "leaf": 47,
+      "page": null,
+      "ocr": "JJat£ the way of the Gentiles; and therefore he communicates with",
+      "reading": "Matt. the way of the Gentiles; and therefore he communicates with"
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "sense; for it follows, And he that hatelh his life in thiss",
+      "reading": "sense; for it follows, And he that hateth his life in thiss"
+    },
+    {
+      "leaf": 49,
+      "page": null,
+      "ocr": "Chrys. thy service, to be with Him. Chkys. So then death will be",
+      "reading": "Chrys. thy service, to be with Him. Chrys. So then death will be"
+    },
+    {
+      "leaf": 49,
+      "page": null,
+      "ocr": "Jxvii. followed by resurrection. Where I am, He says; for Christ",
+      "reading": "lxvii. followed by resurrection. Where I am, He says; for Christ"
+    },
+    {
+      "leaf": 59,
+      "page": null,
+      "ocr": "lxix. l. MCi but on Him that sent Me: as if He said, He that taketh",
+      "reading": "l. Me, but on Him that sent Me: as if He said, He that taketh"
+    },
+    {
+      "leaf": 66,
+      "page": null,
+      "ocr": "be willing and ready to do such things. O rig en. Mys- °rig- tm",
+      "reading": "be willing and ready to do such things. O rig en. Mys- °rig- Orig."
+    },
+    {
+      "leaf": 69,
+      "page": null,
+      "ocr": "Chrys. qHRYs. He does not say on what account He performs this",
+      "reading": "Chrys. Chrys. He does not say on what account He performs this"
+    },
+    {
+      "leaf": 70,
+      "page": null,
+      "ocr": "stand that Peter was already baptized. Indeed that HeleUgEe*",
+      "reading": "stand that Peter was already baptized. Indeed that leuc.Ep."
+    },
+    {
+      "leaf": 89,
+      "page": null,
+      "ocr": "ihou lay down thy life for My sake ? Bede. Which sentence",
+      "reading": "thou lay down thy life for My sake ? Bede. Which sentence"
+    },
+    {
+      "leaf": 92,
+      "page": null,
+      "ocr": "had been told, The cock shall not crow, till thou hast denieej^^",
+      "reading": "had been told, The cock shall not crow, till thou hast denied"
+    },
+    {
+      "leaf": 99,
+      "page": null,
+      "ocr": "eLtePri'HiS essential nature2, while by the identity of unity, the",
+      "reading": "propri- essential nature2, while by the identity of unity, the"
+    },
+    {
+      "leaf": 99,
+      "page": null,
+      "ocr": "Tril t0 live by faith, before he had sight, and therefore says, Believest",
+      "reading": "Trin. t0 live by faith, before he had sight, and therefore says, Believest"
+    },
+    {
+      "leaf": 100,
+      "page": null,
+      "ocr": "Tnn.",
+      "reading": ""
+    },
+    {
+      "leaf": 105,
+      "page": null,
+      "ocr": "lxxiv. 2. smipjy soi^ J will send. Aug. Yet to shew that His works are",
+      "reading": "2. simply soi^ J will send. Aug. Yet to shew that His works are"
+    },
+    {
+      "leaf": 106,
+      "page": null,
+      "ocr": "dwelleth with you. And that they might not think thismanebit",
+      "reading": "dwelleth with you. And that they might not think this manebit"
+    },
+    {
+      "leaf": 114,
+      "page": null,
+      "ocr": "were. Didymus. The Saviour affirms that the Holy Spirit isDidym.",
+      "reading": "were. Didymus. The Saviour affirms that the Holy Spirit is Didym."
+    },
+    {
+      "leaf": 115,
+      "page": null,
+      "ocr": "hxv. 3.",
+      "reading": "3."
+    },
+    {
+      "leaf": 117,
+      "page": null,
+      "ocr": "de Trm. ^g greater by virtue of giving, is the Son less by confessing",
+      "reading": "Trin. ^g greater by virtue of giving, is the Son less by confessing"
+    },
+    {
+      "leaf": 117,
+      "page": null,
+      "ocr": "Horn. rpke Apostles did not yet know what the resurrection was of",
+      "reading": "Horn. The Apostles did not yet know what the resurrection was of"
+    },
+    {
+      "leaf": 126,
+      "page": null,
+      "ocr": "2 1 2 £vang.",
+      "reading": "2 1 2 Evang."
+    },
+    {
+      "leaf": 129,
+      "page": null,
+      "ocr": "super se Aug. |neffable grace ! For what were we before Christ had",
+      "reading": "se Aug. Ineffable grace ! For what were we before Christ had"
+    },
+    {
+      "leaf": 139,
+      "page": null,
+      "ocr": "6, et sq! Ghost proceeds from the Son also, we may answer thus:",
+      "reading": "Ghost proceeds from the Son also, we may answer thus:"
+    },
+    {
+      "leaf": 145,
+      "page": null,
+      "ocr": "c. xvii. y0U to the understanding of the Invisible, through the Com-",
+      "reading": "xvii. you to the understanding of the Invisible, through the Com-"
+    },
+    {
+      "leaf": 145,
+      "page": null,
+      "ocr": "Serm. nl ^ne vv0mb of the Virgin, being removed from the fleshly",
+      "reading": "Serm. in ^ne womb of the Virgin, being removed from the fleshly"
+    },
+    {
+      "leaf": 146,
+      "page": null,
+      "ocr": "no more, He meaus that thev should see Him no more for vld^ltls",
+      "reading": "no more, He meaus that they should see Him no more for vld^ltls"
+    },
+    {
+      "leaf": 151,
+      "page": null,
+      "ocr": "lxxviii. tnen -^-e raised their spirits; for there is nothing for which",
+      "reading": "lxxviii. then -^-e raised their spirits; for there is nothing for which"
+    },
+    {
+      "leaf": 151,
+      "page": null,
+      "ocr": "Mat 23, jje does Himself. Chrys. And because He had said, Ye have",
+      "reading": "23, He does Himself. Chrys. And because He had said, Ye have"
+    },
+    {
+      "leaf": 179,
+      "page": null,
+      "ocr": "fcsxxii. tnem holy, by the gift of the Holy Spirit, and sound",
+      "reading": "lxxxii. them holy, by the gift of the Holy Spirit, and sound"
+    },
+    {
+      "leaf": 179,
+      "page": null,
+      "ocr": "ixxxi'i. offer Myself as a sacrifice to Thee ; for all sacrifices, and",
+      "reading": "lxxxii. offer Myself as a sacrifice to Thee ; for all sacrifices, and"
+    },
+    {
+      "leaf": 181,
+      "page": null,
+      "ocr": "Luke 6, jfte ye merciful, even as your Father, which is in heaven, is",
+      "reading": "6, Be ye merciful, even as your Father, which is in heaven, is"
+    },
+    {
+      "leaf": 188,
+      "page": null,
+      "ocr": ". , c . , 1 r. cxn.",
+      "reading": ". , c . ,"
+    },
+    {
+      "leaf": 194,
+      "page": null,
+      "ocr": "done, as if they were raising a trophy. Aug. Why they didi^!^",
+      "reading": "done, as if they were raising a trophy. Aug. Why they did lxxxiii."
+    },
+    {
+      "leaf": 199,
+      "page": null,
+      "ocr": "what I have said, shew it ; if thou hast not, why i agest thou ?",
+      "reading": "what I have said, shew it ; if thou hast not, why i ragest thou ?"
+    },
+    {
+      "leaf": 209,
+      "page": null,
+      "ocr": "inhacreas if it meant, in ltdc re, but shortened, as if it stood, ad hoc",
+      "reading": "in hâc re as if it meant, in hâc re, but shortened, as if it stood, ad hoc"
+    },
+    {
+      "leaf": 220,
+      "page": null,
+      "ocr": "stock, to the pious a mystery. Profaneness sees a KingTract",
+      "reading": "stock, to the pious a mystery. Profaneness sees a King Tract."
+    },
+    {
+      "leaf": 228,
+      "page": null,
+      "ocr": "He makes no mention of any of them, but only of Hisixxxv'.2.",
+      "reading": "He makes no mention of any of them, but only of His lxxxv.2."
+    },
+    {
+      "leaf": 228,
+      "page": null,
+      "ocr": "This truly is that hour of the which Jesus, when about toTr'cxix*",
+      "reading": "This truly is that hour of the which Jesus, when about to Tr.cxix."
+    },
+    {
+      "leaf": 243,
+      "page": null,
+      "ocr": "c 1, 14- -gy jjjg tw0 Angels too we may understand the two testa-",
+      "reading": "14- By the two Angels too we may understand the two testa-"
+    },
+    {
+      "leaf": 243,
+      "page": null,
+      "ocr": "Greg. Why iceepest thou? As if to say, Weep not. Greg. The",
+      "reading": "Greg. Why weepest thou? As if to say, Weep not. Greg. The"
+    },
+    {
+      "leaf": 245,
+      "page": null,
+      "ocr": "ixxTvi. midst °f tne Jews, and they did not know Him till He pleased",
+      "reading": "lxxxvi. midst °f the Jews, and they did not know Him till He pleased"
+    },
+    {
+      "leaf": 249,
+      "page": null,
+      "ocr": "ane sent Me, even so send I you. GREG. The Father sent the",
+      "reading": "he sent Me, even so send I you. GREG. The Father sent the"
+    },
+    {
+      "leaf": 254,
+      "page": null,
+      "ocr": "2 R 2 Trcxxi",
+      "reading": "2 R 2 Tr.cxxi."
+    },
+    {
+      "leaf": 265,
+      "page": null,
+      "ocr": "tellui",
+      "reading": ""
+    },
+    {
+      "leaf": 268,
+      "page": null,
+      "ocr": "Serin",
+      "reading": ""
+    },
+    {
+      "leaf": 223,
+      "page": null,
+      "ocr": "57. 68. is; f/.n ^lecpht^.g r£ Aav)? tit",
+      "reading": "57. 68. is; μὴ διαφθείρῃς τῷ Aav)? tit"
+    },
+    {
+      "leaf": 12,
+      "page": null,
+      "ocr": "BEDE. After our Lord had departed to the other side of Jordan, non occ.",
+      "reading": "BEDE. After our Lord had departed to the other side of Jordan, non"
+    },
+    {
+      "leaf": 13,
+      "page": null,
+      "ocr": "lxii. i. First we are to observe that this was not the harlot mentioned",
+      "reading": "i. First we are to observe that this was not the harlot mentioned"
+    },
+    {
+      "leaf": 13,
+      "page": null,
+      "ocr": "Ev. H.\" I^uke, where this is said to have taken place in the house",
+      "reading": "H.\" I^uke, where this is said to have taken place in the house"
+    },
+    {
+      "leaf": 13,
+      "page": null,
+      "ocr": "7, 38. fore on a former occasion. That she did it again at",
+      "reading": "38. fore on a former occasion. That she did it again at"
+    },
+    {
+      "leaf": 13,
+      "page": null,
+      "ocr": "s' \"■ wretched man day by day: his two sisters sat sorrowful at",
+      "reading": "wretched man day by day: his two sisters sat sorrowful at"
+    },
+    {
+      "leaf": 13,
+      "page": null,
+      "ocr": "6# ' 'Jesus heard that, He said, This sickness is not unto death.",
+      "reading": "'Jesus heard that, He said, This sickness is not unto death."
+    },
+    {
+      "leaf": 14,
+      "page": null,
+      "ocr": "Aug. He is sick, they sorrowful, all beloved. Wherefore they Aug.",
+      "reading": "Aug. He is sick, they sorrowful, all beloved. Wherefore they"
+    },
+    {
+      "leaf": 14,
+      "page": null,
+      "ocr": "had hope, for they were beloved by Him Who is the Com- ^ '*",
+      "reading": "had hope, for they were beloved by Him Who is the Com-"
+    },
+    {
+      "leaf": 14,
+      "page": null,
+      "ocr": "forter of the sorrowful, and the Healer of the sick. Chrys. Chrys.",
+      "reading": "forter of the sorrowful, and the Healer of the sick. Chrys."
+    },
+    {
+      "leaf": 14,
+      "page": null,
+      "ocr": "Wherein the Evangelist instructs us not to be sad, if sickness ]x?im*",
+      "reading": "Wherein the Evangelist instructs us not to be sad, if sickness"
+    },
+    {
+      "leaf": 14,
+      "page": null,
+      "ocr": "v. lxii.3.",
+      "reading": ""
+    },
+    {
+      "leaf": 15,
+      "page": null,
+      "ocr": "ixii. i. evil: the wicked only have cause to fear. We have done nothing",
+      "reading": "i. evil: the wicked only have cause to fear. We have done nothing"
+    },
+    {
+      "leaf": 16,
+      "page": null,
+      "ocr": "Chrys. After He has comforted His disciples in one way, Chrys.",
+      "reading": "Chrys. After He has comforted His disciples in one way,"
+    },
+    {
+      "leaf": 16,
+      "page": null,
+      "ocr": "that He was sleeping. To our Lord, he was sleeping; to mene. 9.",
+      "reading": "that He was sleeping. To our Lord, he was sleeping; to mene."
+    },
+    {
+      "leaf": 16,
+      "page": null,
+      "ocr": "reference to His own power, as the Apostle saith, But 1 1 Thess.",
+      "reading": "reference to His own power, as the Apostle saith, But 1 1"
+    },
+    {
+      "leaf": 16,
+      "page": null,
+      "ocr": "would not have you to he ignorant, concerning them which > 13'",
+      "reading": "would not have you to he ignorant, concerning them which >"
+    },
+    {
+      "leaf": 16,
+      "page": null,
+      "ocr": "going to Judaea: Then said His disciples, Lord, if he sleep,\\xyu {",
+      "reading": "going to Judaea: Then said His disciples, Lord, if he sleep,\\xyu"
+    },
+    {
+      "leaf": 17,
+      "page": null,
+      "ocr": "lxii. 2. all dreaded the Jews; and especially Thomas; Then said",
+      "reading": "2. all dreaded the Jews; and especially Thomas; Then said"
+    },
+    {
+      "leaf": 18,
+      "page": null,
+      "ocr": "four days already. Chrys. Our Lord had stayed two days, Chrys.",
+      "reading": "four days already. Chrys. Our Lord had stayed two days,"
+    },
+    {
+      "leaf": 18,
+      "page": null,
+      "ocr": "Aug. Of the four days many things may be said. They Aug.",
+      "reading": "Aug. Of the four days many things may be said. They"
+    },
+    {
+      "leaf": 18,
+      "page": null,
+      "ocr": "refer to one thing, but one thing viewed in different ways. Xi-Xi i2<",
+      "reading": "refer to one thing, but one thing viewed in different ways."
+    },
+    {
+      "leaf": 18,
+      "page": null,
+      "ocr": "furlongs off* Chrys. Two miles. This is mentioned to Chrys.",
+      "reading": "furlongs off* Chrys. Two miles. This is mentioned to"
+    },
+    {
+      "leaf": 18,
+      "page": null,
+      "ocr": "account for so many coming from Jerusalem: And many of^ '2",
+      "reading": "account for so many coming from Jerusalem: And many of^"
+    },
+    {
+      "leaf": 19,
+      "page": null,
+      "ocr": "xii. 2. she wants to speak with Christ alone, and tell Him what has",
+      "reading": "2. she wants to speak with Christ alone, and tell Him what has"
+    },
+    {
+      "leaf": 19,
+      "page": null,
+      "ocr": "lxii. 3. His own independent power: But I know that even now,",
+      "reading": "3. His own independent power: But I know that even now,"
+    },
+    {
+      "leaf": 19,
+      "page": null,
+      "ocr": "!3.' 'does not say to Him, Bring my brother to life again; for how",
+      "reading": "'does not say to Him, Bring my brother to life again; for how"
+    },
+    {
+      "leaf": 19,
+      "page": null,
+      "ocr": "Aug- . but something between the two, He shall rise again. Aug.",
+      "reading": "but something between the two, He shall rise again. Aug."
+    },
+    {
+      "leaf": 20,
+      "page": null,
+      "ocr": "rise now. Chrys. To Martha's, Whatsoever Thou shalt ask, Chrys.",
+      "reading": "rise now. Chrys. To Martha's, Whatsoever Thou shalt ask,"
+    },
+    {
+      "leaf": 20,
+      "page": null,
+      "ocr": "Aug. He that believeth in Me, though he were dead: i. e. Aug.",
+      "reading": "Aug. He that believeth in Me, though he were dead: i. e."
+    },
+    {
+      "leaf": 20,
+      "page": null,
+      "ocr": "the Son of God, which should come into the world. Chrys. Chrys.",
+      "reading": "the Son of God, which should come into the world. Chrys."
+    },
+    {
+      "leaf": 21,
+      "page": null,
+      "ocr": "Aug- , her way, and called Mary her sister secretly. Aug. Silently l,",
+      "reading": "her way, and called Mary her sister secretly. Aug. Silently l,"
+    },
+    {
+      "leaf": 21,
+      "page": null,
+      "ocr": "Aug- . unto Him. Aug. So we see, if she had known of His arrival",
+      "reading": "unto Him. Aug. So we see, if she had known of His arrival"
+    },
+    {
+      "leaf": 22,
+      "page": null,
+      "ocr": "her, saying, She goeth unto the grave to weep there. Aug. Aug.",
+      "reading": "her, saying, She goeth unto the grave to weep there. Aug."
+    },
+    {
+      "leaf": 22,
+      "page": null,
+      "ocr": "The Evangelist mentions this to shew how it was that so 16*",
+      "reading": "The Evangelist mentions this to shew how it was that so"
+    },
+    {
+      "leaf": 22,
+      "page": null,
+      "ocr": "Him, she fell down at His feet. Chrys. She is more fervent Chrys.",
+      "reading": "Him, she fell down at His feet. Chrys. She is more fervent"
+    },
+    {
+      "leaf": 22,
+      "page": null,
+      "ocr": "than her sister. Forgetful of the crowd around her, and of 1^1. i.",
+      "reading": "than her sister. Forgetful of the crowd around her, and of 1^1."
+    },
+    {
+      "leaf": 22,
+      "page": null,
+      "ocr": "with whom the Life deigned to take up His abode. Aug. Aug.",
+      "reading": "with whom the Life deigned to take up His abode. Aug."
+    },
+    {
+      "leaf": 22,
+      "page": null,
+      "ocr": "O faithless assembly! Whilst Thou art yet in the world, D3^rb'",
+      "reading": "O faithless assembly! Whilst Thou art yet in the world,"
+    },
+    {
+      "leaf": 22,
+      "page": null,
+      "ocr": "Lazarus Thy friend dieth! If the friend dies, what will the s- lii-",
+      "reading": "Lazarus Thy friend dieth! If the friend dies, what will the s-"
+    },
+    {
+      "leaf": 24,
+      "page": null,
+      "ocr": "knows not sinners, saying, / know you not, because in keep- Matt. 7,",
+      "reading": "knows not sinners, saying, / know you not, because in keep- Matt."
+    },
+    {
+      "leaf": 24,
+      "page": null,
+      "ocr": "forgive me all my sin. Ps. 24,",
+      "reading": "forgive me all my sin. Ps."
+    },
+    {
+      "leaf": 24,
+      "page": null,
+      "ocr": "Tr xlix",
+      "reading": "Tr"
+    },
+    {
+      "leaf": 24,
+      "page": null,
+      "ocr": "him from death. Chrys. It was His enemies who said Chrys.",
+      "reading": "him from death. Chrys. It was His enemies who said"
+    },
+    {
+      "leaf": 24,
+      "page": null,
+      "ocr": "this. The very works, which should have evidenced His ixHi. \"l .",
+      "reading": "this. The very works, which should have evidenced His"
+    },
+    {
+      "leaf": 24,
+      "page": null,
+      "ocr": "His bodily affections. Aug. And do thou too groan in thyself, Aug.",
+      "reading": "His bodily affections. Aug. And do thou too groan in thyself,"
+    },
+    {
+      "leaf": 25,
+      "page": null,
+      "ocr": "c. 22. Ve o/ucay the stone ; mystically, Take away the burden of the",
+      "reading": "22. Ve o/ucay the stone ; mystically, Take away the burden of the"
+    },
+    {
+      "leaf": 25,
+      "page": null,
+      "ocr": "qu. 61. converts; or men in the Church of corrupt life, who offend",
+      "reading": "61. converts; or men in the Church of corrupt life, who offend"
+    },
+    {
+      "leaf": 25,
+      "page": null,
+      "ocr": "lxiii. 2. stone, their ears hear Christ's voice, their eyes see Lazarus",
+      "reading": "2. stone, their ears hear Christ's voice, their eyes see Lazarus"
+    },
+    {
+      "leaf": 26,
+      "page": null,
+      "ocr": "Then they took away the stone. ORIGEN. The delay in Orig.",
+      "reading": "Then they took away the stone. ORIGEN. The delay in"
+    },
+    {
+      "leaf": 26,
+      "page": null,
+      "ocr": "taking away the stone was caused by the sister of the dead, who j™- in",
+      "reading": "taking away the stone was caused by the sister of the dead, who j™-"
+    },
+    {
+      "leaf": 26,
+      "page": null,
+      "ocr": "promise in Isaiah, Thou shalt cry, and He shall say, Here isa< 58",
+      "reading": "promise in Isaiah, Thou shalt cry, and He shall say, Here isa<"
+    },
+    {
+      "leaf": 27,
+      "page": null,
+      "ocr": "lxiv. 2. between Me and Thee. Thou hast heard Me, does not shew",
+      "reading": "2. between Me and Thee. Thou hast heard Me, does not shew"
+    },
+    {
+      "leaf": 28,
+      "page": null,
+      "ocr": "what was said above, The hour is coming, when the dead v. 25.",
+      "reading": "what was said above, The hour is coming, when the dead"
+    },
+    {
+      "leaf": 28,
+      "page": null,
+      "ocr": "shall live. Origen. His cry and loud voice it was which Orig.",
+      "reading": "shall live. Origen. His cry and loud voice it was which"
+    },
+    {
+      "leaf": 28,
+      "page": null,
+      "ocr": "and Son, one praying, the other hearing; for as the Father v. 21.",
+      "reading": "and Son, one praying, the other hearing; for as the Father"
+    },
+    {
+      "leaf": 28,
+      "page": null,
+      "ocr": "quickeneth whom He will. Curys. He came forth bound, Chrys.",
+      "reading": "quickeneth whom He will. Curys. He came forth bound,"
+    },
+    {
+      "leaf": 28,
+      "page": null,
+      "ocr": "2 C q. 65.",
+      "reading": "2 C q."
+    },
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "Aug. That Lazarus came forth from the grave, signifies the Aug.lib.",
+      "reading": "Aug. That Lazarus came forth from the grave, signifies the"
+    },
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "soul's deliverance from carnal sins. That he came bound q **g\"'",
+      "reading": "soul's deliverance from carnal sins. That he came bound"
+    },
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "up in grave clothes means, that even we who are delivered q. 65.",
+      "reading": "up in grave clothes means, that even we who are delivered"
+    },
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "When thou despisest, thou liest dead; when thou confessest, r,x lx*",
+      "reading": "When thou despisest, thou liest dead; when thou confessest,"
+    },
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "go, i. e. remit his sins: Whatsoever ye shall hind on earth Matt.",
+      "reading": "go, i. e. remit his sins: Whatsoever ye shall hind on earth"
+    },
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "shall he hound in heaven, and whatsoever ye shall loose on ' l '",
+      "reading": "shall he hound in heaven, and whatsoever ye shall loose on '"
+    },
+    {
+      "leaf": 31,
+      "page": null,
+      "ocr": "c 3. a man. Origen. This speech is an evidence of their auda-",
+      "reading": "3. a man. Origen. This speech is an evidence of their auda-"
+    },
+    {
+      "leaf": 31,
+      "page": null,
+      "ocr": "c- u- that He had done many miracles, and yet thought that they",
+      "reading": "u- that He had done many miracles, and yet thought that they"
+    },
+    {
+      "leaf": 32,
+      "page": null,
+      "ocr": "afraid that, if all believed in Christ, none would remain to 26.",
+      "reading": "afraid that, if all believed in Christ, none would remain to"
+    },
+    {
+      "leaf": 32,
+      "page": null,
+      "ocr": "the other. Origen. Mystically: It was fit that the Gentiles Orig.",
+      "reading": "the other. Origen. Mystically: It was fit that the Gentiles"
+    },
+    {
+      "leaf": 32,
+      "page": null,
+      "ocr": "t X\"X VI 11",
+      "reading": ""
+    },
+    {
+      "leaf": 32,
+      "page": null,
+      "ocr": "Chrys. When they hesitated, and asked, What do we? one Chrys.",
+      "reading": "Chrys. When they hesitated, and asked, What do we? one"
+    },
+    {
+      "leaf": 32,
+      "page": null,
+      "ocr": "phas, who was1 High Priest that same year. Aug. How is1 bei\"g",
+      "reading": "phas, who was1 High Priest that same year. Aug. How is1"
+    },
+    {
+      "leaf": 32,
+      "page": null,
+      "ocr": "a The character of Caiaphas is shewn by his being called the ** ***•",
+      "reading": "a The character of Caiaphas is shewn by his being called the **"
+    },
+    {
+      "leaf": 33,
+      "page": null,
+      "ocr": "c* 12- action is just, he, for example, that does one for vainglory.",
+      "reading": "12- action is just, he, for example, that does one for vainglory."
+    },
+    {
+      "leaf": 33,
+      "page": null,
+      "ocr": "c 14. to excite them to kill Him. It is expedient for us. Is",
+      "reading": "14. to excite them to kill Him. It is expedient for us. Is"
+    },
+    {
+      "leaf": 33,
+      "page": null,
+      "ocr": "Heb. 2, that these words only meant that He by the grace of God",
+      "reading": "2, that these words only meant that He by the grace of God"
+    },
+    {
+      "leaf": 33,
+      "page": null,
+      "ocr": "I Tim should taste death for all men; that He is the Saviour of",
+      "reading": "Tim should taste death for all men; that He is the Saviour of"
+    },
+    {
+      "leaf": 33,
+      "page": null,
+      "ocr": "4> 10- all men, specially of them that believe. And in the same",
+      "reading": "10- all men, specially of them that believe. And in the same"
+    },
+    {
+      "leaf": 33,
+      "page": null,
+      "ocr": "c. 15. sins of the whole world. And this spake he not of himself.",
+      "reading": "15. sins of the whole world. And this spake he not of himself."
+    },
+    {
+      "leaf": 34,
+      "page": null,
+      "ocr": "of the law, who understand neither what they say, nor *- '",
+      "reading": "of the law, who understand neither what they say, nor"
+    },
+    {
+      "leaf": 34,
+      "page": null,
+      "ocr": "he being Pontifex, i.e. High Priest. Chrys. See the great Chrys.",
+      "reading": "he being Pontifex, i.e. High Priest. Chrys. See the great"
+    },
+    {
+      "leaf": 34,
+      "page": null,
+      "ocr": "touched not his corrupt heart. Aug. Caiaphas prophesied of £u&*",
+      "reading": "touched not his corrupt heart. Aug. Caiaphas prophesied of"
+    },
+    {
+      "leaf": 34,
+      "page": null,
+      "ocr": "the Jewish nation alone ; in which nation were the sheep, of 27.",
+      "reading": "the Jewish nation alone ; in which nation were the sheep, of"
+    },
+    {
+      "leaf": 34,
+      "page": null,
+      "ocr": "of the house of Israel. But the Evangelist knew that there '",
+      "reading": "of the house of Israel. But the Evangelist knew that there"
+    },
+    {
+      "leaf": 34,
+      "page": null,
+      "ocr": "children of God. Greg. His persecutors accomplished this Ch-eg.vi.",
+      "reading": "children of God. Greg. His persecutors accomplished this"
+    },
+    {
+      "leaf": 35,
+      "page": null,
+      "ocr": "1\"8MV '\"' Pharisees, Jesus was more cautious in shewing Himself",
+      "reading": "Pharisees, Jesus was more cautious in shewing Himself"
+    },
+    {
+      "leaf": 35,
+      "page": null,
+      "ocr": "28.'X x' Not that His power had failed Him; for, had He pleased,",
+      "reading": "x' Not that His power had failed Him; for, had He pleased,"
+    },
+    {
+      "leaf": 35,
+      "page": null,
+      "ocr": "lxv. 2.",
+      "reading": ""
+    },
+    {
+      "leaf": 36,
+      "page": null,
+      "ocr": "tinued with Him; as we read in Luke, Ye are they which have Luke22,",
+      "reading": "tinued with Him; as we read in Luke, Ye are they which have"
+    },
+    {
+      "leaf": 36,
+      "page": null,
+      "ocr": "continued with Me in My temptations. Origen. Mystically, Orig.",
+      "reading": "continued with Me in My temptations. Origen. Mystically,"
+    },
+    {
+      "leaf": 36,
+      "page": null,
+      "ocr": "near the wilderness, whereof Isaiah says, More are the is.54,i.",
+      "reading": "near the wilderness, whereof Isaiah says, More are the"
+    },
+    {
+      "leaf": 36,
+      "page": null,
+      "ocr": "near the wilderness, the deserted Church1, to Ephraim, the 1 iyyuS",
+      "reading": "near the wilderness, the deserted Church1, to Ephraim, the 1"
+    },
+    {
+      "leaf": 37,
+      "page": null,
+      "ocr": "torn,",
+      "reading": ""
+    },
+    {
+      "leaf": 37,
+      "page": null,
+      "ocr": "xxviii",
+      "reading": ""
+    },
+    {
+      "leaf": 37,
+      "page": null,
+      "ocr": "Tr. 1. 4.",
+      "reading": "4."
+    },
+    {
+      "leaf": 39,
+      "page": null,
+      "ocr": "Tr. 1. 5. .",
+      "reading": "5. ."
+    },
+    {
+      "leaf": 39,
+      "page": null,
+      "ocr": "c.lxxviii. poured both on the head, and on the feet? Matthew and",
+      "reading": "poured both on the head, and on the feet? Matthew and"
+    },
+    {
+      "leaf": 39,
+      "page": null,
+      "ocr": "Mat 26, Mark introduce the supper and the ointment out of place in",
+      "reading": "26, Mark introduce the supper and the ointment out of place in"
+    },
+    {
+      "leaf": 39,
+      "page": null,
+      "ocr": "Mart 14 the order of time. When they are some way farther on in their",
+      "reading": "14 the order of time. When they are some way farther on in their"
+    },
+    {
+      "leaf": 40,
+      "page": null,
+      "ocr": "Aug. Remember the Apostle's words: To the one we are Amy.",
+      "reading": "Aug. Remember the Apostle's words: To the one we are"
+    },
+    {
+      "leaf": 40,
+      "page": null,
+      "ocr": "Tr 1",
+      "reading": ""
+    },
+    {
+      "leaf": 40,
+      "page": null,
+      "ocr": "life unto life. Aug. Then saith one of His disciples, Judas u, 16«",
+      "reading": "life unto life. Aug. Then saith one of His disciples, Judas"
+    },
+    {
+      "leaf": 40,
+      "page": null,
+      "ocr": "Iscariot, Simon's son, which should betray Him, Why was d^Con.",
+      "reading": "Iscariot, Simon's son, which should betray Him, Why was"
+    },
+    {
+      "leaf": 40,
+      "page": null,
+      "ocr": "not this ointment sold for three hundred pence, and given to ?™n?*",
+      "reading": "not this ointment sold for three hundred pence, and given to"
+    },
+    {
+      "leaf": 40,
+      "page": null,
+      "ocr": "the poor? In the other Gospels it is the disciples who (156.)",
+      "reading": "the poor? In the other Gospels it is the disciples who"
+    },
+    {
+      "leaf": 40,
+      "page": null,
+      "ocr": "Aug. Judas did not perish at the time when he received Aug.",
+      "reading": "Aug. Judas did not perish at the time when he received"
+    },
+    {
+      "leaf": 40,
+      "page": null,
+      "ocr": "we know from what the Apostle says in the Acts, It is not Acts 6,",
+      "reading": "we know from what the Apostle says in the Acts, It is not Acts"
+    },
+    {
+      "leaf": 41,
+      "page": null,
+      "ocr": "lxv. 2. rebuke Judas for his thieving, in order to deprive him of all",
+      "reading": "2. rebuke Judas for his thieving, in order to deprive him of all"
+    },
+    {
+      "leaf": 41,
+      "page": null,
+      "ocr": "lxv. 2. His burial; For the poor ye have always with you, but Me ye",
+      "reading": "2. His burial; For the poor ye have always with you, but Me ye"
+    },
+    {
+      "leaf": 41,
+      "page": null,
+      "ocr": "TV 1 l? .",
+      "reading": "l? ."
+    },
+    {
+      "leaf": 41,
+      "page": null,
+      "ocr": "Mat. 28, words are fulfilled, Lo, I am with you alway, even unto the",
+      "reading": "28, words are fulfilled, Lo, I am with you alway, even unto the"
+    },
+    {
+      "leaf": 41,
+      "page": null,
+      "ocr": "c. 14. Much people of the Jews therefore knew that He was there,",
+      "reading": "14. Much people of the Jews therefore knew that He was there,"
+    },
+    {
+      "leaf": 41,
+      "page": null,
+      "ocr": "lxvi. l.",
+      "reading": ""
+    },
+    {
+      "leaf": 42,
+      "page": null,
+      "ocr": "obedience. Aug. The ointment with which Mary anointed the Aug.",
+      "reading": "obedience. Aug. The ointment with which Mary anointed the"
+    },
+    {
+      "leaf": 42,
+      "page": null,
+      "ocr": "for faith. Dost thou seek to do justice? The just liveth by Heb.io,",
+      "reading": "for faith. Dost thou seek to do justice? The just liveth by"
+    },
+    {
+      "leaf": 43,
+      "page": null,
+      "ocr": "It. h. l. an(j how large a flock of the lost sheep of the house of Israel",
+      "reading": "l. an(j how large a flock of the lost sheep of the house of Israel"
+    },
+    {
+      "leaf": 43,
+      "page": null,
+      "ocr": "V\"",
+      "reading": ""
+    },
+    {
+      "leaf": 43,
+      "page": null,
+      "ocr": "8T- MICHAEL'S",
+      "reading": ""
+    },
+    {
+      "leaf": 44,
+      "page": null,
+      "ocr": "they thought Him greater than a prophet: And went forth ^lxvi j",
+      "reading": "they thought Him greater than a prophet: And went forth ^lxvi"
+    },
+    {
+      "leaf": 44,
+      "page": null,
+      "ocr": "former sense agrees better with the text above, I am come in ?• 43«",
+      "reading": "former sense agrees better with the text above, I am come in ?•"
+    },
+    {
+      "leaf": 44,
+      "page": null,
+      "ocr": "name of a servant, but in the name of the Lord. Aug. It A,1&:",
+      "reading": "name of a servant, but in the name of the Lord. Aug. It"
+    },
+    {
+      "leaf": 44,
+      "page": null,
+      "ocr": "ass, sat thereon. A ug. John relates the matter briefly, the other Aus-",
+      "reading": "ass, sat thereon. A ug. John relates the matter briefly, the other"
+    },
+    {
+      "leaf": 44,
+      "page": null,
+      "ocr": "J) Tr.li.5.",
+      "reading": "J)"
+    },
+    {
+      "leaf": 45,
+      "page": null,
+      "ocr": "r* l\" act of our Lord's is pointed to in the Prophets, though the",
+      "reading": "l\" act of our Lord's is pointed to in the Prophets, though the"
+    },
+    {
+      "leaf": 45,
+      "page": null,
+      "ocr": "lxvi J. tne)T na<^ na<l wicked kings, who had subjected them to wars,",
+      "reading": "J. tne)T na<^ na<l wicked kings, who had subjected them to wars,"
+    },
+    {
+      "leaf": 46,
+      "page": null,
+      "ocr": "nothing? behold the world is gone after Him. Aug. The Aug.",
+      "reading": "nothing? behold the world is gone after Him. Aug. The"
+    },
+    {
+      "leaf": 46,
+      "page": null,
+      "ocr": "Horn,",
+      "reading": ""
+    },
+    {
+      "leaf": 46,
+      "page": null,
+      "ocr": "lxvi. 2.",
+      "reading": "lxvi."
+    },
+    {
+      "leaf": 46,
+      "page": null,
+      "ocr": "crowd. This seems to be the speech of that part who were H",
+      "reading": "crowd. This seems to be the speech of that part who were"
+    },
+    {
+      "leaf": 47,
+      "page": null,
+      "ocr": "lxvi. 2. now near, when they would be made proselytes. They hear",
+      "reading": "now near, when they would be made proselytes. They hear"
+    },
+    {
+      "leaf": 47,
+      "page": null,
+      "ocr": "r* u \"to the voice of the corner stone: And Jesus answered them,",
+      "reading": "\"to the voice of the corner stone: And Jesus answered them,"
+    },
+    {
+      "leaf": 47,
+      "page": null,
+      "ocr": "Ps. 56,^ in the Psalm, Set up Thyself, O God, above the heavens, and",
+      "reading": "56,^ in the Psalm, Set up Thyself, O God, above the heavens, and"
+    },
+    {
+      "leaf": 47,
+      "page": null,
+      "ocr": "an ' ' Thy glory above all the earth. But it was necessary that His",
+      "reading": "Thy glory above all the earth. But it was necessary that His"
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "eternal. Aug. But think not for an instant, that by hating Aug.",
+      "reading": "eternal. Aug. But think not for an instant, that by hating"
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "thy soul, is meant that thou mayest kill thyself. For wicked Tr-h'10,",
+      "reading": "thy soul, is meant that thou mayest kill thyself. For wicked"
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "thou mayest keep it unto life eternal. Chrys. This present Chrys.",
+      "reading": "thou mayest keep it unto life eternal. Chrys. This present"
+    },
+    {
+      "leaf": 49,
+      "page": null,
+      "ocr": "Chrys",
+      "reading": ""
+    },
+    {
+      "leaf": 49,
+      "page": null,
+      "ocr": "Horn.",
+      "reading": ""
+    },
+    {
+      "leaf": 50,
+      "page": null,
+      "ocr": "Tr.lii. 2.",
+      "reading": "Tr.lii."
+    },
+    {
+      "leaf": 50,
+      "page": null,
+      "ocr": "thing, but, as was said above, He troubled Himself. Chrys. c.11,33.",
+      "reading": "thing, but, as was said above, He troubled Himself. Chrys."
+    },
+    {
+      "leaf": 50,
+      "page": null,
+      "ocr": "As He draws near to the Cross, His human nature appears, Horn.",
+      "reading": "As He draws near to the Cross, His human nature appears,"
+    },
+    {
+      "leaf": 50,
+      "page": null,
+      "ocr": "dispensation of His humanity, not to His divinity. Aug. Aug.",
+      "reading": "dispensation of His humanity, not to His divinity. Aug."
+    },
+    {
+      "leaf": 50,
+      "page": null,
+      "ocr": "Me from this hour. Aug. He teaches thee Whom thou Aug.",
+      "reading": "Me from this hour. Aug. He teaches thee Whom thou"
+    },
+    {
+      "leaf": 51,
+      "page": null,
+      "ocr": "lxvii.2.",
+      "reading": ""
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "Aug. The judgment at the end of the world will be of Aug.",
+      "reading": "Aug. The judgment at the end of the world will be of"
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "eternal rewards and punishments. But there is another Tr,ln*6,",
+      "reading": "eternal rewards and punishments. But there is another"
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "dispersed throughout the world : God was in Christ recon- 2 Cor",
+      "reading": "dispersed throughout the world : God was in Christ recon- 2"
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "citing the world unto Himself. These are they from whose5, 19-",
+      "reading": "citing the world unto Himself. These are they from whose5,"
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "then, but from whose hearts, on their truly renouncing him \\ he i ex fide",
+      "reading": "then, but from whose hearts, on their truly renouncing him \\ he"
+    },
+    {
+      "leaf": 53,
+      "page": null,
+      "ocr": "11.' '\" this all that He draweth, but that from which the devil is",
+      "reading": "this all that He draweth, but that from which the devil is"
+    },
+    {
+      "leaf": 53,
+      "page": null,
+      "ocr": "c. 6, 46. draws, by the Son who draws. / shall draw, He says, as if",
+      "reading": "46. draws, by the Son who draws. / shall draw, He says, as if"
+    },
+    {
+      "leaf": 53,
+      "page": null,
+      "ocr": "11.\" ' earth, He says, i. e. when I shall be lifted up. He does not",
+      "reading": "earth, He says, i. e. when I shall be lifted up. He does not"
+    },
+    {
+      "leaf": 53,
+      "page": null,
+      "ocr": "Tr. lii",
+      "reading": ""
+    },
+    {
+      "leaf": 53,
+      "page": null,
+      "ocr": "12.",
+      "reading": ""
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "understood many of the things that He spake in parables. lx°™j\" A",
+      "reading": "understood many of the things that He spake in parables. lx°™j\""
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "they put the question. They do not say, We have heard ixviii'. l.",
+      "reading": "they put the question. They do not say, We have heard ixviii'."
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "fore walk while ye have the light, approach, understand the1 hinc",
+      "reading": "fore walk while ye have the light, approach, understand the1"
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "darkness come upon you. Aug. i. e. if ye so believe in the Aug.",
+      "reading": "darkness come upon you. Aug. i. e. if ye so believe in the"
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "eternity of Christ, as to deny His humiliation and death. 13>*",
+      "reading": "eternity of Christ, as to deny His humiliation and death."
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "goeth. Chrys. What things do the Jews now, and know Chrys.",
+      "reading": "goeth. Chrys. What things do the Jews now, and know"
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "believe in the light. Aug. i. e. While ye have any truth, ^n8\\.",
+      "reading": "believe in the light. Aug. i. e. While ye have any truth,"
+    },
+    {
+      "leaf": 55,
+      "page": null,
+      "ocr": "c l, 13. Born of God, i. e. of the Father. But here He Himself is",
+      "reading": "13. Born of God, i. e. of the Father. But here He Himself is"
+    },
+    {
+      "leaf": 56,
+      "page": null,
+      "ocr": "he adds, But though He had done so many miracles before LE \"",
+      "reading": "he adds, But though He had done so many miracles before"
+    },
+    {
+      "leaf": 56,
+      "page": null,
+      "ocr": "then did Christ come? Did He not know that they would iXviii*. 2.",
+      "reading": "then did Christ come? Did He not know that they would iXviii*."
+    },
+    {
+      "leaf": 56,
+      "page": null,
+      "ocr": "commit. Chrys. That the saying of Esaias might be ful- chrys.",
+      "reading": "commit. Chrys. That the saying of Esaias might be ful-"
+    },
+    {
+      "leaf": 57,
+      "page": null,
+      "ocr": "H°s- 4> law of thy God, I will also forget thy children. Whereby",
+      "reading": "4> law of thy God, I will also forget thy children. Whereby"
+    },
+    {
+      "leaf": 57,
+      "page": null,
+      "ocr": "n] \" And be converted, and I should heal them. Is not to be",
+      "reading": "And be converted, and I should heal them. Is not to be"
+    },
+    {
+      "leaf": 58,
+      "page": null,
+      "ocr": "which led to their believing in Him. These things said c. 12.",
+      "reading": "which led to their believing in Him. These things said c."
+    },
+    {
+      "leaf": 58,
+      "page": null,
+      "ocr": "He is. Chrys. His glory means the vision of Him sitting Chrys.",
+      "reading": "He is. Chrys. His glory means the vision of Him sitting"
+    },
+    {
+      "leaf": 58,
+      "page": null,
+      "ocr": "Also I heard the voice of the Lord, saying, Whom shall /is. 6, 1.",
+      "reading": "Also I heard the voice of the Lord, saying, Whom shall /is."
+    },
+    {
+      "leaf": 59,
+      "page": null,
+      "ocr": "lxv^i! l .chief rulers from believing, Jesus cried and said, He that",
+      "reading": ".chief rulers from believing, Jesus cried and said, He that"
+    },
+    {
+      "leaf": 59,
+      "page": null,
+      "ocr": "2r* IT\" to them that He is more than He appears to be, (for to men",
+      "reading": "IT\" to them that He is more than He appears to be, (for to men"
+    },
+    {
+      "leaf": 59,
+      "page": null,
+      "ocr": "1 not in sees, but on Him that sent Me, i. e. on the Father. [* He that",
+      "reading": "in sees, but on Him that sent Me, i. e. on the Father. [* He that"
+    },
+    {
+      "leaf": 59,
+      "page": null,
+      "ocr": "a on not believe 2on the Father, who sent the Son; because what he",
+      "reading": "not believe 2on the Father, who sent the Son; because what he"
+    },
+    {
+      "leaf": 59,
+      "page": null,
+      "ocr": "c 3. that He is not the Son, in the sense of one out of many, a",
+      "reading": "3. that He is not the Son, in the sense of one out of many, a"
+    },
+    {
+      "leaf": 60,
+      "page": null,
+      "ocr": "evident, that He found all in darkness. In which darkness 4 '",
+      "reading": "evident, that He found all in darkness. In which darkness 4"
+    },
+    {
+      "leaf": 60,
+      "page": null,
+      "ocr": "hear My words and believe not, I judge him not. Aug i. e. Aug.",
+      "reading": "hear My words and believe not, I judge him not. Aug i. e."
+    },
+    {
+      "leaf": 60,
+      "page": null,
+      "ocr": "I judge him not now. He does not say, I judge him not at5 '6m",
+      "reading": "I judge him not now. He does not say, I judge him not at5"
+    },
+    {
+      "leaf": 60,
+      "page": null,
+      "ocr": "above, The Father hath committed all judgment unto the v. 22.",
+      "reading": "above, The Father hath committed all judgment unto the"
+    },
+    {
+      "leaf": 60,
+      "page": null,
+      "ocr": "ment. Chrys. But that this might not serve to encourage chrys.",
+      "reading": "ment. Chrys. But that this might not serve to encourage"
+    },
+    {
+      "leaf": 60,
+      "page": null,
+      "ocr": "judgeth him. Aug. Mean time they waited to know who Aug.",
+      "reading": "judgeth him. Aug. Mean time they waited to know who"
+    },
+    {
+      "leaf": 60,
+      "page": null,
+      "ocr": "from those who have heard and despised. Aug. / judge Aug.",
+      "reading": "from those who have heard and despised. Aug. / judge"
+    },
+    {
+      "leaf": 60,
+      "page": null,
+      "ocr": "have not spoken of Myself. The word which the Son speaks (26.)",
+      "reading": "have not spoken of Myself. The word which the Son speaks"
+    },
+    {
+      "leaf": 61,
+      "page": null,
+      "ocr": "Tr' hy' Son a commandment, He did not give Him what He had",
+      "reading": "hy' Son a commandment, He did not give Him what He had"
+    },
+    {
+      "leaf": 64,
+      "page": null,
+      "ocr": "departure He means His death. Being so near leaving His xx. 1.",
+      "reading": "departure He means His death. Being so near leaving His xx."
+    },
+    {
+      "leaf": 64,
+      "page": null,
+      "ocr": "another sense in the beginning of the Gospel: His own c. 1, 11.",
+      "reading": "another sense in the beginning of the Gospel: His own c."
+    },
+    {
+      "leaf": 64,
+      "page": null,
+      "ocr": "them unto the end. Aug. He loved them unto the end, i. e. Aug.",
+      "reading": "them unto the end. Aug. He loved them unto the end, i. e."
+    },
+    {
+      "leaf": 64,
+      "page": null,
+      "ocr": "unto Christ? For Christ is the end of the law for righteous- Rom.",
+      "reading": "unto Christ? For Christ is the end of the law for righteous-"
+    },
+    {
+      "leaf": 65,
+      "page": null,
+      "ocr": "lxx. i. our Lord being about to wash the feet of the very person",
+      "reading": "i. our Lord being about to wash the feet of the very person"
+    },
+    {
+      "leaf": 65,
+      "page": null,
+      "ocr": "r* v' 'an instance of our Lord's humility, reminds us first of His",
+      "reading": "'an instance of our Lord's humility, reminds us first of His"
+    },
+    {
+      "leaf": 65,
+      "page": null,
+      "ocr": "John 5, His work; My Father worketh hitherto, and I work.",
+      "reading": "5, His work; My Father worketh hitherto, and I work."
+    },
+    {
+      "leaf": 65,
+      "page": null,
+      "ocr": "lxx. 1 .",
+      "reading": ""
+    },
+    {
+      "leaf": 65,
+      "page": null,
+      "ocr": "l Cor. Father. When He shall have delivered up the kingdom, to",
+      "reading": "Cor. Father. When He shall have delivered up the kingdom, to"
+    },
+    {
+      "leaf": 65,
+      "page": null,
+      "ocr": "A' m ' God, even the Father. Aug. Knowing too, that He teas",
+      "reading": "God, even the Father. Aug. Knowing too, that He teas"
+    },
+    {
+      "leaf": 66,
+      "page": null,
+      "ocr": "He washed not His disciples' hands indeed, but their feet ; v' *",
+      "reading": "He washed not His disciples' hands indeed, but their feet ;"
+    },
+    {
+      "leaf": 66,
+      "page": null,
+      "ocr": "girded. See what humility He shews, not only in washing c. 2.",
+      "reading": "girded. See what humility He shews, not only in washing c."
+    },
+    {
+      "leaf": 66,
+      "page": null,
+      "ocr": "• . t. xxxii.",
+      "reading": "• . t."
+    },
+    {
+      "leaf": 66,
+      "page": null,
+      "ocr": "which cleave necessarily to earth. It is, And began to wash; c. 4",
+      "reading": "which cleave necessarily to earth. It is, And began to wash;"
+    },
+    {
+      "leaf": 66,
+      "page": null,
+      "ocr": "of the Apostles were defiled now: All of ye shall be offended Matt,",
+      "reading": "of the Apostles were defiled now: All of ye shall be offended"
+    },
+    {
+      "leaf": 66,
+      "page": null,
+      "ocr": "so that they needed no more cleansing. Aug. He laid Aug.",
+      "reading": "so that they needed no more cleansing. Aug. He laid"
+    },
+    {
+      "leaf": 67,
+      "page": null,
+      "ocr": "t# XXX1]- care, begins with those who want his attention most; so",
+      "reading": "XXX1]- care, begins with those who want his attention most; so"
+    },
+    {
+      "leaf": 67,
+      "page": null,
+      "ocr": "lxx! 2. the Apostles, yet it is possible that the traitor petulantly",
+      "reading": "2. the Apostles, yet it is possible that the traitor petulantly"
+    },
+    {
+      "leaf": 68,
+      "page": null,
+      "ocr": "be washed before him. Chrys. Some one will ask why Chrys.",
+      "reading": "be washed before him. Chrys. Some one will ask why"
+    },
+    {
+      "leaf": 68,
+      "page": null,
+      "ocr": "his turn come first. Origen. Or thus: All the rest put Orig.",
+      "reading": "his turn come first. Origen. Or thus: All the rest put"
+    },
+    {
+      "leaf": 68,
+      "page": null,
+      "ocr": "insinuates that this is a mystery. By washing and wiping, ,XXX11,",
+      "reading": "insinuates that this is a mystery. By washing and wiping,"
+    },
+    {
+      "leaf": 68,
+      "page": null,
+      "ocr": "I am the way. Jesus laid aside His garments that He might infr. 14,",
+      "reading": "I am the way. Jesus laid aside His garments that He might infr."
+    },
+    {
+      "leaf": 69,
+      "page": null,
+      "ocr": "c. 6. feet to be washed. As Peter then did not see his own good,",
+      "reading": "6. feet to be washed. As Peter then did not see his own good,"
+    },
+    {
+      "leaf": 69,
+      "page": null,
+      "ocr": "' 'though it was only his feet that He was going to wash, just",
+      "reading": "'though it was only his feet that He was going to wash, just"
+    },
+    {
+      "leaf": 69,
+      "page": null,
+      "ocr": "lxx. 2. act of washing, but only threatens him. For Peter was not",
+      "reading": "2. act of washing, but only threatens him. For Peter was not"
+    },
+    {
+      "leaf": 69,
+      "page": null,
+      "ocr": "g. ' make hasty and indiscreet resolutions. By shewing them, that",
+      "reading": "make hasty and indiscreet resolutions. By shewing them, that"
+    },
+    {
+      "leaf": 70,
+      "page": null,
+      "ocr": "not their hands when they eat bread. And He did not wish 15' 2*",
+      "reading": "not their hands when they eat bread. And He did not wish"
+    },
+    {
+      "leaf": 70,
+      "page": null,
+      "ocr": "Tr Ivi 4«",
+      "reading": "Tr"
+    },
+    {
+      "leaf": 70,
+      "page": null,
+      "ocr": "our feet, which connect us with human things, so that if we\\ John",
+      "reading": "our feet, which connect us with human things, so that if we\\"
+    },
+    {
+      "leaf": 70,
+      "page": null,
+      "ocr": "say we have no sin, we deceive ourselves. But if we confess ' '",
+      "reading": "say we have no sin, we deceive ourselves. But if we confess"
+    },
+    {
+      "leaf": 70,
+      "page": null,
+      "ocr": "with earth. Origen. It was impossible that the lowest 0ri&- ..",
+      "reading": "with earth. Origen. It was impossible that the lowest 0ri&-"
+    },
+    {
+      "leaf": 70,
+      "page": null,
+      "ocr": "baptized by His disciples, shews that His disciples must c« viii-",
+      "reading": "baptized by His disciples, shews that His disciples must c«"
+    },
+    {
+      "leaf": 70,
+      "page": null,
+      "ocr": "Who had the humility to wash feet. Aug. And ye are clean. AxiS-",
+      "reading": "Who had the humility to wash feet. Aug. And ye are clean."
+    },
+    {
+      "leaf": 70,
+      "page": null,
+      "ocr": ". . . Tr. lviii.",
+      "reading": ". . ."
+    },
+    {
+      "leaf": 70,
+      "page": null,
+      "ocr": "but not all: what this means the Evangelist immediately i.",
+      "reading": "but not all: what this means the Evangelist immediately"
+    },
+    {
+      "leaf": 70,
+      "page": null,
+      "ocr": "to the eleven; but not all, to Judas. He was unclean, first, 6.",
+      "reading": "to the eleven; but not all, to Judas. He was unclean, first,"
+    },
+    {
+      "leaf": 72,
+      "page": null,
+      "ocr": "Origen. Know ye, is either interrogative, to shew the great- Orig.",
+      "reading": "Origen. Know ye, is either interrogative, to shew the great-"
+    },
+    {
+      "leaf": 72,
+      "page": null,
+      "ocr": "ness of the act, or imperative, to rouse their minds. Alcuin. *j XXX1U",
+      "reading": "ness of the act, or imperative, to rouse their minds. Alcuin."
+    },
+    {
+      "leaf": 72,
+      "page": null,
+      "ocr": "above all things, howsoever He praise Himself, extolleth not '",
+      "reading": "above all things, howsoever He praise Himself, extolleth not"
+    },
+    {
+      "leaf": 72,
+      "page": null,
+      "ocr": "the Apostles say well, Master and Lord, for wickedness had Matt. 7,",
+      "reading": "the Apostles say well, Master and Lord, for wickedness had Matt."
+    },
+    {
+      "leaf": 73,
+      "page": null,
+      "ocr": "Acts I, it: as it is said, Jesus began both to do and to teach. Aug.",
+      "reading": "I, it: as it is said, Jesus began both to do and to teach. Aug."
+    },
+    {
+      "leaf": 73,
+      "page": null,
+      "ocr": "t. xxxii. commandments of Jesus, literally to perform the act of",
+      "reading": "xxxii. commandments of Jesus, literally to perform the act of"
+    },
+    {
+      "leaf": 73,
+      "page": null,
+      "ocr": "4 ' 'literally by many1, when they receive one another in hospi-",
+      "reading": "'literally by many1, when they receive one another in hospi-"
+    },
+    {
+      "leaf": 73,
+      "page": null,
+      "ocr": "1 pleros- tality. For it is unquestionably better that it should be",
+      "reading": "pleros- tality. For it is unquestionably better that it should be"
+    },
+    {
+      "leaf": 73,
+      "page": null,
+      "ocr": "7. ' the feet is done primarily by Jesus Himself, secondarily by",
+      "reading": "the feet is done primarily by Jesus Himself, secondarily by"
+    },
+    {
+      "leaf": 73,
+      "page": null,
+      "ocr": "Rom. 8, cry, Abba, Father. So then before they become masters and",
+      "reading": "8, cry, Abba, Father. So then before they become masters and"
+    },
+    {
+      "leaf": 73,
+      "page": null,
+      "ocr": "lxxi. 2. *° wasn one another's feet; Verily, verily, I say unto you,",
+      "reading": "2. *° wasn one another's feet; Verily, verily, I say unto you,"
+    },
+    {
+      "leaf": 74,
+      "page": null,
+      "ocr": "to happiness, but to condemnation ; as James saith, To him James",
+      "reading": "to happiness, but to condemnation ; as James saith, To him"
+    },
+    {
+      "leaf": 74,
+      "page": null,
+      "ocr": "that knoweth to do good, and doeth it not, to him it is sin. '",
+      "reading": "that knoweth to do good, and doeth it not, to him it is sin."
+    },
+    {
+      "leaf": 74,
+      "page": null,
+      "ocr": "of which He says, Happy are ye, if ye do them* Origen. Orig.",
+      "reading": "of which He says, Happy are ye, if ye do them* Origen."
+    },
+    {
+      "leaf": 74,
+      "page": null,
+      "ocr": "alluding to his deceit and secret plotting. Aug. Shall lift Aug.",
+      "reading": "alluding to his deceit and secret plotting. Aug. Shall lift"
+    },
+    {
+      "leaf": 74,
+      "page": null,
+      "ocr": "traitor Judas is meant. Chrys. He that eateth bread with Chrys.",
+      "reading": "traitor Judas is meant. Chrys. He that eateth bread with"
+    },
+    {
+      "leaf": 74,
+      "page": null,
+      "ocr": "yet thus requited his Benefactor. Aug. They then who Au",
+      "reading": "yet thus requited his Benefactor. Aug. They then who"
+    },
+    {
+      "leaf": 74,
+      "page": null,
+      "ocr": "were chosen ate the Lord ; he ate the bread of the Lord, to Tr.iix.i",
+      "reading": "were chosen ate the Lord ; he ate the bread of the Lord, to"
+    },
+    {
+      "leaf": 75,
+      "page": null,
+      "ocr": "l Cor. injure the Lord; they ate life, he damnation; for he that",
+      "reading": "Cor. injure the Lord; they ate life, he damnation; for he that"
+    },
+    {
+      "leaf": 75,
+      "page": null,
+      "ocr": "H' 2/' eateth unworthily r, eateth damnation to himself.",
+      "reading": "2/' eateth unworthily r, eateth damnation to himself."
+    },
+    {
+      "leaf": 75,
+      "page": null,
+      "ocr": "9 xxxu' Apostles did not believe already, but is equivalent to saying,",
+      "reading": "xxxu' Apostles did not believe already, but is equivalent to saying,"
+    },
+    {
+      "leaf": 75,
+      "page": null,
+      "ocr": "2r\"xix' appeal immediately to the gradations in their system, that as",
+      "reading": "appeal immediately to the gradations in their system, that as"
+    },
+    {
+      "leaf": 76,
+      "page": null,
+      "ocr": "mind then for the first time ; but He was now about to make \\ lx'",
+      "reading": "mind then for the first time ; but He was now about to make \\"
+    },
+    {
+      "leaf": 77,
+      "page": null,
+      "ocr": "Orig. the approach of death. ORIGEN. His being troubled in",
+      "reading": "the approach of death. ORIGEN. His being troubled in"
+    },
+    {
+      "leaf": 77,
+      "page": null,
+      "ocr": "lxi. 2. misery, but by pity. One of you, He saith, i. e. one in",
+      "reading": "2. misery, but by pity. One of you, He saith, i. e. one in"
+    },
+    {
+      "leaf": 77,
+      "page": null,
+      "ocr": "1 specie respect of number, not of merit, in appearance1 not in virtue.",
+      "reading": "specie respect of number, not of merit, in appearance1 not in virtue."
+    },
+    {
+      "leaf": 77,
+      "page": null,
+      "ocr": "tute \" Chrys. As He did not mention Him by name, all began to",
+      "reading": "Chrys. As He did not mention Him by name, all began to"
+    },
+    {
+      "leaf": 77,
+      "page": null,
+      "ocr": "lxxii! ,i. whom He spake; not conscious of any evil in themselves,",
+      "reading": ",i. whom He spake; not conscious of any evil in themselves,"
+    },
+    {
+      "leaf": 77,
+      "page": null,
+      "ocr": "12.",
+      "reading": ""
+    },
+    {
+      "leaf": 78,
+      "page": null,
+      "ocr": "unto Him, Lord, who is it? Aug. This is John, whose Aug.",
+      "reading": "unto Him, Lord, who is it? Aug. This is John, whose"
+    },
+    {
+      "leaf": 78,
+      "page": null,
+      "ocr": "Gospel this is, as he afterwards declares. It is the custom 4# '",
+      "reading": "Gospel this is, as he afterwards declares. It is the custom"
+    },
+    {
+      "leaf": 78,
+      "page": null,
+      "ocr": "lxxii. 1.",
+      "reading": "lxxii."
+    },
+    {
+      "leaf": 78,
+      "page": null,
+      "ocr": "speaking, which was not by word, but by beckoning ; 13r* lxi*",
+      "reading": "speaking, which was not by word, but by beckoning ; 13r*"
+    },
+    {
+      "leaf": 78,
+      "page": null,
+      "ocr": "who is it? Aug. On Jesus'1 breast; the same as in Jesus' J*' lx'",
+      "reading": "who is it? Aug. On Jesus'1 breast; the same as in Jesus' J*'"
+    },
+    {
+      "leaf": 79,
+      "page": null,
+      "ocr": "non occ-love, but also a sign of the future, viz. of those new",
+      "reading": "occ-love, but also a sign of the future, viz. of those new"
+    },
+    {
+      "leaf": 79,
+      "page": null,
+      "ocr": "6<r' u else is signified but secret? Here is the hollow of the",
+      "reading": "u else is signified but secret? Here is the hollow of the"
+    },
+    {
+      "leaf": 79,
+      "page": null,
+      "ocr": "1 secre- breast, the secret1 chamber of wisdom. Chrys. But not",
+      "reading": "secre- breast, the secret1 chamber of wisdom. Chrys. But not"
+    },
+    {
+      "leaf": 79,
+      "page": null,
+      "ocr": "AuK- .. He gave it to Judas Iscariot, the son of Simon. Aug. Not as",
+      "reading": "He gave it to Judas Iscariot, the son of Simon. Aug. Not as"
+    },
+    {
+      "leaf": 79,
+      "page": null,
+      "ocr": "Tr. lxii.",
+      "reading": ""
+    },
+    {
+      "leaf": 79,
+      "page": null,
+      "ocr": "3. * ' some careless readers think, that then Judas received singly",
+      "reading": "some careless readers think, that then Judas received singly"
+    },
+    {
+      "leaf": 79,
+      "page": null,
+      "ocr": "AuS- ., expelled, then he easily leaped into him. Aug. Or entered",
+      "reading": "expelled, then he easily leaped into him. Aug. Or entered"
+    },
+    {
+      "leaf": 79,
+      "page": null,
+      "ocr": "i",
+      "reading": ""
+    },
+    {
+      "leaf": 80,
+      "page": null,
+      "ocr": "deprived, he was laid open to admit Satan's entrance. Aug. Aug.",
+      "reading": "deprived, he was laid open to admit Satan's entrance. Aug."
+    },
+    {
+      "leaf": 80,
+      "page": null,
+      "ocr": "Origen. This may have been said either to Judas, or to Orig.",
+      "reading": "Origen. This may have been said either to Judas, or to"
+    },
+    {
+      "leaf": 80,
+      "page": null,
+      "ocr": "any longer, but to be as soon as possible matured. Aug. Aug.",
+      "reading": "any longer, but to be as soon as possible matured. Aug."
+    },
+    {
+      "leaf": 80,
+      "page": null,
+      "ocr": "He did not however enjoin the act, but foretold it, not from J1\"' '",
+      "reading": "He did not however enjoin the act, but foretold it, not from J1\"'"
+    },
+    {
+      "leaf": 80,
+      "page": null,
+      "ocr": "He kept the oblations of the faithful, to supply the wants of 5. '",
+      "reading": "He kept the oblations of the faithful, to supply the wants of 5."
+    },
+    {
+      "leaf": 81,
+      "page": null,
+      "ocr": "lxxii. 2. tributed this money, but it is hinted that it was certain",
+      "reading": "2. tributed this money, but it is hinted that it was certain"
+    },
+    {
+      "leaf": 81,
+      "page": null,
+      "ocr": "0rig- .. things in order to instruct us in our duty. Origen. Our",
+      "reading": "things in order to instruct us in our duty. Origen. Our"
+    },
+    {
+      "leaf": 81,
+      "page": null,
+      "ocr": "lxxii. 2. °f Judas, in persisting in spite of the unseasonableness of the",
+      "reading": "2. °f Judas, in persisting in spite of the unseasonableness of the"
+    },
+    {
+      "leaf": 81,
+      "page": null,
+      "ocr": "I",
+      "reading": ""
+    },
+    {
+      "leaf": 82,
+      "page": null,
+      "ocr": "Origen. After the glory of His miracles, and His trans- Orig.",
+      "reading": "Origen. After the glory of His miracles, and His trans-"
+    },
+    {
+      "leaf": 82,
+      "page": null,
+      "ocr": "His death, in which He glorified God, having spoiled prin- Colos.",
+      "reading": "His death, in which He glorified God, having spoiled prin-"
+    },
+    {
+      "leaf": 82,
+      "page": null,
+      "ocr": "self, not by any other. And shall straightway glorify Him^™' 2",
+      "reading": "self, not by any other. And shall straightway glorify Him^™'"
+    },
+    {
+      "leaf": 82,
+      "page": null,
+      "ocr": "out: the clean remained with their cleanser. Thus will it2. '",
+      "reading": "out: the clean remained with their cleanser. Thus will it2."
+    },
+    {
+      "leaf": 83,
+      "page": null,
+      "ocr": "l Cor. but, That Rock was Christ. Scripture often speaks of the",
+      "reading": "Cor. but, That Rock was Christ. Scripture often speaks of the"
+    },
+    {
+      "leaf": 83,
+      "page": null,
+      "ocr": "c- 3- But the glorifying of the Son of man, is the glorifying of",
+      "reading": "3- But the glorifying of the Son of man, is the glorifying of"
+    },
+    {
+      "leaf": 83,
+      "page": null,
+      "ocr": "c. 42. borrows its glory from its association with the Divine nature.",
+      "reading": "42. borrows its glory from its association with the Divine nature."
+    },
+    {
+      "leaf": 83,
+      "page": null,
+      "ocr": "John l, for? f]te Word was made flesh. How is God glorified in this",
+      "reading": "l, for? f]te Word was made flesh. How is God glorified in this"
+    },
+    {
+      "leaf": 84,
+      "page": null,
+      "ocr": "Father. Origen. Or thus : The word glory is here used in Orig.",
+      "reading": "Father. Origen. Or thus : The word glory is here used in"
+    },
+    {
+      "leaf": 84,
+      "page": null,
+      "ocr": "a different sense from that which some Pagans attach to it, 17.",
+      "reading": "a different sense from that which some Pagans attach to it,"
+    },
+    {
+      "leaf": 84,
+      "page": null,
+      "ocr": "glory of the Lord filed the tabernacle, and that the face of '",
+      "reading": "glory of the Lord filed the tabernacle, and that the face of"
+    },
+    {
+      "leaf": 84,
+      "page": null,
+      "ocr": "the Son, who is the brightness of His glory, and the express Heb. 1,",
+      "reading": "the Son, who is the brightness of His glory, and the express Heb."
+    },
+    {
+      "leaf": 85,
+      "page": null,
+      "ocr": "c. 14, 9. below: He that hath seen Me, hath seen the Father. The",
+      "reading": "9. below: He that hath seen Me, hath seen the Father. The"
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "little while I am with you. Origen. Little children, He Orig.",
+      "reading": "little while I am with you. Origen. Little children, He"
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "says; for their souls were yet in infancy. But these little *• XXX11-",
+      "reading": "says; for their souls were yet in infancy. But these little *•"
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "understood too thus: I am as yet in this frail flesh, even as1; '",
+      "reading": "understood too thus: I am as yet in this frail flesh, even as1;"
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "saith below; Father, I will that they be with Me, where I c. 17,24.",
+      "reading": "saith below; Father, I will that they be with Me, where I c."
+    },
+    {
+      "leaf": 87,
+      "page": null,
+      "ocr": "CA '• because that Jesus was not yet glorified. Aug. Or He means",
+      "reading": "because that Jesus was not yet glorified. Aug. Or He means"
+    },
+    {
+      "leaf": 87,
+      "page": null,
+      "ocr": "Tr. lxv. Him: A new commandment I give unto you, that ye love one 1.",
+      "reading": "lxv. Him: A new commandment I give unto you, that ye love one 1."
+    },
+    {
+      "leaf": 87,
+      "page": null,
+      "ocr": "19, is. neighbour as thyself? Why then does He call it a new",
+      "reading": "is. neighbour as thyself? Why then does He call it a new"
+    },
+    {
+      "leaf": 88,
+      "page": null,
+      "ocr": "Tr. lxiv.",
+      "reading": ""
+    },
+    {
+      "leaf": 88,
+      "page": null,
+      "ocr": "do not think that that greater commandment, viz. that we 2.",
+      "reading": "do not think that that greater commandment, viz. that we"
+    },
+    {
+      "leaf": 88,
+      "page": null,
+      "ocr": "each other the habitations of God. Chrys. Passing over Chrys.",
+      "reading": "each other the habitations of God. Chrys. Passing over"
+    },
+    {
+      "leaf": 88,
+      "page": null,
+      "ocr": "as He calls him. Aug. As if He said, Other gifts are 4U&-",
+      "reading": "as He calls him. Aug. As if He said, Other gifts are"
+    },
+    {
+      "leaf": 88,
+      "page": null,
+      "ocr": "shared with you by those who are not mine; birth, life, 3.'",
+      "reading": "shared with you by those who are not mine; birth, life,"
+    },
+    {
+      "leaf": 89,
+      "page": null,
+      "ocr": "lxxm 3 S^°P ^s course- Peter the most ardent of all, as soon as he",
+      "reading": "3 S^°P ^s course- Peter the most ardent of all, as soon as he"
+    },
+    {
+      "leaf": 89,
+      "page": null,
+      "ocr": "2. ' v \"as if he were ready to follow. But our Lord saw his heart;",
+      "reading": "\"as if he were ready to follow. But our Lord saw his heart;"
+    },
+    {
+      "leaf": 89,
+      "page": null,
+      "ocr": "lxxii. ' i . receiving this answer, does not check his desire, but hastily",
+      "reading": "receiving this answer, does not check his desire, but hastily"
+    },
+    {
+      "leaf": 89,
+      "page": null,
+      "ocr": "i, ' 'which I have not done yet for thee? Canst thou go before,",
+      "reading": "'which I have not done yet for thee? Canst thou go before,"
+    },
+    {
+      "leaf": 90,
+      "page": null,
+      "ocr": "of his will, while he was yet weak; but the Physician saw c. 2.",
+      "reading": "of his will, while he was yet weak; but the Physician saw c."
+    },
+    {
+      "leaf": 90,
+      "page": null,
+      "ocr": "is manifest that our Lord permitted Peter's fall. He might P0™.' ,",
+      "reading": "is manifest that our Lord permitted Peter's fall. He might P0™.'"
+    },
+    {
+      "leaf": 92,
+      "page": null,
+      "ocr": "be naturally alarmed and troubled at the idea of His death, l. '",
+      "reading": "be naturally alarmed and troubled at the idea of His death, l."
+    },
+    {
+      "leaf": 92,
+      "page": null,
+      "ocr": "•- <b\"",
+      "reading": "•-"
+    },
+    {
+      "leaf": 93,
+      "page": null,
+      "ocr": "ir. xvll-^nere being many mansions that there is a place outside the",
+      "reading": "xvll-^nere being many mansions that there is a place outside the"
+    },
+    {
+      "leaf": 94,
+      "page": null,
+      "ocr": "there is no need of His preparing one. Chrys. Having said, Chrys.",
+      "reading": "there is no need of His preparing one. Chrys. Having said,"
+    },
+    {
+      "leaf": 94,
+      "page": null,
+      "ocr": "Thou canst not follow Me now, that they might not think ix°m.i.",
+      "reading": "Thou canst not follow Me now, that they might not think"
+    },
+    {
+      "leaf": 94,
+      "page": null,
+      "ocr": "Aug. But why does He go and prepare a place, if there are Aug.",
+      "reading": "Aug. But why does He go and prepare a place, if there are"
+    },
+    {
+      "leaf": 94,
+      "page": null,
+      "ocr": "many mansions already? Because these are not as yet so \\l^\\",
+      "reading": "many mansions already? Because these are not as yet so"
+    },
+    {
+      "leaf": 94,
+      "page": null,
+      "ocr": "which the Apostle saith, The temple of God is holy, which 1 Cor.",
+      "reading": "which the Apostle saith, The temple of God is holy, which 1"
+    },
+    {
+      "leaf": 94,
+      "page": null,
+      "ocr": "temple ye are. This house of God then is now being built, '",
+      "reading": "temple ye are. This house of God then is now being built,"
+    },
+    {
+      "leaf": 94,
+      "page": null,
+      "ocr": "now being prepared. But why has He gone away to prepare c. 3.",
+      "reading": "now being prepared. But why has He gone away to prepare c."
+    },
+    {
+      "leaf": 95,
+      "page": null,
+      "ocr": "xxiii. 2. that He is aware of their curiosity to know His meaning, and",
+      "reading": "2. that He is aware of their curiosity to know His meaning, and"
+    },
+    {
+      "leaf": 95,
+      "page": null,
+      "ocr": "P0™: 0 Christ, asked whither He was going, much more would the",
+      "reading": "0 Christ, asked whither He was going, much more would the"
+    },
+    {
+      "leaf": 95,
+      "page": null,
+      "ocr": "1 A XII 1 » /. t",
+      "reading": ""
+    },
+    {
+      "leaf": 95,
+      "page": null,
+      "ocr": "l. \" 'both, Thomas says that they knew neither. Our Lord cannot",
+      "reading": "'both, Thomas says that they knew neither. Our Lord cannot"
+    },
+    {
+      "leaf": 96,
+      "page": null,
+      "ocr": "with reference to the world to come. Aug. They knew then Aug.",
+      "reading": "with reference to the world to come. Aug. They knew then"
+    },
+    {
+      "leaf": 96,
+      "page": null,
+      "ocr": "the way, because they knew He was the way. But what^ '",
+      "reading": "the way, because they knew He was the way. But what^"
+    },
+    {
+      "leaf": 96,
+      "page": null,
+      "ocr": "didst Thou leave Thyself, O Lord, to come to us ? I know c- 3-",
+      "reading": "didst Thou leave Thyself, O Lord, to come to us ? I know"
+    },
+    {
+      "leaf": 96,
+      "page": null,
+      "ocr": "maintained unto death. Behold I myself *, if I make you1!. 6.",
+      "reading": "maintained unto death. Behold I myself *, if I make you1!."
+    },
+    {
+      "leaf": 96,
+      "page": null,
+      "ocr": "by any other way. Whereas He had said above, No mane- G, 44.",
+      "reading": "by any other way. Whereas He had said above, No mane-"
+    },
+    {
+      "leaf": 98,
+      "page": null,
+      "ocr": "Lord is seen to be man. He confesses Himself to be the™1: de",
+      "reading": "Lord is seen to be man. He confesses Himself to be the™1:"
+    },
+    {
+      "leaf": 98,
+      "page": null,
+      "ocr": "Inn.",
+      "reading": ""
+    },
+    {
+      "leaf": 98,
+      "page": null,
+      "ocr": "and then he will be satisfied: And it sufficeth us. Aug. Aug.",
+      "reading": "and then he will be satisfied: And it sufficeth us. Aug."
+    },
+    {
+      "leaf": 98,
+      "page": null,
+      "ocr": "Philip understood this, and said, Lord, shew us the Father, c viii.",
+      "reading": "Philip understood this, and said, Lord, shew us the Father, c"
+    },
+    {
+      "leaf": 98,
+      "page": null,
+      "ocr": "thou not known Me, Philip? Aug. But how is this, when Aug.",
+      "reading": "thou not known Me, Philip? Aug. But how is this, when"
+    },
+    {
+      "leaf": 98,
+      "page": null,
+      "ocr": "our Lord said that they knew whither He was going, and the l r\" xx*",
+      "reading": "our Lord said that they knew whither He was going, and the"
+    },
+    {
+      "leaf": 98,
+      "page": null,
+      "ocr": "not; among the latter, Philip. Hilary. He reproves the Hilar,",
+      "reading": "not; among the latter, Philip. Hilary. He reproves the"
+    },
+    {
+      "leaf": 98,
+      "page": null,
+      "ocr": "ignorance of Philip in this respect. For whereas his actions Trin.6",
+      "reading": "ignorance of Philip in this respect. For whereas his actions"
+    },
+    {
+      "leaf": 98,
+      "page": null,
+      "ocr": "hath seen the Father. Aug. When two persons are very Aug.",
+      "reading": "hath seen the Father. Aug. When two persons are very"
+    },
+    {
+      "leaf": 98,
+      "page": null,
+      "ocr": "like each, we say, If you have seen the one, you have seen Tr- lxx-",
+      "reading": "like each, we say, If you have seen the one, you have seen"
+    },
+    {
+      "leaf": 100,
+      "page": null,
+      "ocr": "not be made apparent by another. Aug. He then addresses Aug.",
+      "reading": "not be made apparent by another. Aug. He then addresses"
+    },
+    {
+      "leaf": 100,
+      "page": null,
+      "ocr": "all of them, not Philip only : The word that I speak unto 3*'J^'",
+      "reading": "all of them, not Philip only : The word that I speak unto"
+    },
+    {
+      "leaf": 100,
+      "page": null,
+      "ocr": "does to Him, from whom He Himself, the doer, is. Hilary. Hilar.",
+      "reading": "does to Him, from whom He Himself, the doer, is. Hilary."
+    },
+    {
+      "leaf": 100,
+      "page": null,
+      "ocr": "Wherein He neither desires Himself to be the Son, norS1*. de",
+      "reading": "Wherein He neither desires Himself to be the Son, norS1*."
+    },
+    {
+      "leaf": 100,
+      "page": null,
+      "ocr": "He speaks, it is Himself that speaks in His own person ; in ram",
+      "reading": "He speaks, it is Himself that speaks in His own person ; in"
+    },
+    {
+      "leaf": 101,
+      "page": null,
+      "ocr": "2. \" Chrys. But if this does not suffice to shew my consub-",
+      "reading": "Chrys. But if this does not suffice to shew my consub-"
+    },
+    {
+      "leaf": 101,
+      "page": null,
+      "ocr": "lxxiv. 2. Me for the very works'1 sake. Ye have seen My miracles,",
+      "reading": "2. Me for the very works'1 sake. Ye have seen My miracles,"
+    },
+    {
+      "leaf": 102,
+      "page": null,
+      "ocr": "to men's ears. Still these greater works He did by His c. 2.",
+      "reading": "to men's ears. Still these greater works He did by His"
+    },
+    {
+      "leaf": 102,
+      "page": null,
+      "ocr": "The Apostle says, To him that believeth on Him that justi- Rom. 4,",
+      "reading": "The Apostle says, To him that believeth on Him that justi-"
+    },
+    {
+      "leaf": 103,
+      "page": null,
+      "ocr": "c- 3. the Angels in heaven are the work of Christ; shall he who",
+      "reading": "3. the Angels in heaven are the work of Christ; shall he who"
+    },
+    {
+      "leaf": 103,
+      "page": null,
+      "ocr": "J verba instructing them in the faith1. And surely it is a less work",
+      "reading": "verba instructing them in the faith1. And surely it is a less work"
+    },
+    {
+      "leaf": 103,
+      "page": null,
+      "ocr": "lx^ '2< And that no one might attribute the merit to himself, He",
+      "reading": "'2< And that no one might attribute the merit to himself, He"
+    },
+    {
+      "leaf": 103,
+      "page": null,
+      "ocr": "ixxiv 2 Apostles; In the name of Jesus of Nazareth, arise and walk.",
+      "reading": "2 Apostles; In the name of Jesus of Nazareth, arise and walk."
+    },
+    {
+      "leaf": 103,
+      "page": null,
+      "ocr": "Acts 3, All the miracles that they did, He did: the hand of the Lord",
+      "reading": "3, All the miracles that they did, He did: the hand of the Lord"
+    },
+    {
+      "leaf": 104,
+      "page": null,
+      "ocr": "be glorified in Him. Chrys. For when the great power of Chrys.",
+      "reading": "be glorified in Him. Chrys. For when the great power of"
+    },
+    {
+      "leaf": 104,
+      "page": null,
+      "ocr": "the Son is manifested, He that begat Him is glorified. He \\XX[Y\\ 2.",
+      "reading": "the Son is manifested, He that begat Him is glorified. He"
+    },
+    {
+      "leaf": 105,
+      "page": null,
+      "ocr": "Tract.",
+      "reading": ""
+    },
+    {
+      "leaf": 105,
+      "page": null,
+      "ocr": "lxxiv. 4. forter. Paraclete means advocate, and is applied to Christ:",
+      "reading": "4. forter. Paraclete means advocate, and is applied to Christ:"
+    },
+    {
+      "leaf": 105,
+      "page": null,
+      "ocr": "1 John We have an Advocate with the Father. Jesus Christ the",
+      "reading": "John We have an Advocate with the Father. Jesus Christ the"
+    },
+    {
+      "leaf": 105,
+      "page": null,
+      "ocr": "2 1",
+      "reading": ""
+    },
+    {
+      "leaf": 105,
+      "page": null,
+      "ocr": "1 legati of Mediator, and of Messenger *, and as High Priest, made",
+      "reading": "legati of Mediator, and of Messenger *, and as High Priest, made"
+    },
+    {
+      "leaf": 105,
+      "page": null,
+      "ocr": "2 legati performing the office of intercessor2 with the Father, as, The",
+      "reading": "legati performing the office of intercessor2 with the Father, as, The"
+    },
+    {
+      "leaf": 105,
+      "page": null,
+      "ocr": "Rom. 8, Spirit Himself intercedeth for us. And the Saviour, on the",
+      "reading": "8, Spirit Himself intercedeth for us. And the Saviour, on the"
+    },
+    {
+      "leaf": 105,
+      "page": null,
+      "ocr": "l Mace, as in Maccabees, He strengthened those of the people that were",
+      "reading": "Mace, as in Maccabees, He strengthened those of the people that were"
+    },
+    {
+      "leaf": 105,
+      "page": null,
+      "ocr": "' ' brought low. Chrys. He says, I will ask the Father, to make",
+      "reading": "' brought low. Chrys. He says, I will ask the Father, to make"
+    },
+    {
+      "leaf": 105,
+      "page": null,
+      "ocr": "c. xix. than the Apostles, if He could only ask the Father to give",
+      "reading": "xix. than the Apostles, if He could only ask the Father to give"
+    },
+    {
+      "leaf": 105,
+      "page": null,
+      "ocr": "lxxiv.",
+      "reading": ""
+    },
+    {
+      "leaf": 106,
+      "page": null,
+      "ocr": "r \"* ' . lxxv. 1.",
+      "reading": "r \"* ' . lxxv."
+    },
+    {
+      "leaf": 106,
+      "page": null,
+      "ocr": "He dwells, the desire of things invisible. And since worldly v' r*",
+      "reading": "He dwells, the desire of things invisible. And since worldly v'"
+    },
+    {
+      "leaf": 106,
+      "page": null,
+      "ocr": "with respect to admitting Christ. Aug. Thus the world, i. e. Aug.",
+      "reading": "with respect to admitting Christ. Aug. Thus the world, i. e."
+    },
+    {
+      "leaf": 106,
+      "page": null,
+      "ocr": "Chrys. As if He said, He will not dwell with you as I have Chrys.",
+      "reading": "Chrys. As if He said, He will not dwell with you as I have"
+    },
+    {
+      "leaf": 106,
+      "page": null,
+      "ocr": "7 J # Horn.",
+      "reading": "7 J #"
+    },
+    {
+      "leaf": 106,
+      "page": null,
+      "ocr": "done, but will dwell in your souls. Aug. To be in a place lxxv. l.",
+      "reading": "done, but will dwell in your souls. Aug. To be in a place"
+    },
+    {
+      "leaf": 106,
+      "page": null,
+      "ocr": "lxxiv. 5.",
+      "reading": ""
+    },
+    {
+      "leaf": 107,
+      "page": null,
+      "ocr": "supr. i. Mediator that He abides in Him. We shall better under-",
+      "reading": "i. Mediator that He abides in Him. We shall better under-"
+    },
+    {
+      "leaf": 107,
+      "page": null,
+      "ocr": "A man. God that comforteth those that are cast down, comforted us.",
+      "reading": "man. God that comforteth those that are cast down, comforted us."
+    },
+    {
+      "leaf": 107,
+      "page": null,
+      "ocr": "2 Cor. The Holy Spirit therefore Who comforts those that are cast",
+      "reading": "Cor. The Holy Spirit therefore Who comforts those that are cast"
+    },
+    {
+      "leaf": 107,
+      "page": null,
+      "ocr": "?> 6- down, is God. Or if they will have this said by the Apostle",
+      "reading": "6- down, is God. Or if they will have this said by the Apostle"
+    },
+    {
+      "leaf": 107,
+      "page": null,
+      "ocr": "c l. unto us, how shall we love and keep the commandments of",
+      "reading": "l. unto us, how shall we love and keep the commandments of"
+    },
+    {
+      "leaf": 107,
+      "page": null,
+      "ocr": "6tom* ' Christ, so as to receive the Spirit, when we are not able to",
+      "reading": "Christ, so as to receive the Spirit, when we are not able to"
+    },
+    {
+      "leaf": 107,
+      "page": null,
+      "ocr": "c. 2. think he does. It remains for us to understand, that he who",
+      "reading": "2. think he does. It remains for us to understand, that he who"
+    },
+    {
+      "leaf": 108,
+      "page": null,
+      "ocr": "Father towards us. Chrys. At the first He said, Whither chrys.",
+      "reading": "Father towards us. Chrys. At the first He said, Whither"
+    },
+    {
+      "leaf": 108,
+      "page": null,
+      "ocr": "what He had said to the Jews: Henceforth ye shall not see &n„",
+      "reading": "what He had said to the Jews: Henceforth ye shall not see"
+    },
+    {
+      "leaf": 108,
+      "page": null,
+      "ocr": "Me. Aug. For the world saw Him then with the carnal eye, Tr-lxxv.",
+      "reading": "Me. Aug. For the world saw Him then with the carnal eye,"
+    },
+    {
+      "leaf": 109,
+      "page": null,
+      "ocr": "3 r' X3rv* present to Him, future to them ? Because His resurrection",
+      "reading": "Tr.lxxv. present to Him, future to them ? Because His resurrection"
+    },
+    {
+      "leaf": 109,
+      "page": null,
+      "ocr": "l Cor. shall live: As by man came death, by man came also the",
+      "reading": "Cor. shall live: As by man came death, by man came also the"
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "Hilary. Or He means by this, that whereas He was in Hilar,",
+      "reading": "Hilary. Or He means by this, that whereas He was in"
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "the Father by the nature of His divinity, and we in Him by j\"jn# e",
+      "reading": "the Father by the nature of His divinity, and we in Him by"
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "as He Himself testified above: Whoso eateth My flesh, and supr. 6,",
+      "reading": "as He Himself testified above: Whoso eateth My flesh, and"
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "drinketh My blood, dwelleth in Me, and. I in Him. Alcuin.\"* '",
+      "reading": "drinketh My blood, dwelleth in Me, and. I in Him. Alcuin.\"*"
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "them, he it is that loveth Me. Aug. He that hath them in Aug.",
+      "reading": "them, he it is that loveth Me. Aug. He that hath them in"
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "mind, and keepeth them in life ; he that hath them in words, ixxv# 5.",
+      "reading": "mind, and keepeth them in life ; he that hath them in words, ixxv#"
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "that love Him as God with the Father, not in that body which J[e vi^u '",
+      "reading": "that love Him as God with the Father, not in that body which J[e"
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "Or, as after the resurrection He was to appear to them in Cxii'. c.",
+      "reading": "Or, as after the resurrection He was to appear to them in Cxii'."
+    },
+    {
+      "leaf": 111,
+      "page": null,
+      "ocr": "xx°™ in prove thy love, shew thy works. The love of God is never",
+      "reading": "in prove thy love, shew thy works. The love of God is never"
+    },
+    {
+      "leaf": 112,
+      "page": null,
+      "ocr": "Abide with you for ever. He will therefore be in the same v. 16.",
+      "reading": "Abide with you for ever. He will therefore be in the same"
+    },
+    {
+      "leaf": 112,
+      "page": null,
+      "ocr": "plied. Greg. In proportion as a man's love rests upon Greg.",
+      "reading": "plied. Greg. In proportion as a man's love rests upon"
+    },
+    {
+      "leaf": 112,
+      "page": null,
+      "ocr": "lower things, in that proportion is he removed from heavenly Hom.",
+      "reading": "lower things, in that proportion is he removed from heavenly"
+    },
+    {
+      "leaf": 113,
+      "page": null,
+      "ocr": "lxxv. i, see Him, as we see the dead in sleep : How is it, that Thou",
+      "reading": "i, see Him, as we see the dead in sleep : How is it, that Thou"
+    },
+    {
+      "leaf": 113,
+      "page": null,
+      "ocr": "lxxvi 5. And perhaps there is a distinction at bottom, since He speaks",
+      "reading": "5. And perhaps there is a distinction at bottom, since He speaks"
+    },
+    {
+      "leaf": 113,
+      "page": null,
+      "ocr": "lxxv! 3. present with you. Some of these things were obscure, and not",
+      "reading": "3. present with you. Some of these things were obscure, and not"
+    },
+    {
+      "leaf": 113,
+      "page": null,
+      "ocr": "lxx™ 3. departure more cheerfully, He promises that that departure",
+      "reading": "3. departure more cheerfully, He promises that that departure"
+    },
+    {
+      "leaf": 113,
+      "page": null,
+      "ocr": "xxx. in Paraclete is Advocate, or Comforter. The Advocate then",
+      "reading": "in Paraclete is Advocate, or Comforter. The Advocate then"
+    },
+    {
+      "leaf": 113,
+      "page": null,
+      "ocr": "lxxv. 3.",
+      "reading": ""
+    },
+    {
+      "leaf": 114,
+      "page": null,
+      "ocr": "Fathers name only, consistently with the proper1 relationship l Pro\"",
+      "reading": "Fathers name only, consistently with the proper1 relationship l"
+    },
+    {
+      "leaf": 114,
+      "page": null,
+      "ocr": "the knowledge of divine things to the mind. GREG. Unless",
+      "reading": "the knowledge of divine things to the mind."
+    },
+    {
+      "leaf": 114,
+      "page": null,
+      "ocr": "Aug. So then the Son speaks, the Holy Spirit teaches: Aug.",
+      "reading": "Aug. So then the Son speaks, the Holy Spirit teaches:"
+    },
+    {
+      "leaf": 114,
+      "page": null,
+      "ocr": "Vulg.",
+      "reading": ""
+    },
+    {
+      "leaf": 115,
+      "page": null,
+      "ocr": "Matt. 6, is a peace in which we still say, Forgive us our debts. And",
+      "reading": "6, is a peace in which we still say, Forgive us our debts. And"
+    },
+    {
+      "leaf": 116,
+      "page": null,
+      "ocr": "which is serenity of thought, tranquillity of mind, simplicity ^omer *",
+      "reading": "which is serenity of thought, tranquillity of mind, simplicity ^omer"
+    },
+    {
+      "leaf": 116,
+      "page": null,
+      "ocr": "Chrys. After saying, Peace I leave with you, which was Chrys.",
+      "reading": "Chrys. After saying, Peace I leave with you, which was"
+    },
+    {
+      "leaf": 116,
+      "page": null,
+      "ocr": "and fear were now the uppermost in them. Aug. Though Aug.",
+      "reading": "and fear were now the uppermost in them. Aug. Though"
+    },
+    {
+      "leaf": 116,
+      "page": null,
+      "ocr": "He was only going for a time, their hearts would be troubled J^'K",
+      "reading": "He was only going for a time, their hearts would be troubled"
+    },
+    {
+      "leaf": 116,
+      "page": null,
+      "ocr": "and afraid for what might happen before He returned; L",
+      "reading": "and afraid for what might happen before He returned;"
+    },
+    {
+      "leaf": 118,
+      "page": null,
+      "ocr": "rulers of this world. Or, as He immediately adds by way Eph- 6,",
+      "reading": "rulers of this world. Or, as He immediately adds by way Eph-"
+    },
+    {
+      "leaf": 118,
+      "page": null,
+      "ocr": "His Father to die. Aug. That the Son is obedient to the ^^",
+      "reading": "His Father to die. Aug. That the Son is obedient to the"
+    },
+    {
+      "leaf": 118,
+      "page": null,
+      "ocr": "difference in the two, than it would in a human father and f™*n'",
+      "reading": "difference in the two, than it would in a human father and"
+    },
+    {
+      "leaf": 118,
+      "page": null,
+      "ocr": "Arise, let us go hence, is the beginning of the sentence which lxxvi. l,",
+      "reading": "Arise, let us go hence, is the beginning of the sentence which"
+    },
+    {
+      "leaf": 120,
+      "page": null,
+      "ocr": "of which we are the members, the Man Christ Jesus ; for the 2n XXX*",
+      "reading": "of which we are the members, the Man Christ Jesus ; for the 2n"
+    },
+    {
+      "leaf": 120,
+      "page": null,
+      "ocr": "How art thou turned into the degenerate plant of a strange Jer. n,",
+      "reading": "How art thou turned into the degenerate plant of a strange Jer."
+    },
+    {
+      "leaf": 121,
+      "page": null,
+      "ocr": "lxxvi'. l.work of the husbandman, He adds, And every branch that",
+      "reading": "l.work of the husbandman, He adds, And every branch that"
+    },
+    {
+      "leaf": 122,
+      "page": null,
+      "ocr": "Chrys. Having said that they were clean through the Chrys.",
+      "reading": "Chrys. Having said that they were clean through the"
+    },
+    {
+      "leaf": 122,
+      "page": null,
+      "ocr": "I in you: not they in Him, as He in them ; for both are for Tract,",
+      "reading": "I in you: not they in Him, as He in them ; for both are for"
+    },
+    {
+      "leaf": 123,
+      "page": null,
+      "ocr": "Aug. fruit. Aug. But lest any should suppose that a branch could",
+      "reading": "fruit. Aug. But lest any should suppose that a branch could"
+    },
+    {
+      "leaf": 123,
+      "page": null,
+      "ocr": "lxxvi. 1 . Son then contributes no less than the Father to the help of",
+      "reading": "Son then contributes no less than the Father to the help of"
+    },
+    {
+      "leaf": 123,
+      "page": null,
+      "ocr": "c. 2. It is a great loss to be able to do nothing, but He goes on to",
+      "reading": "2. It is a great loss to be able to do nothing, but He goes on to"
+    },
+    {
+      "leaf": 124,
+      "page": null,
+      "ocr": "Chrys. Our Lord shewed above, that those who plotted Chrys.",
+      "reading": "Chrys. Our Lord shewed above, that those who plotted"
+    },
+    {
+      "leaf": 124,
+      "page": null,
+      "ocr": "brought into subjection to the glory of God. Aug. Made Aug-",
+      "reading": "brought into subjection to the glory of God. Aug. Made"
+    },
+    {
+      "leaf": 125,
+      "page": null,
+      "ocr": "et seq. For who loves not, has not that whereby to keep the com-",
+      "reading": "seq. For who loves not, has not that whereby to keep the com-"
+    },
+    {
+      "leaf": 126,
+      "page": null,
+      "ocr": "were: Christ became obedient unto death, even the death fl/'Phii. 2,",
+      "reading": "were: Christ became obedient unto death, even the death fl/'Phii."
+    },
+    {
+      "leaf": 126,
+      "page": null,
+      "ocr": "the cross. Curys. Then because the Passion was now ap- Chrys.",
+      "reading": "the cross. Curys. Then because the Passion was now ap-"
+    },
+    {
+      "leaf": 126,
+      "page": null,
+      "ocr": "so that ye shall rejoice in the end. Aug. And what is Aug.",
+      "reading": "so that ye shall rejoice in the end. Aug. And what is"
+    },
+    {
+      "leaf": 127,
+      "page": null,
+      "ocr": "Luke 23. persecutors : Father, forgive them, for they know not what",
+      "reading": "23. persecutors : Father, forgive them, for they know not what"
+    },
+    {
+      "leaf": 127,
+      "page": null,
+      "ocr": "* lucrum i gain over our enemies, so that they who persecute us are by",
+      "reading": "lucrum i gain over our enemies, so that they who persecute us are by"
+    },
+    {
+      "leaf": 127,
+      "page": null,
+      "ocr": "de ini- anticipation our friends. Aug. Having said, This is My com-",
+      "reading": "ini- anticipation our friends. Aug. Having said, This is My com-"
+    },
+    {
+      "leaf": 127,
+      "page": null,
+      "ocr": "viii. de From one and the same love, we love God and our neighbour;",
+      "reading": "de From one and the same love, we love God and our neighbour;"
+    },
+    {
+      "leaf": 127,
+      "page": null,
+      "ocr": "Inn. c. °",
+      "reading": "c. °"
+    },
+    {
+      "leaf": 127,
+      "page": null,
+      "ocr": "viii.",
+      "reading": ""
+    },
+    {
+      "leaf": 128,
+      "page": null,
+      "ocr": "soever I command you. Greg. A friend is as it were a Greg.",
+      "reading": "soever I command you. Greg. A friend is as it were a"
+    },
+    {
+      "leaf": 128,
+      "page": null,
+      "ocr": "is rightly called His friend. Aug. Great condescension! Aug.",
+      "reading": "is rightly called His friend. Aug. Great condescension!"
+    },
+    {
+      "leaf": 128,
+      "page": null,
+      "ocr": "remaining a servant? We must understand then that there c. 3.",
+      "reading": "remaining a servant? We must understand then that there c."
+    },
+    {
+      "leaf": 128,
+      "page": null,
+      "ocr": "state of that servant to whom it is said, Well done, thou good Mat.25,",
+      "reading": "state of that servant to whom it is said, Well done, thou good"
+    },
+    {
+      "leaf": 130,
+      "page": null,
+      "ocr": "chosen we might become good ? Aug. They are chosen then Aug.",
+      "reading": "chosen we might become good ? Aug. They are chosen then"
+    },
+    {
+      "leaf": 130,
+      "page": null,
+      "ocr": "before the foundation of the world, according to that pre- San™ '",
+      "reading": "before the foundation of the world, according to that pre-"
+    },
+    {
+      "leaf": 130,
+      "page": null,
+      "ocr": "what He has predestined: whom He did predestinate, them Rom. 8,",
+      "reading": "what He has predestined: whom He did predestinate, them"
+    },
+    {
+      "leaf": 130,
+      "page": null,
+      "ocr": "good; but those, whom He hath chosen, He makes good: Tract.",
+      "reading": "good; but those, whom He hath chosen, He makes good:"
+    },
+    {
+      "leaf": 130,
+      "page": null,
+      "ocr": "And I have ordained you that ye should go, and bring forth 3.",
+      "reading": "And I have ordained you that ye should go, and bring forth"
+    },
+    {
+      "leaf": 130,
+      "page": null,
+      "ocr": "which He hath set us to go. Greg. / have set you, i. e. have g^",
+      "reading": "which He hath set us to go. Greg. / have set you, i. e. have"
+    },
+    {
+      "leaf": 131,
+      "page": null,
+      "ocr": "22.",
+      "reading": ""
+    },
+    {
+      "leaf": 131,
+      "page": null,
+      "ocr": "£ Cor.",
+      "reading": ""
+    },
+    {
+      "leaf": 131,
+      "page": null,
+      "ocr": "5, 19.",
+      "reading": ""
+    },
+    {
+      "leaf": 132,
+      "page": null,
+      "ocr": "Again, if it be asked how the world loves itself, when it Tract.",
+      "reading": "Again, if it be asked how the world loves itself, when it"
+    },
+    {
+      "leaf": 132,
+      "page": null,
+      "ocr": "hates the means of its redemption, the answer is, that it loves 4.",
+      "reading": "hates the means of its redemption, the answer is, that it loves"
+    },
+    {
+      "leaf": 132,
+      "page": null,
+      "ocr": "yours also. Gloss. They observed1 it in order to calumniate1 kept-",
+      "reading": "yours also. Gloss. They observed1 it in order to calumniate1"
+    },
+    {
+      "leaf": 133,
+      "page": null,
+      "ocr": "15, 3. Thee is perfect righteousness.",
+      "reading": "3. Thee is perfect righteousness."
+    },
+    {
+      "leaf": 134,
+      "page": null,
+      "ocr": "Chrys. Then by way of another consolation, He declares Chrys.",
+      "reading": "Chrys. Then by way of another consolation, He declares"
+    },
+    {
+      "leaf": 134,
+      "page": null,
+      "ocr": "not had sin. Aug. Christ spoke to the Jews only, not to any Aug.",
+      "reading": "not had sin. Aug. Christ spoke to the Jews only, not to any"
+    },
+    {
+      "leaf": 134,
+      "page": null,
+      "ocr": "other nation. In them then was that world which hated Trac?-",
+      "reading": "other nation. In them then was that world which hated"
+    },
+    {
+      "leaf": 135,
+      "page": null,
+      "ocr": "lxxvii.2. regard for the Father, He takes away this excuse: He that",
+      "reading": "regard for the Father, He takes away this excuse: He that"
+    },
+    {
+      "leaf": 135,
+      "page": null,
+      "ocr": "Trxc.l.",
+      "reading": ""
+    },
+    {
+      "leaf": 136,
+      "page": null,
+      "ocr": "but as given to them. A man hates without a cause, who Tr. xci.",
+      "reading": "but as given to them. A man hates without a cause, who Tr."
+    },
+    {
+      "leaf": 136,
+      "page": null,
+      "ocr": "For to say nothing of single cases, Mark says, that whither' Mark 6,",
+      "reading": "For to say nothing of single cases, Mark says, that whither'"
+    },
+    {
+      "leaf": 136,
+      "page": null,
+      "ocr": "and hated both Me and My Father. Chrys. And that the Chrys.",
+      "reading": "and hated both Me and My Father. Chrys. And that the"
+    },
+    {
+      "leaf": 136,
+      "page": null,
+      "ocr": "Aug. Under the name of the Law, the whole of the Old Aug.",
+      "reading": "Aug. Under the name of the Law, the whole of the Old"
+    },
+    {
+      "leaf": 136,
+      "page": null,
+      "ocr": "Testament is included : and therefore our Lord says here, ^in. c.",
+      "reading": "Testament is included : and therefore our Lord says here,"
+    },
+    {
+      "leaf": 136,
+      "page": null,
+      "ocr": "That is written in their law ; the passage being in the xvii*",
+      "reading": "That is written in their law ; the passage being in the"
+    },
+    {
+      "leaf": 136,
+      "page": null,
+      "ocr": "Psalms. Aug. Their law, He says, not as made by them, Aug.",
+      "reading": "Psalms. Aug. Their law, He says, not as made by them,"
+    },
+    {
+      "leaf": 138,
+      "page": null,
+      "ocr": "above, I know whence I came, and whither I go. DIDYMUS. John 8,",
+      "reading": "above, I know whence I came, and whither I go. DIDYMUS. John"
+    },
+    {
+      "leaf": 138,
+      "page": null,
+      "ocr": "J ' ' xs jj .■>•/ ut sup.",
+      "reading": "J ' ' xs jj .■>•/ ut"
+    },
+    {
+      "leaf": 139,
+      "page": null,
+      "ocr": "' ' Spirit of your Father which speaketh in you. And the",
+      "reading": "' Spirit of your Father which speaketh in you. And the"
+    },
+    {
+      "leaf": 139,
+      "page": null,
+      "ocr": "Gal. 4, Apostle says, God hath sent the Spirit of His Son into your",
+      "reading": "4, Apostle says, God hath sent the Spirit of His Son into your"
+    },
+    {
+      "leaf": 139,
+      "page": null,
+      "ocr": "John 20, resurrection have breathed on His disciples, and said, Re-",
+      "reading": "20, resurrection have breathed on His disciples, and said, Re-"
+    },
+    {
+      "leaf": 139,
+      "page": null,
+      "ocr": "Luke 6. virtue which went out of Him, and healed all. If the Holy",
+      "reading": "6. virtue which went out of Him, and healed all. If the Holy"
+    },
+    {
+      "leaf": 141,
+      "page": null,
+      "ocr": "Rom. 5, when the love of God is shed abroad in our hearts by the",
+      "reading": "5, when the love of God is shed abroad in our hearts by the"
+    },
+    {
+      "leaf": 141,
+      "page": null,
+      "ocr": "Fp. 118. they that love God's law, and they are not offended at it.",
+      "reading": "118. they that love God's law, and they are not offended at it."
+    },
+    {
+      "leaf": 142,
+      "page": null,
+      "ocr": "mentions these things beforehand, because trials, however r,xcm*",
+      "reading": "mentions these things beforehand, because trials, however"
+    },
+    {
+      "leaf": 143,
+      "page": null,
+      "ocr": "£ug- . these things at the first, though I myself knew them. Aug.",
+      "reading": "these things at the first, though I myself knew them. Aug."
+    },
+    {
+      "leaf": 144,
+      "page": null,
+      "ocr": "Chrys. The disciples, not as yet perfected, being over- Chrys.",
+      "reading": "Chrys. The disciples, not as yet perfected, being over-"
+    },
+    {
+      "leaf": 144,
+      "page": null,
+      "ocr": "but knew not whether they should suffer manfully. Aug. Aug.",
+      "reading": "but knew not whether they should suffer manfully. Aug."
+    },
+    {
+      "leaf": 144,
+      "page": null,
+      "ocr": "Chrys. As if He said, Though your grief be ever so great, chrys.",
+      "reading": "Chrys. As if He said, Though your grief be ever so great,"
+    },
+    {
+      "leaf": 144,
+      "page": null,
+      "ocr": "ye must hear how that it is profitable for you that I go away. ^om...",
+      "reading": "ye must hear how that it is profitable for you that I go away."
+    },
+    {
+      "leaf": 144,
+      "page": null,
+      "ocr": "the Comforter will not come unto you. Aug. This He says Aug.",
+      "reading": "the Comforter will not come unto you. Aug. This He says"
+    },
+    {
+      "leaf": 144,
+      "page": null,
+      "ocr": "not on account of any inequality between the Word of God j;,^",
+      "reading": "not on account of any inequality between the Word of God"
+    },
+    {
+      "leaf": 144,
+      "page": null,
+      "ocr": "and the Holy Ghost, but because the presence of the Son of c. 19.",
+      "reading": "and the Holy Ghost, but because the presence of the Son of"
+    },
+    {
+      "leaf": 145,
+      "page": null,
+      "ocr": "£ug- . you. Aug. But could He not send Him while here, Him,",
+      "reading": "you. Aug. But could He not send Him while here, Him,"
+    },
+    {
+      "leaf": 145,
+      "page": null,
+      "ocr": "Tr.xciv.",
+      "reading": ""
+    },
+    {
+      "leaf": 145,
+      "page": null,
+      "ocr": "2 Cor. when the Apostle exclaims, Do ye seek a proof of Christ",
+      "reading": "Cor. when the Apostle exclaims, Do ye seek a proof of Christ"
+    },
+    {
+      "leaf": 145,
+      "page": null,
+      "ocr": "Dom. s. difference whether one believes in Christ, or only that He is",
+      "reading": "s. difference whether one believes in Christ, or only that He is"
+    },
+    {
+      "leaf": 145,
+      "page": null,
+      "ocr": "lxi.",
+      "reading": ""
+    },
+    {
+      "leaf": 146,
+      "page": null,
+      "ocr": "r. xcv.",
+      "reading": ""
+    },
+    {
+      "leaf": 146,
+      "page": null,
+      "ocr": "Me mortal, but everlasting. For in saying, Ye see Me jam non",
+      "reading": "Me mortal, but everlasting. For in saying, Ye see Me jam"
+    },
+    {
+      "leaf": 146,
+      "page": null,
+      "ocr": "saying of the Apostle, Wherefore God also hath h ighly Philip.",
+      "reading": "saying of the Apostle, Wherefore God also hath h ighly"
+    },
+    {
+      "leaf": 146,
+      "page": null,
+      "ocr": "exalted Him. But if He went to the Father alone, what2' '",
+      "reading": "exalted Him. But if He went to the Father alone, what2'"
+    },
+    {
+      "leaf": 146,
+      "page": null,
+      "ocr": "love. He is judged in that he is cast out; and the world iss. lx.",
+      "reading": "love. He is judged in that he is cast out; and the world iss."
+    },
+    {
+      "leaf": 147,
+      "page": null,
+      "ocr": "V. et ' hel1 ' to heaven, knew that the prince of this world was judged,",
+      "reading": "hel1 ' to heaven, knew that the prince of this world was judged,"
+    },
+    {
+      "leaf": 148,
+      "page": null,
+      "ocr": "now. Aug. All heretics, when their fables are rejected for Aug.",
+      "reading": "now. Aug. All heretics, when their fables are rejected for"
+    },
+    {
+      "leaf": 148,
+      "page": null,
+      "ocr": "doctrines such as even natural shame cannot bear are one '",
+      "reading": "doctrines such as even natural shame cannot bear are one"
+    },
+    {
+      "leaf": 148,
+      "page": null,
+      "ocr": "less body, the other lie far beyond the body. But what are Tr.xevi.",
+      "reading": "less body, the other lie far beyond the body. But what are"
+    },
+    {
+      "leaf": 149,
+      "page": null,
+      "ocr": "xcvii. 5. ascension? But some one will say, Do spiritual men never",
+      "reading": "5. ascension? But some one will say, Do spiritual men never"
+    },
+    {
+      "leaf": 149,
+      "page": null,
+      "ocr": "xcviii.3. men, but do to spiritual? There is no necessity why any",
+      "reading": "men, but do to spiritual? There is no necessity why any"
+    },
+    {
+      "leaf": 149,
+      "page": null,
+      "ocr": "xcvii. l.than the truth intelligible. So then we are not to understand",
+      "reading": "l.than the truth intelligible. So then we are not to understand"
+    },
+    {
+      "leaf": 149,
+      "page": null,
+      "ocr": "xc\\i. 4. inferior to the Creator; and yet who is silent about Him?",
+      "reading": "4. inferior to the Creator; and yet who is silent about Him?"
+    },
+    {
+      "leaf": 149,
+      "page": null,
+      "ocr": "1 Cor. says, We know in part; but the Holy Spirit sanctifying us,",
+      "reading": "Cor. says, We know in part; but the Holy Spirit sanctifying us,"
+    },
+    {
+      "leaf": 149,
+      "page": null,
+      "ocr": "ult . those things which for His name's sake they were able to bear :",
+      "reading": "those things which for His name's sake they were able to bear :"
+    },
+    {
+      "leaf": 149,
+      "page": null,
+      "ocr": "n",
+      "reading": ""
+    },
+    {
+      "leaf": 149,
+      "page": null,
+      "ocr": "med.",
+      "reading": ""
+    },
+    {
+      "leaf": 149,
+      "page": null,
+      "ocr": "inter",
+      "reading": ""
+    },
+    {
+      "leaf": 150,
+      "page": null,
+      "ocr": "Spirit, in Whom alone all Scripture truth resides. Chrys. Chrys.",
+      "reading": "Spirit, in Whom alone all Scripture truth resides. Chrys."
+    },
+    {
+      "leaf": 150,
+      "page": null,
+      "ocr": "Son to hear, is a mode of expressing the identity of their signifl-",
+      "reading": "Son to hear, is a mode of expressing the identity of their"
+    },
+    {
+      "leaf": 150,
+      "page": null,
+      "ocr": "nature, and their agreement. Again, the Holy Spirit, Who is l^°",
+      "reading": "nature, and their agreement. Again, the Holy Spirit, Who is"
+    },
+    {
+      "leaf": 151,
+      "page": null,
+      "ocr": "c- xiii- that He proceeds from the Father. Aug. Nor let the use of",
+      "reading": "xiii- that He proceeds from the Father. Aug. Nor let the use of"
+    },
+    {
+      "leaf": 151,
+      "page": null,
+      "ocr": "Tr. xcix.the future tense perplex you: that hearing is eternal, because",
+      "reading": "xcix.the future tense perplex you: that hearing is eternal, because"
+    },
+    {
+      "leaf": 151,
+      "page": null,
+      "ocr": "at sup. Didymus. By the Spirit of truth too the knowledge of future",
+      "reading": "sup. Didymus. By the Spirit of truth too the knowledge of future"
+    },
+    {
+      "leaf": 151,
+      "page": null,
+      "ocr": "r' c' them spiritual, and so able to see that the Son Whom they",
+      "reading": "c' them spiritual, and so able to see that the Son Whom they"
+    },
+    {
+      "leaf": 151,
+      "page": null,
+      "ocr": "2. ' do in the power of the Holy Ghost, this the Holy Ghost says",
+      "reading": "do in the power of the Holy Ghost, this the Holy Ghost says"
+    },
+    {
+      "leaf": 152,
+      "page": null,
+      "ocr": "Divine Nature. As the Son in giving is not deprived of what ut SUP-",
+      "reading": "Divine Nature. As the Son in giving is not deprived of what ut"
+    },
+    {
+      "leaf": 152,
+      "page": null,
+      "ocr": "stance but that which is given Him by the Son. Aug. But AnS-",
+      "reading": "stance but that which is given Him by the Son. Aug. But"
+    },
+    {
+      "leaf": 152,
+      "page": null,
+      "ocr": "and shall shew it unto you. Didymus. As if He said, ut sup.",
+      "reading": "and shall shew it unto you. Didymus. As if He said,"
+    },
+    {
+      "leaf": 152,
+      "page": null,
+      "ocr": "of many saints. Hilary. Our Lord therefore hath not left it ^|Jaid\"e",
+      "reading": "of many saints. Hilary. Our Lord therefore hath not left it"
+    },
+    {
+      "leaf": 152,
+      "page": null,
+      "ocr": "uncertain whether the Paraclete be from the Father, or from Trin-",
+      "reading": "uncertain whether the Paraclete be from the Father, or from"
+    },
+    {
+      "leaf": 152,
+      "page": null,
+      "ocr": "ante",
+      "reading": ""
+    },
+    {
+      "leaf": 152,
+      "page": null,
+      "ocr": "med.",
+      "reading": ""
+    },
+    {
+      "leaf": 154,
+      "page": null,
+      "ocr": "of consolation : Because 1 go to the Father. For they shew?0™' ,",
+      "reading": "of consolation : Because 1 go to the Father. For they shew?0™'"
+    },
+    {
+      "leaf": 154,
+      "page": null,
+      "ocr": ". Tr. c. 1.",
+      "reading": ". Tr."
+    },
+    {
+      "leaf": 154,
+      "page": null,
+      "ocr": "shall see Me: and, Because I go to the Father. Chrys. Chrys.",
+      "reading": "shall see Me: and, Because I go to the Father. Chrys."
+    },
+    {
+      "leaf": 154,
+      "page": null,
+      "ocr": "while? We cannot tell what He saith. Aug. For above, Aug.",
+      "reading": "while? We cannot tell what He saith. Aug. For above,"
+    },
+    {
+      "leaf": 154,
+      "page": null,
+      "ocr": "because He did not say, A little while, but simply, / go to r,C1, '",
+      "reading": "because He did not say, A little while, but simply, / go to"
+    },
+    {
+      "leaf": 155,
+      "page": null,
+      "ocr": "Tr. ci. . .",
+      "reading": "ci. . ."
+    },
+    {
+      "leaf": 155,
+      "page": null,
+      "ocr": "Eon). 6, what the Apostle saith, Christ being risen from the dead",
+      "reading": "6, what the Apostle saith, Christ being risen from the dead"
+    },
+    {
+      "leaf": 156,
+      "page": null,
+      "ocr": "tion. Aug. To this joy it is better to refer what was said above, Aug.",
+      "reading": "tion. Aug. To this joy it is better to refer what was said above,"
+    },
+    {
+      "leaf": 156,
+      "page": null,
+      "ocr": "A little while and ye shall not see Me, and again, a little while 6'",
+      "reading": "A little while and ye shall not see Me, and again, a little while"
+    },
+    {
+      "leaf": 156,
+      "page": null,
+      "ocr": "without joy to lighten our sorrow, but, as the Apostle saith, r,C1,6-",
+      "reading": "without joy to lighten our sorrow, but, as the Apostle saith,"
+    },
+    {
+      "leaf": 156,
+      "page": null,
+      "ocr": "compared, rejoiceth more for her future offspring, than she ' 1 '",
+      "reading": "compared, rejoiceth more for her future offspring, than she '"
+    },
+    {
+      "leaf": 157,
+      "page": null,
+      "ocr": "Tr.ci. 4. .",
+      "reading": "4. ."
+    },
+    {
+      "leaf": 158,
+      "page": null,
+      "ocr": "from the Father's love. Aug. But does He love us because Aug.",
+      "reading": "from the Father's love. Aug. But does He love us because"
+    },
+    {
+      "leaf": 158,
+      "page": null,
+      "ocr": "we love Him; or rather do not we love Him, because He cn*",
+      "reading": "we love Him; or rather do not we love Him, because He"
+    },
+    {
+      "leaf": 158,
+      "page": null,
+      "ocr": "loved us? This is what the Evangelist says, Let us love l John",
+      "reading": "loved us? This is what the Evangelist says, Let us love"
+    },
+    {
+      "leaf": 158,
+      "page": null,
+      "ocr": "because we love the Son, it being from the Father and the gamus",
+      "reading": "because we love the Son, it being from the Father and the"
+    },
+    {
+      "leaf": 158,
+      "page": null,
+      "ocr": "Son, that we receive the love from the Father and the Son. Vulg.'",
+      "reading": "Son, that we receive the love from the Father and the Son."
+    },
+    {
+      "leaf": 158,
+      "page": null,
+      "ocr": "us what He loved, except He loved us in the first place. Hilar.",
+      "reading": "us what He loved, except He loved us in the first place."
+    },
+    {
+      "leaf": 158,
+      "page": null,
+      "ocr": "Hilary. Perfect faith in the Son, which believes and loves Trin!*",
+      "reading": "Hilary. Perfect faith in the Son, which believes and loves"
+    },
+    {
+      "leaf": 158,
+      "page": null,
+      "ocr": "2 l 2 c. 31.",
+      "reading": "2 l 2"
+    },
+    {
+      "leaf": 159,
+      "page": null,
+      "ocr": "■ in sub- thing to have come forth from God in the relation of Sonship1,",
+      "reading": "thing to have come forth from God in the relation of Sonship1,"
+    },
+    {
+      "leaf": 160,
+      "page": null,
+      "ocr": "Father in My Name, He will give it you. Aug. The word Aug.",
+      "reading": "Father in My Name, He will give it you. Aug. The word"
+    },
+    {
+      "leaf": 160,
+      "page": null,
+      "ocr": "that nothing can be added to it. Aug. And this is that fall Aug.",
+      "reading": "that nothing can be added to it. Aug. And this is that fall"
+    },
+    {
+      "leaf": 160,
+      "page": null,
+      "ocr": ". . . l.de",
+      "reading": ". . ."
+    },
+    {
+      "leaf": 160,
+      "page": null,
+      "ocr": "joy, than which nothing can be greater, viz. to enjoy God, the Trin. c.",
+      "reading": "joy, than which nothing can be greater, viz. to enjoy God, the"
+    },
+    {
+      "leaf": 160,
+      "page": null,
+      "ocr": "Trinity, in the image of Whom we are made. Aug. What- J.1,",
+      "reading": "Trinity, in the image of Whom we are made. Aug. What-"
+    },
+    {
+      "leaf": 160,
+      "page": null,
+      "ocr": "soever then is asked, which appertaineth to the getting this Tr. cii.",
+      "reading": "soever then is asked, which appertaineth to the getting this"
+    },
+    {
+      "leaf": 161,
+      "page": null,
+      "ocr": "XXX.",
+      "reading": ""
+    },
+    {
+      "leaf": 161,
+      "page": null,
+      "ocr": "Moral,",
+      "reading": ""
+    },
+    {
+      "leaf": 161,
+      "page": null,
+      "ocr": "viii.",
+      "reading": ""
+    },
+    {
+      "leaf": 161,
+      "page": null,
+      "ocr": "l Cor. we shall see Him, as the Apostle saith, face to face, and,",
+      "reading": "Cor. we shall see Him, as the Apostle saith, face to face, and,"
+    },
+    {
+      "leaf": 161,
+      "page": null,
+      "ocr": "Mat. 11, i^br no man knoweth the Father save the Son. and he to",
+      "reading": "11, i^br no man knoweth the Father save the Son. and he to"
+    },
+    {
+      "leaf": 161,
+      "page": null,
+      "ocr": "I r. cii. .",
+      "reading": "cii. ."
+    },
+    {
+      "leaf": 161,
+      "page": null,
+      "ocr": "c. 3. But this sense seems to be interfered with by what follows:",
+      "reading": "3. But this sense seems to be interfered with by what follows:"
+    },
+    {
+      "leaf": 162,
+      "page": null,
+      "ocr": "Chrys. The disciples were so refreshed with the thought Chrys.",
+      "reading": "Chrys. The disciples were so refreshed with the thought"
+    },
+    {
+      "leaf": 162,
+      "page": null,
+      "ocr": "of being in favour with the Father, that they say they are sure ^ix",
+      "reading": "of being in favour with the Father, that they say they are sure"
+    },
+    {
+      "leaf": 162,
+      "page": null,
+      "ocr": "speakest Thou 'plainly, and speakest no proverb. Aug. But Aug.",
+      "reading": "speakest Thou 'plainly, and speakest no proverb. Aug. But"
+    },
+    {
+      "leaf": 162,
+      "page": null,
+      "ocr": "why do they say so, when the hour in which He was to Tr* C11U",
+      "reading": "why do they say so, when the hour in which He was to"
+    },
+    {
+      "leaf": 163,
+      "page": null,
+      "ocr": "c* 34' had said both, / came forth from the Father, and, I am",
+      "reading": "34' had said both, / came forth from the Father, and, I am"
+    },
+    {
+      "leaf": 163,
+      "page": null,
+      "ocr": "r' C1U\" reminds them of their weak tender age in respect of the inner",
+      "reading": "C1U\" reminds them of their weak tender age in respect of the inner"
+    },
+    {
+      "leaf": 164,
+      "page": null,
+      "ocr": "you. Aug. The tribulation of which He speaks was to com-c. xi.",
+      "reading": "you. Aug. The tribulation of which He speaks was to com-c."
+    },
+    {
+      "leaf": 165,
+      "page": null,
+      "ocr": "c. 14,31. as far as the words, Arise, let us go hence; and thence",
+      "reading": "as far as the words, Arise, let us go hence; and thence"
+    },
+    {
+      "leaf": 165,
+      "page": null,
+      "ocr": "lxxx. l. teach us intentness in our prayers : that we should stand",
+      "reading": "l. teach us intentness in our prayers : that we should stand"
+    },
+    {
+      "leaf": 165,
+      "page": null,
+      "ocr": "Tr. civ. ' ■ __",
+      "reading": "civ. ' ■ __"
+    },
+    {
+      "leaf": 166,
+      "page": null,
+      "ocr": "day, or the time, but that the hour is come. An hour contains c#'10# *",
+      "reading": "day, or the time, but that the hour is come. An hour contains c#'10#"
+    },
+    {
+      "leaf": 166,
+      "page": null,
+      "ocr": "was dying. The Centurion proclaimed, Truly this was the Matt.",
+      "reading": "was dying. The Centurion proclaimed, Truly this was the"
+    },
+    {
+      "leaf": 166,
+      "page": null,
+      "ocr": "Son of God. The event answered the prediction. Our Lord '",
+      "reading": "Son of God. The event answered the prediction. Our Lord"
+    },
+    {
+      "leaf": 166,
+      "page": null,
+      "ocr": "doubt what one of His persecutors could not deny. Aug. Aug.",
+      "reading": "doubt what one of His persecutors could not deny. Aug."
+    },
+    {
+      "leaf": 166,
+      "page": null,
+      "ocr": "But if He was glorified by His Passion, how much more by r' cu*",
+      "reading": "But if He was glorified by His Passion, how much more by"
+    },
+    {
+      "leaf": 166,
+      "page": null,
+      "ocr": "glory. Hilary. But perhaps this proves weakness in the Hilar.",
+      "reading": "glory. Hilary. But perhaps this proves weakness in the"
+    },
+    {
+      "leaf": 167,
+      "page": null,
+      "ocr": "ix. de",
+      "reading": ""
+    },
+    {
+      "leaf": 167,
+      "page": null,
+      "ocr": "2.' ' hast given Him power over all flesh, so the Son may glorify",
+      "reading": "hast given Him power over all flesh, so the Son may glorify"
+    },
+    {
+      "leaf": 167,
+      "page": null,
+      "ocr": "Tr. c. 9.",
+      "reading": "9."
+    },
+    {
+      "leaf": 168,
+      "page": null,
+      "ocr": "any change of nature into the Only-Begotten God. Aug. Aug.",
+      "reading": "any change of nature into the Only-Begotten God. Aug."
+    },
+    {
+      "leaf": 168,
+      "page": null,
+      "ocr": "Aug. Or is not the order of the words, That they may know Aug.",
+      "reading": "Aug. Or is not the order of the words, That they may know"
+    },
+    {
+      "leaf": 168,
+      "page": null,
+      "ocr": "Thee and Jesus Christ, Whom Thou hast sent, to be the only Tr* c' 5'",
+      "reading": "Thee and Jesus Christ, Whom Thou hast sent, to be the only"
+    },
+    {
+      "leaf": 169,
+      "page": null,
+      "ocr": "ca 10 will be greatest. Glory was defined among the ancients to",
+      "reading": "10 will be greatest. Glory was defined among the ancients to"
+    },
+    {
+      "leaf": 169,
+      "page": null,
+      "ocr": "turn",
+      "reading": ""
+    },
+    {
+      "leaf": 169,
+      "page": null,
+      "ocr": "a 1S* for He had been glorified in heaven, both in respect of the",
+      "reading": "1S* for He had been glorified in heaven, both in respect of the"
+    },
+    {
+      "leaf": 169,
+      "page": null,
+      "ocr": "lxxx. finished, i. e. He had done all His own part, or had done",
+      "reading": "finished, i. e. He had done all His own part, or had done"
+    },
+    {
+      "leaf": 170,
+      "page": null,
+      "ocr": "Tr cv.5.",
+      "reading": "Tr"
+    },
+    {
+      "leaf": 170,
+      "page": null,
+      "ocr": "hand. Hilary. Or He prayed that that which was mortal, Hilar.",
+      "reading": "hand. Hilary. Or He prayed that that which was mortal,"
+    },
+    {
+      "leaf": 172,
+      "page": null,
+      "ocr": "In Jewry is God known ; His name is great in Israel. I have Ps.76?i .",
+      "reading": "In Jewry is God known ; His name is great in Israel. I have Ps.76?i"
+    },
+    {
+      "leaf": 172,
+      "page": null,
+      "ocr": "already manifested to them by words and deeds. Aug. lxxxi.",
+      "reading": "already manifested to them by words and deeds. Aug."
+    },
+    {
+      "leaf": 173,
+      "page": null,
+      "ocr": "c. q, ' stood and remembered them. For then is a word received,",
+      "reading": "stood and remembered them. For then is a word received,"
+    },
+    {
+      "leaf": 173,
+      "page": null,
+      "ocr": "1 c 16. not as He said above they believed1, but surely, i. e. as they",
+      "reading": "16. not as He said above they believed1, but surely, i. e. as they"
+    },
+    {
+      "leaf": 174,
+      "page": null,
+      "ocr": "love. Aug. When He adds, / pray not for the world, by Aug.",
+      "reading": "love. Aug. When He adds, / pray not for the world, by"
+    },
+    {
+      "leaf": 174,
+      "page": null,
+      "ocr": "them that this power 1 had not been lately received from the i ^^",
+      "reading": "them that this power 1 had not been lately received from the i"
+    },
+    {
+      "leaf": 174,
+      "page": null,
+      "ocr": "that all things which the Father hath, the Only-Begotten Tr. c\\i.",
+      "reading": "that all things which the Father hath, the Only-Begotten Tr."
+    },
+    {
+      "leaf": 175,
+      "page": null,
+      "ocr": "4. ' 'was speaking, both were still in the world. Yet we must not",
+      "reading": "'was speaking, both were still in the world. Yet we must not"
+    },
+    {
+      "leaf": 176,
+      "page": null,
+      "ocr": "He was the head of the Church, and the Church His body ;c* 1X*",
+      "reading": "He was the head of the Church, and the Church His body ;c*"
+    },
+    {
+      "leaf": 176,
+      "page": null,
+      "ocr": "they were more safe in His presence. Aug. The Son as man Aug.",
+      "reading": "they were more safe in His presence. Aug. The Son as man"
+    },
+    {
+      "leaf": 177,
+      "page": null,
+      "ocr": "r\" ev11' above : That they may be one, as We are one. This His joy,",
+      "reading": "ev11' above : That they may be one, as We are one. This His joy,"
+    },
+    {
+      "leaf": 178,
+      "page": null,
+      "ocr": "word. Aug. They had not yet experienced these sufferings Aug.",
+      "reading": "word. Aug. They had not yet experienced these sufferings"
+    },
+    {
+      "leaf": 178,
+      "page": null,
+      "ocr": "them through Thy truth: for thus were they to be kept r,cvm#",
+      "reading": "them through Thy truth: for thus were they to be kept"
+    },
+    {
+      "leaf": 178,
+      "page": null,
+      "ocr": "are sanctified in Christ, Who said above, 1 am the way, the c. 14, 6.",
+      "reading": "are sanctified in Christ, Who said above, 1 am the way, the c."
+    },
+    {
+      "leaf": 179,
+      "page": null,
+      "ocr": "2 Cor. as saith Paul, God was in Christ reconciling the world unto",
+      "reading": "Cor. as saith Paul, God was in Christ reconciling the world unto"
+    },
+    {
+      "leaf": 179,
+      "page": null,
+      "ocr": "5 19 ...",
+      "reading": "19 ..."
+    },
+    {
+      "leaf": 180,
+      "page": null,
+      "ocr": "i. e. not only those who were then alive, but those who were £ug\\",
+      "reading": "i. e. not only those who were then alive, but those who were"
+    },
+    {
+      "leaf": 180,
+      "page": null,
+      "ocr": "J Tr. cix.",
+      "reading": "J"
+    },
+    {
+      "leaf": 181,
+      "page": null,
+      "ocr": "Tr. ex. _Lor(j diet 110t say, that we may be all one, but that they may",
+      "reading": "ex. _Lor(j diet 110t say, that we may be all one, but that they may"
+    },
+    {
+      "leaf": 182,
+      "page": null,
+      "ocr": "and lusts, and the pollution of sin, from which we must bee. ix.",
+      "reading": "and lusts, and the pollution of sin, from which we must bee."
+    },
+    {
+      "leaf": 182,
+      "page": null,
+      "ocr": "Heretics endeavouring to get over the words, / and™: de",
+      "reading": "Heretics endeavouring to get over the words, / and™:"
+    },
+    {
+      "leaf": 182,
+      "page": null,
+      "ocr": "meaning¹ of the words themselves. For they who are born¹ intelligent",
+      "reading": "meaning¹ of the words themselves. For they who are born¹"
+    },
+    {
+      "leaf": 182,
+      "page": null,
+      "ocr": "He say, That the world may believe that Thou hast sent Me? r' cx#",
+      "reading": "He say, That the world may believe that Thou hast sent Me?"
+    },
+    {
+      "leaf": 182,
+      "page": null,
+      "ocr": "hast sent Me. Hilary. Or, the world will believe that Hilar,",
+      "reading": "hast sent Me. Hilary. Or, the world will believe that"
+    },
+    {
+      "leaf": 182,
+      "page": null,
+      "ocr": "the Son is sent from the Father, for that reason, viz. because X!1!' de",
+      "reading": "the Son is sent from the Father, for that reason, viz. because"
+    },
+    {
+      "leaf": 182,
+      "page": null,
+      "ocr": "Inn.",
+      "reading": ""
+    },
+    {
+      "leaf": 182,
+      "page": null,
+      "ocr": "Chrys. For there is no scandal so great as division, whereas Chrys.",
+      "reading": "Chrys. For there is no scandal so great as division, whereas"
+    },
+    {
+      "leaf": 183,
+      "page": null,
+      "ocr": "1 supr. with Him; by the mention of two persons, stopping the",
+      "reading": "supr. with Him; by the mention of two persons, stopping the"
+    },
+    {
+      "leaf": 183,
+      "page": null,
+      "ocr": "Tr. xc. the Arians. Aug. Nor is this said, however, as if to mean",
+      "reading": "xc. the Arians. Aug. Nor is this said, however, as if to mean"
+    },
+    {
+      "leaf": 185,
+      "page": null,
+      "ocr": "Tr. cxi.",
+      "reading": "cxi."
+    },
+    {
+      "leaf": 185,
+      "page": null,
+      "ocr": "John 3, then what the Truth saith above, No man hath ascended",
+      "reading": "3, then what the Truth saith above, No man hath ascended"
+    },
+    {
+      "leaf": 185,
+      "page": null,
+      "ocr": "Aug- . He returns alone in us. Aug. But as respects the form of",
+      "reading": "He returns alone in us. Aug. But as respects the form of"
+    },
+    {
+      "leaf": 186,
+      "page": null,
+      "ocr": "gave Him glory, when He begat Him. Aug. When then we Aug.",
+      "reading": "gave Him glory, when He begat Him. Aug. When then we"
+    },
+    {
+      "leaf": 186,
+      "page": null,
+      "ocr": "shall have seen the glory which the Father gave the Son,3> '",
+      "reading": "shall have seen the glory which the Father gave the Son,3>"
+    },
+    {
+      "leaf": 187,
+      "page": null,
+      "ocr": "1 make declare* it, by giving them perfect knowledge through the",
+      "reading": "make declare* it, by giving them perfect knowledge through the"
+    },
+    {
+      "leaf": 187,
+      "page": null,
+      "ocr": "2 Tim. Me may be in them. The Apostle uses a like phrase, / have",
+      "reading": "Tim. Me may be in them. The Apostle uses a like phrase, / have"
+    },
+    {
+      "leaf": 187,
+      "page": null,
+      "ocr": "4,7.",
+      "reading": ""
+    },
+    {
+      "leaf": 188,
+      "page": null,
+      "ocr": "Aug. The discourse, which our Lord had with His dis-£ug' ••",
+      "reading": "Aug. The discourse, which our Lord had with His dis-£ug'"
+    },
+    {
+      "leaf": 189,
+      "page": null,
+      "ocr": "£us- .. His disciples. Aug. There the wolf in sheep's clothing,",
+      "reading": "His disciples. Aug. There the wolf in sheep's clothing,"
+    },
+    {
+      "leaf": 190,
+      "page": null,
+      "ocr": "Gloss. The Evangelist had shewn how Judas had found Nihil",
+      "reading": "Gloss. The Evangelist had shewn how Judas had found"
+    },
+    {
+      "leaf": 190,
+      "page": null,
+      "ocr": "with lanterns and torches and weapons. Aug. It was a Aug.",
+      "reading": "with lanterns and torches and weapons. Aug. It was a"
+    },
+    {
+      "leaf": 190,
+      "page": null,
+      "ocr": "band not of Jews, but of soldiers, granted, we must under- Tr,cxn",
+      "reading": "band not of Jews, but of soldiers, granted, we must under-"
+    },
+    {
+      "leaf": 192,
+      "page": null,
+      "ocr": "however understands the word of temporal death also. Aug. £\"8- ..",
+      "reading": "however understands the word of temporal death also. Aug. £\"8-"
+    },
+    {
+      "leaf": 192,
+      "page": null,
+      "ocr": "Tr. cxii.",
+      "reading": "Tr."
+    },
+    {
+      "leaf": 192,
+      "page": null,
+      "ocr": "Chrys. But how could he, who had been forbidden ever to Chrys.",
+      "reading": "Chrys. But how could he, who had been forbidden ever to"
+    },
+    {
+      "leaf": 192,
+      "page": null,
+      "ocr": "strike on the cheek, be a murderer? Because what he had ixxxiii.",
+      "reading": "strike on the cheek, be a murderer? Because what he had"
+    },
+    {
+      "leaf": 192,
+      "page": null,
+      "ocr": "struck at the head itself. Aug. The servants name was Aug.",
+      "reading": "struck at the head itself. Aug. The servants name was"
+    },
+    {
+      "leaf": 192,
+      "page": null,
+      "ocr": "Malchus ; John is the only Evangelist who mentions the CX11,",
+      "reading": "Malchus ; John is the only Evangelist who mentions the"
+    },
+    {
+      "leaf": 192,
+      "page": null,
+      "ocr": "Horn.",
+      "reading": ""
+    },
+    {
+      "leaf": 193,
+      "page": null,
+      "ocr": "5t ' ' does the ear cut off for our Lord, and healed by our Lord,",
+      "reading": "does the ear cut off for our Lord, and healed by our Lord,"
+    },
+    {
+      "leaf": 193,
+      "page": null,
+      "ocr": "32. ' own Son, but delivered Him up for us all. But the Giver of",
+      "reading": "own Son, but delivered Him up for us all. But the Giver of"
+    },
+    {
+      "leaf": 193,
+      "page": null,
+      "ocr": "2.",
+      "reading": ""
+    },
+    {
+      "leaf": 194,
+      "page": null,
+      "ocr": "Aug. They took Him Whom they did not draw nigh to; nor Aug.",
+      "reading": "Aug. They took Him Whom they did not draw nigh to; nor"
+    },
+    {
+      "leaf": 194,
+      "page": null,
+      "ocr": "understood that which is written in the Psalms, Draw nights. g*11'",
+      "reading": "understood that which is written in the Psalms, Draw nights."
+    },
+    {
+      "leaf": 194,
+      "page": null,
+      "ocr": "delivered by Him, exclaimed, Thou hast broken My chains?*- U6.",
+      "reading": "delivered by Him, exclaimed, Thou hast broken My chains?*-"
+    },
+    {
+      "leaf": 195,
+      "page": null,
+      "ocr": "• V1- by all in the same order. Matthew and Mark put the con-",
+      "reading": "V1- by all in the same order. Matthew and Mark put the con-"
+    },
+    {
+      "leaf": 196,
+      "page": null,
+      "ocr": "before, / will lay down my life for thy sake ? What then Mat. 26,",
+      "reading": "before, / will lay down my life for thy sake ? What then"
+    },
+    {
+      "leaf": 196,
+      "page": null,
+      "ocr": "says, because John was inside. Aug. But what wonder, if £US\\..",
+      "reading": "says, because John was inside. Aug. But what wonder, if"
+    },
+    {
+      "leaf": 196,
+      "page": null,
+      "ocr": "Ir.cxiii.",
+      "reading": ""
+    },
+    {
+      "leaf": 196,
+      "page": null,
+      "ocr": "ciple, but, Thou shall deny Me. He denied Him then, when Luke22,",
+      "reading": "ciple, but, Thou shall deny Me. He denied Him then, when"
+    },
+    {
+      "leaf": 197,
+      "page": null,
+      "ocr": "ii. Mor. in Peter's breast, and he was warming himself before the",
+      "reading": "Mor. in Peter's breast, and he was warming himself before the"
+    },
+    {
+      "leaf": 197,
+      "page": null,
+      "ocr": "c* 11# coals of the persecutors, i. e. with the love of this present",
+      "reading": "11# coals of the persecutors, i. e. with the love of this present"
+    },
+    {
+      "leaf": 198,
+      "page": null,
+      "ocr": "Curys. As they could bring no charge against Christ, Chrys.",
+      "reading": "Curys. As they could bring no charge against Christ,"
+    },
+    {
+      "leaf": 198,
+      "page": null,
+      "ocr": "asked Jesus of His disciples ; perhaps where they were, and 3-",
+      "reading": "asked Jesus of His disciples ; perhaps where they were, and"
+    },
+    {
+      "leaf": 198,
+      "page": null,
+      "ocr": "have I said nothing. Aug. There is a difficulty here not to Aug.",
+      "reading": "have I said nothing. Aug. There is a difficulty here not to"
+    },
+    {
+      "leaf": 198,
+      "page": null,
+      "ocr": "of Esaias; / have not spoken in secret, in a dark place o/lsa. 45,",
+      "reading": "of Esaias; / have not spoken in secret, in a dark place o/lsa."
+    },
+    {
+      "leaf": 198,
+      "page": null,
+      "ocr": "the earth. Chrys. Or, He spoke in secret, but not, as these J^r s",
+      "reading": "the earth. Chrys. Or, He spoke in secret, but not, as these J^r"
+    },
+    {
+      "leaf": 199,
+      "page": null,
+      "ocr": "3 r-cxm- stood, was not of such a kind, as that they could justly turn",
+      "reading": "r-cxm- stood, was not of such a kind, as that they could justly turn"
+    },
+    {
+      "leaf": 199,
+      "page": null,
+      "ocr": "iii. vi. was sent to Caiaphas. And Luke in the beginning of his",
+      "reading": "vi. was sent to Caiaphas. And Luke in the beginning of his"
+    },
+    {
+      "leaf": 200,
+      "page": null,
+      "ocr": "find out something against Him worthy of death. Aug. He Aug.",
+      "reading": "find out something against Him worthy of death. Aug. He"
+    },
+    {
+      "leaf": 200,
+      "page": null,
+      "ocr": "was the one to whom they were taking Him from the first, as r,cxni",
+      "reading": "was the one to whom they were taking Him from the first, as"
+    },
+    {
+      "leaf": 201,
+      "page": null,
+      "ocr": "iii. 6. denies the second time: so that he must have returned after",
+      "reading": "6. denies the second time: so that he must have returned after"
+    },
+    {
+      "leaf": 201,
+      "page": null,
+      "ocr": "72 ' ' and returned, and swore, / do not know the man. Then",
+      "reading": "and returned, and swore, / do not know the man. Then"
+    },
+    {
+      "leaf": 202,
+      "page": null,
+      "ocr": "then denied again, and immediately the cock crew. Aug. AuS-...",
+      "reading": "then denied again, and immediately the cock crew. Aug."
+    },
+    {
+      "leaf": 202,
+      "page": null,
+      "ocr": "Thou shalt deny Me thrice. Chrys. The Evangelists have Luke22,",
+      "reading": "Thou shalt deny Me thrice. Chrys. The Evangelists have"
+    },
+    {
+      "leaf": 202,
+      "page": null,
+      "ocr": "all given the same account of the denials of Peter, not with chrys.",
+      "reading": "all given the same account of the denials of Peter, not with"
+    },
+    {
+      "leaf": 202,
+      "page": null,
+      "ocr": "any intention of throwing blame upon him, but to teach us Hom;..",
+      "reading": "any intention of throwing blame upon him, but to teach us"
+    },
+    {
+      "leaf": 203,
+      "page": null,
+      "ocr": "a Caia- to Caiaphas unto the hall of judgment: to Caiaphas from",
+      "reading": "Caia- to Caiaphas unto the hall of judgment: to Caiaphas from"
+    },
+    {
+      "leaf": 203,
+      "page": null,
+      "ocr": "1# 2' truth is, now He was going as it were a committed criminal,",
+      "reading": "2' truth is, now He was going as it were a committed criminal,"
+    },
+    {
+      "leaf": 203,
+      "page": null,
+      "ocr": "lxxxm.",
+      "reading": ""
+    },
+    {
+      "leaf": 204,
+      "page": null,
+      "ocr": "the time that He was taken in the garden. Aug. O impious Aug.",
+      "reading": "the time that He was taken in the garden. Aug. O impious"
+    },
+    {
+      "leaf": 204,
+      "page": null,
+      "ocr": "Chrys. Pilate however seeing Him bound, and such numbers Chrys.",
+      "reading": "Chrys. Pilate however seeing Him bound, and such numbers"
+    },
+    {
+      "leaf": 205,
+      "page": null,
+      "ocr": "Ps. 39. He had Himself prophesied in the Psalms, They rewarded",
+      "reading": "39. He had Himself prophesied in the Psalms, They rewarded"
+    },
+    {
+      "leaf": 205,
+      "page": null,
+      "ocr": "iii. viii. they began to accuse Him, saying, We found this fellow per-",
+      "reading": "viii. they began to accuse Him, saying, We found this fellow per-"
+    },
+    {
+      "leaf": 205,
+      "page": null,
+      "ocr": "2. ' verting the nation, and forbidding to give tribute to Caesar,",
+      "reading": "verting the nation, and forbidding to give tribute to Caesar,"
+    },
+    {
+      "leaf": 206,
+      "page": null,
+      "ocr": "was put to death by Gentiles as well as Jews. Aug. As we AnS-",
+      "reading": "was put to death by Gentiles as well as Jews. Aug. As we"
+    },
+    {
+      "leaf": 206,
+      "page": null,
+      "ocr": "Son of man shall be delivered unto the chief priests, and 10> 33*",
+      "reading": "Son of man shall be delivered unto the chief priests, and 10>"
+    },
+    {
+      "leaf": 206,
+      "page": null,
+      "ocr": "_. J XXX111*",
+      "reading": "_. J"
+    },
+    {
+      "leaf": 207,
+      "page": null,
+      "ocr": "Horn.",
+      "reading": ""
+    },
+    {
+      "leaf": 207,
+      "page": null,
+      "ocr": "r- cxv> Master wished to teach us. But first it was necessary to",
+      "reading": "cxv> Master wished to teach us. But first it was necessary to"
+    },
+    {
+      "leaf": 208,
+      "page": null,
+      "ocr": "will, and delivered up Himself. Aug. After shewing that Aug.",
+      "reading": "will, and delivered up Himself. Aug. After shewing that"
+    },
+    {
+      "leaf": 208,
+      "page": null,
+      "ocr": "from below, but from above, and before all ages, Chrys. Chrys.",
+      "reading": "from below, but from above, and before all ages, Chrys."
+    },
+    {
+      "leaf": 208,
+      "page": null,
+      "ocr": "Heretics infer from these words that our Lord is a different ^0ID:..",
+      "reading": "Heretics infer from these words that our Lord is a different"
+    },
+    {
+      "leaf": 208,
+      "page": null,
+      "ocr": "My kingdom is not from hence, He does not deprive the world TZ\"\"",
+      "reading": "My kingdom is not from hence, He does not deprive the world"
+    },
+    {
+      "leaf": 209,
+      "page": null,
+      "ocr": "c. 14, 6. to Himself; as He said above, I am the truth. But inas-",
+      "reading": "6. to Himself; as He said above, I am the truth. But inas-"
+    },
+    {
+      "leaf": 210,
+      "page": null,
+      "ocr": "conferred upon him by the truth. Chrys. These words Chrys.",
+      "reading": "conferred upon him by the truth. Chrys. These words"
+    },
+    {
+      "leaf": 210,
+      "page": null,
+      "ocr": "have an effect upon Pilate, persuade him to become a hearer, \\x°™{-u",
+      "reading": "have an effect upon Pilate, persuade him to become a hearer,"
+    },
+    {
+      "leaf": 210,
+      "page": null,
+      "ocr": "Aug. After Pilate had asked, What is truth? he remem- Aug.",
+      "reading": "Aug. After Pilate had asked, What is truth? he remem-"
+    },
+    {
+      "leaf": 210,
+      "page": null,
+      "ocr": "bered a custom of the Jews, of releasing one prisoner at the cxv*",
+      "reading": "bered a custom of the Jews, of releasing one prisoner at the"
+    },
+    {
+      "leaf": 210,
+      "page": null,
+      "ocr": "Jews. Chrys. He knew that this question required time to Chrys.",
+      "reading": "Jews. Chrys. He knew that this question required time to"
+    },
+    {
+      "leaf": 210,
+      "page": null,
+      "ocr": "Tr. cxv.",
+      "reading": "Tr."
+    },
+    {
+      "leaf": 212,
+      "page": null,
+      "ocr": "Aug. When the Jews had cried out that they did not wish Aug.",
+      "reading": "Aug. When the Jews had cried out that they did not wish"
+    },
+    {
+      "leaf": 212,
+      "page": null,
+      "ocr": "their hands. Chrys. Pilate having called Him the King of Chrys.",
+      "reading": "their hands. Chrys. Pilate having called Him the King of"
+    },
+    {
+      "leaf": 213,
+      "page": null,
+      "ocr": "Mat. 27, which kings wear. Matthew says, a scarlet- robe, but scarlet a",
+      "reading": "27, which kings wear. Matthew says, a scarlet- robe, but scarlet a"
+    },
+    {
+      "leaf": 214,
+      "page": null,
+      "ocr": "Aug. The envy of the Jews does not subside at Christ's Aug.",
+      "reading": "Aug. The envy of the Jews does not subside at Christ's"
+    },
+    {
+      "leaf": 214,
+      "page": null,
+      "ocr": "crucify Him. Chrys. Pilate saw then that it was all in vain : Chrys.",
+      "reading": "crucify Him. Chrys. Pilate saw then that it was all in vain :"
+    },
+    {
+      "leaf": 214,
+      "page": null,
+      "ocr": "Pilate saith unto them, Take ye Him, and crucify Him. This |Xxxi'v.",
+      "reading": "Pilate saith unto them, Take ye Him, and crucify Him. This"
+    },
+    {
+      "leaf": 214,
+      "page": null,
+      "ocr": "is the speech of a man abhorring the deed, and urging others to 2,-",
+      "reading": "is the speech of a man abhorring the deed, and urging others to"
+    },
+    {
+      "leaf": 214,
+      "page": null,
+      "ocr": "ci@o&tov-",
+      "reading": ""
+    },
+    {
+      "leaf": 214,
+      "page": null,
+      "ocr": "former was lighter, being only to punish Him for aspiring to r' CXV1*",
+      "reading": "former was lighter, being only to punish Him for aspiring to"
+    },
+    {
+      "leaf": 214,
+      "page": null,
+      "ocr": "taken from prison and from judgment. Aug. This agrees !»• 53,",
+      "reading": "taken from prison and from judgment. Aug. This agrees !»•"
+    },
+    {
+      "leaf": 214,
+      "page": null,
+      "ocr": "nation, only with the addition of, because He made Himself 'if Con-",
+      "reading": "nation, only with the addition of, because He made Himself 'if"
+    },
+    {
+      "leaf": 215,
+      "page": null,
+      "ocr": "Isa. 63, Herod, and before Pilate. So that the prophecy of Him, As a",
+      "reading": "63, Herod, and before Pilate. So that the prophecy of Him, As a"
+    },
+    {
+      "leaf": 216,
+      "page": null,
+      "ocr": "Him, Speakest Thou not unto me? knowest Thou not that xxxiv.",
+      "reading": "Him, Speakest Thou not unto me? knowest Thou not that"
+    },
+    {
+      "leaf": 216,
+      "page": null,
+      "ocr": "saith ; which is that, as He teacheth by His Apostle, There is Rom.i3,",
+      "reading": "saith ; which is that, as He teacheth by His Apostle, There is"
+    },
+    {
+      "leaf": 217,
+      "page": null,
+      "ocr": "II",
+      "reading": ""
+    },
+    {
+      "leaf": 218,
+      "page": null,
+      "ocr": "the Hebrew, Gabbatha. Chrys. He went out to examine Chrys.",
+      "reading": "the Hebrew, Gabbatha. Chrys. He went out to examine"
+    },
+    {
+      "leaf": 218,
+      "page": null,
+      "ocr": "i i ... , i«i x Horn.",
+      "reading": "i i ... , i«i x"
+    },
+    {
+      "leaf": 218,
+      "page": null,
+      "ocr": "shews this. Gloss. The tribunal is the seat of the judge, 2-",
+      "reading": "shews this. Gloss. The tribunal is the seat of the judge,"
+    },
+    {
+      "leaf": 218,
+      "page": null,
+      "ocr": "what was necessary for the Sabbath; as we read, On the Exod.",
+      "reading": "what was necessary for the Sabbath; as we read, On the"
+    },
+    {
+      "leaf": 218,
+      "page": null,
+      "ocr": "sixth day they gathered twice as much bread. As man was '",
+      "reading": "sixth day they gathered twice as much bread. As man was"
+    },
+    {
+      "leaf": 218,
+      "page": null,
+      "ocr": "And it was about the sixth hour. Aus. Why then doth Aug.",
+      "reading": "And it was about the sixth hour. Aus. Why then doth"
+    },
+    {
+      "leaf": 218,
+      "page": null,
+      "ocr": "Mark say, And it was the third hour, and they crucified c^tm",
+      "reading": "Mark say, And it was the third hour, and they crucified"
+    },
+    {
+      "leaf": 218,
+      "page": null,
+      "ocr": "Him ? Because on the third hour our Lord was crucified Mark",
+      "reading": "Him ? Because on the third hour our Lord was crucified"
+    },
+    {
+      "leaf": 218,
+      "page": null,
+      "ocr": "15 25",
+      "reading": ""
+    },
+    {
+      "leaf": 218,
+      "page": null,
+      "ocr": "by the tongues of the Jews, on the sixth by the hands '",
+      "reading": "by the tongues of the Jews, on the sixth by the hands"
+    },
+    {
+      "leaf": 219,
+      "page": null,
+      "ocr": "2. \" letting Him go, lest He might draw away the multitude",
+      "reading": "letting Him go, lest He might draw away the multitude"
+    },
+    {
+      "leaf": 220,
+      "page": null,
+      "ocr": "governor, as appears more clearly afterwards; Then the CXVi'",
+      "reading": "governor, as appears more clearly afterwards; Then the"
+    },
+    {
+      "leaf": 220,
+      "page": null,
+      "ocr": "Chrys. They compel Jesus to bear the cross, regarding it as Chrys.",
+      "reading": "Chrys. They compel Jesus to bear the cross, regarding it as"
+    },
+    {
+      "leaf": 220,
+      "page": null,
+      "ocr": "unholy, and therefore avoiding the touch of it themselves. ] °^ l",
+      "reading": "unholy, and therefore avoiding the touch of it themselves. ] °^"
+    },
+    {
+      "leaf": 220,
+      "page": null,
+      "ocr": "straying ram, was slain. But why does another Evangelist -",
+      "reading": "straying ram, was slain. But why does another Evangelist"
+    },
+    {
+      "leaf": 220,
+      "page": null,
+      "ocr": "say that they hired Simon to bear the cross? Aug. Both Aug.",
+      "reading": "say that they hired Simon to bear the cross? Aug. Both"
+    },
+    {
+      "leaf": 220,
+      "page": null,
+      "ocr": "Evang[,",
+      "reading": ""
+    },
+    {
+      "leaf": 220,
+      "page": null,
+      "ocr": "three Evangelists say. On first going forth, He bore His own iii. x.",
+      "reading": "three Evangelists say. On first going forth, He bore His own iii."
+    },
+    {
+      "leaf": 220,
+      "page": null,
+      "ocr": "cross. Aug. Great spectacle, to the profane a laughing- Aug.",
+      "reading": "cross. Aug. Great spectacle, to the profane a laughing-"
+    },
+    {
+      "leaf": 221,
+      "page": null,
+      "ocr": "c xxvii.the place where they cut off the heads of men condemned to",
+      "reading": "xxvii.the place where they cut off the heads of men condemned to"
+    },
+    {
+      "leaf": 221,
+      "page": null,
+      "ocr": "isa. 53, filling the prophecy, And He was numbered with the trans-",
+      "reading": "53, filling the prophecy, And He was numbered with the trans-"
+    },
+    {
+      "leaf": 222,
+      "page": null,
+      "ocr": "Aug. But was Christ the King of the Jews only? or of the Aug.",
+      "reading": "Aug. But was Christ the King of the Jews only? or of the"
+    },
+    {
+      "leaf": 222,
+      "page": null,
+      "ocr": "Gentiles too ? Of the Gentiles too, as we read in the Psalms, c™^{\\",
+      "reading": "Gentiles too ? Of the Gentiles too, as we read in the Psalms,"
+    },
+    {
+      "leaf": 222,
+      "page": null,
+      "ocr": "Yet have I set My King upon My holy hill of Sion; after ps. 2, 6.",
+      "reading": "Yet have I set My King upon My holy hill of Sion; after"
+    },
+    {
+      "leaf": 224,
+      "page": null,
+      "ocr": "the top throughout. Chrys. The Evangelist describes the Chrys.",
+      "reading": "the top throughout. Chrys. The Evangelist describes the"
+    },
+    {
+      "leaf": 224,
+      "page": null,
+      "ocr": "tunic, to shew that it was of an inferior kind, the tunics \\K™'Vt",
+      "reading": "tunic, to shew that it was of an inferior kind, the tunics"
+    },
+    {
+      "leaf": 224,
+      "page": null,
+      "ocr": "but downwards b. Aug. Why they cast lots for it, next ap- Aug.",
+      "reading": "but downwards b. Aug. Why they cast lots for it, next ap-"
+    },
+    {
+      "leaf": 224,
+      "page": null,
+      "ocr": "for My vesture they did cast lots. Chrys. Behold the sure- Chrys.",
+      "reading": "for My vesture they did cast lots. Chrys. Behold the sure-"
+    },
+    {
+      "leaf": 224,
+      "page": null,
+      "ocr": "raiment, but cast lots for the vesture. Aug. Matthew in Aug.",
+      "reading": "raiment, but cast lots for the vesture. Aug. Matthew in"
+    },
+    {
+      "leaf": 224,
+      "page": null,
+      "ocr": "the tunic also for which they cast lots. Luke says the same: 35. '",
+      "reading": "the tunic also for which they cast lots. Luke says the same: 35."
+    },
+    {
+      "leaf": 225,
+      "page": null,
+      "ocr": "Col. 3, q\\\\ other commandments, according to Colossians, Above",
+      "reading": "3, q\\\\ other commandments, according to Colossians, Above"
+    },
+    {
+      "leaf": 225,
+      "page": null,
+      "ocr": "Eph. 3, signified, What is the length, and depth, and breadth, and",
+      "reading": "3, signified, What is the length, and depth, and breadth, and"
+    },
+    {
+      "leaf": 225,
+      "page": null,
+      "ocr": "i ft",
+      "reading": ""
+    },
+    {
+      "leaf": 226,
+      "page": null,
+      "ocr": "only signify what the Apostle saith, They that are Christ's Gal. 5}",
+      "reading": "only signify what the Apostle saith, They that are Christ's"
+    },
+    {
+      "leaf": 227,
+      "page": null,
+      "ocr": "Ps. 87. we read in the Psalm, / have been even as a man with no",
+      "reading": "87. we read in the Psalm, / have been even as a man with no"
+    },
+    {
+      "leaf": 227,
+      "page": null,
+      "ocr": "Ev. iii. mentioned by name Mary Magdalen, we should have thought",
+      "reading": "iii. mentioned by name Mary Magdalen, we should have thought"
+    },
+    {
+      "leaf": 227,
+      "page": null,
+      "ocr": "21 • that there were two parties, one of which stood far off, and",
+      "reading": "that there were two parties, one of which stood far off, and"
+    },
+    {
+      "leaf": 228,
+      "page": null,
+      "ocr": "those Evangelists who do not mention them till after our Mat-",
+      "reading": "those Evangelists who do not mention them till after our"
+    },
+    {
+      "leaf": 228,
+      "page": null,
+      "ocr": "no matter. Chrys. Though there were other women by, Chrys.",
+      "reading": "no matter. Chrys. Though there were other women by,"
+    },
+    {
+      "leaf": 228,
+      "page": null,
+      "ocr": "called him, and a Virgin he ever remained. Chrys. Heavens ! Chrys.",
+      "reading": "called him, and a Virgin he ever remained. Chrys. Heavens !"
+    },
+    {
+      "leaf": 228,
+      "page": null,
+      "ocr": "what honour does He pay to the disciple; who however j^°™v\" 2",
+      "reading": "what honour does He pay to the disciple; who however j^°™v\""
+    },
+    {
+      "leaf": 228,
+      "page": null,
+      "ocr": "Then saith He to the disciple, Behold thy mother ! Aug. Aug.",
+      "reading": "Then saith He to the disciple, Behold thy mother ! Aug."
+    },
+    {
+      "leaf": 229,
+      "page": null,
+      "ocr": "2. ' were another son for His mother in his place; And from that",
+      "reading": "were another son for His mother in his place; And from that"
+    },
+    {
+      "leaf": 229,
+      "page": null,
+      "ocr": "Ir- X1X- who was God, ordered them : After this Jesus knowing that",
+      "reading": "X1X- who was God, ordered them : After this Jesus knowing that"
+    },
+    {
+      "leaf": 229,
+      "page": null,
+      "ocr": "Ps. 68. in the Psalms, And when I was thirsty, they gave me vinegar",
+      "reading": "68. in the Psalms, And when I was thirsty, they gave me vinegar"
+    },
+    {
+      "leaf": 230,
+      "page": null,
+      "ocr": "mouth. Chrys. They were not softened at all by what they Chrys.",
+      "reading": "mouth. Chrys. They were not softened at all by what they"
+    },
+    {
+      "leaf": 230,
+      "page": null,
+      "ocr": "It is finished* Aug. viz. what prophecy had foretold so Aug.",
+      "reading": "It is finished* Aug. viz. what prophecy had foretold so"
+    },
+    {
+      "leaf": 230,
+      "page": null,
+      "ocr": "long before. Bede. It may be asked here, why it is said, Tr-cxix«",
+      "reading": "long before. Bede. It may be asked here, why it is said,"
+    },
+    {
+      "leaf": 230,
+      "page": null,
+      "ocr": "gelists says, He would not drink. But this is easily settled. Mat.27,",
+      "reading": "gelists says, He would not drink. But this is easily settled."
+    },
+    {
+      "leaf": 230,
+      "page": null,
+      "ocr": "He did not receive the vinegar, to drink it, but fulfil the 4*",
+      "reading": "He did not receive the vinegar, to drink it, but fulfil the"
+    },
+    {
+      "leaf": 230,
+      "page": null,
+      "ocr": "before He died, it follows, And He bowed His head, and r,cxix*",
+      "reading": "before He died, it follows, And He bowed His head, and"
+    },
+    {
+      "leaf": 230,
+      "page": null,
+      "ocr": "again. Greg. Ghost is put here for soul: for had the Evan- Greg.",
+      "reading": "again. Greg. Ghost is put here for soul: for had the Evan-"
+    },
+    {
+      "leaf": 230,
+      "page": null,
+      "ocr": "gelist meant any thing else by it, though the ghost departed, ~j* Mor*",
+      "reading": "gelist meant any thing else by it, though the ghost departed, ~j*"
+    },
+    {
+      "leaf": 230,
+      "page": null,
+      "ocr": "the soul might still have remained. Chrys. He did not chrys.",
+      "reading": "the soul might still have remained. Chrys. He did not"
+    },
+    {
+      "leaf": 230,
+      "page": null,
+      "ocr": "Aug. For who ever had such power to sleep when he wished, Aug.",
+      "reading": "Aug. For who ever had such power to sleep when he wished,"
+    },
+    {
+      "leaf": 230,
+      "page": null,
+      "ocr": "as our Lord had to die when He wished? What power Tr,cxix#",
+      "reading": "as our Lord had to die when He wished? What power"
+    },
+    {
+      "leaf": 232,
+      "page": null,
+      "ocr": "that wound! Chrys. This being the source whence the Chrys.",
+      "reading": "that wound! Chrys. This being the source whence the"
+    },
+    {
+      "leaf": 232,
+      "page": null,
+      "ocr": "holy mysteries are derived, when thou approachest the awful iXXXv.",
+      "reading": "holy mysteries are derived, when thou approachest the awful"
+    },
+    {
+      "leaf": 232,
+      "page": null,
+      "ocr": "record. Chrys. As if to say, I did not hear it from others, Chrys.",
+      "reading": "record. Chrys. As if to say, I did not hear it from others,"
+    },
+    {
+      "leaf": 233,
+      "page": null,
+      "ocr": "Pref. ad J",
+      "reading": "ad J"
+    },
+    {
+      "leaf": 233,
+      "page": null,
+      "ocr": "Pentet.",
+      "reading": ""
+    },
+    {
+      "leaf": 234,
+      "page": null,
+      "ocr": "Jews, though he had avoided our Lord's company when*\"- xxii.",
+      "reading": "Jews, though he had avoided our Lord's company when*\"-"
+    },
+    {
+      "leaf": 234,
+      "page": null,
+      "ocr": "first, first bringing a mixture of myrrh, but attach the first x'",
+      "reading": "first, first bringing a mixture of myrrh, but attach the first"
+    },
+    {
+      "leaf": 234,
+      "page": null,
+      "ocr": "Christ's discourses, and became a disciple. Chrys. They Chrys.",
+      "reading": "Christ's discourses, and became a disciple. Chrys. They"
+    },
+    {
+      "leaf": 234,
+      "page": null,
+      "ocr": "that in paying the last offices of the dead, the custom of the r,cxx*",
+      "reading": "that in paying the last offices of the dead, the custom of the"
+    },
+    {
+      "leaf": 236,
+      "page": null,
+      "ocr": "n 25, 41,",
+      "reading": "n 25,"
+    },
+    {
+      "leaf": 237,
+      "page": null,
+      "ocr": "lxxxv. unlawful to be there, Mary Magdalene could rest no longer,",
+      "reading": "unlawful to be there, Mary Magdalene could rest no longer,"
+    },
+    {
+      "leaf": 238,
+      "page": null,
+      "ocr": "all the women that ministered to our Lord; so that John iii. 24.",
+      "reading": "all the women that ministered to our Lord; so that John iii."
+    },
+    {
+      "leaf": 238,
+      "page": null,
+      "ocr": "contradict John's words, when it was yet dark. At the iii. 24.",
+      "reading": "contradict John's words, when it was yet dark. At the iii."
+    },
+    {
+      "leaf": 238,
+      "page": null,
+      "ocr": "and rolling away of the stone, and fright of the guards. \"*• 24-",
+      "reading": "and rolling away of the stone, and fright of the guards. \"*•"
+    },
+    {
+      "leaf": 239,
+      "page": null,
+      "ocr": "* ' he usually mentions himself. Jesus loved all, but him in",
+      "reading": "' he usually mentions himself. Jesus loved all, but him in"
+    },
+    {
+      "leaf": 239,
+      "page": null,
+      "ocr": "Tr.cxx. g0es back and tells us how they came: So they ran both",
+      "reading": "g0es back and tells us how they came: So they ran both"
+    },
+    {
+      "leaf": 240,
+      "page": null,
+      "ocr": "believed. Aug. i. e. That Jesus had risen again, some think: Aug.",
+      "reading": "believed. Aug. i. e. That Jesus had risen again, some think:"
+    },
+    {
+      "leaf": 240,
+      "page": null,
+      "ocr": "CXXll.",
+      "reading": ""
+    },
+    {
+      "leaf": 240,
+      "page": null,
+      "ocr": "meant something else. Greg. But this account of the Greg.",
+      "reading": "meant something else. Greg. But this account of the"
+    },
+    {
+      "leaf": 240,
+      "page": null,
+      "ocr": "Evangelist1 must not be thought to be without some mystical xxji. in",
+      "reading": "Evangelist1 must not be thought to be without some mystical"
+    },
+    {
+      "leaf": 240,
+      "page": null,
+      "ocr": "meaning. By John, the younger of the two, the synagogue; Evang.",
+      "reading": "meaning. By John, the younger of the two, the synagogue;"
+    },
+    {
+      "leaf": 240,
+      "page": null,
+      "ocr": "a purity and community of understanding2 they had not. The 2 pari",
+      "reading": "a purity and community of understanding2 they had not. The 2"
+    },
+    {
+      "leaf": 244,
+      "page": null,
+      "ocr": "be understood to rise up, for Luke describes them as seen t?J, on*",
+      "reading": "be understood to rise up, for Luke describes them as seen t?J,"
+    },
+    {
+      "leaf": 244,
+      "page": null,
+      "ocr": "But why, when she is talking to the Angels, and before she om'",
+      "reading": "But why, when she is talking to the Angels, and before she"
+    },
+    {
+      "leaf": 245,
+      "page": null,
+      "ocr": "Horn.",
+      "reading": ""
+    },
+    {
+      "leaf": 245,
+      "page": null,
+      "ocr": "3.",
+      "reading": ""
+    },
+    {
+      "leaf": 246,
+      "page": null,
+      "ocr": "and to My God, and your God. Hilary. Heretics, among Hilar,",
+      "reading": "and to My God, and your God. Hilary. Heretics, among"
+    },
+    {
+      "leaf": 246,
+      "page": null,
+      "ocr": "their other impieties, misinterpret these words of our Lord's, de Trin*",
+      "reading": "their other impieties, misinterpret these words of our Lord's,"
+    },
+    {
+      "leaf": 246,
+      "page": null,
+      "ocr": "God, being Only-Begotten, is without brethren. Aug. He Aug.",
+      "reading": "God, being Only-Begotten, is without brethren. Aug. He"
+    },
+    {
+      "leaf": 246,
+      "page": null,
+      "ocr": "does not say, Our Father, but, My Father and your Father: Tr-cxxl-",
+      "reading": "does not say, Our Father, but, My Father and your Father:"
+    },
+    {
+      "leaf": 247,
+      "page": null,
+      "ocr": "*\"• ^5* Matthew, Jesus met them, saying, All hail. So we gather",
+      "reading": "^5* Matthew, Jesus met them, saying, All hail. So we gather"
+    },
+    {
+      "leaf": 247,
+      "page": null,
+      "ocr": "28, 9. that there were two visions of Angels; and that our Lord too",
+      "reading": "9. that there were two visions of Angels; and that our Lord too"
+    },
+    {
+      "leaf": 250,
+      "page": null,
+      "ocr": "Me to My sufferings. Aug. We have learnt that the Son is Aug.",
+      "reading": "Me to My sufferings. Aug. We have learnt that the Son is"
+    },
+    {
+      "leaf": 250,
+      "page": null,
+      "ocr": "equal to the Father: here He shews Himself Mediator; He Tr-cxxl-",
+      "reading": "equal to the Father: here He shews Himself Mediator; He"
+    },
+    {
+      "leaf": 250,
+      "page": null,
+      "ocr": "Me, and I you. Chrys. Having then given them confidence Chrys.",
+      "reading": "Me, and I you. Chrys. Having then given them confidence"
+    },
+    {
+      "leaf": 250,
+      "page": null,
+      "ocr": "uses a prayer to the Father, but of His own authority gives 2.",
+      "reading": "uses a prayer to the Father, but of His own authority gives"
+    },
+    {
+      "leaf": 250,
+      "page": null,
+      "ocr": "Aug. That corporeal breath was not the substance of the Aug.",
+      "reading": "Aug. That corporeal breath was not the substance of the"
+    },
+    {
+      "leaf": 250,
+      "page": null,
+      "ocr": "Ghost proceeded not only from the Father, but the Son. c. xx.",
+      "reading": "Ghost proceeded not only from the Father, but the Son. c."
+    },
+    {
+      "leaf": 250,
+      "page": null,
+      "ocr": "after His ascension ? Greg. But why is He first given to Greg.",
+      "reading": "after His ascension ? Greg. But why is He first given to"
+    },
+    {
+      "leaf": 250,
+      "page": null,
+      "ocr": "the disciples on earth, and afterwards sent from heaven? Hon1,",
+      "reading": "the disciples on earth, and afterwards sent from heaven?"
+    },
+    {
+      "leaf": 250,
+      "page": null,
+      "ocr": "r XXVI.",
+      "reading": "r"
+    },
+    {
+      "leaf": 250,
+      "page": null,
+      "ocr": "by breathing He did not give them the Spirit, but made Hom\\",
+      "reading": "by breathing He did not give them the Spirit, but made"
+    },
+    {
+      "leaf": 251,
+      "page": null,
+      "ocr": "sortian-only have they salvation for themselves, but are admitted",
+      "reading": "have they salvation for themselves, but are admitted"
+    },
+    {
+      "leaf": 252,
+      "page": null,
+      "ocr": "absence, Jesus came and stood in the midst. Curys. As Chrys.",
+      "reading": "absence, Jesus came and stood in the midst. Curys. As"
+    },
+    {
+      "leaf": 252,
+      "page": null,
+      "ocr": "a mind, so is too much enquiring of a gross one: and this J* m",
+      "reading": "a mind, so is too much enquiring of a gross one: and this J*"
+    },
+    {
+      "leaf": 253,
+      "page": null,
+      "ocr": "Tap. ad shut door, where is the nature of His body ? And I reply ; If",
+      "reading": "ad shut door, where is the nature of His body ? And I reply ; If"
+    },
+    {
+      "leaf": 253,
+      "page": null,
+      "ocr": "ad Cat. sP°t- and trace of wound from His glorified body ; but He had",
+      "reading": "Cat. sP°t- and trace of wound from His glorified body ; but He had"
+    },
+    {
+      "leaf": 253,
+      "page": null,
+      "ocr": "»• 8« reasons for retaining them. He shewed them to Thomas,",
+      "reading": "8« reasons for retaining them. He shewed them to Thomas,"
+    },
+    {
+      "leaf": 254,
+      "page": null,
+      "ocr": "forth not with bodily, but with spiritual beauty. Nor yet, if virtutis",
+      "reading": "forth not with bodily, but with spiritual beauty. Nor yet, if"
+    },
+    {
+      "leaf": 254,
+      "page": null,
+      "ocr": "not to be called blemishes. Greg. Our Lord gave that Greg,",
+      "reading": "not to be called blemishes. Greg. Our Lord gave that"
+    },
+    {
+      "leaf": 254,
+      "page": null,
+      "ocr": "different in glory. Greg. Our body also in that resurrec- Greg,",
+      "reading": "different in glory. Greg. Our body also in that resurrec-"
+    },
+    {
+      "leaf": 254,
+      "page": null,
+      "ocr": "tion to glory will be subtle by means of the action of the ]^r^x",
+      "reading": "tion to glory will be subtle by means of the action of the"
+    },
+    {
+      "leaf": 254,
+      "page": null,
+      "ocr": "Aug. Thomas saw and touched the man, and confessed the Aug",
+      "reading": "Aug. Thomas saw and touched the man, and confessed the"
+    },
+    {
+      "leaf": 254,
+      "page": null,
+      "ocr": "hast believed. Aug. He saith not, Hast touched me, but, Aug.",
+      "reading": "hast believed. Aug. He saith not, Hast touched me, but,"
+    },
+    {
+      "leaf": 254,
+      "page": null,
+      "ocr": "Tr.cxxi.",
+      "reading": ""
+    },
+    {
+      "leaf": 258,
+      "page": null,
+      "ocr": "Aug. The preceding words of the Evangelist seem to Aug.",
+      "reading": "Aug. The preceding words of the Evangelist seem to"
+    },
+    {
+      "leaf": 258,
+      "page": null,
+      "ocr": "disciples at the sea of Tiberias. Chrys. He says, Afterwards, Chrys.",
+      "reading": "disciples at the sea of Tiberias. Chrys. He says, Afterwards,"
+    },
+    {
+      "leaf": 258,
+      "page": null,
+      "ocr": "took place : And on this wise shewed He Himself. Chrys. Chrys.",
+      "reading": "took place : And on this wise shewed He Himself. Chrys."
+    },
+    {
+      "leaf": 258,
+      "page": null,
+      "ocr": "Greg. It may be asked, why Peter, who was a fisherman Greg.",
+      "reading": "Greg. It may be asked, why Peter, who was a fisherman"
+    },
+    {
+      "leaf": 258,
+      "page": null,
+      "ocr": "before his conversion, returned to fishing, when it is said, om*",
+      "reading": "before his conversion, returned to fishing, when it is said,"
+    },
+    {
+      "leaf": 258,
+      "page": null,
+      "ocr": "No man putting his hand to the plough, and looking back, Luke 9,",
+      "reading": "No man putting his hand to the plough, and looking back, Luke"
+    },
+    {
+      "leaf": 258,
+      "page": null,
+      "ocr": "done this after the death of Jesus, and before His resurrec- Tract.",
+      "reading": "done this after the death of Jesus, and before His resurrec-"
+    },
+    {
+      "leaf": 259,
+      "page": null,
+      "ocr": "Matt. G, Lord promises, Seek ye first the kingdom of God and His",
+      "reading": "G, Lord promises, Seek ye first the kingdom of God and His"
+    },
+    {
+      "leaf": 259,
+      "page": null,
+      "ocr": "turn mi- °. . , i • i • i n",
+      "reading": "mi- °. . , i • i • i n"
+    },
+    {
+      "leaf": 260,
+      "page": null,
+      "ocr": "way; shewing that it was only in condescension1 that He > dispen-",
+      "reading": "way; shewing that it was only in condescension1 that He >"
+    },
+    {
+      "leaf": 261,
+      "page": null,
+      "ocr": "1 sacra- such as it will be at the final resurrection of the dead. And",
+      "reading": "sacra- such as it will be at the final resurrection of the dead. And"
+    },
+    {
+      "leaf": 261,
+      "page": null,
+      "ocr": "Luke 5, be typified alone, but indifferently: Let down your nets for",
+      "reading": "5, be typified alone, but indifferently: Let down your nets for"
+    },
+    {
+      "leaf": 262,
+      "page": null,
+      "ocr": "fishes, an hundred and fifty and three. Aug. In the draught Aug,",
+      "reading": "fishes, an hundred and fifty and three. Aug. In the draught"
+    },
+    {
+      "leaf": 262,
+      "page": null,
+      "ocr": "fulfilment of the prophecy in the Psalm, If I should declare Ps.4i, 7 '.",
+      "reading": "fulfilment of the prophecy in the Psalm, If I should declare"
+    },
+    {
+      "leaf": 263,
+      "page": null,
+      "ocr": "i",
+      "reading": ""
+    },
+    {
+      "leaf": 263,
+      "page": null,
+      "ocr": "<Td»V",
+      "reading": ""
+    },
+    {
+      "leaf": 263,
+      "page": null,
+      "ocr": "tanti",
+      "reading": ""
+    },
+    {
+      "leaf": 263,
+      "page": null,
+      "ocr": "Civ. Dei,",
+      "reading": ""
+    },
+    {
+      "leaf": 264,
+      "page": null,
+      "ocr": "fish likewise. Aug. Mystically, the fried fish is Christ Who Aug.",
+      "reading": "fish likewise. Aug. Mystically, the fried fish is Christ Who"
+    },
+    {
+      "leaf": 265,
+      "page": null,
+      "ocr": "cxxiii.s. manifestations, but to days; i. e. the first day after He had",
+      "reading": "manifestations, but to days; i. e. the first day after He had"
+    },
+    {
+      "leaf": 265,
+      "page": null,
+      "ocr": "de Con. . .",
+      "reading": "Con. . ."
+    },
+    {
+      "leaf": 265,
+      "page": null,
+      "ocr": "hi. 26. on whjch our Lc-nJ was seen after His resurrection : one at",
+      "reading": "26. on whjch our Lc-nJ was seen after His resurrection : one at"
+    },
+    {
+      "leaf": 266,
+      "page": null,
+      "ocr": "rest, addresses this command to Peter: he being the chief i«",
+      "reading": "rest, addresses this command to Peter: he being the chief"
+    },
+    {
+      "leaf": 266,
+      "page": null,
+      "ocr": "Jonas, lovest thou Me f He saith unto Him, Yea, Lord; Tract.",
+      "reading": "Jonas, lovest thou Me f He saith unto Him, Yea, Lord;"
+    },
+    {
+      "leaf": 266,
+      "page": null,
+      "ocr": "Peter, Lovest thou Me, and Peter answer, Amo Te, and our diligis",
+      "reading": "Peter, Lovest thou Me, and Peter answer, Amo Te, and our"
+    },
+    {
+      "leaf": 268,
+      "page": null,
+      "ocr": "we may love Him by Whom we live. Aug. But unfaithful Aug.",
+      "reading": "we may love Him by Whom we live. Aug. But unfaithful"
+    },
+    {
+      "leaf": 268,
+      "page": null,
+      "ocr": "servants arose, who divided Christ's flock, and handed down S€",
+      "reading": "servants arose, who divided Christ's flock, and handed down"
+    },
+    {
+      "leaf": 268,
+      "page": null,
+      "ocr": "Chrys. Our Lord having made Peter declare his love, Chrys.",
+      "reading": "Chrys. Our Lord having made Peter declare his love,"
+    },
+    {
+      "leaf": 268,
+      "page": null,
+      "ocr": "easy to find any ready to pass at once from this life ; and so Matt.\"",
+      "reading": "easy to find any ready to pass at once from this life ; and so"
+    },
+    {
+      "leaf": 270,
+      "page": null,
+      "ocr": "Aug. Our Lord having foretold to Peter by what death he Aug.",
+      "reading": "Aug. Our Lord having foretold to Peter by what death he"
+    },
+    {
+      "leaf": 270,
+      "page": null,
+      "ocr": "Lord, and what shall this man do? Aug. He calls himself Aug.",
+      "reading": "Lord, and what shall this man do? Aug. He calls himself"
+    },
+    {
+      "leaf": 270,
+      "page": null,
+      "ocr": "ophyl. i.e. Shall he not die? Aug. Jesus saith unto him, Aug.",
+      "reading": "ophyl. i.e. Shall he not die? Aug. Jesus saith unto him,"
+    },
+    {
+      "leaf": 270,
+      "page": null,
+      "ocr": "What is that to thee? and He then repeats, Follow thou Ale, Tract-",
+      "reading": "What is that to thee? and He then repeats, Follow thou Ale,"
+    },
+    {
+      "leaf": 270,
+      "page": null,
+      "ocr": "X ? CXX1V.",
+      "reading": "X ?"
+    },
+    {
+      "leaf": 272,
+      "page": null,
+      "ocr": "us. Curys. But if it be asked, How then did James assume Chrys.",
+      "reading": "us. Curys. But if it be asked, How then did James assume"
+    },
+    {
+      "leaf": 273,
+      "page": null,
+      "ocr": "Acts 2, mony : much less would he, who wrote by the inspiration of",
+      "reading": "2, mony : much less would he, who wrote by the inspiration of"
+    },
+    {
+      "leaf": 77,
+      "page": null,
+      "ocr": "tiaspi- suffers in the spirit, how much more is this true of Jesus, the",
+      "reading": "tiâ spi- suffers in the spirit, how much more is this true of Jesus, the"
+    },
+    {
+      "leaf": 208,
+      "page": null,
+      "ocr": "He means that He does not derive His kingdom from theixxxin.",
+      "reading": "He means that He does not derive His kingdom from the lxxxiii."
+    },
+    {
+      "leaf": 222,
+      "page": null,
+      "ocr": "The Latin denotes the practical, because the Roman empire physicse,",
+      "reading": "The Latin denotes the practical, because the Roman empire physicæ,"
+    },
+    {
+      "leaf": 259,
+      "page": null,
+      "ocr": "'disposi- fishing, except in order to exhibit a miracle1. Greg. The",
+      "reading": "¹disposi- fishing, except in order to exhibit a miracle1. Greg. The"
+    },
+    {
+      "leaf": 146,
+      "page": null,
+      "ocr": "mevulg.",
+      "reading": "me Vulg."
+    },
+    {
+      "leaf": 43,
+      "page": null,
+      "ocr": "COLLEGE /§",
+      "reading": ""
+    },
+    {
+      "leaf": 145,
+      "page": null,
+      "ocr": "TOO ^ * *",
+      "reading": ""
+    },
+    {
+      "leaf": 244,
+      "page": null,
+      "ocr": "J ' XXV.",
+      "reading": ""
+    },
+    {
+      "leaf": 249,
+      "page": null,
+      "ocr": "IT. CXX. # .",
+      "reading": ""
+    },
+    {
+      "leaf": 242,
+      "page": null,
+      "ocr": "lodging, and from which they had ran to the sepulchre. J-r*CXX1,",
+      "reading": "lodging, and from which they had ran to the sepulchre."
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 106087,
+    "unknown": 118,
+    "readRate": 0.9989,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "tesseract": 410,
+      "archive.org": 10014
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 275
+      },
+      "completeness": {
+        "ocr2Words": 111860,
+        "shortLeaves": [
+          37,
+          99,
+          178,
+          196,
+          253
+        ],
+        "leavesLostText": [
+          14,
+          21,
+          34,
+          36,
+          48,
+          64,
+          69,
+          70,
+          73,
+          84,
+          90,
+          105,
+          106,
+          113,
+          114,
+          117,
+          131,
+          133,
+          136,
+          142,
+          145,
+          151,
+          158,
+          162,
+          163,
+          166,
+          169,
+          171,
+          178,
+          179,
+          181,
+          183,
+          185,
+          188,
+          194,
+          196,
+          204,
+          214,
+          216,
+          219,
+          220,
+          222,
+          225,
+          227,
+          228,
+          233,
+          234,
+          244,
+          245,
+          253,
+          259,
+          263,
+          264,
+          266,
+          269,
+          270
+        ],
+        "outputWords": 106087,
+        "ratio": 0.9484,
+        "leavesMissingRuns": [
+          69,
+          70,
+          73,
+          105,
+          106,
+          131,
+          145,
+          158,
+          169,
+          178,
+          214,
+          253
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 106083,
+        "unread": 118,
+        "readRate": 0.9989
+      },
+      "grc": {
+        "words": 4,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 106086,
+        "unread": 118,
+        "readByList": 0,
+        "readRate": 0.9989
+      },
+      "pt": {
+        "name": "Portuguese",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      4,
+      273
+    ],
+    "omitted": [],
+    "handFixes": 896,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-21"
+  },
+  "note": "The title page of this scan is dated 1845; the archive.org catalogue date differs."
+}

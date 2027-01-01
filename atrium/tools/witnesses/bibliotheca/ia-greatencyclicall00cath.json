@@ -1,0 +1,3033 @@
+{
+  "id": "ia-greatencyclicall00cath",
+  "kind": "ocr-transcription",
+  "title": "The great encyclical letters of Pope Leo XIII",
+  "author": "Leo XIII",
+  "rights": "Public domain in the USA. First published 1903; the scanned printing is of 1908.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "greatencyclicall00cath",
+      "url": "https://archive.org/details/greatencyclicall00cath",
+      "year": 1908,
+      "publisher": "Benziger Brothers",
+      "ocr": "greatencyclicall00cath_djvu.xml",
+      "ocrSha256": "be015aa78a17928f36b733abb88c3f271c58b710ee7a028925cc98784a4bac13",
+      "leaves": [
+        5,
+        585
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 20235,
+          "tesseract": 881
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 22 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (881 of 21116 lines).",
+  "words": 193858,
+  "unknownWords": 221,
+  "readRate": 0.9989,
+  "flaggedBlocks": 160,
+  "flagged": [
+    {
+      "block": 12,
+      "words": [
+        "Ribil"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Inscrutahili,"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "healthless"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "anremitting"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Apostolici",
+        "Muneris,"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "middlemost,",
+        "middlemost"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Mtemi"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "Iamb."
+      ]
+    },
+    {
+      "block": 95,
+      "words": [
+        "Apostolici",
+        "regiminis."
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "immeshed"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "Apologet.,"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "Triumphantis,"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "Cancell.",
+        "Tolos.]"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "Brethem,"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "Arcanum"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "outflowed"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "Halicar."
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "Zor."
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "Phalansterians,"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "diriment"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "attemper"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "delate"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "muneris,\"",
+        "\"Arcanum,\"",
+        "Diuturnum,”"
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "tightest"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "Immortale"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "Cyrillum",
+        "Cfr."
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "Marcellinum,"
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "promotor,"
+      ]
+    },
+    {
+      "block": 297,
+      "words": [
+        "Prcestantissimum,"
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "Immortale"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "suaque"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "affix"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "mod-",
+        "eration,"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "treasonably"
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "Immortale"
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "Exeunte"
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "Declam.,"
+      ]
+    },
+    {
+      "block": 373,
+      "words": [
+        "crownest"
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "conjoin"
+      ]
+    },
+    {
+      "block": 426,
+      "words": [
+        "Quodlib."
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "remunerative"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "insolvency."
+      ]
+    },
+    {
+      "block": 465,
+      "words": [
+        "Ixvi."
+      ]
+    },
+    {
+      "block": 468,
+      "words": [
+        "Ixv."
+      ]
+    },
+    {
+      "block": 477,
+      "words": [
+        "foo"
+      ]
+    },
+    {
+      "block": 487,
+      "words": [
+        "Regimine"
+      ]
+    },
+    {
+      "block": 493,
+      "words": [
+        "gra"
+      ]
+    },
+    {
+      "block": 495,
+      "words": [
+        "Eter-"
+      ]
+    },
+    {
+      "block": 504,
+      "words": [
+        "manipulates"
+      ]
+    },
+    {
+      "block": 511,
+      "words": [
+        "impugnantes"
+      ]
+    },
+    {
+      "block": 513,
+      "words": [
+        "impugnantes"
+      ]
+    },
+    {
+      "block": 527,
+      "words": [
+        "Sollicitudes,"
+      ]
+    },
+    {
+      "block": 563,
+      "words": [
+        "Abrupto",
+        "Scvculo,"
+      ]
+    },
+    {
+      "block": 565,
+      "words": [
+        "tenebrosum,",
+        "questionless"
+      ]
+    },
+    {
+      "block": 573,
+      "words": [
+        "Providentissimus"
+      ]
+    },
+    {
+      "block": 580,
+      "words": [
+        "disci-"
+      ]
+    },
+    {
+      "block": 583,
+      "words": [
+        "pline,"
+      ]
+    },
+    {
+      "block": 595,
+      "words": [
+        "Correctoria",
+        "Biblica,"
+      ]
+    },
+    {
+      "block": 603,
+      "words": [
+        "libror."
+      ]
+    },
+    {
+      "block": 608,
+      "words": [
+        "chrismata",
+        "hermeneutical"
+      ]
+    },
+    {
+      "block": 609,
+      "words": [
+        "libror."
+      ]
+    },
+    {
+      "block": 610,
+      "words": [
+        "hermeneutical"
+      ]
+    },
+    {
+      "block": 616,
+      "words": [
+        "Cfr.",
+        "Crig.",
+        "praescr,"
+      ]
+    },
+    {
+      "block": 622,
+      "words": [
+        "Sacerdotio"
+      ]
+    },
+    {
+      "block": 628,
+      "words": [
+        "hermeneutical"
+      ]
+    },
+    {
+      "block": 634,
+      "words": [
+        "Ianuar."
+      ]
+    },
+    {
+      "block": 638,
+      "words": [
+        "Gratulationis"
+      ]
+    },
+    {
+      "block": 649,
+      "words": [
+        "timeworn"
+      ]
+    },
+    {
+      "block": 675,
+      "words": [
+        "equipping"
+      ]
+    },
+    {
+      "block": 686,
+      "words": [
+        "Longinque",
+        "Oceani,"
+      ]
+    },
+    {
+      "block": 695,
+      "words": [
+        "utilize"
+      ]
+    },
+    {
+      "block": 699,
+      "words": [
+        "Consuet,",
+        "Eulog."
+      ]
+    },
+    {
+      "block": 702,
+      "words": [
+        "inseverable."
+      ]
+    },
+    {
+      "block": 703,
+      "words": [
+        "Encyc.",
+        "Arcanum."
+      ]
+    },
+    {
+      "block": 708,
+      "words": [
+        "Cognita",
+        "Archiepp,",
+        "Taurinen.",
+        "Mediolanen.",
+        "Vercellen,"
+      ]
+    },
+    {
+      "block": 709,
+      "words": [
+        "Praeclara,”"
+      ]
+    },
+    {
+      "block": 717,
+      "words": [
+        "Joann."
+      ]
+    },
+    {
+      "block": 721,
+      "words": [
+        "Aquit."
+      ]
+    },
+    {
+      "block": 726,
+      "words": [
+        "reformatories,"
+      ]
+    },
+    {
+      "block": 728,
+      "words": [
+        "convinc-"
+      ]
+    },
+    {
+      "block": 729,
+      "words": [
+        "Joann."
+      ]
+    },
+    {
+      "block": 753,
+      "words": [
+        "capto",
+        "Eutropio,"
+      ]
+    },
+    {
+      "block": 754,
+      "words": [
+        "Enarratio"
+      ]
+    },
+    {
+      "block": 757,
+      "words": [
+        "Stromatum"
+      ]
+    },
+    {
+      "block": 766,
+      "words": [
+        "Unitate,"
+      ]
+    },
+    {
+      "block": 767,
+      "words": [
+        "cclxvii.,"
+      ]
+    },
+    {
+      "block": 784,
+      "words": [
+        "capp."
+      ]
+    },
+    {
+      "block": 792,
+      "words": [
+        "Interpretatio"
+      ]
+    },
+    {
+      "block": 794,
+      "words": [
+        "Præscript.,"
+      ]
+    },
+    {
+      "block": 795,
+      "words": [
+        "Victore,"
+      ]
+    },
+    {
+      "block": 798,
+      "words": [
+        "Unitate"
+      ]
+    },
+    {
+      "block": 801,
+      "words": [
+        "Manichaeum,"
+      ]
+    },
+    {
+      "block": 808,
+      "words": [
+        "Titum,"
+      ]
+    },
+    {
+      "block": 810,
+      "words": [
+        "Parmeniani,"
+      ]
+    },
+    {
+      "block": 813,
+      "words": [
+        "Pacianus",
+        "Sempronium,"
+      ]
+    },
+    {
+      "block": 818,
+      "words": [
+        "nn.",
+        "Sacerdotio,"
+      ]
+    },
+    {
+      "block": 821,
+      "words": [
+        "Appendice",
+        "Basilii."
+      ]
+    },
+    {
+      "block": 824,
+      "words": [
+        "Florentinum."
+      ]
+    },
+    {
+      "block": 828,
+      "words": [
+        "eundem,"
+      ]
+    },
+    {
+      "block": 832,
+      "words": [
+        "Defloratio",
+        "illustrem."
+      ]
+    },
+    {
+      "block": 833,
+      "words": [
+        "Paleologus"
+      ]
+    },
+    {
+      "block": 840,
+      "words": [
+        "Luciferianos,"
+      ]
+    },
+    {
+      "block": 846,
+      "words": [
+        "Brunonis",
+        "Signiensis"
+      ]
+    },
+    {
+      "block": 850,
+      "words": [
+        "Conciliabulum",
+        "Hadrianus",
+        "Allocutione",
+        "Constantinopolitani"
+      ]
+    },
+    {
+      "block": 852,
+      "words": [
+        "Dardaniz,"
+      ]
+    },
+    {
+      "block": 854,
+      "words": [
+        "Epistolarum,"
+      ]
+    },
+    {
+      "block": 859,
+      "words": [
+        "offendest"
+      ]
+    },
+    {
+      "block": 860,
+      "words": [
+        "Donatistas",
+        "Enarratio"
+      ]
+    },
+    {
+      "block": 865,
+      "words": [
+        "Edwardine"
+      ]
+    },
+    {
+      "block": 868,
+      "words": [
+        "Edwardine",
+        "subdelegating",
+        "Edwardine"
+      ]
+    },
+    {
+      "block": 869,
+      "words": [
+        "Thirlby,",
+        "nulliter",
+        "nulliter",
+        "Edwardine"
+      ]
+    },
+    {
+      "block": 870,
+      "words": [
+        "Edwardine",
+        "Edwardine",
+        "vota",
+        "\"dilata\""
+      ]
+    },
+    {
+      "block": 871,
+      "words": [
+        "norma."
+      ]
+    },
+    {
+      "block": 874,
+      "words": [
+        "Edwardine"
+      ]
+    },
+    {
+      "block": 876,
+      "words": [
+        "sacrif."
+      ]
+    },
+    {
+      "block": 877,
+      "words": [
+        "ministerii"
+      ]
+    },
+    {
+      "block": 884,
+      "words": [
+        "subreption"
+      ]
+    },
+    {
+      "block": 888,
+      "words": [
+        "Munerum,"
+      ]
+    },
+    {
+      "block": 890,
+      "words": [
+        "Patavinus,",
+        "Wycliff,"
+      ]
+    },
+    {
+      "block": 898,
+      "words": [
+        "Monita,",
+        "provida"
+      ]
+    },
+    {
+      "block": 986,
+      "words": [
+        "subreption,"
+      ]
+    },
+    {
+      "block": 994,
+      "words": [
+        "espe-"
+      ]
+    },
+    {
+      "block": 995,
+      "words": [
+        "cially"
+      ]
+    },
+    {
+      "block": 1026,
+      "words": [
+        "contracteth"
+      ]
+    },
+    {
+      "block": 1029,
+      "words": [
+        "Provida"
+      ]
+    },
+    {
+      "block": 1039,
+      "words": [
+        "Testem",
+        "Benevolentioe,"
+      ]
+    },
+    {
+      "block": 1041,
+      "words": [
+        "Hecker,\""
+      ]
+    },
+    {
+      "block": 1047,
+      "words": [
+        "Catho-"
+      ]
+    },
+    {
+      "block": 1050,
+      "words": [
+        "Arausic."
+      ]
+    },
+    {
+      "block": 1068,
+      "words": [
+        "Twentyfive"
+      ]
+    },
+    {
+      "block": 1089,
+      "words": [
+        "Tametsi,"
+      ]
+    },
+    {
+      "block": 1105,
+      "words": [
+        "nL"
+      ]
+    },
+    {
+      "block": 1114,
+      "words": [
+        "debarring"
+      ]
+    },
+    {
+      "block": 1131,
+      "words": [
+        "Apostolici",
+        "Muneris"
+      ]
+    },
+    {
+      "block": 1133,
+      "words": [
+        "chicanery"
+      ]
+    },
+    {
+      "block": 1190,
+      "words": [
+        "fairmindedness"
+      ]
+    },
+    {
+      "block": 1191,
+      "words": [
+        "rancorous"
+      ]
+    },
+    {
+      "block": 1195,
+      "words": [
+        "clergies,"
+      ]
+    },
+    {
+      "block": 1225,
+      "words": [
+        "Caritatis,"
+      ]
+    },
+    {
+      "block": 1227,
+      "words": [
+        "Baylon,"
+      ]
+    },
+    {
+      "block": 1233,
+      "words": [
+        "conductive"
+      ]
+    },
+    {
+      "block": 1241,
+      "words": [
+        "engendereth"
+      ]
+    },
+    {
+      "block": 1243,
+      "words": [
+        "questionibus,"
+      ]
+    },
+    {
+      "block": 1249,
+      "words": [
+        "Euch.",
+        "nn."
+      ]
+    },
+    {
+      "block": 1265,
+      "words": [
+        "Vigilantioe,"
+      ]
+    },
+    {
+      "block": 1274,
+      "words": [
+        "hermeneutics."
+      ]
+    },
+    {
+      "block": 1281,
+      "words": [
+        "Magellan"
+      ]
+    },
+    {
+      "block": 1282,
+      "words": [
+        "Manila",
+        "Philippine"
+      ]
+    },
+    {
+      "block": 1283,
+      "words": [
+        "Placide",
+        "Philippine",
+        "Philippine"
+      ]
+    },
+    {
+      "block": 1284,
+      "words": [
+        "Manila"
+      ]
+    },
+    {
+      "block": 1285,
+      "words": [
+        "Manila",
+        "Nueva",
+        "Jaro."
+      ]
+    },
+    {
+      "block": 1286,
+      "words": [
+        "Manila,",
+        "Cebu,",
+        "Caceres,",
+        "Nueva",
+        "Jaro,",
+        "Lipa,",
+        "Tuguegarao,",
+        "Capiz,"
+      ],
+      "n": 10
+    },
+    {
+      "block": 1287,
+      "words": [
+        "Manila",
+        "Philippine"
+      ]
+    },
+    {
+      "block": 1289,
+      "words": [
+        "shrinkage"
+      ]
+    },
+    {
+      "block": 1292,
+      "words": [
+        "Philippine"
+      ]
+    },
+    {
+      "block": 1295,
+      "words": [
+        "Manila,"
+      ]
+    },
+    {
+      "block": 1296,
+      "words": [
+        "Philippine"
+      ]
+    },
+    {
+      "block": 1299,
+      "words": [
+        "Stauropolis,",
+        "Philippine"
+      ]
+    },
+    {
+      "block": 1300,
+      "words": [
+        "Philippine",
+        "Philippine"
+      ]
+    },
+    {
+      "block": 1326,
+      "words": [
+        "imprescriptible"
+      ]
+    }
+  ],
+  "corrections": 438,
+  "correctionList": [
+    {
+      "ocr": "Ameriea",
+      "reading": "America"
+    },
+    {
+      "ocr": "pubhshed",
+      "reading": "published"
+    },
+    {
+      "ocr": "apostohc",
+      "reading": "apostolic"
+    },
+    {
+      "ocr": "pubhc",
+      "reading": "public"
+    },
+    {
+      "ocr": "pubhc",
+      "reading": "public"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "rehef",
+      "reading": "relief"
+    },
+    {
+      "ocr": "augiist",
+      "reading": "august"
+    },
+    {
+      "ocr": "imder",
+      "reading": "under"
+    },
+    {
+      "ocr": "foimded",
+      "reading": "founded"
+    },
+    {
+      "ocr": "imdertaken",
+      "reading": "undertaken"
+    },
+    {
+      "ocr": "aUiance",
+      "reading": "alliance"
+    },
+    {
+      "ocr": "ahke",
+      "reading": "alike"
+    },
+    {
+      "ocr": "wilhng",
+      "reading": "willing"
+    },
+    {
+      "ocr": "obhvion",
+      "reading": "oblivion"
+    },
+    {
+      "ocr": "Trihute",
+      "reading": "Tribute"
+    },
+    {
+      "ocr": "trihute",
+      "reading": "tribute"
+    },
+    {
+      "ocr": "estabhshed",
+      "reading": "established"
+    },
+    {
+      "ocr": "haih",
+      "reading": "hah"
+    },
+    {
+      "ocr": "vvife",
+      "reading": "wife"
+    },
+    {
+      "ocr": "unfaihng",
+      "reading": "unfailing"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "pubhshed",
+      "reading": "published"
+    },
+    {
+      "ocr": "behttle",
+      "reading": "belittle"
+    },
+    {
+      "ocr": "estabhshed",
+      "reading": "established"
+    },
+    {
+      "ocr": "shghtly",
+      "reading": "slightly"
+    },
+    {
+      "ocr": "foUoweth",
+      "reading": "followeth"
+    },
+    {
+      "ocr": "appalhng",
+      "reading": "appalling"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "Manichzans",
+      "reading": "Manichæans"
+    },
+    {
+      "ocr": "dihgently",
+      "reading": "diligently"
+    },
+    {
+      "ocr": "dihgence",
+      "reading": "diligence"
+    },
+    {
+      "ocr": "reaUy",
+      "reading": "really"
+    },
+    {
+      "ocr": "imderstanding",
+      "reading": "understanding"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "Pliilosophy",
+      "reading": "Philosophy"
+    },
+    {
+      "ocr": "wliile",
+      "reading": "while"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "Angehc",
+      "reading": "Angelic"
+    },
+    {
+      "ocr": "ahenated",
+      "reading": "alienated"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "estabhshed",
+      "reading": "established"
+    },
+    {
+      "ocr": "dihgently",
+      "reading": "diligently"
+    },
+    {
+      "ocr": "shme",
+      "reading": "slime"
+    },
+    {
+      "ocr": "imrestrained",
+      "reading": "unrestrained"
+    },
+    {
+      "ocr": "committetb",
+      "reading": "committeth"
+    },
+    {
+      "ocr": "hohness",
+      "reading": "holiness"
+    },
+    {
+      "ocr": "imion",
+      "reading": "union"
+    },
+    {
+      "ocr": "feehngs",
+      "reading": "feelings"
+    },
+    {
+      "ocr": "boimd",
+      "reading": "bound"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "imderstood",
+      "reading": "understood"
+    },
+    {
+      "ocr": "Commimists",
+      "reading": "Communists"
+    },
+    {
+      "ocr": "civihzation",
+      "reading": "civilization"
+    },
+    {
+      "ocr": "civihzed",
+      "reading": "civilized"
+    },
+    {
+      "ocr": "Cahgula",
+      "reading": "Caligula"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "imchanged",
+      "reading": "unchanged"
+    },
+    {
+      "ocr": "pubhc",
+      "reading": "public"
+    },
+    {
+      "ocr": "inipunity",
+      "reading": "impunity"
+    },
+    {
+      "ocr": "Sociahsts",
+      "reading": "Socialists"
+    },
+    {
+      "ocr": "famihes",
+      "reading": "families"
+    },
+    {
+      "ocr": "hberty",
+      "reading": "liberty"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "fidehty",
+      "reading": "fidelity"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "multiphcity",
+      "reading": "multiplicity"
+    },
+    {
+      "ocr": "despoihng",
+      "reading": "despoiling"
+    },
+    {
+      "ocr": "disciphne",
+      "reading": "discipline"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "fidehty",
+      "reading": "fidelity"
+    },
+    {
+      "ocr": "conceahng",
+      "reading": "concealing"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "ahke",
+      "reading": "alike"
+    },
+    {
+      "ocr": "hberty",
+      "reading": "liberty"
+    },
+    {
+      "ocr": "morahty",
+      "reading": "morality"
+    },
+    {
+      "ocr": "injustiee",
+      "reading": "injustice"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "begim",
+      "reading": "begun"
+    },
+    {
+      "ocr": "estabhshed",
+      "reading": "established"
+    },
+    {
+      "ocr": "foUy",
+      "reading": "folly"
+    },
+    {
+      "ocr": "reahty",
+      "reading": "reality"
+    },
+    {
+      "ocr": "beheved",
+      "reading": "believed"
+    },
+    {
+      "ocr": "Apostohc",
+      "reading": "Apostolic"
+    },
+    {
+      "ocr": "morahty",
+      "reading": "morality"
+    },
+    {
+      "ocr": "estabhshed",
+      "reading": "established"
+    },
+    {
+      "ocr": "rehef",
+      "reading": "relief"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "pubhc",
+      "reading": "public"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "natiire",
+      "reading": "nature"
+    },
+    {
+      "ocr": "rebeUion",
+      "reading": "rebellion"
+    },
+    {
+      "ocr": "abimdant",
+      "reading": "abundant"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "estabhshed",
+      "reading": "established"
+    },
+    {
+      "ocr": "stiil",
+      "reading": "still"
+    },
+    {
+      "ocr": "eommanding",
+      "reading": "commanding"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "hcense",
+      "reading": "license"
+    },
+    {
+      "ocr": "imable",
+      "reading": "unable"
+    },
+    {
+      "ocr": "spohation",
+      "reading": "spoliation"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "obhgation",
+      "reading": "obligation"
+    },
+    {
+      "ocr": "boimd",
+      "reading": "bound"
+    },
+    {
+      "ocr": "publie",
+      "reading": "public"
+    },
+    {
+      "ocr": "pubhc",
+      "reading": "public"
+    },
+    {
+      "ocr": "assembhes",
+      "reading": "assemblies"
+    },
+    {
+      "ocr": "differiug",
+      "reading": "differing"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "estabhshed",
+      "reading": "established"
+    },
+    {
+      "ocr": "inteUigence",
+      "reading": "intelligence"
+    },
+    {
+      "ocr": "possibihty",
+      "reading": "possibility"
+    },
+    {
+      "ocr": "possibihty",
+      "reading": "possibility"
+    },
+    {
+      "ocr": "hberty",
+      "reading": "liberty"
+    },
+    {
+      "ocr": "hberty",
+      "reading": "liberty"
+    },
+    {
+      "ocr": "inchned",
+      "reading": "inclined"
+    },
+    {
+      "ocr": "pubhc",
+      "reading": "public"
+    },
+    {
+      "ocr": "hberty",
+      "reading": "liberty"
+    },
+    {
+      "ocr": "hberty",
+      "reading": "liberty"
+    },
+    {
+      "ocr": "Liberahsm",
+      "reading": "Liberalism"
+    },
+    {
+      "ocr": "caiise",
+      "reading": "cause"
+    },
+    {
+      "ocr": "boimd",
+      "reading": "bound"
+    },
+    {
+      "ocr": "morahty",
+      "reading": "morality"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "imphes",
+      "reading": "implies"
+    },
+    {
+      "ocr": "Wlierefore",
+      "reading": "Wherefore"
+    },
+    {
+      "ocr": "pubhc",
+      "reading": "public"
+    },
+    {
+      "ocr": "hberty",
+      "reading": "liberty"
+    },
+    {
+      "ocr": "hberty",
+      "reading": "liberty"
+    },
+    {
+      "ocr": "hberty",
+      "reading": "liberty"
+    },
+    {
+      "ocr": "hberty",
+      "reading": "liberty"
+    },
+    {
+      "ocr": "pubhc",
+      "reading": "public"
+    },
+    {
+      "ocr": "hcense",
+      "reading": "license"
+    },
+    {
+      "ocr": "hberty",
+      "reading": "liberty"
+    },
+    {
+      "ocr": "publie",
+      "reading": "public"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "materiahsm",
+      "reading": "materialism"
+    },
+    {
+      "ocr": "imconquerable",
+      "reading": "unconquerable"
+    },
+    {
+      "ocr": "dishke",
+      "reading": "dislike"
+    },
+    {
+      "ocr": "shaU",
+      "reading": "shall"
+    },
+    {
+      "ocr": "souree",
+      "reading": "source"
+    },
+    {
+      "ocr": "hving",
+      "reading": "living"
+    },
+    {
+      "ocr": "xxil",
+      "reading": "xxii"
+    },
+    {
+      "ocr": "hohness",
+      "reading": "holiness"
+    },
+    {
+      "ocr": "accomphshes",
+      "reading": "accomplishes"
+    },
+    {
+      "ocr": "coimtry",
+      "reading": "country"
+    },
+    {
+      "ocr": "hberty",
+      "reading": "liberty"
+    },
+    {
+      "ocr": "Aets",
+      "reading": "Acts"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "hving",
+      "reading": "living"
+    },
+    {
+      "ocr": "obhgations",
+      "reading": "obligations"
+    },
+    {
+      "ocr": "exceUing",
+      "reading": "excelling"
+    },
+    {
+      "ocr": "Cathohcism",
+      "reading": "Catholicism"
+    },
+    {
+      "ocr": "controlhng",
+      "reading": "controlling"
+    },
+    {
+      "ocr": "hkes",
+      "reading": "likes"
+    },
+    {
+      "ocr": "hohness",
+      "reading": "holiness"
+    },
+    {
+      "ocr": "ahke",
+      "reading": "alike"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "beheved",
+      "reading": "believed"
+    },
+    {
+      "ocr": "hkely",
+      "reading": "likely"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "becaiise",
+      "reading": "because"
+    },
+    {
+      "ocr": "vahant",
+      "reading": "valiant"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "bhnded",
+      "reading": "blinded"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "disciphne",
+      "reading": "discipline"
+    },
+    {
+      "ocr": "ahke",
+      "reading": "alike"
+    },
+    {
+      "ocr": "pohtics",
+      "reading": "politics"
+    },
+    {
+      "ocr": "hving",
+      "reading": "living"
+    },
+    {
+      "ocr": "fertihty",
+      "reading": "fertility"
+    },
+    {
+      "ocr": "hberty",
+      "reading": "liberty"
+    },
+    {
+      "ocr": "quahty",
+      "reading": "quality"
+    },
+    {
+      "ocr": "estabhshed",
+      "reading": "established"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "rephes",
+      "reading": "replies"
+    },
+    {
+      "ocr": "hfted",
+      "reading": "lifted"
+    },
+    {
+      "ocr": "TertuUian",
+      "reading": "Tertullian"
+    },
+    {
+      "ocr": "prevaihng",
+      "reading": "prevailing"
+    },
+    {
+      "ocr": "reheve",
+      "reading": "relieve"
+    },
+    {
+      "ocr": "hving",
+      "reading": "living"
+    },
+    {
+      "ocr": "hmits",
+      "reading": "limits"
+    },
+    {
+      "ocr": "pubhc",
+      "reading": "public"
+    },
+    {
+      "ocr": "underhes",
+      "reading": "underlies"
+    },
+    {
+      "ocr": "locahties",
+      "reading": "localities"
+    },
+    {
+      "ocr": "ahke",
+      "reading": "alike"
+    },
+    {
+      "ocr": "hberty",
+      "reading": "liberty"
+    },
+    {
+      "ocr": "imjust",
+      "reading": "unjust"
+    },
+    {
+      "ocr": "estabhsh",
+      "reading": "establish"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "Godhke",
+      "reading": "Godlike"
+    },
+    {
+      "ocr": "outhned",
+      "reading": "outlined"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "mihtary",
+      "reading": "military"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "boimty",
+      "reading": "bounty"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "publie",
+      "reading": "public"
+    },
+    {
+      "ocr": "publie",
+      "reading": "public"
+    },
+    {
+      "ocr": "pohtical",
+      "reading": "political"
+    },
+    {
+      "ocr": "pohtical",
+      "reading": "political"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "Catholies",
+      "reading": "Catholics"
+    },
+    {
+      "ocr": "Cathohcs",
+      "reading": "Catholics"
+    },
+    {
+      "ocr": "facihtate",
+      "reading": "facilitate"
+    },
+    {
+      "ocr": "docihty",
+      "reading": "docility"
+    },
+    {
+      "ocr": "dehght",
+      "reading": "delight"
+    },
+    {
+      "ocr": "bhndness",
+      "reading": "blindness"
+    },
+    {
+      "ocr": "gloiy",
+      "reading": "glory"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "dehvered",
+      "reading": "delivered"
+    },
+    {
+      "ocr": "behef",
+      "reading": "belief"
+    },
+    {
+      "ocr": "sohcitude",
+      "reading": "solicitude"
+    },
+    {
+      "ocr": "apostohc",
+      "reading": "apostolic"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "behef",
+      "reading": "belief"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "apostohc",
+      "reading": "apostolic"
+    },
+    {
+      "ocr": "appoiuted",
+      "reading": "appointed"
+    },
+    {
+      "ocr": "prehminary",
+      "reading": "preliminary"
+    },
+    {
+      "ocr": "pubhc",
+      "reading": "public"
+    },
+    {
+      "ocr": "dehvered",
+      "reading": "delivered"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "xviu",
+      "reading": "xviii"
+    },
+    {
+      "ocr": "pubhsh",
+      "reading": "publish"
+    },
+    {
+      "ocr": "pubhc",
+      "reading": "public"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "worid",
+      "reading": "world"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "imity",
+      "reading": "unity"
+    },
+    {
+      "ocr": "imity",
+      "reading": "unity"
+    },
+    {
+      "ocr": "dihgence",
+      "reading": "diligence"
+    },
+    {
+      "ocr": "reconcihation",
+      "reading": "reconciliation"
+    },
+    {
+      "ocr": "feehng",
+      "reading": "feeling"
+    },
+    {
+      "ocr": "reconcihation",
+      "reading": "reconciliation"
+    },
+    {
+      "ocr": "imity",
+      "reading": "unity"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "Apostohc",
+      "reading": "Apostolic"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "hkewise",
+      "reading": "likewise"
+    },
+    {
+      "ocr": "pecuharly",
+      "reading": "peculiarly"
+    },
+    {
+      "ocr": "imion",
+      "reading": "union"
+    },
+    {
+      "ocr": "aUied",
+      "reading": "allied"
+    },
+    {
+      "ocr": "behef",
+      "reading": "belief"
+    },
+    {
+      "ocr": "sohcitude",
+      "reading": "solicitude"
+    },
+    {
+      "ocr": "ahke",
+      "reading": "alike"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "fecimdity",
+      "reading": "fecundity"
+    },
+    {
+      "ocr": "imiversities",
+      "reading": "universities"
+    },
+    {
+      "ocr": "hterature",
+      "reading": "literature"
+    },
+    {
+      "ocr": "reahze",
+      "reading": "realize"
+    },
+    {
+      "ocr": "famihes",
+      "reading": "families"
+    },
+    {
+      "ocr": "Encychcal",
+      "reading": "Encyclical"
+    },
+    {
+      "ocr": "dihgence",
+      "reading": "diligence"
+    },
+    {
+      "ocr": "confhct",
+      "reading": "conflict"
+    },
+    {
+      "ocr": "hmits",
+      "reading": "limits"
+    },
+    {
+      "ocr": "Enghsh",
+      "reading": "English"
+    },
+    {
+      "ocr": "whoUy",
+      "reading": "wholly"
+    },
+    {
+      "ocr": "estabhshment",
+      "reading": "establishment"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "commimity",
+      "reading": "community"
+    },
+    {
+      "ocr": "pubhc",
+      "reading": "public"
+    },
+    {
+      "ocr": "Cathohcs",
+      "reading": "Catholics"
+    },
+    {
+      "ocr": "estabhshed",
+      "reading": "established"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "iise",
+      "reading": "use"
+    },
+    {
+      "ocr": "hving",
+      "reading": "living"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "confhcting",
+      "reading": "conflicting"
+    },
+    {
+      "ocr": "rehgiously",
+      "reading": "religiously"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "behefs",
+      "reading": "beliefs"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "apostohc",
+      "reading": "apostolic"
+    },
+    {
+      "ocr": "apostohc",
+      "reading": "apostolic"
+    },
+    {
+      "ocr": "imder",
+      "reading": "under"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "beheved",
+      "reading": "believed"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "leam",
+      "reading": "learn"
+    },
+    {
+      "ocr": "imity",
+      "reading": "unity"
+    },
+    {
+      "ocr": "estabhsh",
+      "reading": "establish"
+    },
+    {
+      "ocr": "Clirist",
+      "reading": "Christ"
+    },
+    {
+      "ocr": "stabihty",
+      "reading": "stability"
+    },
+    {
+      "ocr": "Coimcil",
+      "reading": "Council"
+    },
+    {
+      "ocr": "Apostohc",
+      "reading": "Apostolic"
+    },
+    {
+      "ocr": "conimunion",
+      "reading": "communion"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "imiversal",
+      "reading": "universal"
+    },
+    {
+      "ocr": "stabihty",
+      "reading": "stability"
+    },
+    {
+      "ocr": "Seut",
+      "reading": "Sent"
+    },
+    {
+      "ocr": "irrehgion",
+      "reading": "irreligion"
+    },
+    {
+      "ocr": "imion",
+      "reading": "union"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Enghsh",
+      "reading": "English"
+    },
+    {
+      "ocr": "Juhus",
+      "reading": "Julius"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "reconcihation",
+      "reading": "reconciliation"
+    },
+    {
+      "ocr": "imdoubted",
+      "reading": "undoubted"
+    },
+    {
+      "ocr": "Apostohc",
+      "reading": "Apostolic"
+    },
+    {
+      "ocr": "vahdity",
+      "reading": "validity"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "eonsequently",
+      "reading": "consequently"
+    },
+    {
+      "ocr": "Anghcan",
+      "reading": "Anglican"
+    },
+    {
+      "ocr": "fram",
+      "reading": "tram"
+    },
+    {
+      "ocr": "pubhcation",
+      "reading": "publication"
+    },
+    {
+      "ocr": "pubhc",
+      "reading": "public"
+    },
+    {
+      "ocr": "behefs",
+      "reading": "beliefs"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "pubhcation",
+      "reading": "publication"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "pubhshed",
+      "reading": "published"
+    },
+    {
+      "ocr": "Cathohcs",
+      "reading": "Catholics"
+    },
+    {
+      "ocr": "imiversities",
+      "reading": "universities"
+    },
+    {
+      "ocr": "pubhshed",
+      "reading": "published"
+    },
+    {
+      "ocr": "hcense",
+      "reading": "license"
+    },
+    {
+      "ocr": "pubhshing",
+      "reading": "publishing"
+    },
+    {
+      "ocr": "Wlierefore",
+      "reading": "Wherefore"
+    },
+    {
+      "ocr": "hohness",
+      "reading": "holiness"
+    },
+    {
+      "ocr": "rehshed",
+      "reading": "relished"
+    },
+    {
+      "ocr": "beheved",
+      "reading": "believed"
+    },
+    {
+      "ocr": "bhnded",
+      "reading": "blinded"
+    },
+    {
+      "ocr": "hturgy",
+      "reading": "liturgy"
+    },
+    {
+      "ocr": "calhng",
+      "reading": "calling"
+    },
+    {
+      "ocr": "hsten",
+      "reading": "listen"
+    },
+    {
+      "ocr": "hkewise",
+      "reading": "likewise"
+    },
+    {
+      "ocr": "imder",
+      "reading": "under"
+    },
+    {
+      "ocr": "hohness",
+      "reading": "holiness"
+    },
+    {
+      "ocr": "evangehcal",
+      "reading": "evangelical"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "civihzation",
+      "reading": "civilization"
+    },
+    {
+      "ocr": "civihzation",
+      "reading": "civilization"
+    },
+    {
+      "ocr": "hves",
+      "reading": "lives"
+    },
+    {
+      "ocr": "recaUing",
+      "reading": "recalling"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "approacli",
+      "reading": "approach"
+    },
+    {
+      "ocr": "imhesitatingly",
+      "reading": "unhesitatingly"
+    },
+    {
+      "ocr": "pubhc",
+      "reading": "public"
+    },
+    {
+      "ocr": "imdertake",
+      "reading": "undertake"
+    },
+    {
+      "ocr": "bhndness",
+      "reading": "blindness"
+    },
+    {
+      "ocr": "histoiy",
+      "reading": "history"
+    },
+    {
+      "ocr": "foimding",
+      "reading": "founding"
+    },
+    {
+      "ocr": "hteral",
+      "reading": "literal"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "disciphne",
+      "reading": "discipline"
+    },
+    {
+      "ocr": "foimded",
+      "reading": "founded"
+    },
+    {
+      "ocr": "hkewise",
+      "reading": "likewise"
+    },
+    {
+      "ocr": "bumeth",
+      "reading": "burneth"
+    },
+    {
+      "ocr": "dehvered",
+      "reading": "delivered"
+    },
+    {
+      "ocr": "hsten",
+      "reading": "listen"
+    },
+    {
+      "ocr": "througli",
+      "reading": "through"
+    },
+    {
+      "ocr": "assembhes",
+      "reading": "assemblies"
+    },
+    {
+      "ocr": "abohshing",
+      "reading": "abolishing"
+    },
+    {
+      "ocr": "morahty",
+      "reading": "morality"
+    },
+    {
+      "ocr": "pohtical",
+      "reading": "political"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "obhgation",
+      "reading": "obligation"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "controlhng",
+      "reading": "controlling"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "enhghten",
+      "reading": "enlighten"
+    },
+    {
+      "ocr": "dechne",
+      "reading": "decline"
+    },
+    {
+      "ocr": "dechne",
+      "reading": "decline"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "eenturies",
+      "reading": "centuries"
+    },
+    {
+      "ocr": "reheve",
+      "reading": "relieve"
+    },
+    {
+      "ocr": "apostohc",
+      "reading": "apostolic"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "morahty",
+      "reading": "morality"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "pohtic",
+      "reading": "politic"
+    },
+    {
+      "ocr": "utihty",
+      "reading": "utility"
+    },
+    {
+      "ocr": "facihty",
+      "reading": "facility"
+    },
+    {
+      "ocr": "Apostohc",
+      "reading": "Apostolic"
+    },
+    {
+      "ocr": "dehvered",
+      "reading": "delivered"
+    },
+    {
+      "ocr": "reguiate",
+      "reading": "regulate"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "estabhsh",
+      "reading": "establish"
+    },
+    {
+      "ocr": "nationahties",
+      "reading": "nationalities"
+    },
+    {
+      "ocr": "Phihp",
+      "reading": "Philip"
+    },
+    {
+      "ocr": "hberty",
+      "reading": "liberty"
+    },
+    {
+      "ocr": "Metropohtan",
+      "reading": "Metropolitan"
+    },
+    {
+      "ocr": "Metropohtan",
+      "reading": "Metropolitan"
+    },
+    {
+      "ocr": "Metropohtan",
+      "reading": "Metropolitan"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "hohly",
+      "reading": "holily"
+    },
+    {
+      "ocr": "dwelhng",
+      "reading": "dwelling"
+    },
+    {
+      "ocr": "estabhsh",
+      "reading": "establish"
+    },
+    {
+      "ocr": "Apostohc",
+      "reading": "Apostolic"
+    },
+    {
+      "ocr": "hghter",
+      "reading": "lighter"
+    },
+    {
+      "ocr": "behevers",
+      "reading": "believers"
+    },
+    {
+      "ocr": "Jesiis",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "hmits",
+      "reading": "limits"
+    },
+    {
+      "ocr": "obhterate",
+      "reading": "obliterate"
+    },
+    {
+      "ocr": "imbridled",
+      "reading": "unbridled"
+    },
+    {
+      "ocr": "famihar",
+      "reading": "familiar"
+    },
+    {
+      "ocr": "civihzation",
+      "reading": "civilization"
+    },
+    {
+      "ocr": "behef",
+      "reading": "belief"
+    },
+    {
+      "ocr": "bhndness",
+      "reading": "blindness"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "accomphshed",
+      "reading": "accomplished"
+    },
+    {
+      "ocr": "bhnd",
+      "reading": "blind"
+    },
+    {
+      "ocr": "hberty",
+      "reading": "liberty"
+    },
+    {
+      "ocr": "hberty",
+      "reading": "liberty"
+    },
+    {
+      "ocr": "morahty",
+      "reading": "morality"
+    },
+    {
+      "ocr": "criminahty",
+      "reading": "criminality"
+    },
+    {
+      "ocr": "civihzation",
+      "reading": "civilization"
+    },
+    {
+      "ocr": "hberty",
+      "reading": "liberty"
+    },
+    {
+      "ocr": "fidehty",
+      "reading": "fidelity"
+    },
+    {
+      "ocr": "bhndness",
+      "reading": "blindness"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "estabhshed",
+      "reading": "established"
+    },
+    {
+      "ocr": "Wliile",
+      "reading": "While"
+    },
+    {
+      "ocr": "civihzed",
+      "reading": "civilized"
+    },
+    {
+      "ocr": "civihzation",
+      "reading": "civilization"
+    },
+    {
+      "ocr": "enhghten",
+      "reading": "enlighten"
+    },
+    {
+      "ocr": "famihes",
+      "reading": "families"
+    },
+    {
+      "ocr": "Cathohcs",
+      "reading": "Catholics"
+    }
+  ],
+  "text": "data/texts/ia-greatencyclicall00cath.txt",
+  "sha256": "1e7bda1ec5b797bd198c5042a52e54856966ba04f6a9b2c14f4b4d2c9d8cac08",
+  "checked": "2026-12-21",
+  "handFixes": [
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "^ Bulla Triumphantb, an. 1588.",
+      "reading": "^ Bulla Triumphantis, an. 1588."
+    },
+    {
+      "leaf": 56,
+      "page": null,
+      "ocr": "» Const. 5a. dat. die 3 Aug. 1368 ad CancelL Univ. Tolos.",
+      "reading": "» Const. 5a. dat. die 3 Aug. 1368 ad Cancell. Univ. Tolos."
+    },
+    {
+      "leaf": 70,
+      "page": null,
+      "ocr": "^Eph. V. 23, 24. 3 Actg ^^ 29.",
+      "reading": "^Eph. V. 23, 24. 3 Acts ^^ 29."
+    },
+    {
+      "leaf": 91,
+      "page": null,
+      "ocr": "and again, in that which begins \" Diutumum\" We de-",
+      "reading": "and again, in that which begins \" Diuturnum,” We de-"
+    },
+    {
+      "leaf": 103,
+      "page": null,
+      "ocr": "the commonwealth, there is an almost infinite diasimi*",
+      "reading": "the commonwealth, there is an almost infinite dissimi-"
+    },
+    {
+      "leaf": 122,
+      "page": null,
+      "ocr": "* Sacr. Imp. ad Cyrillvim Alexand. et Episcopos Metrop. Cfr.",
+      "reading": "* Sacr. Imp. ad Cyrillum Alexand. et Episcopos Metrop. Cfr."
+    },
+    {
+      "leaf": 269,
+      "page": null,
+      "ocr": "Enq^dical Quarto Abrwpto Scvculo, July 16, 1902.",
+      "reading": "Enq^dical Quarto Abrupto Scvculo, July 16, 1902."
+    },
+    {
+      "leaf": 305,
+      "page": null,
+      "ocr": "* 3 Esdr. iv. 38. ' Ad lanuar. ep. Iv. 21.",
+      "reading": "* 3 Esdr. iv. 38. ' Ad Ianuar. ep. Iv. 21."
+    },
+    {
+      "leaf": 340,
+      "page": null,
+      "ocr": "\" Praedara,\" has in very recent times declared. Nor are",
+      "reading": "\" Praeclara,” has in very recent times declared. Nor are"
+    },
+    {
+      "leaf": 371,
+      "page": null,
+      "ocr": "* De Prajscript., cap. xxxi.",
+      "reading": "* De Præscript., cap. xxxi."
+    },
+    {
+      "leaf": 378,
+      "page": null,
+      "ocr": "* S. Pacianus ad Sempronirim, Ep. iii., n. 11.",
+      "reading": "* S. Pacianus ad Sempronium, Ep. iii., n. 11."
+    },
+    {
+      "leaf": 385,
+      "page": null,
+      "ocr": "• Defloratio ex Epistola ad Petrum Ulustrem.",
+      "reading": "• Defloratio ex Epistola ad Petrum illustrem."
+    },
+    {
+      "leaf": 390,
+      "page": null,
+      "ocr": "' S. Brunonis Episcopi Signiensia comment, in Joan., part iS.,",
+      "reading": "' S. Brunonis Episcopi Signiensis comment, in Joan., part iS.,"
+    },
+    {
+      "leaf": 394,
+      "page": null,
+      "ocr": "* S. Gregorius M. Epistolanim, lib viii., ep. xxx., ad Eulogium.",
+      "reading": "* S. Gregorius M. Epistolarum, lib viii., ep. xxx., ad Eulogium."
+    },
+    {
+      "leaf": 395,
+      "page": null,
+      "ocr": "* S. Augustinus, Contra Donatistaa Epistola, sive De Unit",
+      "reading": "* S. Augustinus, Contra Donatistas Epistola, sive De Unit"
+    },
+    {
+      "leaf": 420,
+      "page": null,
+      "ocr": "19. No Htanies — except the ancient and common",
+      "reading": "19. No litanies — except the ancient and common"
+    },
+    {
+      "leaf": 442,
+      "page": null,
+      "ocr": "» 1 Tim. iv. I. * 1 Cor. iU 16. 17.",
+      "reading": "» 1 Tim. iv. I. * 1 Cor. iii. 16. 17."
+    },
+    {
+      "leaf": 503,
+      "page": null,
+      "ocr": "guished and, oftentimes, an illustrious position, volun*",
+      "reading": "guished and, oftentimes, an illustrious position, volun-"
+    },
+    {
+      "leaf": 542,
+      "page": null,
+      "ocr": "to conform with the greatest diligence to Our instruc-*",
+      "reading": "to conform with the greatest diligence to Our instruc-"
+    },
+    {
+      "leaf": 551,
+      "page": null,
+      "ocr": "title of \"Metropohtan\" in the Phihppine Islands; and all",
+      "reading": "title of \"Metropohtan\" in the Philippine Islands; and all"
+    },
+    {
+      "leaf": 564,
+      "page": null,
+      "ocr": "tian civiUzation — that civihzation to which the nations,",
+      "reading": "tian civilization — that civihzation to which the nations,"
+    },
+    {
+      "leaf": 584,
+      "page": null,
+      "ocr": "intelHgent cooperation of all men of good will. Thus the",
+      "reading": "intelligent cooperation of all men of good will. Thus the"
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 193858,
+    "unknown": 221,
+    "readRate": 0.9989,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 20235,
+      "tesseract": 881
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 60
+      },
+      "completeness": {
+        "ocr2Words": 193809,
+        "shortLeaves": [],
+        "leavesLostText": [
+          6,
+          433,
+          434,
+          442
+        ],
+        "outputWords": 193858,
+        "ratio": 1.0003,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 193858,
+        "unread": 221,
+        "readRate": 0.9989
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 193856,
+        "unread": 221,
+        "readByList": 0,
+        "readRate": 0.9989
+      },
+      "la": {
+        "name": "Latin",
+        "words": 2,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      5,
+      585
+    ],
+    "omitted": [],
+    "handFixes": 22,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-21"
+  },
+  "note": "The copyright and imprimatur page of this printing is dated 1908; the archive.org catalogue date differs."
+}

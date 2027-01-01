@@ -1,0 +1,439 @@
+{
+  "id": "ia-a591995600mannuoft",
+  "kind": "ocr-transcription",
+  "title": "Sin and Its Consequences",
+  "author": "Henry Edward Manning",
+  "rights": "Public domain in the USA. Second edition, 1874 (the year is on the title page).",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "a591995600mannuoft",
+      "url": "https://archive.org/details/a591995600mannuoft",
+      "year": 1874,
+      "publisher": "London : Burns and Oates",
+      "ocr": "a591995600mannuoft_djvu.xml",
+      "ocrSha256": "1d050a1e7ab5780cf8cbaed2c8b43348e2fbc828ea642f39b2ff0ea8fdf9115f",
+      "leaves": [
+        0,
+        281
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6889,
+          "tesseract": 70
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (70 of 6959 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 58341,
+  "unknownWords": 33,
+  "readRate": 0.9994,
+  "flaggedBlocks": 28,
+  "flagged": [
+    {
+      "block": 46,
+      "words": [
+        "subtil"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "guiltiest"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "parsimony"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "subtil"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "pcrfec-tion"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "subtil",
+        "interlard"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "se-pulchres—fair"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "self-con-trol;"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "faultily",
+        "soul—ignor-ance"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "timepiece,",
+        "timepiece"
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "earthliness"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "influ-"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "ence"
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "familiarise"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "toGod"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "sin—remem-ber,"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "sv."
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "guiltiest",
+        "guiltiest"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "subtil"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "subtil;"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "tation."
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "undulate",
+        "gewgaws"
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "imprecated"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "insta-bilities."
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "crucifies;"
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "Ke-surrection"
+      ]
+    },
+    {
+      "block": 284,
+      "words": [
+        "sus-pended—if."
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "suhtil"
+      ]
+    }
+  ],
+  "corrections": 31,
+  "correctionList": [
+    {
+      "ocr": "niind",
+      "reading": "mind"
+    },
+    {
+      "ocr": "ohject",
+      "reading": "object"
+    },
+    {
+      "ocr": "wortliy",
+      "reading": "worthy"
+    },
+    {
+      "ocr": "nnto",
+      "reading": "unto"
+    },
+    {
+      "ocr": "hurden",
+      "reading": "burden"
+    },
+    {
+      "ocr": "hefore",
+      "reading": "before"
+    },
+    {
+      "ocr": "hefore",
+      "reading": "before"
+    },
+    {
+      "ocr": "helieve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "hlaze",
+      "reading": "blaze"
+    },
+    {
+      "ocr": "nnto",
+      "reading": "unto"
+    },
+    {
+      "ocr": "tahles",
+      "reading": "tables"
+    },
+    {
+      "ocr": "hefore",
+      "reading": "before"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "ahsolve",
+      "reading": "absolve"
+    },
+    {
+      "ocr": "hoth",
+      "reading": "both"
+    },
+    {
+      "ocr": "hegan",
+      "reading": "began"
+    },
+    {
+      "ocr": "conies",
+      "reading": "comes"
+    },
+    {
+      "ocr": "corneth",
+      "reading": "cometh"
+    },
+    {
+      "ocr": "hesetting",
+      "reading": "besetting"
+    },
+    {
+      "ocr": "hecause",
+      "reading": "because"
+    },
+    {
+      "ocr": "helieve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "helieve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "suhtilty",
+      "reading": "subtilty"
+    },
+    {
+      "ocr": "hoyhood",
+      "reading": "boyhood"
+    },
+    {
+      "ocr": "humhle",
+      "reading": "humble"
+    },
+    {
+      "ocr": "merii",
+      "reading": "meru"
+    },
+    {
+      "ocr": "ahout",
+      "reading": "about"
+    },
+    {
+      "ocr": "hegan",
+      "reading": "began"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "hitter",
+      "reading": "bitter"
+    }
+  ],
+  "text": "data/texts/ia-a591995600mannuoft.txt",
+  "sha256": "47034088d43646d91558d539442fcb918d908a20c4d023b2f9d12925e38d8a1f",
+  "checked": "2026-12-30",
+  "readGate": {
+    "gate": 0.995,
+    "words": 59356,
+    "unknown": 33,
+    "readRate": 0.9994,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6889,
+      "tesseract": 70
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 4
+      },
+      "completeness": {
+        "ocr2Words": 59439,
+        "shortLeaves": [
+          273
+        ],
+        "leavesLostText": [
+          4,
+          273
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 59356,
+        "ratio": 0.9986,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 59356,
+        "unread": 33,
+        "readRate": 0.9994
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 59356,
+        "unread": 33,
+        "readByList": 0,
+        "readRate": 0.9994
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      281
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "Second edition, 1874.",
+  "pageCheck": {
+    "date": "2026-12-30",
+    "leaves": [
+      34,
+      47,
+      71,
+      92,
+      131,
+      136,
+      181,
+      186,
+      227,
+      229
+    ],
+    "wordsRead": 1339,
+    "wordErrorsFound": 3,
+    "rate": 0.9978,
+    "method": "Ten spots in the book read in full against the page images by a second reader (no OCR); errors found were fixed; ledger docs/research/passing20-2026-12-30/a591995600mannuoft.json"
+  }
+}

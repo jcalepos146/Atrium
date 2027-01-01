@@ -1,0 +1,39 @@
+{
+  "id": "pg-61758-r2",
+  "kind": "public-domain-text",
+  "title": "Irish Impressions",
+  "author": "G. K. Chesterton",
+  "firstPublished": "1919",
+  "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+  "rightsBasis": "pd-date",
+  "sourceName": "Bibliotheca Catholica edition",
+  "sourceUrl": "https://archive.org/details/irishimpressions00chesuoft",
+  "sourcePage": "https://bibliothecacatholica.com/credits/#ed-pg-61758-r2",
+  "derivedFrom": {
+    "edition": "pg-61758",
+    "text": "data/texts/pg-61758.txt",
+    "sha256": "53e578a62fc33a2359a3493d97446b487eb8b86cc46eca7ac872dab57fb79fc8",
+    "note": "The original electronic text with its header, credits and licence, kept unchanged as the retired edition."
+  },
+  "sourceFileSha256": "53e578a62fc33a2359a3493d97446b487eb8b86cc46eca7ac872dab57fb79fc8",
+  "iaWitness": {
+    "identifier": "irishimpressions00chesuoft",
+    "url": "https://archive.org/details/irishimpressions00chesuoft",
+    "year": 1920,
+    "publisher": "London: W. Collins Sons & Co., 1920",
+    "ocrSha256": "271f7d35eac23089dc2b03d52f0bec6c8ee6a8791d5ad46215073937b2612238",
+    "titlePageLeaf": null,
+    "printingNote": "London: W. Collins Sons & Co., 1920. Second impression, January 1920 (first impression November 1919)."
+  },
+  "collation": {
+    "agreement": 0.9907,
+    "agreementHyphensJoined": null,
+    "sourceWords": 41987,
+    "runRecord": "docs/research/our-editions-printings-2026-12/pg-61758.json"
+  },
+  "sourceNotice": "IRISH IMPRESSIONS\n\n\n\n\n  THE HISTORY OF\n  RUHLEBEN\n  BY JOSEPH POWELL (CAPTAIN OF THE CAMP)\n  AND FRANCIS GRIBBLE               10/6 _net_\n\n  TRUE LOVE\n  BY ALLAN MONKHOUSE                 7/- _net_\n\n  THE YOUNG PHYSICIAN\n  BY FRANCIS BRETT YOUNG             7/- _net_\n\n  A GARDEN OF PEACE\n  BY F. LITTLEMORE                  10/6 _net_\n\n  NEW WINE\n  BY AGNES AND EGERTON CASTLE        7/- _net_\n\n  MADELEINE\n  BY HOPE MIRRLEES                   7/- _net_\n\n\n  COLLINS      LONDON\n\n\n\n\n  IRISH IMPRESSIONS\n\n  _by_ G. K. CHESTERTON\n\n  [Illustration]\n\n  LONDON: 48 PALL MALL\n\n  W. COLLINS SONS & CO. LTD.\n\n  GLASGOW MELBOURNE AUCKLAND\n\n\n\n\nCopyright\n\n  First Impression, November, 1919\n  Second    ”       January, 1920\n\n\n\n\nCONTENTS\n\n\n  CHAP.                                       PAGE\n\n     I. TWO STONES IN A SQUARE                   1\n\n    II. THE ROOT OF REALITY                     17\n\n   III. THE FAMILY AND THE FEUD                 45\n\n    IV. THE PARADOX OF LABOUR                   67\n\n     V. THE ENGLISHMAN IN IRELAND               93\n\n    VI. THE MISTAKE OF ENGLAND                 115\n\n   VII. THE MISTAKE OF IRELAND                 141\n\n  VIII. AN EXAMPLE AND A QUESTION              173\n\n    IX. BELFAST AND THE RELIGIOUS PROBLEM      207\n\n\n\n\nCHAPTER I\n\n\n\n\nTWO STONES IN A SQUARE\n\n\nWhen I had for the first time crossed St George’s Channel, and for the\nfirst time stepped out of a Dublin hotel on to St Stephen’s Green,\nthe first of all my impressions was that of a particular statue, or\nrat",
+  "removedFromBody": [],
+  "sha256": "bbb14b6e6c2e4e91a95fb2adc98b6ed5cfec5a190a050e16cc7a865df50b0a68",
+  "bytes": 235233,
+  "checked": "2026-12-20"
+}
